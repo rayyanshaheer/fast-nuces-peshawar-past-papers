@@ -1,0 +1,12 @@
+code: CS2009
+title: Design and Analysis of Algorithms
+campus: Peshawar
+department: Computer Science
+instructors:
+  - Mr. Fazl-e-Basit
+  - Qasim Jan
+  - Dr. Bilal Khan
+  - Dr. Awais Adnan
+reports:
+  finals_only: MOST_FREQUENT_FINALS.pdf
+  all_exams: MOST_FREQUENT_ALL.pdf

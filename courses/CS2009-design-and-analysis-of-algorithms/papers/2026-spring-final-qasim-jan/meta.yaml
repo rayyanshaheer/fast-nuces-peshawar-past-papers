@@ -1,0 +1,18 @@
+course: CS2009
+title: Design and Analysis of Algorithms
+campus: Peshawar
+slug: 2026-spring-final-qasim-jan
+year: 2026
+semester: Spring
+exam: Final
+instructors: ["Qasim Jan"]
+total_marks: 60
+pages: 2
+printed_header_verified: true
+transcribed_by: qwen2.5vl:3b
+source_folder: "Finals/2026_Spring_SirQasimJan"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2009-design-and-analysis-of-algorithms/2026-spring-final-qasim-jan"
+notes: "Includes exact print-ready LaTeX + TikZ reconstruction (paper.tex / paper.pdf)."
+sha256:
+  - 0c0bc44595057a72f89ff37f30403e1162addc7688a9688d7e74a973f5391ce1
+  - f99bf5dcd6b8f9d6bafd86ca828dd77dbd6ac041360707cdb0032084d56909bb

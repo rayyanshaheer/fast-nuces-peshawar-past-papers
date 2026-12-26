@@ -1,0 +1,18 @@
+course: CS2009
+title: Design and Analysis of Algorithms
+campus: Peshawar
+slug: 2020-spring-final-online-fazl-e-basit
+year: 2020
+semester: Spring
+exam: Final
+instructors: ["Mr. Fazl-e-Basit"]
+total_marks: 80
+pages: 2
+printed_header_verified: true
+transcribed_by: qwen2.5vl:3b
+source_folder: "Finals/2020_Spring_MrFazleBasit_Online"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2009-design-and-analysis-of-algorithms/2020-spring-final-online-fazl-e-basit"
+notes: "Online Final Exam (22 Jun 2020); includes student name table used for unique Huffman trees."
+sha256:
+  - 319cf4e13048918250873ddb9e1f10fc01fa329419bd55954e8fed3e7c25cf8e
+  - a1084f2afae4a83cc0c0e380b4828bfee61d1b9c91104c4f917b50e15a53baf4

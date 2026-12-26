@@ -1,0 +1,25 @@
+course: CS2009
+title: Design and Analysis of Algorithms
+campus: Peshawar
+slug: 2022-spring-final-fazl-e-basit
+year: 2022
+semester: Spring
+exam: Final
+instructors: ["Mr. Fazl-e-Basit"]
+total_marks: 95
+pages: 9
+printed_header_verified: true
+transcribed_by: qwen2.5vl:3b
+source_folder: "Finals/2022_Fall_MrFazleBasit"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2009-design-and-analysis-of-algorithms/2022-spring-final-fazl-e-basit"
+notes: "Printed header verified as Spring 2022 (13 Jun 2022); source folder was mislabeled 2022_Fall."
+sha256:
+  - 1db1b34052e11fe12f34750648332a08da41b2c6bfa6d1bd7d843cf25315b7e9
+  - 51f3260ba20e990b530421af137e1a7f41736e7bbf12a81505f64bd539c06279
+  - 46e8c4727534a0f483745fd80632bcc5ce8e3f9865a7167a659c898aefdff3c2
+  - e166a50fc4f711b0538f18a461c8e4196911818682487f62ad2066ad06dc8c8f
+  - 834d4329149fdfc4806d4677c5906bd94e4a51f9727ed93111cbaf8254deffac
+  - 48a9032d8174e75b2eec483d501729ef6837da136479af296dc031ba6d05c715
+  - 6034988157ea5e09240cf128994b22bae57c16a1b740e92c19d70664979ca910
+  - 3e844bb301885d8e88d2706aa60a3d6e260a62b2c91ad1b6b969649961221818
+  - 81fd5e6bb5770e11c2f79909133d1e8595707410fcd4f2001bf886d36261f8c0

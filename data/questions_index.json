@@ -1,0 +1,1064 @@
+[
+  {
+    "course": "CS2009",
+    "paper_slug": "2015-spring-sessional-2-batch14",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unspecified"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2015-spring-sessional-2-batch14/paper.md",
+    "snippet": "## Q1. [UNCLEAR] The largest possible number of internal nodes in a Binary Search Tree (BST) is [UNCLEAR]. In case of a balanced BST, the number of internal nodes is [UNCLEAR]. ---"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2015-spring-sessional-2-batch14",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unspecified"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2015-spring-sessional-2-batch14/paper.md",
+    "snippet": "## Q2. [UNCLEAR] If the largest number in an array is [UNCLEAR], then the performance of counting sort is [UNCLEAR]. --- ## CLO 1. [UNCLEAR] 2. [UNCLEAR] --- ## page_02.jpg (`Sessional_2/Batch14_Unspecified/page_02.jpg`) _Transcribed by `qwen2.5vl:3b` in 128.8s_ # Q3 In tree representation of an 'n' element heap, the height is more precisely $\\Theta(\\lg n)$ or $\\Omega(n)$. Only choose one of the mentioned bound and justify your answer. In tree representation of heap with 'n' element will have height of $\\Theta(\\lg n)$ because if the n is 6 then it will have height of 3 and if n is 8 then heigh"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2015-spring-sessional-2-batch14",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unspecified"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.6",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2015-spring-sessional-2-batch14/paper.md",
+    "snippet": "## Q.6 **When does the worst-case running time of Quick sort happen? Suppose that the partitioning algorithm in Quick sort always produces two subarrays, one with size n-2 and other with size 1. Write down the recurrence that represents this case and solve it using iterative/substitution method. Also draw a recursion tree for this case. Assume n is always even.** **Worst case of Quick Sort happens when the pivot is a smallest or largest element of array.** **Recurrence Equation:** \\[ T(n) = T(n-2) + T(1) + \\Theta(n) \\] **Recursion Tree:** ``` T(n) / \\ T(n-2) T(1) / \\ / \\ T(n-4) T(1) T(1) ``` S"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2019-spring-sessional-1-fazl-e-basit",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.2",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2019-spring-sessional-1-fazl-e-basit/paper.md",
+    "snippet": "Q.2) Give an analysis of following program segment in Asymptotic Notation. a = 0; for (i = 1; i < n; i++); for (j = 1; j < i * i; j++); for (k = 1; k < j; k++); if (a % 2 == 0); break. Solution: Line 3 inner loop: for (k = 1; k < j; k++); if (a % 2 == 0); break; Line 1 and 2 outer loops: when i = 1 | j = 2 | k = 3 | i = 4 | j = 9 | j = 16 which is square of i^2 So n^2 * n^3 = O(n^5). --- ## page_03.jpg (`Sessional_1/2019_MrFazleBasit/page_03.jpg`) _Transcribed by `qwen2.5vl:3b` in 129.3s_ # University Exam Paper ## Course Name: [Course Name] ## Code: [Course Code] ## Date: [Exam Date] ## Instr"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2019-spring-sessional-1-fazl-e-basit",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2019-spring-sessional-1-fazl-e-basit/paper.md",
+    "snippet": "### Question 3 Find the asymptotic tight bounds for an algorithm having $f(n) = 0.01 \\times n \\cdot \\lg(n) - 2000n + 6$. ---"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2019-spring-sessional-1-fazl-e-basit",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2019-spring-sessional-1-fazl-e-basit/paper.md",
+    "snippet": "### Question 4 Use the substitution method to prove a tight asymptotic lower bound (Ω-notation) on the solution to the recurrence: \\[ T(n) = 7T\\left(\\frac{3n}{22.5}\\right) + n^2 \\] ---"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2019-spring-sessional-1-fazl-e-basit",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2019-spring-sessional-1-fazl-e-basit/paper.md",
+    "snippet": "### Question 5 Suppose: \\[ \\Omega(n^2) \\] C1, g(n) ≤ f(n) ≤ C2 g(n) C1, n^2 ≤ T\\left(\\frac{3n}{22.5}\\right) ≤ C2 g(n) C2, n^2 ≤ T(n) ≤ C1 g(n) C ≤ 7T\\left(\\frac{3n}{22.5}\\right) ≤ C g(n) Applying limit n → ∞ C ≤ 0 Proved. --- ## page_04.jpg (`Sessional_1/2019_MrFazleBasit/page_04.jpg`) _Transcribed by `qwen2.5vl:3b` in 372.1s_ ```markdown # Q.5 Briefly write the Time Complexity of the following functions and give a brief reason. 1. $a^2 + \\ldots + 9 + 4 + 1$ - $O(n^2)$ 2. $1000a^2 + 30(2^n) + 30n(2^n)$ - $O(2^n)$ 3. $2^{18} + 3^2$ - $O(1)$ # Q.6 Write down the Recursive Pseudo Code for finding"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2020-spring-final-online-fazl-e-basit",
+    "year": 2020,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": true,
+    "label": "Q. 1",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2020-spring-final-online-fazl-e-basit/paper.md",
+    "snippet": "Q. 1) Generate the Huffman Code Tree of your name found in the following attached table. I have modified some names to make the length of each name almost equal. Answer the following questions: [20] 1. Provide Frequency table of each letter present in your name. 2. Show step by step Huffman Code Tree of your name and generate the final tree AND your codes. 3. Technically how does receiver know what the codes are? 4. Which algorithmic strategy is used in your solution? Justify your choice. 5. Which type of tree will represent the: (i) Most-Optimal (ii) Sub-Optimal & (iii) Least-Optimal Huffman "
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2020-spring-final-online-fazl-e-basit",
+    "year": 2020,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": true,
+    "label": "Q. 2",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2020-spring-final-online-fazl-e-basit/paper.md",
+    "snippet": "Q. 2) We suppose that the partitioning algorithm in Quicksort always produces two sub-arrays, one with size 1 and other with size n-2. Write down the recurrence that represents this case and solve it using iterative/substitution method. Also draw a recursion tree for this case. Assume n is always even. [10] [20 Minutes]"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2020-spring-final-online-fazl-e-basit",
+    "year": 2020,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": true,
+    "label": "Q. 3",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2020-spring-final-online-fazl-e-basit/paper.md",
+    "snippet": "Q. 3) I want to make a change of Pakistani Currency. Problem can be defined as how can a given amount of money be made with the least number of coins/changes of available single Coins or Notes i.e. finding the number of ways of making least number of changes for a particular amount of rupees, n, using a given set 'C' of Coins/Notes. For example in Pakistani coin/rupee system: C = {1, 2, 5, 10, 20, 50, 100, 500, 1000, 5000} and 'n' can be any number whose change is required. - An Example: n = 4, C = {1, 2, 3}. Possible Solutions are: {1, 1, 1, 1}, {1, 1, 2}, {2, 2}, {1, 3} - Propose a solution "
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2020-spring-final-online-fazl-e-basit",
+    "year": 2020,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": true,
+    "label": "Q.4",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2020-spring-final-online-fazl-e-basit/paper.md",
+    "snippet": "Q.4) First determine the worst-case running time of algorithm/function F() as a θ function of n. Next determine the total running time of algorithm/function G() as a θ function of n. Justify each answer. ```text F(n) if (n mod 2 == 1) return n; else return F(n/2); G(n) for k <- 1 to n do print F(k); ``` ---"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2022-spring-final-fazl-e-basit",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": true,
+    "label": "Question 1",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2022-spring-final-fazl-e-basit/paper.md",
+    "snippet": "### Question 1 #### (a) Design a recursive algorithm to print a given Table. For example, if the input for X = 3 and for N = 10, then code should print the Table of 3 till 10 for Kids on screen. No credit will be given if you use any kind of loop. ```text fth (int num, int N) { int var = 1; if (N > 0) { cout << num * var; var++; fth (num, N - 1); } } ``` #### (b) Extract the recurrence relation from the recursive algorithm you wrote in part (a). ```latex T(n) = T(n - 1) + Θ(n) ``` #### (c) Solve the recurrence found in part (b). ```text Using induction method Put n = n - 1 T(n - 1) = T(n - 2) "
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2022-spring-final-fazl-e-basit",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": true,
+    "label": "Q. 2",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2022-spring-final-fazl-e-basit/paper.md",
+    "snippet": "Q. 2) If $f(n) = \\sum_{k=1}^{n} (2k - 1)$ is found from any algorithm what would be its running time. Conclude in step by step fashion. \\begin{align*} \\sum_{k=1}^{n} (2k - 1) &= \\sum_{k=1}^{n} 2k - \\sum_{k=1}^{n} 1 \\\\ &= 2 \\sum_{k=1}^{n} k - \\sum_{k=1}^{n} 1 \\\\ &= 2 \\left( \\frac{n(n+1)}{2} \\right) - n \\\\ &= n^2 + n - n \\\\ &= n^2 \\end{align*} So the running time is $\\Theta(n^2)$."
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2022-spring-final-fazl-e-basit",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": true,
+    "label": "Q. 3",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2022-spring-final-fazl-e-basit/paper.md",
+    "snippet": "Q. 3) NP-Complete problems are hard to solve. How we can handle them. NP-complete are hard to because NP-complete are combined of NP and NP hard problems. And as we know that NP problems not be verified and and NP-hard can not be solved but if we can find solution for one problem then rest of them can be solved so that's why we can not solve the NP-Complete problems so we just give the guess that this can be a solution of the problem. --- ## page_03.jpg (`Finals/2022_Fall_MrFazleBasit/page_03.jpg`) _Transcribed by `qwen2.5vl:3b` in 372.8s_ ```markdown # [9] [14 Minutes] ## [4.4] Give an analys"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2022-spring-final-fazl-e-basit",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": true,
+    "label": "Q. 5",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2022-spring-final-fazl-e-basit/paper.md",
+    "snippet": "Q. 5) We have two input arrays, an array A with m elements and an array B with n elements, where m ≤ n. There may be duplicate elements. We want to decide if every element of B is an element of A. Describe an algorithm/Pseudo code etc. to solve this problem in O(n.logm) worst-case time. (15 min) [9] ```text for (i → m) for (j → n) if (B[j] == A[i]) continue; else break; ```"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2022-spring-final-fazl-e-basit",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": true,
+    "label": "Q. 6",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2022-spring-final-fazl-e-basit/paper.md",
+    "snippet": "Q. 6) Indicate for each of the following statements if it is true or false. You must justify your answers to get credit. (a) The sub tree of the root of a red-black tree is always itself a red-black tree. (Use carefully the definition of red-black tree from literature) (b) The sibling (Brother/Sister) of a null child reference in a red-black tree is either another null child reference or a red node. (12 min) [3+3] ```text False, What if the sub tree of the root is Red if it is red then it fails the property of RBTree that root should be black. It depends. True The brother/sister of a null chil"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2022-spring-final-fazl-e-basit",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": true,
+    "label": "Question 7",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2022-spring-final-fazl-e-basit/paper.md",
+    "snippet": "## Question 7 **Worst case of Insertion Sort & Quick Sort is same. Under what situations it will be faster to use Insertion Sort to sort an array over Quick Sort?** **(8 Min)** **[5]** **if the array is sorted. The worst case of insertion sort & Quick sort is same so if the given array is sorted then it will be faster to use insertion sort over Quick sort.**"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2022-spring-final-fazl-e-basit",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": true,
+    "label": "Question 8",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2022-spring-final-fazl-e-basit/paper.md",
+    "snippet": "## Question 8 **We have an array 'A' that contains n integers. Another value is inputted in variable T. We need to find whether or not the array 'A' contains any two elements A[i] and A[j] such that A[i] + A[j] = T. Try to design a greedy algorithm in plain English/Pseudo code etc whose time should not exceed Θ(n lg n).** **(20 Min)** **[9]** --- ## page_06.jpg (`Finals/2022_Fall_MrFazleBasit/page_06.jpg`) _Transcribed by `qwen2.5vl:3b` in 125.2s_"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2022-spring-final-fazl-e-basit",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": true,
+    "label": "Q. 9",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2022-spring-final-fazl-e-basit/paper.md",
+    "snippet": "Q. 9) For Topological Sort why the graph must be Acyclic? Prove your argument. (9 Min) [5] As we know that topological sort will be difficult to find the ordering if it will just stick in loop. A cyclic graph means a graph with no cycle; if a graph have cycles then it will be difficult to find the ordering."
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2022-spring-final-fazl-e-basit",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": true,
+    "label": "Q. 10",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2022-spring-final-fazl-e-basit/paper.md",
+    "snippet": "Q. 10) In how much time one can determine that undirected graph G = (V, E) contains a cycle or not? Give an efficient solution in plain English or pseudo code. (20 Min) [9] In O(E + V) time one can determine that undirected graph contains a cycle or not because with the help we know that DFS can be used to find a cycle in the given graph in such a way that if there is a back edge then it is cyclic or have cycle in it. That's why it will take O(E + V) time. --- ## page_07.jpg (`Finals/2022_Fall_MrFazleBasit/page_07.jpg`) _Transcribed by `qwen2.5vl:3b` in 121.6s_ # Q.11 Prove mathematically that"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2022-spring-final-fazl-e-basit",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": true,
+    "label": "Q. 13",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2022-spring-final-fazl-e-basit/paper.md",
+    "snippet": "Q. 13) Use the substitution method to prove a tight asymptotic lower bound (O - notation) on the solution to the recurrence: T(n) = 4T(n/2) + n^2 (10 Min) [5] First find the guess using master theorem. a = 4, b = 2, f(n) = n^2 n^log_b a = n^log_2 4 = n^2 This is case ②. f(n) = Θ(n^log_b a * log n) Θ = n^2 * log n ∴ My guess. Now, to find lower bound. C n^2 * log n ≤ T(n). But we see that n = n/2, so. T(n/2) = c((n/2)^2) * log(n/2) T(n/2) = c(n^2/4) * log(n/2) Now T(n) = 4T(n/2) + n^2 Putting the value of T(n/2) in above eq. --- ## page_09.jpg (`Finals/2022_Fall_MrFazleBasit/page_09.jpg`) _Tran"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2022-spring-final-fazl-e-basit",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": true,
+    "label": "Q. 14",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2022-spring-final-fazl-e-basit/paper.md",
+    "snippet": "Q. 14. Mention following statements are True or False. Justify your answer by giving logical reason. (i) Let T be a complete binary tree with n nodes. Finding a path from the root of T to a given vertex v ∈ T using breadth-first search takes O(log n) time. False. To find the path from root of T using breadth-first search takes O(E + V) because it will visit all the edges to find the vertex and will be O(E + V). (ii) Given an unsorted array A[1..n] of n integers, building a max-heap out of the elements of A can be performed asymptotically faster than building a red-black tree out of the element"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2022-spring-sessional-2-fazl-e-basit",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.5",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2022-spring-sessional-2-fazl-e-basit/paper.md",
+    "snippet": "Q.5) Given the following array [10, 5, 3, 9, 22, 24, 28, 27, ?] and assuming that Quicksort will be used to sort this array in ascending order: a) Select a value & mention all possible values for the last element of the array (indicated by \"?\", pivot position) such that the partitioning performed after choosing ideal value by Quicksort is most balanced. Explain why this makes Quicksort perform efficiently. b) Show the results of the first two rounds of the Quicksort algorithms based on the number you have chosen. Let the last value be 13. So the array will be [10, 5, 3, 9, 22, 24, 28, 27, 13]."
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2024-spring-sessional-1-awais-adnan",
+    "year": 2024,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Awais Adnan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2024-spring-sessional-1-awais-adnan/paper.md",
+    "snippet": "### Question 1 Consider the following figure where the solid line is the function and the dotted lines are the asymptotic notations (CLO2). a. What is the notation shown in the dotted line with large dots, mention $n_0$ (approximately) in this case (2)? b. Which notation is represented with the small dots, also mention $n_0$ (approximately) in this case (2)? c. What notation is represented if both the dotted lines are considered together. What will be $n_0$ in this case (2)? d. Explain the significance of these notations in analyzing algorithms for both time and space (4)"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2024-spring-sessional-1-awais-adnan",
+    "year": 2024,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Awais Adnan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2024-spring-sessional-1-awais-adnan/paper.md",
+    "snippet": "### Question 2 Calculate the time complexity (big-O) of the following codes. a. for $i = n; i >= 1; i = i - 2$ b. for $i = 1; i <= n; i = i * 2$ c. for $i = 1; i >= 2 * n; i +$ d. $k = 2$ for $i = 1; i <= k; i +$ for $j = 1; j <= i; j +$ for $k = 100; k <= 200; k +$ statement;"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2024-spring-sessional-1-awais-adnan",
+    "year": 2024,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Awais Adnan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2024-spring-sessional-1-awais-adnan/paper.md",
+    "snippet": "### Question 3 Write a pseudo code to sort a data of size N using bubble sort and selection sort. And calculate the complexity of the two codes (5 + 5) / (CLO3) --- ## page_02.jpg (`Sessional_1/2024_Spring_DrAwaisAdnan/page_02.jpg`) _Transcribed by `qwen2.5vl:3b` in 165.9s_ # University Exam Paper"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2024-spring-sessional-1-awais-adnan",
+    "year": 2024,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Awais Adnan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2024-spring-sessional-1-awais-adnan/paper.md",
+    "snippet": "## Q4. Consider the following code, analyze the time complexity of the code by inspecting each statement. What is the time complexity of the function (best, worse and average) (5) / CLO2) | Code | Complexity | |------|-------------| | 1. | Function BuildBinaryTree(arr) | [UNCLEAR] | | 2. | If arr Is Empty Then Return Null // Base Case: empty array | [UNCLEAR] | | 3. | root = New Node(arr[0]) // Create node at index 0 as the root | [UNCLEAR] | | 4. | queue = Queue() // Initialize a queue to store new nodes | [UNCLEAR] | | 5. | queue.Enqueue(root) // Enqueue the root node | [UNCLEAR] | | 6. | i "
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2024-spring-sessional-2-awais-adnan",
+    "year": 2024,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. Awais Adnan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2024-spring-sessional-2-awais-adnan/paper.md",
+    "snippet": "## Question 1 Graphs are fundamental data structures used to model relationships between entities. Two primary techniques are used to represent graphs in computer science: Adjacency Matrix and Adjacency List. a. Discuss the key differences between Adjacency Matrix and Adjacency List representations for graphs. (CLO-1, Marks: 5) b. Compare the time and space complexity of operations (e.g., finding neighbors, adding edges) for both techniques. (CLO-2, Marks: 5) c. In which scenarios would you prefer one representation over the other? Explain your reasoning. (CLO-3, Marks: 5) ---"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2024-spring-sessional-2-awais-adnan",
+    "year": 2024,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. Awais Adnan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2024-spring-sessional-2-awais-adnan/paper.md",
+    "snippet": "## Question 2 Minimum Spanning Trees (MSTs) play a crucial role in network optimization problems. To find an MST, two prominent algorithms are used: i.e., Prim's Algorithm and Kruskal's Algorithm. a. Discuss the core principles behind Prim's algorithm and Kruskal's algorithm for finding a minimum spanning tree. (CLO-1, Marks: 5) b. Highlight the key differences between these algorithms in terms of their implementation approach (greedy vs. sorting). (CLO-1, Marks: 5) c. Analyze the time complexity (Big O notation) of Prim's algorithm and Kruskal's algorithm for finding an MST in a graph with n "
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2025-fall-sessional-1-bilal-khan",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Bilal Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2025-fall-sessional-1-bilal-khan/paper.md",
+    "snippet": "## Question 1 ### Pseudocode ```text Line 1: Algorithm CountPairs(A, n): Line 2: count = 0 Line 3: for i = 1 to n do Line 4: j = i Line 5: while j ≤ n do Line 6: count = count + 1 Line 7: j = j * 2 Line 8: return count ``` ### Part (a) - Identify the primitive operations in each line. - Derive the total number of primitive operations as a function of n. - State the asymptotic complexity of this algorithm. ### Part (b) - Show that $f(n) = n^2 \\log n + n \\sqrt{n} + 500t$ is $O(n^2 \\log n)$. - Show that $f(n) = 4n^2 + 4n^2 \\log n + 100$ is $\\Omega(n^2 \\log n)$. - Show that $f(n) = 2n^2 + 10n \\log"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2025-fall-sessional-1-bilal-khan",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Bilal Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2025-fall-sessional-1-bilal-khan/paper.md",
+    "snippet": "## Question 2 ### Recurrence Relation Write only the recurrence relation (equation) for the following Algorithm statements: - Algorithm X solves problems by dividing them into 10 sub-problems of half the size, recursively solving each sub-problem, and then combining the solutions in $O(n)$ time. - Algorithm Y solves problems of size n by dividing them into 5 sub-problems of size $n/4$, recursively solving each sub-problem, and then combining the solutions in constant time."
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2025-fall-sessional-1-bilal-khan",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Bilal Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2025-fall-sessional-1-bilal-khan/paper.md",
+    "snippet": "## Question 3 ### Student Signature ```plaintext [Signature] ``` --- ## page_02.jpg (`Sessional_1/2025_Fall_DrBilalKhan/page_02.jpg`) _Transcribed by `qwen2.5vl:3b` in 120.3s_ # National University of Computer and Emerging Sciences # Peshawar Campus"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2025-fall-sessional-1-bilal-khan",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Bilal Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2025-fall-sessional-1-bilal-khan/paper.md",
+    "snippet": "## Question 4 Apply Substitution Guess & Test method on given recurrence relation to identify if given guess is true (show the solution step by step): \\[ T(n) = T(n-1) + n \\text{ is } O(n^2) \\]"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2025-fall-sessional-1-bilal-khan",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Bilal Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2025-fall-sessional-1-bilal-khan/paper.md",
+    "snippet": "## Question 5 Use Master's Method to solve the following recurrence. State explicitly if the recurrence cannot be solved using Master's method: (a) \\( T(n) = 4T\\left(\\frac{n}{4}\\right) + \\sqrt{n} \\) (b) \\( T(n) = T\\left(\\frac{n}{4}\\right) + T\\left(\\frac{n}{2}\\right) + \\sqrt{n} \\) ## Table of Contents 1. Fall 2025 2. Department of Computer Science 3. Page 2 of 2 ---"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-fall-sessional-1-qasim-jan-bilal-khan",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Qasim Jan",
+      "Bilal Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-fall-sessional-1-qasim-jan-bilal-khan/paper.md",
+    "snippet": "### Question 1: (i) Mathematically Prove: $2^{n+1} = O(2^n)$? (ii) Disprove: $2^{2n} = O(2^n)$?"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-fall-sessional-1-qasim-jan-bilal-khan",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Qasim Jan",
+      "Bilal Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-fall-sessional-1-qasim-jan-bilal-khan/paper.md",
+    "snippet": "### Question 2: Briefly write the Time Complexity of the following functions and give brief reason. a) $n^2 + \\ldots + 9 + 4 + 1$ b) $1000n^2 + 30(3^n) + 30n(2^n)$ c) $2^{10} + 3^5$ CLO 2: Apply inductive methods to determine time complexities and enhance algorithms"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-fall-sessional-1-qasim-jan-bilal-khan",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Qasim Jan",
+      "Bilal Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-fall-sessional-1-qasim-jan-bilal-khan/paper.md",
+    "snippet": "### Question 3: Give an analysis of the following program segment in Asymptotic Notation. a = 0; for (i = 1; i < n; i++) for (j = 1; j < i * i; j++) for (k = 1; k < j; k++) { cin >> a; if (a % 2 == 0) break; }"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-fall-sessional-1-qasim-jan-bilal-khan",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Qasim Jan",
+      "Bilal Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-fall-sessional-1-qasim-jan-bilal-khan/paper.md",
+    "snippet": "### Question 4: Use the substitution or recursion tree method to prove a tight asymptotic Big bound (O-notation) on the solution to the recurrence: T(n) = 7T(3n/22.5) + n^2"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-fall-sessional-1-qasim-jan-bilal-khan",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Qasim Jan",
+      "Bilal Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-fall-sessional-1-qasim-jan-bilal-khan/paper.md",
+    "snippet": "### Question 4: Write down the recursive Pseudo Code for finding the X^N. Assuming the value of X and N is specified as an argument to a recursive function. Write down its recurrence and finally find its time complexity. --- ## page_02.jpg (`Sessional_1/2026_Fall_QasimJan_and_BilalKhan/page_02.jpg`) _Transcribed by `qwen2.5vl:3b` in 374.3s_ $\\begin{aligned}& \\text { Asymptotic tight bounds for an algorithm having } f(n) = 0.01 \\times n \\lg (n) - 2000 n + 6 \\\\& \\text { where } g(n) = n \\lg n \\\\& \\text { or tight bound } \\\\& c_1 \\leq 0.01 - \\frac{2000}{n \\lg n} + \\frac{6}{n \\lg n} \\leq c_2 \\\\& \\"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-fall-sessional-1-qasim-jan-bilal-khan",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Qasim Jan",
+      "Bilal Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.5",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-fall-sessional-1-qasim-jan-bilal-khan/paper.md",
+    "snippet": "## Q.5) Time Complexity of Following f(n) and Give Brief Reason 1. $a^2 + \\ldots + 9 + 4 + 1$ 2. $1000a^2 + 30(3^n) + 30n(2^n)$ 3. $2^{10} + 3^5$"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-fall-sessional-1-qasim-jan-bilal-khan",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Qasim Jan",
+      "Bilal Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.6",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-fall-sessional-1-qasim-jan-bilal-khan/paper.md",
+    "snippet": "## Q.6) Recursive Pseudo Code for Finding the Factorial of Any Positive Integer ```text test(n) if (n == 0) return 1 else return n * test(n - 1) ``` ## Recurrence and Time Complexity - Recurrence: $T(n) = T(n - 1) + O(n \\log n)$ - Time Complexity: $\\Theta(n \\log n)$ ---"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-fall-sessional-2-qasim-jan-bilal-khan",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Qasim Jan",
+      "Bilal Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-fall-sessional-2-qasim-jan-bilal-khan/paper.md",
+    "snippet": "#### Q1 Consider the following function: - If N = 1 then cout << P << \" << R - If N > 1 then - Function (N-1, P, R, Q) - cout << P << \" << R - Function (N-1, Q, P, R) (a) Derive the Recurrence relation of above function (b) Using any method to solve the recurrence and find its time complexity"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-fall-sessional-2-qasim-jan-bilal-khan",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Qasim Jan",
+      "Bilal Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-fall-sessional-2-qasim-jan-bilal-khan/paper.md",
+    "snippet": "#### Q2 Provide the following: - a) General form of Recurrence Relation of Quicksort - b) How the general form of recurrence will be solved for worst case situation and give final version of Recurrence Relation of Quicksort in worst case. - c) Provide the Recurrence Relation of Quicksort in Average case. Give brief reason. - d) Provide the Recurrence Relation of Quicksort in Best case. Give brief reason. Note: You do not need to solve recurrences to find its time complexity. ### CLO 3: Design an algorithm for a computational problem by employing an appropriate algorithm approach"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-fall-sessional-2-qasim-jan-bilal-khan",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Qasim Jan",
+      "Bilal Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-fall-sessional-2-qasim-jan-bilal-khan/paper.md",
+    "snippet": "#### Q3 Write down the Pseudo code for recursive version of Binary Search Algorithm. Find its recurrence relation and solve it to find its time complexity."
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-fall-sessional-2-qasim-jan-bilal-khan",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Qasim Jan",
+      "Bilal Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-fall-sessional-2-qasim-jan-bilal-khan/paper.md",
+    "snippet": "#### Q4 What is the maximum height of a Red-Black Tree with 15 nodes? Draw an example of a tree with 15 nodes that achieves this maximum height."
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-fall-sessional-2-qasim-jan-bilal-khan",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Qasim Jan",
+      "Bilal Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-fall-sessional-2-qasim-jan-bilal-khan/paper.md",
+    "snippet": "#### Q5 Suppose an array having 'n' locations is filled with two integers i.e. 9 and 87 at all locations. We want to sort this array. Write names of two asymptotically efficient algorithms/techniques for this problem with running time. ---"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-spring-final-qasim-jan",
+    "year": 2026,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Qasim Jan"
+    ],
+    "printed_header_verified": true,
+    "label": "Question 1",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-spring-final-qasim-jan/paper.md",
+    "snippet": "### Question 1 - **Q1:** Explain Big O, Big Omega, and Theta notations. - **Marks:** 3"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-spring-final-qasim-jan",
+    "year": 2026,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Qasim Jan"
+    ],
+    "printed_header_verified": true,
+    "label": "Question 2",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-spring-final-qasim-jan/paper.md",
+    "snippet": "### Question 2 - **Q2:** What are the features of an efficient algorithm? Explain with an example. - **Marks:** 3"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-spring-final-qasim-jan",
+    "year": 2026,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Qasim Jan"
+    ],
+    "printed_header_verified": true,
+    "label": "Question 3",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-spring-final-qasim-jan/paper.md",
+    "snippet": "### Question 3 - **Q3:** Evaluate the correctness of algorithms by using theorem proving and executing test cases. - **Marks:** 4"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-spring-final-qasim-jan",
+    "year": 2026,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Qasim Jan"
+    ],
+    "printed_header_verified": true,
+    "label": "Question 4",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-spring-final-qasim-jan/paper.md",
+    "snippet": "### Question 4 - **Q4:** Solve the following recurrence using the Master Theorem: - **a)** $T(n) = 3T\\left(\\frac{n}{3}\\right) + 5$ - **Marks:** 4"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-spring-final-qasim-jan",
+    "year": 2026,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Qasim Jan"
+    ],
+    "printed_header_verified": true,
+    "label": "Question 5",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-spring-final-qasim-jan/paper.md",
+    "snippet": "### Question 5 - **Q5:** Derive the recurrence relation for the running time of Quick Sort and solve it for the worst case. - **Marks:** 5"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-spring-final-qasim-jan",
+    "year": 2026,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Qasim Jan"
+    ],
+    "printed_header_verified": true,
+    "label": "Question 6",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-spring-final-qasim-jan/paper.md",
+    "snippet": "### Question 6 - **Q6:** Consider $A_1 = 5 \\times 4$, $A_2 = 4 \\times 6$, $A_3 = 6 \\times 2$, $A_4 = 2 \\times 7$. Use the Matrix Chain Order Algorithm to: 1. Fill the DP table $m[i][j]$ (minimum number of scalar multiplications). 2. Print the optimal parenthesization using the $s[i][j]$ table. 3. Draw the tree structure for the optimal parenthesization. - **Marks:** 10"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-spring-final-qasim-jan",
+    "year": 2026,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Qasim Jan"
+    ],
+    "printed_header_verified": true,
+    "label": "Question 7",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-spring-final-qasim-jan/paper.md",
+    "snippet": "### Question 7 - **Q7:** There are 40 students in a course, and the teacher wants them to set alphabetical order of their names in Exam Hall. Write an algorithm that takes minimum time to sort them. Also, give justification for why your algorithm is efficient. - **Marks:** 10"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-spring-final-qasim-jan",
+    "year": 2026,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Qasim Jan"
+    ],
+    "printed_header_verified": true,
+    "label": "Question 8",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-spring-final-qasim-jan/paper.md",
+    "snippet": "### Question 8 - **Q8:** Design algorithms using different algorithm techniques. - **a)** An organization has 6 different tasks to complete. Each task $i$ requires $t_i$ hours to finish, has a deadline $d_i$ hours from now, and yields a profit $p_i$ if completed before or on its deadline. You can only work on one task at a time. Either start a task or leave. No other option. - **Marks:** 10 | Task | 1 | 2 | 3 | 4 | 5 | 6 | |------|------|------|------|------|------|------| | Hour ($t_i$) | 2 | 1 | 3 | 2 | 1 | 2 | | Deadline ($d_i$) | 4 | 1 | 2 | 5 | 3 | 6 | | Profit ($p_i$) | 50 | 20 | 100 | 7"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-spring-final-qasim-jan",
+    "year": 2026,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Qasim Jan"
+    ],
+    "printed_header_verified": true,
+    "label": "Question 1",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-spring-final-qasim-jan/paper.md",
+    "snippet": "## Question 1 Identify suitable algorithmic strategies, solve this problem, and find the optimal task schedule. Clearly list, selected tasks, their start/ end time, total hours, total profit."
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "2026-spring-final-qasim-jan",
+    "year": 2026,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Qasim Jan"
+    ],
+    "printed_header_verified": true,
+    "label": "Question 2",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/2026-spring-final-qasim-jan/paper.md",
+    "snippet": "## Question 2 A telecommunications company is tasked with laying fiber-optic cables to connect 8 rural towns. The towns are connected by a set of potential roads with the following costs: Vertices (Towns): {1, 2, 3, 4, 5, 6, 7, 8} | | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | | --- | --- | --- | --- | --- | --- | --- | --- | --- | | 1 | | 11 | 13 | | | | | | | 2 | 11 | | 15 | 8 | 12 | | 6 | | | 3 | 13 | 15 | | 2 | | | | | | 4 | | 8 | 12 | | 14 | 10 | 11 | | | 5 | | 12 | 14 | | | 11 | | | | 6 | | 6 | 10 | 11 | 11 | | 21 | | | 7 | | | 11 | | | 21 | | 7 | | | 8 | | | | 7 | | | | | Identify and justify the "
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-final-old",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-final-old/paper.md",
+    "snippet": "Q3) Differentiate between Optimization & Decision problem. Give an example how one can map Optimization problem into Decision problem 7min[4] Optimaton pr t | e | ExarpShortet path | prohle ind tt <!-- REVIEW: low_conf(min=0.66,avg=0.78) --> Lton or can be slued <!-- REVIEW: low_conf(min=0.66,avg=0.66) --> tha nlyorith M hakle t <!-- REVIEW: low_conf(min=0.51,avg=0.62) --> Deciion problns. <!-- REVIEW: low_conf(min=0.66,avg=0.66) --> #### Extracted Math / LaTeX Formulas (Pix2Text) - $= \\frac{2 0 ( m ( n+1 ) )} {x}=n$ - $\\frac{} {f ( n )}=\\frac{n^{2}} {\\theta( n^{2} )}$ ## page_03.jpg (`Unknown"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-final-old",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.7",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-final-old/paper.md",
+    "snippet": "Q.7) Indicate for each of the following statements ifit is true or fase.You must justify your answers to ge credit. a) The sub tree of the root of ared-black tree ls always itself a red-black tree Use carefully the definition of red-black tree from literature) (b) The sibling (Brather/Sister of a null child reference in a red blacktreeis elther another null chlld reference or a red node (12 min) [3+3] Hun we con Aoy tht u rd blck tee.besu it 459 <!-- REVIEW: low_conf(min=0.64,avg=0.68) --> SRE <!-- REVIEW: low_conf(min=0.51,avg=0.51) --> k bt hetnhR1 l d coidn <!-- REVIEW: low_conf(min=0.57,av"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-final-old",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.9",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-final-old/paper.md",
+    "snippet": "Q.9) Kruskals Algorithm for finding MsT is Greedy algorithm.Prim's graph.Show step by step diagram while finding MSt.(12 Min7 PrmAg.thm uupa <!-- REVIEW: low_conf(min=0.65,avg=0.65) --> cureatynlbb cdgu wejnt <!-- REVIEW: low_conf(min=0.61,avg=0.61) --> 50t ka o grudgproputy <!-- REVIEW: low_conf(min=0.67,avg=0.67) --> As yn in th c <!-- REVIEW: low_conf(min=0.64,avg=0.64) --> wupthECnG <!-- REVIEW: low_conf(min=0.65,avg=0.65) --> bt6 <!-- REVIEW: low_conf(min=0.52,avg=0.52) --> 9s D <!-- REVIEW: low_conf(min=0.59,avg=0.76) --> It iteth Ps. algo Hane <!-- REVIEW: low_conf(min=0.67,avg=0.67) --"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-final-old",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q13",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-final-old/paper.md",
+    "snippet": "Q13) In how much time one can ne that undirected graphG=V.E contains a.cycle or not? Give 20Min9 an efficient solution in plain Englishor.pseudo code .othawie, rph td yto oletemine <!-- REVIEW: low_conf(min=0.60,avg=0.62) --> cer tr fn o <!-- REVIEW: low_conf(min=0.53,avg=0.53) --> get-retelmn <!-- REVIEW: low_conf(min=0.63,avg=0.63) --> ) <!-- REVIEW: low_conf(min=0.62,avg=0.62) --> bo g beb a n <!-- REVIEW: low_conf(min=0.56,avg=0.56) --> =at my BFSO <!-- REVIEW: low_conf(min=0.59,avg=0.59) --> Q.14Prove mathematically thatn=n.logn-12n13=n.ogn (10Min) [4] n3 cny 203 <!-- REVIEW: low_conf(min"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-other-scans",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.5",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-other-scans/paper.md",
+    "snippet": "Q.5) Suppose you must take nspecified courses to carn a collegdegree. Sad cach ourse has a set og semesters that would beneeded to take all n courses, assuming that there is no limit to the number ofcourses you-can take simultaneously. 0112131415 <!-- REVIEW: low_conf(min=0.63,avg=0.78) --> ToPologicul So can he <!-- REVIEW: low_conf(min=0.75,avg=0.78) --> wsed | here | Xes | 131450112 tose exmlice ouxse <!-- REVIEW: low_conf(min=0.55,avg=0.65) --> Hese toologiss sort <!-- REVIEW: low_conf(min=0.56,avg=0.61) --> aSpomactd to 5 <!-- REVIEW: low_conf(min=0.57,avg=0.65) --> appiiert Qxows Ate ke "
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-other-scans",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.3",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-other-scans/paper.md",
+    "snippet": "Q.3) Assume that we are given as input n pairs of items, where the first item in cach pair is a second item is one of three colors red.bluc, or ycllow).Further, assumc that thc itcms arc sc number.Give an O(n) algorithm Pseudo code or in plain English) to sort thc itcms by color all blues before all yellows) such that the numbers for identical colors stay sorted. For example1,blue)3,red)4,blue)6,yellow)9,red) should becomc 3,red),9,red)1,blue)4blue6,ycllow. his can 5econ <!-- REVIEW: low_conf(min=0.74,avg=0.74) --> Huiiman ode wil be wedhere Colowts also Qnd 9+ | takey yhe | doing | throiph fx"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-other-scans",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.6",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-other-scans/paper.md",
+    "snippet": "Q.6) When does the worst-case running time of Quick sort happen in Quicksort always produces two subarrays, ane with sizc recurrence that represents this case and solve it using itc tree for this case.Assume n is always even 9-1 9+1 n-n-3=3 <!-- REVIEW: low_conf(min=0.63,avg=0.77) --> 1n=9-1+1n-9+n n-5-=4 <!-- REVIEW: low_conf(min=0.67,avg=0.73) --> ora= 11-1+n-+n <!-- REVIEW: low_conf(min=0.60,avg=0.60) --> To++n-+n <!-- REVIEW: low_conf(min=0.72,avg=0.72) --> n+n+-0 n1=Tn-1-1+n-1)+1 Sugstitetio n 1+1-)+6-1= <!-- REVIEW: low_conf(min=0.74,avg=0.74) --> 1+4+/+-4+-y) tm On <!-- REVIEW: low_conf"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-other-scans",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.8",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-other-scans/paper.md",
+    "snippet": "Q.8)Use the substitution method to prove a tight asymptotic lower bound-notation on the soluti recurrence:T(n=4T(n/2)+n =n+ Suppuse n / <!-- REVIEW: low_conf(min=0.64,avg=0.74) --> guey is 3nn utyniz cn3lnn< yCgh <!-- REVIEW: low_conf(min=0.54,avg=0.62) --> fon=12wcjet 224+n+n-0 <!-- REVIEW: low_conf(min=0.54,avg=0.54) --> puting in oyBnglye 9et mmo Pooved <!-- REVIEW: low_conf(min=0.54,avg=0.74) -->"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-other-scans",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.9",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-other-scans/paper.md",
+    "snippet": "Q.9) AHe apying | in aray | wit | se 191 13 532 m last page <!-- REVIEW: low_conf(min=0.70,avg=0.75) --> 35T hot its gl8ht Chid showd <!-- REVIEW: low_conf(min=0.59,avg=0.63) --> he | Srealer | hld show 5e des-t9n Pqrent | equatopave Xe toubu BT <!-- REVIEW: low_conf(min=0.53,avg=0.57) --> He Sint we <!-- REVIEW: low_conf(min=0.51,avg=0.62) --> 2.B.isee <!-- REVIEW: low_conf(min=0.75,avg=0.75) --> Violae .0 Reply Edit More #### Extracted Math / LaTeX Formulas (Pix2Text) - $$\\begin{array} {l | l} {\\mathrm{A t r o o n ~ i n ~ i n ~ i n ~ i n ~ i n ~ e x e r s e}} \\\\ {\\mathrm{A n m ~ / S ~ : ~ S "
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-other-scans",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.10",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-other-scans/paper.md",
+    "snippet": "Q.10) NP Complete problems are hard to solve. How we can address them [4 NP comlete is y+we can <!-- REVIEW: low_conf(min=0.72,avg=0.77) --> she -neie is Potynomialtjme then w <!-- REVIEW: low_conf(min=0.74,avg=0.77) --> N and NP nard wities <!-- REVIEW: low_conf(min=0.52,avg=0.63) --> 9.cl0 <!-- REVIEW: low_conf(min=0.51,avg=0.59) --> e Polynomiai time veraion N <!-- REVIEW: low_conf(min=0.71,avg=0.71) --> anrif we hawe <!-- REVIEW: low_conf(min=0.73,avg=0.73) --> Calceltedthe Porynonig <!-- REVIEW: low_conf(min=0.73,avg=0.73) --> tinefhen we veii +aso <!-- REVIEW: low_conf(min=0.57,avg=0.61)"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-other-scans",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.13",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-other-scans/paper.md",
+    "snippet": "Q.13) Mention the following statements are True or False.Give brief explanation of your choice. [6] 1.Given a connected graph G=(V,E)if a vertex v e V is visited during level Kof a breadth-first search from source vertex s e V,then every path from s to v has length at most k. Noeveyy path from s to length qt most k As BFB woyksin byea tpossiblt. <!-- REVIEW: low_conf(min=0.68,avg=0.72) --> ysDF8 will tqRt 9) timbecavse DiS ad aLer <!-- REVIEW: low_conf(min=0.58,avg=0.71) --> degree of every vertex. Noit wil not taRe e Obut it will taRe V+E time to compute in-drgree of cvery vertex Design &Anal"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-other-scans",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.11",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-other-scans/paper.md",
+    "snippet": "Q.11) An array is filled with integers,epresenting priority values of processes in memory.In how much time one can figure out that whether itis representing priority queue or not? Give complexity analysis of your solution. [5] it wil takologn In othey woyds twill time to chek its epyesent qRe <!-- REVIEW: low_conf(min=0.66,avg=0.76) --> quo oy | not | check | oheithey filledwith integers Morcoveyt will check the Yoot node at first indx qucut oy not that it is smatlst than its child node thqt qrt qt index2)qn2+1 Theyefore it will check this till sire of an ayray Design &Analysis ofAlgorithm age"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-other-scans",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.1",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-other-scans/paper.md",
+    "snippet": "Q.1) You are asked to implement a Database for a new Telephone company.The database will contain the names and phone numbers of all its clients. For the following operations the company wants the average running time to be as small as possible i Insert a new cntry ii) Search for a person's phone number and ii) Removing an entry from a database.What Algorithm/Data Structure will you use? Suggest efficient most solution with running time of above mentioned three functions. [3+3] Solution Fol:- <!-- REVIEW: low_conf(min=0.68,avg=0.68) --> I shq use compltte )Removing biscarch 0n Fov dletion it wo"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-other-scans",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.3",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-other-scans/paper.md",
+    "snippet": "Q.3) Insertion sort can be expressed as a recursive procedure as follows.In order to sort A1 n].we [1+4] Answer: Ac | 0) | theYwice | Tn=7n-3+(nn-1n In) <!-- REVIEW: low_conf(min=0.71,avg=0.71) --> n+n n-n+n3+ Yom abov Tn=Tn-1+n n-(n+1) Wheyt Hence above equqtion (8eries is Tn-1=1n-2 1n-2=n-3 | I(n | hn- | n-n Put qnd <!-- REVIEW: low_conf(min=0.69,avg=0.74) --> Which is. exq <!-- REVIEW: low_conf(min=0.66,avg=0.75) --> Tn=On Instytion Soyt <!-- REVIEW: low_conf(min=0.74,avg=0.74) --> Q.4 Use the definition of Big-Oh notation O to prove that0.01*n.lgn-2000n +6is O(n.lg(n) [2+4] Foy Big-oh notq"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-other-scans",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.5",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-other-scans/paper.md",
+    "snippet": "Q.5) Give asymptotic upper and lower bounds for the recurrence T(n=2T(n-1+O1).Assume that T n is constant for n 1.Make your bounds as tight as possible and justify your answers. [2.5+2.5 Tn=2n-k+1+n- Tn-1)=aTn-2+ Pin putk=n-1 <!-- REVIEW: low_conf(min=0.75,avg=0.79) --> =Tn=24n-2 | Tn)=2+n | By ignoying | owry | tm 1n-2=2n-3 Tn=02 ddn fhyprysy <!-- REVIEW: low_conf(min=0.53,avg=0.53) --> =n=8Tn3+3 qnd lowcy bounds so btomes Tn-3=an- Lowey bound Tn)=an n16Tn-4+4 Upper bound Tn)=02 <!-- REVIEW: low_conf(min=0.75,avg=0.81) -->"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-other-scans",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.6",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-other-scans/paper.md",
+    "snippet": "Q.6)Prove Mathematically (Not Theoretically that what is the height of Heap in any one of the asymptotic As hcight of heqpcBT) | notations. | logn clogn-1+1 | [1+3] S h=logr Put <!-- REVIEW: low_conf(min=0.70,avg=0.79) --> Suppose (logn) is tnt htight logn <!-- REVIEW: low_conf(min=0.65,avg=0.78) --> o9n ogn+1 <!-- REVIEW: low_conf(min=0.71,avg=0.71) --> oen n.= <!-- REVIEW: low_conf(min=0.71,avg=0.79) --> clogn clogn-1+) put 2logn 2logn-+1 <!-- REVIEW: low_conf(min=0.73,avg=0.73) --> h. Design & Analysis of Algorithms Hence Page of 10 where #### Extracted Math / LaTeX Formulas (Pix2Text) - $$"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-other-scans",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.6",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-other-scans/paper.md",
+    "snippet": "Q.6) When does the worst-case running time of quikck sort happen? Suppose that the partitioning algorithm in Quicksort always produces two subarrays,one with size n-2 and other with size 1.Write down the recurrence that represents this case and solve it using iterative/substitution method.Also draw a recursion tree for this case.Assume n is always even. [7] ist <!-- REVIEW: low_conf(min=0.67,avg=0.67) --> corsectpisihion with The-deceotance wbe #### Extracted Math / LaTeX Formulas (Pix2Text) - $$\\left\\{\\begin{matrix} \\cos\\theta: \\\\ \\cos\\theta=\\cos\\theta=\\sin\\theta=\\cos\\theta=\\cos\\theta=\\cos\\th"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-sessional-2-old",
+    "year": 2017,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.2",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-sessional-2-old/paper.md",
+    "snippet": "Q.2) In Tree representation of an n'element heap. the height is more precisely Olg n) or O(lg n.Only choose one of the mentioned bound and justify your answer. Max.Time=5Minutes[1+3 deth=qn) So. heags iheight will. beabalancec Ry <!-- REVIEW: low_conf(min=0.71,avg=0.81) --> tree because i hslds aectase hoigt from <!-- REVIEW: low_conf(min=0.73,avg=0.76) --> the psoperty CBT. Oincreasefron lgy <!-- REVIEW: low_conf(min=0.72,avg=0.79) --> And CBT g.ows Lin because it is blancee <!-- REVIEW: low_conf(min=0.65,avg=0.76) --> top to cown orcleft Chacce <!-- REVIEW: low_conf(min=0.53,avg=0.53) --> in"
+  },
+  {
+    "course": "CS2009",
+    "paper_slug": "legacy-sessional-2-old",
+    "year": 2017,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Mr. Fazl-e-Basit"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.5",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-sessional-2-old/paper.md",
+    "snippet": "Q.5) An array is filled with integers, representing priority values of processes in memory.How one can figure out that whether it is representing priority queue or not? Find fn) or Tn) of your solution and find time complexity of your solution. Max.Time=8 Minutes [4] <!-- REVIEW: low_conf(min=0.66,avg=0.87) --> ere Fhis Probl <!-- REVIEW: low_conf(min=0.54,avg=0.64) --> deal witl +his iuce TW=n on yo toy <!-- REVIEW: low_conf(min=0.56,avg=0.71) --> is already heap tochock wax-heapy <!-- REVIEW: low_conf(min=0.68,avg=0.78) --> to chcck wiu-heapy TW)s 5+5 <!-- REVIEW: low_conf(min=0.53,avg=0.59)"
+  }
+]

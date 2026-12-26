@@ -1,0 +1,18 @@
+course: AI2002
+title: Artificial Intelligence
+campus: Peshawar
+slug: 2020-final
+year: 2020
+semester: Spring
+exam: Final
+instructors: ["Dr. Hafeez Ur Rehman"]
+total_marks: 100
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen2.5vl:7b
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI2002-artificial-intelligence/2020-final"
+notes: ""
+sha256:
+  - c4c2028d50aa9b577cd04ada538ad6302ec018b097e36cfe473a26b60088bde2
+  - ab69329648a3ce1932344ae345a08dd7caf9fe2aa6ff6b43da64dc11022f0fbd
+  - cdeec5bf2fa2e5a19913832135e3686e949b648464a245dd9ddfde8f8f8b4435

@@ -1,0 +1,715 @@
+# 2022-sessional-2
+
+## page_01.jpg (`page_01.jpg`)
+_Transcribed by `qwen2.5vl:7b` in 41.9s_
+
+```markdown
+# National University of Computer & Emerging Sciences Peshawar Campus
+
+**Program:** BS (CS)
+
+**Semester:** SPRING - 2022
+
+**Time Allowed:** 1:00 hour
+
+**Course:** Artificial Intelligence (AI 2002)
+
+**Examination:** Sessional - II
+
+**Total Marks:** 60
+
+**Weightage:** 15
+
+**Date:** 11/05/2022
+
+**Instructor:** Dr. Haleez ur Rehman
+
+**Note:** Attempt all questions in the GIVEN ORDER. Distribute your time according to question's overall weightage.
+
+---
+
+**Q1:** [10 marks]
+
+a. Differentiate between informed and uninformed search strategies? Also write completeness and optimality conditions for Iterative Deepening Search & Uniform Cost search strategies.
+
+b. Consider an infinite depth tree with branching factor of 20 and depth of the shallowest goal state at 10th level (assuming the worst case). What is Time and Space complexity (in terms of # of nodes) of Depth First Search and Iterative deepening search strategies for this tree (don't write asymptotic notation but actual number of nodes)?
+
+---
+
+**Q2:** [5+5+5+5]
+
+Consider the following training data:
+
+| Example | A1 | A2 | A3 | A4 | y (label) |
+|---------|----|----|----|----|------------|
+| X1      | 1  | 1  | 1  | 1  | 1          |
+| X2      | 0  | 0  | 0  | 1  | 1          |
+| X3      | 0  | 1  | 1  | 0  | 0          |
+| X4      | 0  | 1  | 1  | 1  | 0          |
+| X5      | 1  | 0  | 0  | 0  | 0          |
+| X6      | 0  | 1  | 0  | 1  | 1          |
+| X7      | 1  | 1  | 0  | 0  | 0          |
+| X8      | 1  | 1  | 0  | 1  | 1          |
+
+In the context of the above, answer the following questions:
+
+A. If we want to search for a hypothesis for the above data. What will be the size of the hypothesis space? And why? Elaborate your answer.
+
+B. Explain how a new example, say X = [1, 1, 1, 0] will be classified using KNN with the value of k=5.
+
+C. How the value of k is related to overfitting/underfitting? Explain each case with an example graph.
+
+D. In your opinion, for which type of problems you will prefer KNN classification and for which type you will not prefer? And why? Elaborate your answer with an example.
+
+---
+
+**Q3:** [10+10]
+
+A. Design an ANN architecture with converged weights that implements the XOR function.
+
+B. Derive a generalized (for ith input) gradient descent weight update rule for the following unit with inputs x0, x1, ..., xn (including bias) as well as output Out which is a sigmoid function.
+
+Whereas, net = w0 + (w1x1 + w1x1^3) + ... + (wnxn + wnxn^3) //Read carefully
+
+```text
+x0
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |
+  |

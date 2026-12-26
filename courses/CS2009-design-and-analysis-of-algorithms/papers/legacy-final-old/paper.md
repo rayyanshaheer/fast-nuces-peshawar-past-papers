@@ -1,236 +1,453 @@
-# Unknowns_Legacy/Finals_Old
+# legacy-final-old
 
-## page_01.jpg (`Unknowns_Legacy/Finals_Old/page_01.jpg`)
-_Skew corrected: -0.98° | Paddle lines: 21 | Avg conf: 0.78 | Flags: 10_
+## page_01.jpg (`page_01.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 148.9s (privacy-scrubbed)_
 
-ANSWER SHEET REQUIRED. Attempt all questions.NOTE:Additional Rough can be
-loop.  6+3+6Min3+2+3
-fAS  Tn=Tn-1+0  <!-- REVIEW: low_conf(min=0.63,avg=0.68) -->
-p5==0
-wut A(s)  -  <!-- REVIEW: low_conf(min=0.73,avg=0.74) -->
-return0  <!-- REVIEW: low_conf(min=0.73,avg=0.73) -->
-coutA[s-]T  <!-- REVIEW: low_conf(min=0.65,avg=0.65) -->
-funAs--  T  <!-- REVIEW: low_conf(min=0.73,avg=0.75) -->
-(b) Extract the recurrence relation from the recursive algorithm you wrote in part (a)
-Tn=Tn+O
-(c) Solve the recurrence found in part(b)  TT+  <!-- REVIEW: low_conf(min=0.65,avg=0.79) -->
-Tn=Tu-+4
-7-2  <!-- REVIEW: low_conf(min=0.62,avg=0.62) -->
-KL  <!-- REVIEW: low_conf(min=0.60,avg=0.60) -->
-(n-3
-1
+# NO ANSWER SHEET REQUIRED
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$T ( n )=T ( n-1 )+c$$
-- $$\begin{matrix} T ( n )=T ( n-1 )+4 \\ =T ( n-2 )+c \end{matrix}$$
-- $$\frac{n} {2} ( n-i )=\frac{n ( n+1 )} {2}+n$$
-- $f a n ( a , s-1 ) ;$
-- $5 , 1 , 7 , 9 1 ,$
-- $f_{o n} ( A ) , s \infty)$
-- $T ( n )=T ( n-1 )+\theta( 1 )$
-- $( n^{2} )$
+## Attempt all questions. Note: Additional Rough can be taken, if required, but must be attached with notebook. Maximum Time is mentioned with each question.
 
-## page_02.jpg (`Unknowns_Legacy/Finals_Old/page_02.jpg`)
-_Skew corrected: +0.64° | Paddle lines: 21 | Avg conf: 0.75 | Flags: 10_
+## Q. 1) (a) Design a recursive algorithm to print a given array with n elements in reverse order. For example, if the input is [3, 5, 1, 7, 9], then the output should be 9 7 5 1 3. No credit will be given if you use any kind of loop.
 
-Q.2fn=-2k-1is found from anyalgorithm what would bets running time.Conclude in  step by step fashion.  5min[5]
-f2-  <!-- REVIEW: low_conf(min=0.55,avg=0.55) -->
-n+  <!-- REVIEW: low_conf(min=0.63,avg=0.63) -->
-fy=0)
-Q3) Differentiate between Optimization & Decision problem. Give an example how one can map
-Optimization problem into Decision problem  7min[4]
-Optimaton pr t | e | ExarpShortet path | prohle
-ind  tt  <!-- REVIEW: low_conf(min=0.66,avg=0.78) -->
-Lton or can be slued  <!-- REVIEW: low_conf(min=0.66,avg=0.66) -->
-tha nlyorith
-M  hakle  t  <!-- REVIEW: low_conf(min=0.51,avg=0.62) -->
-Deciion problns.  <!-- REVIEW: low_conf(min=0.66,avg=0.66) -->
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $= \frac{2 0 ( m ( n+1 ) )} {x}=n$
-- $\frac{} {f ( n )}=\frac{n^{2}} {\theta( n^{2} )}$
-
-## page_03.jpg (`Unknowns_Legacy/Finals_Old/page_03.jpg`)
-_Skew corrected: -2.05° | Paddle lines: 32 | Avg conf: 0.70 | Flags: 17_
-
-Q.4 Tn=TEn/2 1)1.Find s running ime using Subsututon Method  8min){5)
-T=T+D
-im  <!-- REVIEW: low_conf(min=0.50,avg=0.50) -->
-T=0
-Su  <!-- REVIEW: low_conf(min=0.53,avg=0.53) -->
-FE  <!-- REVIEW: low_conf(min=0.57,avg=0.57) -->
-T+0
-gh+y  <!-- REVIEW: low_conf(min=0.51,avg=0.51) -->
-Lgn-g+c  <!-- REVIEW: low_conf(min=0.62,avg=0.62) -->
-9gn-+c  <!-- REVIEW: low_conf(min=0.55,avg=0.55) -->
-91  <!-- REVIEW: low_conf(min=0.59,avg=0.59) -->
-T  <!-- REVIEW: low_conf(min=0.68,avg=0.68) -->
-7 or 9.Write names of two asymptotically elfcient algorithms/techniques for ths problemwith running | O.5) Suppose we want to sortn numbers stored ln an aray Value stored at each location ofarray is ether | (8 min) | 4
-time.  [7005)  f0+  <!-- REVIEW: low_conf(min=0.52,avg=0.71) -->
-1County st  fo=  Ocn)  <!-- REVIEW: low_conf(min=0.67,avg=0.72) -->
-My Ayorith
-Mg Alogonta  TLAS)  <!-- REVIEW: low_conf(min=0.56,avg=0.62) -->
-fAs
-```text
-ptx2=A{si]  Pt=A
-fri=%
+```python
+def fun(A, s):
+    if s == 0:
+        print(A[s])
+        return 0
+    else:
+        print(A[s])
+        return fun(A, s - 1)
 ```
 
-9  supptpti  <!-- REVIEW: low_conf(min=0.52,avg=0.66) -->
+(b) Extract the recurrence relation from the recursive algorithm you wrote in part (a).
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $T ( n )=0 ( n+n ) \textcircled{1}$
-- $\begin{matrix} C a n t y \sin t 1 \\ b \cos x \cos t \cos x \end{matrix}$
-- $\textcircled{e} (-1 ) ( \alpha-1 )$
-- $\begin{matrix} \frac{( A-5 )} {4+1}=\frac{4 1} {4+1} \\ \frac{( 4+1 )} {4+1}=\frac{4 1} {4+1}=\frac{2} {4} \end{matrix}$
-
-## page_04.jpg (`Unknowns_Legacy/Finals_Old/page_04.jpg`)
-_Skew corrected: +0.00° | Paddle lines: 25 | Avg conf: 0.71 | Flags: 14_
-
-[9]
-A5  <!-- REVIEW: low_conf(min=0.65,avg=0.65) -->
-AB
-ATepn  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
-fr=o
-..  311  <!-- REVIEW: low_conf(min=0.52,avg=0.57) -->
-AB  <!-- REVIEW: low_conf(min=0.66,avg=0.66) -->
-B[j=0  <!-- REVIEW: low_conf(min=0.67,avg=0.67) -->
-4Bj7=0  <!-- REVIEW: low_conf(min=0.58,avg=0.58) -->
-retrptre  <!-- REVIEW: low_conf(min=0.55,avg=0.55) -->
-Q.7) Indicate for each of the following statements ifit is true or fase.You must justify your answers to ge
-credit. a) The sub tree of the root of ared-black tree ls always itself a red-black tree Use carefully the
-definition of red-black tree from literature) (b) The sibling (Brather/Sister of a null child reference in a red
-blacktreeis elther another null chlld reference or a red node  (12 min)  [3+3]
-Hun we con Aoy tht u  rd blck tee.besu it  459  <!-- REVIEW: low_conf(min=0.64,avg=0.68) -->
-SRE  <!-- REVIEW: low_conf(min=0.51,avg=0.51) -->
-k bt hetnhR1  l d coidn  <!-- REVIEW: low_conf(min=0.57,avg=0.58) -->
-bh node w  <!-- REVIEW: low_conf(min=0.67,avg=0.67) -->
-calauily th blck heigut  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $\cos\frac{\alpha} {\sin\alpha}=\cos$
-
-## page_05.jpg (`Unknowns_Legacy/Finals_Old/page_05.jpg`)
-_Skew corrected: -2.11° | Paddle lines: 37 | Avg conf: 0.75 | Flags: 13_
-
-Q 8 The change-making problem or Coin Change Problem addresses the folowing question how.cana
-given amount of maney be made with the least number of coins/cange of given denaminations l
-finding the number of ways ol making least number of.changes for a particular amount ol cents/rupees.n
-using a given set of denominations C=(cCg,  c).For example in Pakistani cain/rupee system:C[1
-2.51020,50,100,5001000.5000 andncan be any nunber whose change srequired
-AnExamplen=4.C=123)PossibleSolution5 are111.11.12}.2.2).13
-Dynamic Programming.or Greedy Algorithm etc.Also provide the Complexity Analyss of yourproposed  (15 min)  9]  <!-- REVIEW: low_conf(min=0.68,avg=0.82) -->
-c=sctbnom  solution.
-fe)oleng.  <!-- REVIEW: low_conf(min=0.62,avg=0.62) -->
-ep  <!-- REVIEW: low_conf(min=0.52,avg=0.52) -->
-fucn  eK  <!-- REVIEW: low_conf(min=0.55,avg=0.68) -->
-```text
-Staka=Nul  StaeRDS  9
-    count=0
-  fori=l1ln  =o1+9at0
+```latex
+T(n) = T(n - 1) + \Theta(1)
 ```
 
-efin  +cn  <!-- REVIEW: low_conf(min=0.57,avg=0.63) -->
-funN
-C
-a.puh  =deni
-klen(c)  <!-- REVIEW: low_conf(min=0.61,avg=0.61) -->
-26==1  tupsjore  <!-- REVIEW: low_conf(min=0.66,avg=0.67) -->
-opuh()  f.=05-1  <!-- REVIEW: low_conf(min=0.69,avg=0.72) -->
-phn  top=n  <!-- REVIEW: low_conf(min=0.70,avg=0.78) -->
-Count+r.  retarn tenp
+(c) Solve the recurrence found in part (b).
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $a=N U_{1}$
+```latex
+T(n) = T(n - 1) + c
+T(n) = T(n - 2) + c
+T(n) = T(1) + c
+T(n) = 1 + c
+T(n) = \Theta(n^2)
 
-## page_06.jpg (`Unknowns_Legacy/Finals_Old/page_06.jpg`)
-_Skew corrected: -1.95° | Paddle lines: 20 | Avg conf: 0.73 | Flags: 13_
+---
 
-Q.9) Kruskals Algorithm for finding MsT is Greedy algorithm.Prim's
-graph.Show step by step diagram while finding MSt.(12 Min7
-PrmAg.thm uupa  <!-- REVIEW: low_conf(min=0.65,avg=0.65) -->
-cureatynlbb cdgu wejnt  <!-- REVIEW: low_conf(min=0.61,avg=0.61) -->
-50t ka o grudgproputy  <!-- REVIEW: low_conf(min=0.67,avg=0.67) -->
-As yn in th c  <!-- REVIEW: low_conf(min=0.64,avg=0.64) -->
-wupthECnG  <!-- REVIEW: low_conf(min=0.65,avg=0.65) -->
-bt6  <!-- REVIEW: low_conf(min=0.52,avg=0.52) -->
-9s  D  <!-- REVIEW: low_conf(min=0.59,avg=0.76) -->
-It iteth Ps. algo Hane  <!-- REVIEW: low_conf(min=0.67,avg=0.67) -->
-Prs we Greeoypp  <!-- REVIEW: low_conf(min=0.57,avg=0.57) -->
-16
-Q.10 Worst case of Insertion So & Quick Sors same Under what situatons t wl be faster to use  Insertion Sort to sortan array over Euitk-Sort?
-(8.Min)  [5]
-an cw  <!-- REVIEW: low_conf(min=0.67,avg=0.67) -->
-M  <!-- REVIEW: low_conf(min=0.54,avg=0.54) -->
-ynot bt H  <!-- REVIEW: low_conf(min=0.59,avg=0.59) -->
+## page_02.jpg (`page_02.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 148.5s (privacy-scrubbed)_
 
-## page_07.jpg (`Unknowns_Legacy/Finals_Old/page_07.jpg`)
-_Skew corrected: -4.40° | Paddle lines: 24 | Avg conf: 0.76 | Flags: 16_
+# Q. 2
+If $f(n) = \sum_{k=1}^{n} (2k - 1)$ is found from any algorithm, what would be its running time. Conclude in step by step fashion.
 
-find whether or not the array A contains any two elements A[] and Alj] such that A[l+A[jj=T.Try to  Q.11 We have an array A' that contains n integers.Another value is inputted in variable T We need to  design a greedy algorithm in plain English/Pseudo code etc whose time should not exceed O(n ig n)
-funAn  20MIn9
-f.=on  <!-- REVIEW: low_conf(min=0.73,avg=0.73) -->
-4mT  <!-- REVIEW: low_conf(min=0.51,avg=0.51) -->
-A=
-funA.
-coto  <!-- REVIEW: low_conf(min=0.70,avg=0.70) -->
+\begin{equation}
+f(n) = \sum_{k=1}^{n} (2k - 1)
+\end{equation}
+
+\begin{equation}
+= 2 \sum_{k=1}^{n} k - \sum_{k=1}^{n} 1
+\end{equation}
+
+\begin{equation}
+= 2 \left( \frac{n(n+1)}{2} \right) - n
+\end{equation}
+
+\begin{equation}
+= n^2 + n - n
+\end{equation}
+
+\begin{equation}
+= n^2
+\end{equation}
+
+\begin{equation}
+f(n) = \Theta(n^2)
+\end{equation}
+
+# Q. 3
+Differentiate between Optimization & Decision problem. Give an example, how one can map Optimization problem into Decision problem.
+
+- **Optimization problems** are those problems which have many other solutions or can be solved by other algorithms.
+- **Decision problems** are not NP-complete, so they can be either True or False in solution. Given an algorithm, we can map Optimization problems into Decision problems.
+
+Example: Shortest path problem. We can find the shortest path of a graph through DP approach. But if we solve it by using Kruskal's algorithm, it shows greediness.
+
+---
+
+## page_03.jpg (`page_03.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 123.8s (privacy-scrubbed)_
+
+# Q. 4
+If $T(n) = T(\lfloor n/2 \rfloor) + O(1)$, find its running time using Substitution Method.
+
+## Q. 5
+Suppose we want to sort $n$ numbers stored in an array. The value stored at each location of the array is either 7 or 9. Write the names of two asymptotically efficient algorithms/techniques for this problem with running time.
+
+## CLO
+1. Counting Sort:
+   - $O(n \cdot \log n)$
+
+## My Algorithm
 ```text
-furi=o
-  fj=o
+f(A, s) {
+    ptr = A
+    ptr2 = A[s-1]
+    for (i = 0, [s/2]; i < n/2) {
+        if (ptr > ptr2) {
+            swap(ptr, ptr2)
+        }
+        ptr += 2
+    }
+}
+
+---
+
+## page_04.jpg (`page_04.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 143.7s (privacy-scrubbed)_
+
+# University Exam Paper
+
+## Q. 6
+We have two input arrays, an array A with m elements and an array B with n elements, where m ≤ n. There may be duplicate elements. We want to decide if every element of B is an element of A. Describe an algorithm/ pseudocode etc. to solve this problem in O(n log n) worst-case time. (15 min) [9]
+
+```text
+n > m
+A = {1, 2, 3, 4, 5, 6, 7, 8, 9}
+B = {3, 4, 5, 6, 7, 8, 9}
+
+fun(A, m, B, n):
+    temp[n]:
+        for i in range(n):
+            temp[i] = 0
+        for i in range(m):
+            temp[A[i]] = 1
+        for i in range(n):
+            if temp[B[i]] == 0:
+                return False
+        return True
 ```
 
-fA+A==T  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
-retoro True  <!-- REVIEW: low_conf(min=0.68,avg=0.68) -->
-Q12 For Topological Sort why the graph must be Acyclic? Prove your argument  9Min5
-2f gr fu u cyelic nale  <!-- REVIEW: low_conf(min=0.56,avg=0.56) -->
-uiy Topobgice steg figuu  <!-- REVIEW: low_conf(min=0.63,avg=0.63) -->
-til mak a contnuou lnhe  <!-- REVIEW: low_conf(min=0.70,avg=0.70) -->
-lt uith asam syueu  <!-- REVIEW: low_conf(min=0.61,avg=0.61) -->
-dtajt ike  <!-- REVIEW: low_conf(min=0.71,avg=0.71) -->
-abbb  <!-- REVIEW: low_conf(min=0.54,avg=0.54) -->
-sethts why thu graph  <!-- REVIEW: low_conf(min=0.70,avg=0.70) -->
-must beAcgie  <!-- REVIEW: low_conf(min=0.73,avg=0.73) -->
+## Q. 7
+Indicate for each of the following statements if it is true or false. You must justify your answers to get credit.
+(a) The sub tree of the root of a red-black tree is always itself a red-black tree. (Use carefully the definition of red-black tree from literature)
+(b) The sibling (Brother/Sister) of a null child reference in a red-black tree is either another null child reference or a red node. (12 min) [3+3]
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$\left. \begin{array} {c} {{\lim_{i \neq i} \left( \begin{array} {c} {{A_{i \neq i}}} \\ \end{array} \right) \uparrow}} \\ {{f \times\left( \begin{array} {c} {{i=0}} \\ \end{array} \right) \uparrow}} \\ {{f \times\left( \begin{array} {c} {{A_{i}}} \\ \end{array} \right) \ni\tau\right)}} \\ {{\begin{array} {c} {{A_{i}}} \\ \end{array} \left( \begin{array} {c} {{\begin{array} {c} {{A_{i}}} \\ \end{array} \right)}} \\ {\begin{array} {c} {{A_{i}}} \\ \end{array} )=0}} \\ \end{array} \} \theta( n )}} \\ \end{array}$$
-- $$\begin{matrix} \frac{1} {\sqrt{\min}} ( A_{1} , \tau) 1 \\ \frac{\cos( \tau-\tau)} {\sin( \tau-\tau)} \end{matrix}$$
+```text
+a) True
+b) True
 
-## page_08.jpg (`Unknowns_Legacy/Finals_Old/page_08.jpg`)
-_Skew corrected: +2.48° | Paddle lines: 23 | Avg conf: 0.73 | Flags: 11_
+---
 
-Q13) In how much time one can  ne that undirected graphG=V.E contains a.cycle or not? Give  20Min9
-an efficient solution in plain Englishor.pseudo code
-.othawie,
-rph td  yto oletemine  <!-- REVIEW: low_conf(min=0.60,avg=0.62) -->
-cer tr fn o  <!-- REVIEW: low_conf(min=0.53,avg=0.53) -->
-get-retelmn  <!-- REVIEW: low_conf(min=0.63,avg=0.63) -->
-)  <!-- REVIEW: low_conf(min=0.62,avg=0.62) -->
-bo g beb a n  <!-- REVIEW: low_conf(min=0.56,avg=0.56) -->
-=at
-my BFSO  <!-- REVIEW: low_conf(min=0.59,avg=0.59) -->
-Q.14Prove mathematically thatn=n.logn-12n13=n.ogn  (10Min)  [4]
-n3 cny  203  <!-- REVIEW: low_conf(min=0.58,avg=0.62) -->
-1=.+%  then  <!-- REVIEW: low_conf(min=0.65,avg=0.73) -->
-fn=sny
-6=  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
+## page_05.jpg (`page_05.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 341.8s (privacy-scrubbed)_
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $\widehat{( 4 )}$
-- $1-1 3 \%_{g n}+1 3 \%_{n} A_{n}$
+```markdown
+# The change-making problem or Coin Change Problem
 
-## page_09.jpg (`Unknowns_Legacy/Finals_Old/page_09.jpg`)
-_Skew corrected: -4.19° | Paddle lines: 13 | Avg conf: 0.73 | Flags: 6_
+## Question 8
 
-using breadth-first search takes O(lg n) time  5+7+4Min  [4+4+3]
-True
-BcBhte  balanng itn  <!-- REVIEW: low_conf(min=0.56,avg=0.64) -->
-Fle  <!-- REVIEW: low_conf(min=0.65,avg=0.65) -->
-mpt=nb=n-i.olg
-solution/s globally optimal.
-detenine the  et  prhl untll Hhe fine  <!-- REVIEW: low_conf(min=0.62,avg=0.65) -->
-varay  <!-- REVIEW: low_conf(min=0.56,avg=0.56) -->
+The change-making problem or Coin Change Problem addresses the following question: how can a given amount of money be made with the least number of coins/changes of given denominations i.e. finding the number of ways of making least number of changes for a particular amount of cents/rupees, n, using a given set of denominations C = (c₁, c₂, ..., cₖ). For example in Pakistani coin/rupee system: C = {1, 2, 5, 10, 20, 50, 100, 500, 1000, 5000} and n can be any number whose change is required.
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $x_{0}=-\cos-( m-m )$
-- $m a x-H a m p h a x+=0 ( n \cdot2 g_{n} )=( n-1 ) , 0 ( k g n )$
-- $6 \sim u$
+An Example: n = 4, C = {1, 2, 3}, Possible Solutions are: (1, 1, 1, 1), (1, 1, 2), (2, 2), (1, 3)
+
+Propose a solution for this problem using any popular algorithmic strategies such as Divide & Conquer, Dynamic Programming, or Greedy Algorithm etc. Also provide the Complexity Analysis of your proposed solution.
+
+## Complexity Analysis
+
+1. **Time Complexity**: O(n * k)
+2. **Space Complexity**: O(n * k)
+
+## Pseudocode
+
+```text
+function changeMaking(C, n):
+    if n < 0:
+        return 0
+    if n == 0:
+        return 1
+    if C is null:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+        return 0
+    if n is less than or equal to 0:
+        return 0
+    if n is greater than or equal to k:
+
+---
+
+## page_06.jpg (`page_06.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 130.8s (privacy-scrubbed)_
+
+# Q. 9) Kruskal's Algorithm for finding MST is Greedy algorithm. Prim's Algorithm uses what? Greedy, Dynamic Programming or any other algorithmic strategy. Justify your answer. Use Prim's algorithm (starting from A) to find Minimum Spanning Tree (MST) of attached graph. Show step by step diagram while finding MST. (12 Min) [7]
+
+1) Prim's Algorithm uses Greedy technique to compare currently non-adjacent edges' weights and after comparison, it chooses the smallest edge. So, it has Greedy property.
+
+As you can see in this example, we use the path (E → C) in Gr. Then the total weight is 35 but it violates the Prim's algo. Hence, Prim's uses Greedy approach.
+
+Q. 10) Worst case of Insertion Sort & Quick Sort is same. Under what situations it will be faster to use Insertion Sort to sort an array over Quick Sort? (8 Min) [5]
+
+- If we want to sort an array in reverse order, then insertion sort is better than Quick Sort in worst case.
+
+---
+
+## page_07.jpg (`page_07.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 130.5s (privacy-scrubbed)_
+
+# Q.11
+We have an array 'A' that contains n integers. Another value is inputted in variable T. We need to find whether or not the array 'A' contains any two elements A[i] and A[j] such that A[i] + A[j] = T. Try to design a greedy algorithm in plain English/Pseudo code etc whose time should not exceed O(n log n).
+
+```text
+fun(A, n, T):
+    for (i = 0 to n - 1):
+        if (A[i] >= T):
+            return False
+    return True
+```
+
+# Q.12
+For Topological Sort, why the graph must be Acyclic? Prove your argument.
+
+If graph is cyclic, while using Topological Sort, e.g., figure it will make a continuous linked list with a same sequence of data just like:
+a -> b -> c -> b -> ...
+
+Thus, that's why the graph must be Acyclic.
+
+---
+
+## page_08.jpg (`page_08.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 133.6s (privacy-scrubbed)_
+
+# Q. 13
+In how much time one can determine that undirected graph G = (V, E) contains a cycle or not? Give an efficient solution in plain English or pseudo code.
+
+## CLO 1
+- If graph has (E ≥ V - 1) edges.
+- Graph is undirected, so, we consider every edge in the graph.
+- If there are at least two edges between two nodes in the undirected graph, then there is a cycle.
+- So, if whole graph has a node, then one push is required to determine that there is no cycle using BFS.
+
+## CLO 2
+- Otherwise, we push and are required to determine that there is a cycle when we are using BFS.
+
+## Time Complexity
+- O(1)
+
+# Q. 14
+Prove mathematically that f(n) = n.log n - 12n + 13 = Ω(n.log n)
+
+## CLO 1
+- If n ≥ 2 and c ≤ 1.5, then f(n) = Ω(n.log n)
+
+## Time Complexity
+- O(1)
+
+---
+
+## page_09.jpg (`page_09.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 151.2s (privacy-scrubbed)_
+
+# Q. 15
+
+**Mention following statements are True or False. Justify your answer by giving logical reason.**
+
+(5+7+4 Min) [4+4+3]
+
+(I) Let T be a complete binary tree with n nodes. Finding a path from the root of T to a given vertex v ∈ T using breadth-first search takes O(log n) time.
+
+1) True.
+
+2) Because, CBT has the property of balancing while insertion and deletion nodes in CBT are 2^k + 1 = n.
+
+   n = 2^(k + 1)
+
+   log₂ n = k + 1
+
+   log₂ n - (k + 1) = 0
+
+3) Given an unsorted array A[1..n] of n integers, building a max-heap out of the elements of A can be performed asymptotically faster than building a red-black tree out of the elements of A.
+
+   Build Heap = O(n)
+
+   Heapify = O(log n)
+
+   Max-HeapSort = O(n log n) = (n - 1) . O(log n)
+
+   RB Tree has O(log n) for insertion.
+
+   Because RB Tree is kind of BST with minor changing of colors of nodes. So, if unsorted data comes in RB Tree due to repetition, it loses the data. But if all elements are unique, then RB Tree O(log n) time in insertion, deletion, search etc. So, it also takes O(n log n) time. Then both are some in performance asymptotically.
+
+4) If a dynamic programming problem satisfies the optimal-substructure property, then a locally optimal solution is globally optimal.
+
+   True.
+
+   Because, it saves the previous data (memoization) while determining the next sub-problem until the final solution.
+
+5) Best of luck!

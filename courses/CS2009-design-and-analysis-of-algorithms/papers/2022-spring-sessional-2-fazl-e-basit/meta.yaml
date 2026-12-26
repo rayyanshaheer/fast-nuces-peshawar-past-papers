@@ -8,11 +8,11 @@ exam: Sessional_2
 instructors: ["Mr. Fazl-e-Basit"]
 total_marks: 30
 pages: 5
-printed_header_verified: false
+printed_header_verified: true
 transcribed_by: qwen2.5vl:3b
 source_folder: "Sessional_2/2022_MrFazleBasit"
 raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2009-design-and-analysis-of-algorithms/2022-spring-sessional-2-fazl-e-basit"
-notes: ""
+notes: "Verified printed header: BS(CS) Sec A&B, Spring-2022, 11th May 2022, Weightage 15%."
 sha256:
   - 2937c863ee2c809223200af0b23a2aa2c99f7435aca03932dc716223b6f4246c
   - 8e44d2ebd15ede68b14d496ad2fc2fbb74660347a1509d40859e0e3ade7d6ad1

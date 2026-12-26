@@ -8,11 +8,11 @@ exam: Sessional_1
 instructors: ["Qasim Jan", "Bilal Khan"]
 total_marks: 30
 pages: 3
-printed_header_verified: false
+printed_header_verified: true
 transcribed_by: qwen2.5vl:3b
 source_folder: "Sessional_1/2026_Fall_QasimJan_and_BilalKhan"
 raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2009-design-and-analysis-of-algorithms/2026-fall-sessional-1-qasim-jan-bilal-khan"
-notes: "Printed paper contains Question 4 twice."
+notes: "Verified printed header: Sessional I, Wed 23rd Sep 2026, 30 marks, 5 questions (Q4 printed twice on original sheet)."
 sha256:
   - ac923202529e9ae5605a51dcb850571201a5b0f165ce6921a933b1acaf20ef6b
   - 97e64e8580dfcdfd5b53bf6d9195c5d2c5a791ea2da5308a76857ac746445f1b

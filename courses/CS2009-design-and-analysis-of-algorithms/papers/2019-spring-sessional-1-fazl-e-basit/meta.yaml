@@ -8,11 +8,11 @@ exam: Sessional_1
 instructors: ["Mr. Fazl-e-Basit"]
 total_marks: 30
 pages: 4
-printed_header_verified: false
+printed_header_verified: true
 transcribed_by: qwen2.5vl:3b
 source_folder: "Sessional_1/2019_MrFazleBasit"
 raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2009-design-and-analysis-of-algorithms/2019-spring-sessional-1-fazl-e-basit"
-notes: ""
+notes: "Verified printed header: CS16 A&B, Spring-2019, 26th Feb 2019, Weightage 15%."
 sha256:
   - 6d21ede931dbd3fd4fb085a10c1fa8bad4c448a119eb1637e2fdbf9cc8abd393
   - b57c6355d1bb548c34c1c2af50b86761333cd41de155d12cdaf0250423315313

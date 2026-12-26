@@ -9,7 +9,7 @@ instructors: ["Unknown"]
 total_marks: null
 pages: 48
 printed_header_verified: false
-transcribed_by: paddleocr+pix2text
+transcribed_by: qwen2.5vl:3b
 source_folder: "Unknowns_Legacy/Other_Scans"
 raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2009-design-and-analysis-of-algorithms/legacy-other-scans"
 notes: "48 older WhatsApp/Facebook exam scans (deduplicated)."

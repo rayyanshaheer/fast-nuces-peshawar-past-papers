@@ -1,0 +1,204 @@
+\documentclass[10pt,a4paper]{exam}
+
+\usepackage[a4paper,top=12mm,bottom=15mm,left=15mm,right=15mm]{geometry}
+
+\usepackage{amsmath,amssymb}
+
+\usepackage{array,tabularx,multicol}
+
+\usepackage{graphicx}
+
+\usepackage{enumitem}
+
+\usepackage{fancyvrb}
+
+\usepackage{tikz}
+
+\usepackage{fontspec}
+
+\setmainfont{Liberation Serif}
+
+\pagestyle{foot}
+
+\footer{}{\textbf{Page \thepage\ of \numpages}}{}
+
+\setlength{\parindent}{0pt}
+
+\setlength{\parskip}{3pt}
+
+\renewcommand{\arraystretch}{1.18}
+
+\newcommand{\qmarks}[1]{\hfill\mbox{\textbf{[#1]}}}
+
+\newcommand{\cloheader}[1]{\vspace{5pt}\noindent\textbf{\textit{#1}}\par\vspace{1pt}}
+
+\newcommand{\examu}[1]{\underline{#1}}
+
+\begin{document}
+
+\noindent
+\begin{minipage}[c]{0.16\textwidth}\raggedright \fbox{\parbox[c][1.15cm][c]{1.8cm}{\centering\small\textbf{FAST}}}\end{minipage}%
+\begin{minipage}[c]{0.68\textwidth}\centering
+  {\fontsize{18}{21}\selectfont\textbf{National University}}\\[2pt]
+  {\small\textbf{of Computer \& Emerging Sciences — Peshawar Campus}}
+\end{minipage}%
+\begin{minipage}[c]{0.16\textwidth}\raggedleft \fbox{\parbox[c][1.15cm][c]{1.8cm}{\centering\small\textbf{NUCES}}}\end{minipage}
+\par\vspace{8pt}
+\noindent Student Name: \rule{5.0cm}{0.5pt}\hfill Section: \rule{1.8cm}{0.5pt}\hfill Roll No: \rule{2.8cm}{0.5pt}\par
+\vspace{6pt}
+\noindent\begin{minipage}[t]{0.52\textwidth}
+  \textbf{Program:} CS 20 (Section A \& B)\\
+  \textbf{Semester:} Spring – 2022\\
+  \textbf{Time Allowed:} 3 hours\\
+  \textbf{Course:} Design \& Analysis of Algorithm (CS2009)
+\end{minipage}\hfill
+\begin{minipage}[t]{0.45\textwidth}
+  \textbf{Examination:} Final Exam\\
+  \textbf{Total Marks:} 95\\
+  \textbf{Date:} 13\textsuperscript{th} June, 2022\\
+  \textbf{Instructor:} Mr. Fazl-e-Basit
+\end{minipage}\par
+\vspace{5pt}
+\noindent\rule{\textwidth}{0.9pt}\par
+\vspace{2pt}\noindent\textbf{NOTE:} NO ANSWER-SHEET REQUIRED. Attempt all questions. NOTE: Additional Rough can be taken, if required, but must be attached with notebook. Maximum Time is mentioned with each question.\par
+\vspace{1pt}\noindent\rule{\textwidth}{0.9pt}\par
+
+\vspace{6pt}
+
+\vspace{5pt}
+\noindent\textbf{Q. 1)}  \textbf{(6+3+6 Min)} \qmarks{3+2+3}\par
+\textbf{(a)} Design a recursive algorithm to \textbf{print a given Table}. For example, if the input for $X = 3$ and for $N = 10$, then code should print the Table of 3 till 10 for Kids on screen. No credit will be given if you use any kind of loop.
+
+\vspace{5.5cm}
+
+\textbf{(b)} Extract the recurrence relation from the recursive algorithm you wrote in part (a).
+
+\vspace{2.4cm}
+
+\textbf{(c)} Solve the recurrence found in part (b).
+
+\vspace{5.2cm}
+
+\newpage
+
+
+
+\vspace{5pt}
+\noindent\textbf{Q. 2)} If $f(n) = \sum_{k=1}^{n} (2k - 1)$ is found from any algorithm what would be its running time. Conclude in step by step fashion. \textbf{(5 min)} \qmarks{6}\par
+\vspace{11.0cm}
+
+
+
+\vspace{5pt}
+\noindent\textbf{Q. 3)} NP-Complete problems are hard to solve? How we can handle them. \textbf{(7 min)} \qmarks{4}\par
+\vspace{8.0cm}
+
+\newpage
+
+
+
+\vspace{5pt}
+\noindent\textbf{Q. 4)} Give an analysis of following program segment in Asymptotic Notation. \textbf{(14 Minutes)} \qmarks{9}\par
+\begin{verbatim}
+a = 0;
+for (i=1; i < n; i++)
+    for (j=1; j < i * i; j++)
+        for (k=1; k < j; k++)
+        {
+            cin>>a;
+            if (a % 2 == 0)
+                break;
+        }
+\end{verbatim}
+
+\textbf{Solution:}
+
+\vspace{17.5cm}
+
+\newpage
+
+
+
+\vspace{5pt}
+\noindent\textbf{Q. 5)} We have two input arrays, an array A with $m$ elements and an array B with $n$ elements, where $m \le n$. There may be duplicate elements. We want to decide if every element of B is an element of A. Describe an algorithm/Pseudo code etc. to solve this problem in $O(n \log m)$ worst-case time. \textbf{(15 min)} \qmarks{9}\par
+\vspace{11.0cm}
+
+
+
+\vspace{5pt}
+\noindent\textbf{Q. 6)} Indicate for each of the following statements if it is true or false. You must justify your answers to get credit. \textbf{(a)} The sub tree of the root of a red-black tree is always itself a red-black tree. (Use carefully the definition of red-black tree from literature) \textbf{(b)} The sibling (Brother/Sister) of a null child reference in a red-black tree is either another null child reference or a red node. \textbf{(12 min)} \qmarks{3+3}\par
+\vspace{8.0cm}
+
+\newpage
+
+
+
+\vspace{5pt}
+\noindent\textbf{Q. 7)} Worst case of Insertion Sort \& Quick Sort is same. Under what situations it will be faster to use Insertion Sort to sort an array over Quick Sort? \textbf{(8 Min)} \qmarks{5}\par
+\vspace{9.5cm}
+
+
+
+\vspace{5pt}
+\noindent\textbf{Q. 8)} We have an array `A' that contains $n$ integers. Another value is inputted in variable $T$. We need to find whether or not the array `A' contains any two elements $A[i]$ and $A[j]$ such that $A[i] + A[j] = T$. Try to design a greedy algorithm in plain English/Pseudo code etc whose time should not exceed $\Theta(n \lg n)$. \textbf{(20 Min)} \qmarks{9}\par
+\vspace{9.5cm}
+
+\newpage
+
+
+
+\vspace{5pt}
+\noindent\textbf{Q. 9)} For Topological Sort why the graph must be Acyclic? Prove your argument. \textbf{(9 Min)} \qmarks{5}\par
+\vspace{10.5cm}
+
+
+
+\vspace{5pt}
+\noindent\textbf{Q. 10)} In how much time one can determine that undirected graph $G = (V, E)$ contains a cycle or not? Give an efficient solution in plain English or pseudo code. \textbf{(20 Min)} \qmarks{9}\par
+\vspace{9.5cm}
+
+\newpage
+
+
+
+\vspace{5pt}
+\noindent\textbf{Q. 11)} Prove mathematically that $f(n) = n \log n - 12n + 13 = \Omega(n \log n)$. \textbf{(10 Min)} \qmarks{5}\par
+\vspace{11.0cm}
+
+
+
+\vspace{5pt}
+\noindent\textbf{Q. 12)} Prove Mathematically (Not Theoretically) that what is the height of Heap in any one of the asymptotic notations. \textbf{(10 Min)} \qmarks{1+3}\par
+\vspace{9.5cm}
+
+\newpage
+
+
+
+\vspace{5pt}
+\noindent\textbf{Q. 13)} Use the substitution method to prove a tight asymptotic lower bound ($\Omega$ - notation) on the solution to the recurrence: $T(n) = 4T(n/2) + n^2$. \textbf{(10 Min)} \qmarks{5}\par
+\vspace{19.0cm}
+
+\newpage
+
+
+
+\vspace{5pt}
+\noindent\textbf{Q. 14)} Mention following statements are True or False. Justify your answer by giving \textbf{logical reason}. \textbf{(5+7+4 Min)} \qmarks{4+4+3}\par
+\textbf{(i)} Let $T$ be a complete binary tree with $n$ nodes. Finding a path from the root of $T$ to a given vertex $v \in T$ using breadth-first search takes $O(\lg n)$ time.
+
+\vspace{5.8cm}
+
+\textbf{(ii)} Given an unsorted array $A[1\dots n]$ of $n$ integers, building a max-heap out of the elements of $A$ can be performed asymptotically faster than building a red-black tree out of the elements of $A$.
+
+\vspace{6.2cm}
+
+\textbf{(iii)} If a dynamic-programming problem satisfies the optimal-substructure property, then a locally optimal solution is globally optimal.
+
+\vspace{5.5cm}
+
+\begin{center}\textbf{\textit{Best of Luck!}}\end{center}
+
+
+
+\end{document}

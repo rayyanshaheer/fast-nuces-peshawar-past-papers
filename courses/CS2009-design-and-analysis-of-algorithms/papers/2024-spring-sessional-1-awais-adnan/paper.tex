@@ -1,0 +1,171 @@
+\documentclass[10pt,a4paper]{exam}
+
+\usepackage[a4paper,top=12mm,bottom=15mm,left=15mm,right=15mm]{geometry}
+
+\usepackage{amsmath,amssymb}
+
+\usepackage{array,tabularx,multicol}
+
+\usepackage{graphicx}
+
+\usepackage{enumitem}
+
+\usepackage{fancyvrb}
+
+\usepackage{tikz}
+
+\usepackage{fontspec}
+
+\setmainfont{Liberation Serif}
+
+\pagestyle{foot}
+
+\footer{}{\textbf{Page \thepage\ of \numpages}}{}
+
+\setlength{\parindent}{0pt}
+
+\setlength{\parskip}{3pt}
+
+\renewcommand{\arraystretch}{1.18}
+
+\newcommand{\qmarks}[1]{\hfill\mbox{\textbf{[#1]}}}
+
+\newcommand{\cloheader}[1]{\vspace{5pt}\noindent\textbf{\textit{#1}}\par\vspace{1pt}}
+
+\newcommand{\examu}[1]{\underline{#1}}
+
+\begin{document}
+
+\noindent
+\begin{minipage}[c]{0.16\textwidth}\raggedright \fbox{\parbox[c][1.15cm][c]{1.8cm}{\centering\small\textbf{FAST}}}\end{minipage}%
+\begin{minipage}[c]{0.68\textwidth}\centering
+  {\fontsize{18}{21}\selectfont\textbf{National University}}\\[2pt]
+  {\small\textbf{of Computer \& Emerging Sciences — Peshawar Campus}}
+\end{minipage}%
+\begin{minipage}[c]{0.16\textwidth}\raggedleft \fbox{\parbox[c][1.15cm][c]{1.8cm}{\centering\small\textbf{NUCES}}}\end{minipage}
+\par\vspace{8pt}
+\noindent Student Name: \rule{5.0cm}{0.5pt}\hfill Section: \rule{1.8cm}{0.5pt}\hfill Roll No: \rule{2.8cm}{0.5pt}\par
+\vspace{6pt}
+\noindent\begin{minipage}[t]{0.52\textwidth}
+  \textbf{Semester:} Spring-2024\\
+  \textbf{Time Allowed:} 01 hour\\
+  \textbf{Course:} Analysis of Algorithms (CS2009)
+\end{minipage}\hfill
+\begin{minipage}[t]{0.45\textwidth}
+  \textbf{Examination:} Sessional-1\\
+  \textbf{Total Marks:} 30\quad\textbf{Weightage:} 15\\
+  \textbf{Date:} Spring 2024\\
+  \textbf{Instructor:} Dr Awais Adnan
+\end{minipage}\par
+\vspace{5pt}
+\noindent\rule{\textwidth}{0.9pt}\par
+\vspace{2pt}\noindent\textbf{NOTE:} Attempt all questions.\par
+\vspace{1pt}\noindent\rule{\textwidth}{0.9pt}\par
+
+\vspace{6pt}
+
+\vspace{5pt}
+\noindent\textbf{Q1:} Consider the following figure where the solid line is the function and the dotted lines are the asymptotic notations. \textit{(CLO2)}\par
+\begin{enumerate}[label=\textbf{\alph*)},leftmargin=2.2em,itemsep=2pt,topsep=2pt]
+  \item What is the notation shown in the dotted line with large dots, mention $n_0$ (approximately) in this case. \qmarks{2}
+  \item Which notation is represented with the small dots, also mention $n_0$ (approximately) in this case. \qmarks{2}
+  \item What notation is represented if both the dotted lines are considered together. What will be approximate $n_0$ in this case. \qmarks{2}
+  \item Explain the significance of these notations in analyzing algorithms for both time and space. \qmarks{4}
+\end{enumerate}
+
+\begin{center}
+\includegraphics[width=0.55\textwidth,keepaspectratio]{/pilots/2024-spring-sessional-1-awais-adnan/assets/fig_01.png}\\[3pt]{\small\textit{Shadow-flattened diagram cropped from original Sessional-1 scan}}
+\end{center}
+
+
+
+\vspace{5pt}
+\noindent\textbf{Q2:} Calculate the time complexity (big-O) of the following codes. \qmarks{5} \textit{(CLO1)}\par
+\begin{enumerate}[label=\textbf{\alph*)},leftmargin=2.2em,itemsep=2pt,topsep=2pt]
+  \item \texttt{for i = n; i >= 1; i = i - 2}
+  \item \texttt{for i = 1; i <= n; i = i * 2}
+  \item \texttt{for i = 1; i >= 2 * n; i++}
+\end{enumerate}
+
+\begin{verbatim}
+k = 2
+for i = 1; i <= k; i++
+    for j = 1; j <= i; j++
+        for k = 100; k <= 200; k++
+            statement;
+\end{verbatim}
+
+
+
+\vspace{5pt}
+\noindent\textbf{Q3:} Write a pseudo code to sort a data of size $N$ using bubble-sort and selection-sort. And calculate the complexity of the two codes. \qmarks{5 + 5} \textit{(CLO3)}\par
+
+
+\vspace{5pt}
+\noindent\textbf{Q4:} Consider the following code, analyze the time complexity of the code by inspecting each statement. What is the time complexity of the function (best, worse and average). \qmarks{5} \textit{(CLO2)}\par
+\newpage
+
+\vspace{4pt}
+\noindent\begin{tabularx}{\textwidth}{|X|X|X|}
+  \hline
+  \textbf{\#} & \textbf{Code} & \textbf{Complexity} \\
+  \hline
+  1. & \textbf{Function BuildBinaryTree(arr)} &  \\
+  \hline
+  2. & \quad If arr Is Empty Then Return Null // Base Case: empty array &  \\
+  \hline
+  3. &  &  \\
+  \hline
+  4. & \quad root = New Node(arr[0]) // Create node at index 0 as the root &  \\
+  \hline
+  5. & \quad queue = Queue() // Initialize a queue to store new nodes &  \\
+  \hline
+  6. & \quad queue.Enqueue(root) // Enqueue the root node &  \\
+  \hline
+  7. &  &  \\
+  \hline
+  8. & \quad i = 1 // Index for traversal through the array &  \\
+  \hline
+  9. & \quad While Not queue.IsEmpty() Do &  \\
+  \hline
+  10. & \quad\quad current\_node = queue.Dequeue() // Dequeue the front element &  \\
+  \hline
+  11. &  &  \\
+  \hline
+  12. & \quad\quad If 2 * i - 1 <= Length(arr) And arr[2*i-1] != null Then &  \\
+  \hline
+  13. & \quad\quad\quad left\_child = New Node(arr[2*i-1]) &  \\
+  \hline
+  14. & \quad\quad\quad AddChildToNode(current\_node, left\_child) &  \\
+  \hline
+  15. & \quad\quad\quad queue.Enqueue(left\_child) &  \\
+  \hline
+  16. & \quad\quad EndIf &  \\
+  \hline
+  17. &  &  \\
+  \hline
+  18. & \quad\quad i++ &  \\
+  \hline
+  19. & \quad\quad If 2 * i <= Length(arr) And arr[2*i] != null Then &  \\
+  \hline
+  20. & \quad\quad\quad right\_child = New Node(arr[2*i]) &  \\
+  \hline
+  21. & \quad\quad\quad AddChildToNode(current\_node, right\_child) &  \\
+  \hline
+  22. & \quad\quad\quad queue.Enqueue(right\_child) &  \\
+  \hline
+  23. & \quad\quad EndIf &  \\
+  \hline
+  24. &  &  \\
+  \hline
+  25. & \quad\quad i++ &  \\
+  \hline
+  26. & \quad EndWhile &  \\
+  \hline
+  27. & \textbf{End Function} &  \\
+  \hline
+\end{tabularx}
+
+
+
+\end{document}

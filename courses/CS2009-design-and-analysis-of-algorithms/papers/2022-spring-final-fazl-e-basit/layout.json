@@ -1,0 +1,408 @@
+{
+  "header": {
+    "title": "Design & Analysis of Algorithm",
+    "exam_type": "Final Exam",
+    "date": "13\\textsuperscript{th} June, 2022",
+    "instructors": "Mr. Fazl-e-Basit",
+    "total_time": "3 hours",
+    "total_marks": "95",
+    "total_questions": "14",
+    "university": "National University",
+    "campus": "Peshawar Campus",
+    "course_code": "CS2009",
+    "program": "CS 20 (Section A & B)",
+    "semester": "Spring – 2022",
+    "weightage": "",
+    "student_fields_left": [
+      "Roll No",
+      "Section"
+    ],
+    "student_fields_right": [
+      "Student Signature"
+    ]
+  },
+  "sections": [
+    {
+      "heading": null,
+      "questions": [
+        {
+          "label": "Q. 1)",
+          "prompt_latex": "",
+          "marks": "3+2+3",
+          "time_hint": "6+3+6 Min",
+          "clo_tag": null,
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": [
+            {
+              "type": "text",
+              "latex": "\\textbf{(a)} Design a recursive algorithm to \\textbf{print a given Table}. For example, if the input for $X = 3$ and for $N = 10$, then code should print the Table of 3 till 10 for Kids on screen. No credit will be given if you use any kind of loop."
+            },
+            {
+              "type": "answer_space",
+              "height_cm": 5.5,
+              "ruled": false
+            },
+            {
+              "type": "text",
+              "latex": "\\textbf{(b)} Extract the recurrence relation from the recursive algorithm you wrote in part (a)."
+            },
+            {
+              "type": "answer_space",
+              "height_cm": 2.4,
+              "ruled": false
+            },
+            {
+              "type": "text",
+              "latex": "\\textbf{(c)} Solve the recurrence found in part (b)."
+            },
+            {
+              "type": "answer_space",
+              "height_cm": 5.2,
+              "ruled": false
+            },
+            {
+              "type": "page_break"
+            }
+          ]
+        },
+        {
+          "label": "Q. 2)",
+          "prompt_latex": "If $f(n) = \\sum_{k=1}^{n} (2k - 1)$ is found from any algorithm what would be its running time. Conclude in step by step fashion.",
+          "marks": "6",
+          "time_hint": "5 min",
+          "clo_tag": null,
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": [
+            {
+              "type": "answer_space",
+              "height_cm": 11.0,
+              "ruled": false
+            }
+          ]
+        },
+        {
+          "label": "Q. 3)",
+          "prompt_latex": "NP-Complete problems are hard to solve? How we can handle them.",
+          "marks": "4",
+          "time_hint": "7 min",
+          "clo_tag": null,
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": [
+            {
+              "type": "answer_space",
+              "height_cm": 8.0,
+              "ruled": false
+            },
+            {
+              "type": "page_break"
+            }
+          ]
+        },
+        {
+          "label": "Q. 4)",
+          "prompt_latex": "Give an analysis of following program segment in Asymptotic Notation.",
+          "marks": "9",
+          "time_hint": "14 Minutes",
+          "clo_tag": null,
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": [
+            {
+              "type": "code",
+              "align": "left",
+              "code": "a = 0;\nfor (i=1; i < n; i++)\n    for (j=1; j < i * i; j++)\n        for (k=1; k < j; k++)\n        {\n            cin>>a;\n            if (a % 2 == 0)\n                break;\n        }"
+            },
+            {
+              "type": "text",
+              "latex": "\\textbf{Solution:}"
+            },
+            {
+              "type": "answer_space",
+              "height_cm": 17.5,
+              "ruled": false
+            },
+            {
+              "type": "page_break"
+            }
+          ]
+        },
+        {
+          "label": "Q. 5)",
+          "prompt_latex": "We have two input arrays, an array A with $m$ elements and an array B with $n$ elements, where $m \\le n$. There may be duplicate elements. We want to decide if every element of B is an element of A. Describe an algorithm/Pseudo code etc. to solve this problem in $O(n \\log m)$ worst-case time.",
+          "marks": "9",
+          "time_hint": "15 min",
+          "clo_tag": null,
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": [
+            {
+              "type": "answer_space",
+              "height_cm": 11.0,
+              "ruled": false
+            }
+          ]
+        },
+        {
+          "label": "Q. 6)",
+          "prompt_latex": "Indicate for each of the following statements if it is true or false. You must justify your answers to get credit. \\textbf{(a)} The sub tree of the root of a red-black tree is always itself a red-black tree. (Use carefully the definition of red-black tree from literature) \\textbf{(b)} The sibling (Brother/Sister) of a null child reference in a red-black tree is either another null child reference or a red node.",
+          "marks": "3+3",
+          "time_hint": "12 min",
+          "clo_tag": null,
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": [
+            {
+              "type": "answer_space",
+              "height_cm": 8.0,
+              "ruled": false
+            },
+            {
+              "type": "page_break"
+            }
+          ]
+        },
+        {
+          "label": "Q. 7)",
+          "prompt_latex": "Worst case of Insertion Sort \\& Quick Sort is same. Under what situations it will be faster to use Insertion Sort to sort an array over Quick Sort?",
+          "marks": "5",
+          "time_hint": "8 Min",
+          "clo_tag": null,
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": [
+            {
+              "type": "answer_space",
+              "height_cm": 9.5,
+              "ruled": false
+            }
+          ]
+        },
+        {
+          "label": "Q. 8)",
+          "prompt_latex": "We have an array `A' that contains $n$ integers. Another value is inputted in variable $T$. We need to find whether or not the array `A' contains any two elements $A[i]$ and $A[j]$ such that $A[i] + A[j] = T$. Try to design a greedy algorithm in plain English/Pseudo code etc whose time should not exceed $\\Theta(n \\lg n)$.",
+          "marks": "9",
+          "time_hint": "20 Min",
+          "clo_tag": null,
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": [
+            {
+              "type": "answer_space",
+              "height_cm": 9.5,
+              "ruled": false
+            },
+            {
+              "type": "page_break"
+            }
+          ]
+        },
+        {
+          "label": "Q. 9)",
+          "prompt_latex": "For Topological Sort why the graph must be Acyclic? Prove your argument.",
+          "marks": "5",
+          "time_hint": "9 Min",
+          "clo_tag": null,
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": [
+            {
+              "type": "answer_space",
+              "height_cm": 10.5,
+              "ruled": false
+            }
+          ]
+        },
+        {
+          "label": "Q. 10)",
+          "prompt_latex": "In how much time one can determine that undirected graph $G = (V, E)$ contains a cycle or not? Give an efficient solution in plain English or pseudo code.",
+          "marks": "9",
+          "time_hint": "20 Min",
+          "clo_tag": null,
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": [
+            {
+              "type": "answer_space",
+              "height_cm": 9.5,
+              "ruled": false
+            },
+            {
+              "type": "page_break"
+            }
+          ]
+        },
+        {
+          "label": "Q. 11)",
+          "prompt_latex": "Prove mathematically that $f(n) = n \\log n - 12n + 13 = \\Omega(n \\log n)$.",
+          "marks": "5",
+          "time_hint": "10 Min",
+          "clo_tag": null,
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": [
+            {
+              "type": "answer_space",
+              "height_cm": 11.0,
+              "ruled": false
+            }
+          ]
+        },
+        {
+          "label": "Q. 12)",
+          "prompt_latex": "Prove Mathematically (Not Theoretically) that what is the height of Heap in any one of the asymptotic notations.",
+          "marks": "1+3",
+          "time_hint": "10 Min",
+          "clo_tag": null,
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": [
+            {
+              "type": "answer_space",
+              "height_cm": 9.5,
+              "ruled": false
+            },
+            {
+              "type": "page_break"
+            }
+          ]
+        },
+        {
+          "label": "Q. 13)",
+          "prompt_latex": "Use the substitution method to prove a tight asymptotic lower bound ($\\Omega$ - notation) on the solution to the recurrence: $T(n) = 4T(n/2) + n^2$.",
+          "marks": "5",
+          "time_hint": "10 Min",
+          "clo_tag": null,
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": [
+            {
+              "type": "answer_space",
+              "height_cm": 19.0,
+              "ruled": false
+            },
+            {
+              "type": "page_break"
+            }
+          ]
+        },
+        {
+          "label": "Q. 14)",
+          "prompt_latex": "Mention following statements are True or False. Justify your answer by giving \\textbf{logical reason}.",
+          "marks": "4+4+3",
+          "time_hint": "5+7+4 Min",
+          "clo_tag": null,
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": [
+            {
+              "type": "text",
+              "latex": "\\textbf{(i)} Let $T$ be a complete binary tree with $n$ nodes. Finding a path from the root of $T$ to a given vertex $v \\in T$ using breadth-first search takes $O(\\lg n)$ time."
+            },
+            {
+              "type": "answer_space",
+              "height_cm": 5.8,
+              "ruled": false
+            },
+            {
+              "type": "text",
+              "latex": "\\textbf{(ii)} Given an unsorted array $A[1\\dots n]$ of $n$ integers, building a max-heap out of the elements of $A$ can be performed asymptotically faster than building a red-black tree out of the elements of $A$."
+            },
+            {
+              "type": "answer_space",
+              "height_cm": 6.2,
+              "ruled": false
+            },
+            {
+              "type": "text",
+              "latex": "\\textbf{(iii)} If a dynamic-programming problem satisfies the optimal-substructure property, then a locally optimal solution is globally optimal."
+            },
+            {
+              "type": "answer_space",
+              "height_cm": 5.5,
+              "ruled": false
+            },
+            {
+              "type": "text",
+              "latex": "\\begin{center}\\textbf{\\textit{Best of Luck!}}\\end{center}"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "preset": "fast_classic_letterhead",
+    "font_family": "serif",
+    "font_size_pt": 10,
+    "columns": 1,
+    "show_logos": true,
+    "logo_left_path": null,
+    "logo_right_path": null,
+    "note_title": "NOTE:",
+    "note_lines": [
+      "NO ANSWER-SHEET REQUIRED. Attempt all questions. NOTE: Additional Rough can be taken, if required, but must be attached with notebook. Maximum Time is mentioned with each question."
+    ],
+    "do_not_write_line": false,
+    "footer_text": "Page \\thepage\\ of \\numpages"
+  },
+  "page_footer": "Page \\thepage\\ of \\numpages"
+}

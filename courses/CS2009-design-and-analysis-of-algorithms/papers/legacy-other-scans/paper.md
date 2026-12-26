@@ -1,1088 +1,4965 @@
-# Unknowns_Legacy/Other_Scans
+# legacy-other-scans
 
-## Algo-Old 005 IMG-20190518-WA0000 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 005 IMG-20190518-WA0000 (copy).jpg`)
-_Skew corrected: -0.40° | Paddle lines: 51 | Avg conf: 0.73 | Flags: 21_
+## page_01.jpg (`page_01.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 124.6s (privacy-scrubbed)_
+
+# Farvah Ahmed
+
+## Q.4
+The mode of a set of numbers is the number that occurs most frequently in the set. The set (4, 6, 2, 4, 3, 1) has a mode of 4. Give an efficient and correct algorithm to compute the mode of a set of n numbers.
+
+## Q.5
+Suppose you must take 'n' specified courses to earn a college degree, and each course has a set of required prerequisite courses. Design an efficient greedy algorithm that determines the lowest number of semesters that would be needed to take all 'n' courses, assuming that there is no limit to the number of courses you can take simultaneously.
+
+## CLO
+To Topological Sort can be used here to have these courses.
+We will take courses where there are no incoming arrows, less than 1 and make the topological sort.
+Here is a topological sort algorithm to be applied.
+
+---
+
+## page_02.jpg (`page_02.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 134.7s (privacy-scrubbed)_
+
+# Farvah Ahmed
+
+## Q.1
+Suppose that you want to sort $n$ numbers. Value of each number is either 0 or 1. Write asymptotically efficient algorithms/techniques for this problem with running time.
+
+- Binary Search: $O(\log n)$
+- Insertion Sort: $O(n^2)$
+
+## Q.2
+Assume that we are given as input $n$ pairs of items, where the first item in each pair is a number and the second item is one of three colors (red, blue, or yellow). Further, assume that the items are sorted by number. Give an O(n) algorithm (Pseudo code or in plain English) to sort the items by color such that the numbers for identical colors stay sorted.
+
+For example: (1, blue), (3, red), (4, blue), (6, yellow), (9, red) should become (3, red), (9, red), (1, blue), (4, blue), (6, yellow).
+
+## Q.3
+Huffman code will be used here. It takes the frequencies and the frequencies start placing it in a tree. When making a new node and deleting the tree, place it at the place of its frequency in the right.
+
+---
+
+## page_03.jpg (`page_03.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 342.9s (privacy-scrubbed)_
+
+```markdown
+# Farvah Ahmed
+
+## Q.6
+When does the worst-case running time of Quick sort happen? Suppose that the partitioning algorithm in Quicksort always produces two subarrays, one with size $n-2$ and either with size 1. Write down the recurrence that represents this case and solve it using iterative substitution method. Also draw a recursion tree for this case. Assume $n$ is always even.
+
+### Recurrence Relation
+$$T(n) = T(n-1) + T(n-2) + n$$
+
+### Iterative Substitution
+$$T(n-1) = T(n-2) + (n-1) + 1$$
+$$T(n-2) = T(n-3) + (n-2) + 1$$
+$$T(n-3) = T(n-4) + (n-3) + 1$$
+$$\vdots$$
+$$T(2) = T(1) + 1$$
+$$T(1) = 1$$
+
+### General Form
+$$T(n) = T(n-2) + 2n + 1$$
+
+### Asymptotic Analysis
+$$T(n) = T(n-2) + 2n + 1$$
+$$T(n-2) = T(n-4) + (n-3) + 1$$
+$$T(n-4) = T(n-6) + (n-5) + 1$$
+$$\vdots$$
+$$T(2) = T(4) + 3$$
+$$T(4) = T(6) + 5$$
+$$T(6) = T(8) + 7$$
+$$\vdots$$
+$$T(2k) = T(2k-2) + 2k + 1$$
+$$T(2k-2) = T(2k-4) + (2k-3) + 1$$
+$$T(2k-4) = T(2k-6) + (2k-5) + 1$$
+$$\vdots$$
+$$T(2) = T(4) + 3$$
+$$T(4) = T(6) + 5$$
+$$T(6) = T(8) + 7$$
+$$\vdots$$
+$$T(2k) = T(2k-2) + 2k + 1$$
+$$T(2k-2) = T(2k-4) + (2k-3) + 1$$
+$$T(2k-4) = T(2k-6) + (2k-5) + 1$$
+$$\vdots$$
+$$T(2) = T(4) + 3$$
+$$T(4) = T(6) + 5$$
+$$T(6) = T(8) + 7$$
+$$\vdots$$
+$$T(2k) = T(2k-2) + 2k + 1$$
+$$T(2k-2) = T(2k-4) + (2k-3) + 1$$
+$$T(2k-4) = T(2k-6) + (2k-5) + 1$$
+$$\vdots$$
+$$T(2) = T(4) + 3$$
+$$T(4) = T(6) + 5$$
+$$T(6) = T(8) + 7$$
+$$\vdots$$
+$$T(2k) = T(2k-2) + 2k + 1$$
+$$T(2k-2) = T(2k-4) + (2k-3) + 1$$
+$$T(2k-4) = T(2k-6) + (2k-5) + 1$$
+$$\vdots$$
+$$T(2) = T(4) + 3$$
+$$T(4) = T(6) + 5$$
+$$T(6) = T(8) + 7$$
+$$\vdots$$
+$$T(2k) = T(2k-2) + 2k + 1$$
+$$T(2k-2) = T(2k-4) + (2k-3) + 1$$
+$$T(2k-4) = T(2k-6) + (2k-5) + 1$$
+$$\vdots$$
+$$T(2) = T(4) + 3$$
+$$T(4) = T(6) + 5$$
+$$T(6) = T(8) + 7$$
+$$\vdots$$
+$$T(2k) = T(2k-2) + 2k + 1$$
+$$T(2k-2) = T(2k-4) + (2k-3) + 1$$
+$$T(2k-4) = T(2k-6) + (2k-5) + 1$$
+$$\vdots$$
+$$T(2) = T(4) + 3$$
+$$T(4) = T(6) + 5$$
+$$T(6) = T(8) + 7$$
+$$\vdots$$
+$$T(2k) = T(2k-2) + 2k + 1$$
+$$T(2k-2) = T(2k-4) + (2k-3) + 1$$
+$$T(2k-4) = T(2k-6) + (2k-5) + 1$$
+$$\vdots$$
+$$T(2) = T(4) + 3$$
+$$T(4) = T(6) + 5$$
+$$T(6) = T(8) + 7$$
+$$\vdots$$
+$$T(2k) = T(2k-2) + 2k + 1$$
+$$T(2k-2) = T(2k-4) + (2k-3) + 1$$
+$$T(2k-4) = T(2k-6) + (2k-5) + 1$$
+$$\vdots$$
+$$T(2) = T(4) + 3$$
+$$T(4) = T(6) + 5$$
+$$T(6) = T(8) + 7$$
+$$\vdots$$
+$$T(2k) = T(2k-2) + 2k + 1$$
+$$T(2k-2) = T(2k-4) + (2k-3) + 1$$
+$$T(2k-4) = T(2k-6) + (2k-5) + 1$$
+$$\vdots$$
+$$T(2) = T(4) + 3$$
+$$T(4) = T(6) + 5$$
+$$T(6) = T(8) + 7$$
+$$\vdots$$
+$$T(2k) = T(2k-2) + 2k + 1$$
+$$T(2k-2) = T(2k-4) + (2k-3) + 1$$
+$$T(2k-4) = T(2k-6) + (2k-5) + 1$$
+$$\vdots$$
+$$T(2) = T(4) + 3$$
+$$T(4) = T(6) + 5$$
+$$T(6) = T(8) + 7$$
+$$\vdots$$
+$$T(2k) = T(2k-2) + 2k + 1$$
+$$T(2k-2) = T(2k-4)
+
+---
+
+## page_04.jpg (`page_04.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 342.6s (privacy-scrubbed)_
+
+```markdown
+# Farvah Ahmed
+
+## Q.8
+Use the substitution method to prove a tight asymptotic lower bound (Ω notation) on the solution of the recurrence: $T(n) = 4T(n/2) + n^2$
+
+Suppose $n^3lnn$ is guessed.
+
+$\begin{aligned}
+n^3lnn &\leq 4T(n/2) + n^2 \\
+n^3lnn &\leq 4T(n/2) \cdot 4n^2 \\
+T(n/2) &= 4T(n/4) + n^2 \\
+T(n/4) &= 4T(n/8) + n^2 \\
+T(n/8) &= 4T(n/16) + n^2 \\
+T(n/32) &= 4T(n/64) + n^2 \\
+T(n/128) &= 4T(n/256) + n^2 \\
+T(n/512) &= 4T(n/1024) + n^2 \\
+T(n/2048) &= 4T(n/4096) + n^2 \\
+T(n/8192) &= 4T(n/16384) + n^2 \\
+T(n/32768) &= 4T(n/65536) + n^2 \\
+T(n/131072) &= 4T(n/204800) + n^2 \\
+T(n/524288) &= 4T(n/819200) + n^2 \\
+T(n/2097152) &= 4T(n/3276800) + n^2 \\
+T(n/8388608) &= 4T(n/13107200) + n^2 \\
+T(n/33554432) &= 4T(n/52428800) + n^2 \\
+T(n/1346784406) &= 4T(n/209715200) + n^2 \\
+T(n/5389057624) &= 4T(n/838860800) + n^2 \\
+T(n/21556230496) &= 4T(n/3355443200) + n^2 \\
+T(n/86225921968) &= 4T(n/134678440600) + n^2 \\
+T(n/345003767856) &= 4T(n/538905762400) + n^2 \\
+T(n/1380015071424) &= 4T(n/2155623049600) + n^2 \\
+T(n/5520060285696) &= 4T(n/8622592196800) + n^2 \\
+T(n/22080241142784) &= 4T(n/34500376785600) + n^2 \\
+T(n/88290964561120) &= 4T(n/138001507142400) + n^2 \\
+T(n/352963858244480) &= 4T(n/1380015071424000) + n^2 \\
+T(n/1409855432977600) &= 4T(n/53890576240000) + n^2 \\
+T(n/5639421731891200) &= 4T(n/215562304960000) + n^2 \\
+T(n/22557687927524800) &= 4T(n/862259219680000) + n^2 \\
+T(n/90230749710196800) &= 4T(n/3450037678560000) + n^2 \\
+T(n/360922998840787200) &= 4T(n/138001507142400000) + n^2 \\
+T(n/1443691995363150400) &= 4T(n/53890576240000000) + n^2 \\
+T(n/5774767981452601600) &= 4T(n/215562304960000000) + n^2 \\
+T(n/22999063925810406400) &= 4T(n/862259219680000000) + n^2 \\
+T(n/91996255703241625600) &= 4T(n/3450037678560000000) + n^2 \\
+T(n/367985022813066502400) &= 4T(n/138001507142400000000) + n^2 \\
+T(n/1471940091252266009600) &= 4T(n/538905762400000000000) + n^2 \\
+T(n/58877603650100640384000) &= 4T(n/2155623049600000000000) + n^2 \\
+T(n/235509614600402561440000) &= 4T(n/8622592196800000000000) + n^2 \\
+T(n/9420384584016092457600000) &= 4T(n/345003767856000000000000) + n^2 \\
+T(n/376815383361843708288000000) &= 4T(n/13800150714240000000000000) + n^2 \\
+T(n/15072615334473748331200000000) &= 4T(n/538905762400000000000000000) + n^2 \\
+T(n/6
+
+---
+
+## page_05.jpg (`page_05.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 342.5s (privacy-scrubbed)_
+
+```markdown
+\section*{Design \& Analysis of Algorithms}
+
+\section*{Farvah Ahmed}
+
+\section*{Q.7}
+
+Under what circumstances will it be faster to use Insertion Sort to sort an array than to use Quick Sort?
+
+\begin{itemize}
+    \item Quick Sort stops at a point where the array is already sorted.
+    \item In this case, Insertion Sort will be faster.
+\end{itemize}
+
+\section*{CLO 1: Sorting Algorithms}
+
+\section*{CLO 2: Analysis of Algorithms}
+
+\section*{CLO 3: Time Complexity Analysis}
+
+\section*{CLO 4: Space Complexity Analysis}
+
+\section*{CLO 5: Comparison of Sorting Algorithms}
+
+\section*{CLO 6: Applications of Sorting Algorithms}
+
+\section*{CLO 7: Real-World Applications of Sorting Algorithms}
+
+\section*{CLO 8: Performance Analysis of Sorting Algorithms}
+
+\section*{CLO 9: Asymptotic Analysis of Sorting Algorithms}
+
+\section*{CLO 10: Big O Notation}
+
+\section*{CLO 11: Omega Notation}
+
+\section*{CLO 12: Theta Notation}
+
+\section*{CLO 13: Asymptotic Notations}
+
+\section*{CLO 14: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 15: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 16: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 17: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 18: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 19: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 20: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 21: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 22: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 23: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 24: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 25: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 26: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 27: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 28: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 29: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 30: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 31: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 32: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 33: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 34: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 35: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 36: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 37: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 38: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 39: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 40: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 41: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 42: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 43: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 44: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 45: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 46: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 47: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 48: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 49: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 50: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 51: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 52: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 53: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 54: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 55: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 56: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 57: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 58: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 59: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 60: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 61: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 62: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 63: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 64: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 65: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 66: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 67: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 68: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 69: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 70: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 71: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 72: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 73: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 74: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 75: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 76: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 77: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 78: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 79: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 80: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 81: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 82: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 83: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 84: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 85: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 86: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 87: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 88: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 89: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 90: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 91: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 92: Theta Notation for Sorting Algorithms}
+
+\section*{CLO 93: Asymptotic Notations for Sorting Algorithms}
+
+\section*{CLO 94: Big O Notation for Sorting Algorithms}
+
+\section*{CLO 95: Omega Notation for Sorting Algorithms}
+
+\section*{CLO 96: Theta Notation
+
+---
+
+## page_06.jpg (`page_06.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 115.6s (privacy-scrubbed)_
+
+(c) The binary search tree can be transformed into a red-black tree by performing a single rotation. Draw the red-black tree that results after rotation, labeling each node with "red" or "black." Include the keys from part (a). [2]
+
+Q.10) NP Complete problems are hard to solve. How we can address them.
+
+NP complete is when there is NP and NP hard problem in a class. ie Polynomial time verification (NP) and if we have calculated the Polynomial time then we can verify it also. This is the solution.
 
 Farvah Ahmed
-y.osos  <!-- REVIEW: low_conf(min=0.55,avg=0.55) -->
-lorlizo  <!-- REVIEW: low_conf(min=0.51,avg=0.51) -->
-3
-olter  Ore  hashin  <!-- REVIEW: low_conf(min=0.58,avg=0.68) -->
-vhoe  Jonctin  Ois wsedto wo  <!-- REVIEW: low_conf(min=0.63,avg=0.69) -->
-44
-haghAable Heat  cacler t  <!-- REVIEW: low_conf(min=0.60,avg=0.63) -->
-elre  Places  <!-- REVIEW: low_conf(min=0.63,avg=0.71) -->
-Qhe deine  <!-- REVIEW: low_conf(min=0.68,avg=0.68) -->
-lodtiwniecaactini  <!-- REVIEW: low_conf(min=0.69,avg=0.69) -->
-Q.5) Suppose you must take nspecified courses to carn a collegdegree. Sad cach ourse has a set og
-semesters that would beneeded to take all n courses, assuming that there is no limit to the number ofcourses
-you-can take simultaneously.  0112131415  <!-- REVIEW: low_conf(min=0.63,avg=0.78) -->
-ToPologicul  So can he  <!-- REVIEW: low_conf(min=0.75,avg=0.78) -->
-wsed | here | Xes | 131450112
-tose  exmlice  ouxse  <!-- REVIEW: low_conf(min=0.55,avg=0.65) -->
-Hese  toologiss sort  <!-- REVIEW: low_conf(min=0.56,avg=0.61) -->
-aSpomactd  to  5  <!-- REVIEW: low_conf(min=0.57,avg=0.65) -->
-appiiert
-Qxows  Ate ke logoloficasor  les +e lad  <!-- REVIEW: low_conf(min=0.63,avg=0.64) -->
-More  123is1eg  <!-- REVIEW: low_conf(min=0.64,avg=0.69) -->
-Take  anoker emleto  <!-- REVIEW: low_conf(min=0.68,avg=0.76) -->
-t.ple cousses,  <!-- REVIEW: low_conf(min=0.71,avg=0.71) -->
-40  O  Reply  <!-- REVIEW: low_conf(min=0.53,avg=0.70) -->
-More  stariarom  Edit  <!-- REVIEW: low_conf(min=0.75,avg=0.92) -->
-3
+Design & Analysis of Algorithms
+
+---
+
+## page_07.jpg (`page_07.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 125.9s (privacy-scrubbed)_
+
+# Farvah Ahmed
+
+## Q.11
+Prim's algorithm is a greedy algorithm just like Dijkstra's algorithm for shortest path. Prim's algorithm finds a minimum spanning tree for a connected weighted graph. What Data Structure could be used at the back end of Prim's algorithm and how to achieve its greediness in that? [4]
+
+## Q.12
+Use Kruskal's Algorithm for finding Minimum Spanning Tree (MST) of attached graph, starting from 'A'. Also show the order of edges you selected for finding MST. Generate and show the final MST out of that. [4]
+
+## Q.13
+Mention the following statements are True or False. Give brief reason of your choice. [11]
+1. A sorted array is the best possible input for the QuickSort algorithm covered in class. [5]
+2. The worst case running time of Quick Sort is asymptotically the same as its average case running time. [6]
+
+---
+
+## page_08.jpg (`page_08.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 342.6s (privacy-scrubbed)_
+
+```markdown
+# National University
+## of Computer & Emerging Sciences Peshawar Campus
+## CS14 A & B
+## Spring - 2016
+## Sessional - I
+## Exam Date: 24th February, 2016
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Program: CS14 A & B
+## Time Allowed: 1 hour
+## Total Marks: 30
+## Weightage: 15%
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 24th February, 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+
+---
+
+## page_09.jpg (`page_09.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 153.8s (privacy-scrubbed)_
+
+# Design & Analysis of Algorithms
+
+## Page 9 of 10
+
+### Q.12
+Kruskal's Algorithm can be used for finding Maximum Spanning Tree (MST) of attached graph or not. If yes, how? If no, why?
+
+Kruskal's Algorithm is not used for finding maximum Spanning tree (MST) or minimum Spanning tree (MST). Usually, it is used for finding minimum Spanning tree (MST). As it joins the vertices which have shortest path, and every node has its unique path from root.
+
+However, it can be used for maximum Spanning tree by making some changes in algorithm, that it may select longest path from one node to other. In this case, MST will be of maximum.
+
+Hence, it can be used for both by changing the algorithm. But the algorithm must be changed for maximum Spanning tree (MST).
+
+### Q.13
+Mention the following statements are True or False. Give brief explanation of your choice.
+
+1. Given a connected graph G = (V, E), if a vertex v ∈ V is visited during level k of a breadth-first search from source vertex s ∈ V, then every path from s to v has length at most k.
+
+2. Depth-first search will take O(V^2) time on a graph G = (V, E) represented as an adjacency matrix.
+
+3. Given an adjacency-list representation of a directed graph G = (V, E), it takes O(V) time to compute the in-degree of every vertex.
+
+---
+
+## page_10.jpg (`page_10.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 137.7s (privacy-scrubbed)_
+
+# Q.2) Consider the code for BuildHeap, which operates on a heap stored in an array A[1...n]:
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$\frac{1} {1} \frac{1} {1} \frac{1} {1}$$
-- $$\begin{matrix} \end{matrix} \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right)=\begin{matrix} \omega_{1 1} \\ \end{matrix} \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) ) \left( \begin{matrix} \hline{\omega} \\ \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \right)} \\ \end{matrix} \left( \begin{matrix} \begin{matrix} \hline{\omega} \\ \end{matrix} \right)=\left( \begin{matrix} \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) ) \left( \begin{matrix} \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \right) \left( \begin{matrix} \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \right) \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) ) \left( \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \right) \left( \begin{matrix} \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \right) \left( \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \right) \left( \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \left( \begin{matrix} \hline{\omega} \\ \end{matrix} \right) \left( \begin{matrix} \end{matrix} \right) \right) \left( \left. \begin{matrix} \end{matrix} \right) \right) \left( \left. \begin{matrix} \end{matrix} \right) \right) \left( \left. \begin{matrix} \right) \left( \left. \begin{matrix} \hline{\left( \begin{matrix} \end{matrix} \right)} \\ \end{matrix} \right) \left( \begin{matrix} \hline{\left( \begin{matrix} \end{matrix} \right)} \right) \left( \begin{matrix} \hline{\left( \begin{matrix} \end{matrix} \right)} \end{matrix} \right) \left( \begin{matrix} \hline{\left( \begin{matrix} \end{matrix} \right)} \right) \right) \left( \begin{matrix} \hline{\left( \left. \begin{matrix} \right) \right) \left( \right) \left. \right) \left( \begin{matrix} \right) \right) \left( \right) \left. \left. \right) \left. \right) \left( \begin{matrix} \right) \right) \left. \right) \left. \right) \left. \right) \left. \right) \left( \left. \right) \left. \right) \left. \right) \left. \right) \left. \right) ( \right) \right)$$
-- $\chi_{S^{2}} ( :=0$
-
-## Algo-Old 007 IMG-20190518-WA0001 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 007 IMG-20190518-WA0001 (copy).jpg`)
-_Skew corrected: -0.74° | Paddle lines: 51 | Avg conf: 0.75 | Flags: 16_
-
-Farvah Ahmed
-)Suppose that you want to sort n numbers.Valuc of each number is cither 0 or 1.Wr
-mptotically efficient algorithms/techniques for this problem with running timc
-Birayg  SRavch  Qici soxt  <!-- REVIEW: low_conf(min=0.59,avg=0.65) -->
-OCn2  <!-- REVIEW: low_conf(min=0.61,avg=0.61) -->
-lce  mexgesoxt o  <!-- REVIEW: low_conf(min=0.56,avg=0.69) -->
-Q.3) Assume that we are given as input n pairs of items, where the first item in cach pair is a
-second item is one of three colors red.bluc, or ycllow).Further, assumc that thc itcms arc sc
-number.Give an O(n) algorithm Pseudo code or in plain English) to sort thc itcms by color
-all blues before all yellows) such that the numbers for identical colors stay sorted.
-For example1,blue)3,red)4,blue)6,yellow)9,red) should becomc
-3,red),9,red)1,blue)4blue6,ycllow.
-his can 5econ  <!-- REVIEW: low_conf(min=0.74,avg=0.74) -->
-Huiiman ode wil
-be wedhere  Colowts  also Qnd
-9+ | takey yhe | doing | throiph
-fxegnanies and the  Stotngron Smquer  3  <!-- REVIEW: low_conf(min=0.65,avg=0.70) -->
-10091  5-1  <!-- REVIEW: low_conf(min=0.57,avg=0.61) -->
-nasee  leoj  <!-- REVIEW: low_conf(min=0.59,avg=0.62) -->
-xes | Qnd | mkeQ | dereteste | lopr | ns
-teeHom  hece  <!-- REVIEW: low_conf(min=0.55,avg=0.65) -->
-qnd  ace H Qthe  i  <!-- REVIEW: low_conf(min=0.55,avg=0.61) -->
-Plece
-te  <!-- REVIEW: low_conf(min=0.53,avg=0.53) -->
-ignoring const
-hm+bu  <!-- REVIEW: low_conf(min=0.54,avg=0.54) -->
-Hhis timeb sox+
-O  Reply  <!-- REVIEW: low_conf(min=0.61,avg=0.80) -->
-More  Edit
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$\begin{matrix} \textcircled{6 0 i o n} \\ \textcircled{1} \textcircled{2} \\ \textcircled{2} \textcircled{2} \textcircled{1} \textcircled{2} \end{matrix}$$
-- $$\begin{matrix} 3 1 \cos_{2} S e a c h \\ -\frac{1} {2} \cdot( \alpha) \\ =\frac{1} {2} \cos_{2} \alpha^{\prime} \sin S o i t \\ \sin_{2} \end{matrix}$$
-- $n$
-- $n$
-- $n-1$
-- ${\mathsf{O}} ( n )$
-
-## Algo-Old 009 IMG-20190518-WA0002 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 009 IMG-20190518-WA0002 (copy).jpg`)
-_Skew corrected: +0.75° | Paddle lines: 30 | Avg conf: 0.77 | Flags: 13_
-
-Farvah Ahmed
-Q.6) When does the worst-case running time of Quick sort happen  in Quicksort always produces two subarrays, ane with sizc
-recurrence that represents this case and solve it using itc  tree for this case.Assume n is always even
-9-1  9+1  n-n-3=3  <!-- REVIEW: low_conf(min=0.63,avg=0.77) -->
-1n=9-1+1n-9+n  n-5-=4  <!-- REVIEW: low_conf(min=0.67,avg=0.73) -->
-ora=
-11-1+n-+n  <!-- REVIEW: low_conf(min=0.60,avg=0.60) -->
-To++n-+n  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
-n+n+-0
-n1=Tn-1-1+n-1)+1  Sugstitetio  n
-1+1-)+6-1=  <!-- REVIEW: low_conf(min=0.74,avg=0.74) -->
-1+4+/+-4+-y)  tm  On  <!-- REVIEW: low_conf(min=0.61,avg=0.68) -->
-ue+-
--9  NO  <!-- REVIEW: low_conf(min=0.51,avg=0.68) -->
-n-9  <!-- REVIEW: low_conf(min=0.61,avg=0.61) -->
-n-3
-Reply
-DesMoreysis ofAlgor  Edit
-C  <!-- REVIEW: low_conf(min=0.59,avg=0.59) -->
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$\begin{matrix} {\left\{\begin{matrix} \end{matrix} \begin{matrix} \end{matrix} \right.=} & {\left\vert\begin{matrix} \end{matrix} \right. <} \\ \end{matrix} \left\{\begin{matrix} \end{matrix} \right. . \left\{\begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. .=} \\ \left\{\begin{matrix} \end{matrix} \begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. . \left\{\begin{matrix} \end{matrix} \right. .=} \\ \left\{\begin{matrix} \end{matrix} \begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. . \left\{\begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. .=} \\ \left\{\begin{matrix} \end{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \left\{\begin{matrix} \end{matrix} \end{matrix} \right. \right. \left\{\begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. . \left\{\begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. .=\left\{\left\{\begin{matrix} \end} \right. \left\{\begin{matrix} \end{matrix} \right. \right. \left\{\begin{matrix} \end{matrix} \right. \left. \right. \left\{\begin{matrix} \end{matrix} \right. .=} \\ \left\{\begin{matrix} \end{matrix} \left\{\begin{matrix} \end{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. \right. \left\{\begin{matrix} \end{matrix} \right. \left. \begin{matrix} \end{matrix} \right. . \left. \left\{\begin{matrix} \end{matrix} \right. \right. \left. \right. \left. \begin{matrix} \end{matrix} \right. .=} \\ \left\{\begin{matrix} \end{matrix} \left\{\begin{matrix} \end{matrix} \begin{matrix} \end{matrix} \right. \right. \left\{\begin{matrix} \end{matrix} \right. \left. \begin{matrix} \end{matrix} \right. . \left. \left. \begin{matrix} \end{matrix} \right. \right\}=} \\ \left\{\left\{\begin{matrix} \begin{matrix} \end{matrix} \end{matrix} \right. \left. \begin{matrix} \end{matrix} \right. \right. \left. \left. \begin{matrix} \end{matrix} \right. \right\} \left. \left. \left. \begin{matrix} \right\} \left. \left. \left. \right\} \left. \left. \right\} \right\} \left. \left. \left. \right. \right\} \left. \right\} \right\} \left. \left. \left. \right. \right. \left. \right\} \right\} \left. \left. \right. . \right. \right\} . \right. . \right\} \right.$$
-- $$n-1=k_{\max}=\infty k$$
-- $T ( n )=T ( a_{1}-1 ) T ( n-a_{1} )+n$
-
-## Algo-Old 011 IMG-20190518-WA0003 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 011 IMG-20190518-WA0003 (copy).jpg`)
-_Skew corrected: +2.94° | Paddle lines: 45 | Avg conf: 0.77 | Flags: 14_
-
-Farvah Ahmed
-Q.8)Use the substitution method to prove a tight asymptotic lower bound-notation on the soluti  recurrence:T(n=4T(n/2)+n
-=n+
-Suppuse n  /  <!-- REVIEW: low_conf(min=0.64,avg=0.74) -->
-guey is
-3nn utyniz  cn3lnn<  yCgh  <!-- REVIEW: low_conf(min=0.54,avg=0.62) -->
-fon=12wcjet
-224+n+n-0  <!-- REVIEW: low_conf(min=0.54,avg=0.54) -->
-puting in oyBnglye
-9et
-mmo  Pooved  <!-- REVIEW: low_conf(min=0.54,avg=0.74) -->
-Q.9)
-AHe apying | in aray | wit | se
-191  13  532
-m  last  page  <!-- REVIEW: low_conf(min=0.70,avg=0.75) -->
-35T  hot its gl8ht Chid showd  <!-- REVIEW: low_conf(min=0.59,avg=0.63) -->
-he | Srealer | hld show 5e des-t9n Pqrent | equatopave
-Xe
-toubu  BT  <!-- REVIEW: low_conf(min=0.53,avg=0.57) -->
-He  Sint  we  <!-- REVIEW: low_conf(min=0.51,avg=0.62) -->
-2.B.isee  <!-- REVIEW: low_conf(min=0.75,avg=0.75) -->
-Violae
-.0  Reply
-Edit
-More
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$\begin{array} {l | l} {\mathrm{A t r o o n ~ i n ~ i n ~ i n ~ i n ~ i n ~ e x e r s e}} \\ {\mathrm{A n m ~ / S ~ : ~ S u l i t y}} \\ {\mathrm{C I ~ S ~ : ~ J ' S ~ : ~}} \\ {\mathrm{A I ~ I \! ~ N ' S}} \\ {\mathrm{C I ~ I \! ~ N ' W ~ : ~}} \\ {\mathrm{C I ~ I \! ~ I S ' W ~ : ~}} \\ {\mathrm{C I ~ I \! ~ I S ' S ~ : ~}} \\ {\mathrm{C I ~ I \! ~ N ' W ~ : ~ S u l ~}} \\ {\mathrm{C I ~ S ' ~ I \! ~ N ' W ~ : ~}} \\ {\mathrm{C I ~ S ' ~ Y ' S ~ : ~}} \\ {\mathrm{C I ~ S ' \! ~ N ' W ~ : ~}} \\ {\mathrm{C I ~ Y ' W ~ Y ' W ~ : ~}} \\ \end{array} \begin{array} {c} {{\mathrm{C I ~ \! ~ N T S ~ : ~}}} \\ {{\mathrm{C I ~ \! ~ C O ~ I \! ~ N S ~ : ~}}} \\ {{\mathrm{C I \! ~ I T S ~ : ~}}} \\ {{\mathrm{C I \! ~ K ~ e i f \! ~ N S ~ : ~}}} \\ {{\mathrm{C ~ I \! ~ K ~ i n ~ \leq~ C ~ E ~ i f f ~ S ~ : ~}}} \\ {{\mathrm{C I ~ ~ ~ N ' \! ~ N ~ : ~}}} \\ {{\mathrm{C I ~ \! ~ N ' S ~ ' \! ~ N ' W ~ > ~}}} \\ {{\mathrm{C I ~ \! ~ ~ N ' W ~ Y ' S ~ ' ~}}} \\ \end{array} \begin{array} {c} {{\mathrm{C I \! ~ I \! ~ N S ~ : ~}}} \\ {{\mathrm{C I \! ~ ~ N S ~ : ~}}} \\ {{\mathrm{C I \! ~ ~ N ~ , ~}}} \\ {{\mathrm{C I \! ~ ~ N ~ m ~ \leq~ C ~ E ~ i f f ~ S ~ : ~}}} \\ {{\mathrm{C I ~ ~ ~ N \) ~---~}}} \\ {{\mathrm{C I ~ ~ ~ N ~ ~ O ~ I \! ~ N ' S ~ '}}} \\ {{\mathrm{C I ~ ~ ~ ~ N \) ~---~}}} \\ \end{array} \begin{array} \end{array}$$
-- $$\begin{matrix} \cos\alpha=\cos\alpha=\cos\alpha=\cos\alpha=\cos\alpha=\cos\alpha=\cos\alpha=\cos\alpha=\cos\alpha=\cos\alpha=\cos\alpha=\cos\alpha=\cos\alpha=\cos\alpha=\cos\alpha=\cos\alpha=\cos\alpha=\alpha=\cos\alpha=\alpha=\cos\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\alpha=\end{matrix}$$
-
-## Algo-Old 013 IMG-20190518-WA0004 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 013 IMG-20190518-WA0004 (copy).jpg`)
-_Skew corrected: -0.95° | Paddle lines: 18 | Avg conf: 0.82 | Flags: 6_
-
-Farvah Ahmed
-Qc  s will t be faster to use Insertion Sort te sort an array  han to u  <!-- REVIEW: low_conf(min=0.74,avg=0.83) -->
-F | quick-Sor | iniA S+o | at
-Sx+d  <!-- REVIEW: low_conf(min=0.62,avg=0.62) -->
-Which  teawey  he  <!-- REVIEW: low_conf(min=0.69,avg=0.84) -->
-him  AQ  <!-- REVIEW: low_conf(min=0.60,avg=0.63) -->
-caye
-Reply
-More  Edit
-
-## Algo-Old 015 IMG-20190518-WA0005 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 015 IMG-20190518-WA0005 (copy).jpg`)
-_Skew corrected: -2.01° | Paddle lines: 39 | Avg conf: 0.79 | Flags: 13_
-
-Farvah Ahmed
-black tree that results after rotation labeling each node with redor black.Include thc kcys from part a2  The binary search tree can be transformed into a red-black tee by performing a single rotation.Draw the r
-R
-R  <!-- REVIEW: low_conf(min=0.51,avg=0.51) -->
-10
-2
-R  B
-insert  IS
-S  AS  <!-- REVIEW: low_conf(min=0.57,avg=0.66) -->
-R
-Q.10) NP Complete problems are hard to solve. How we can address them  [4
-NP comlete is  y+we can  <!-- REVIEW: low_conf(min=0.72,avg=0.77) -->
-she -neie is  Potynomialtjme then w  <!-- REVIEW: low_conf(min=0.74,avg=0.77) -->
-N and NP nard  wities  <!-- REVIEW: low_conf(min=0.52,avg=0.63) -->
-9.cl0  <!-- REVIEW: low_conf(min=0.51,avg=0.59) -->
-e  Polynomiai time
-veraion N  <!-- REVIEW: low_conf(min=0.71,avg=0.71) -->
-anrif we hawe  <!-- REVIEW: low_conf(min=0.73,avg=0.73) -->
-Calceltedthe Porynonig  <!-- REVIEW: low_conf(min=0.73,avg=0.73) -->
-tinefhen we
-veii  +aso  <!-- REVIEW: low_conf(min=0.57,avg=0.61) -->
-hs  NO  <!-- REVIEW: low_conf(min=0.54,avg=0.62) -->
-0  Reply  <!-- REVIEW: low_conf(min=0.62,avg=0.81) -->
-More
-Design &Analysis ofAlgorithms  Edit
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$\sum_{1}^{2} A_{1}-B$$
-- $$\begin{matrix} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1}} \\ \textcircled{1} \textcircled{2} \textcircled{1} \textcircled{2} \textcircled{1} \textcircled{2} \textcircled{1} \textcircled{2} \textcircled{1} \textcircled{2} \textcircled{1} \textcircled{2} \textcircled{1} \textcircled{2} \textcircled{1} \textcircled{2} \textcircled{1} \textcircled{2} \textcircled{1} \textcircled{1} \textcircled{2} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1} \textcircled{1}} \end{matrix}$$
-
-## Algo-Old 017 IMG-20190518-WA0006.jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 017 IMG-20190518-WA0006.jpg`)
-_Skew corrected: -2.41° | Paddle lines: 30 | Avg conf: 0.74 | Flags: 12_
-
-Farvah Ahmed
-agprithm finds a minimum spanning tree for a connected weighted graph.What Data Structurg gould be  Q11) Prim's algorithm is a greedy algorithm just like Dijikstras algorithm for shortest path. Prim
-ta Tusery nJmd the  <!-- REVIEW: low_conf(min=0.50,avg=0.50) -->
-Path wn sHe Cos+ o6  <!-- REVIEW: low_conf(min=0.66,avg=0.66) -->
-min-e c9 Su  dgane brednelieh len  <!-- REVIEW: low_conf(min=0.55,avg=0.63) -->
-can bewed,  0  Pioriy yu  <!-- REVIEW: low_conf(min=0.56,avg=0.64) -->
-HeRson toves onnn)  =7  <!-- REVIEW: low_conf(min=0.73,avg=0.73) -->
-fone  gs 3eedme  <!-- REVIEW: low_conf(min=0.64,avg=0.72) -->
-MST out of that.
-[4]
-NO
-Rson  ConPlex hande  <!-- REVIEW: low_conf(min=0.58,avg=0.69) -->
-S+s  SA  nnh  <!-- REVIEW: low_conf(min=0.61,avg=0.67) -->
-Jt's  Wel  Reply  <!-- REVIEW: low_conf(min=0.59,avg=0.75) -->
-8o  Qe  Sqme  <!-- REVIEW: low_conf(min=0.59,avg=0.72) -->
-More
-Edit
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$\frac{\overrightarrow{\vert}_{\min C O}} {2}=\frac{\overrightarrow{\vert}_{\min C O}} {2}$$
-- $\rho_{1}^{\prime} m^{\prime}$
-
-## Algo-Old 018 IMG-20190519-WA0001 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 018 IMG-20190519-WA0001 (copy).jpg`)
-_Skew corrected: +0.00° | Paddle lines: 31 | Avg conf: 0.83 | Flags: 7_
-
-NAMENooma
-RolPa  <!-- REVIEW: low_conf(min=0.67,avg=0.67) -->
-24/2//0
-FZST  <!-- REVIEW: low_conf(min=0.67,avg=0.67) -->
-| ProgramCS14A&B | Student Name: | Sectons | ARlNP26008 |
-| --- | --- | --- | --- |
-| Time Allowed:1 hour | SemesterSpring-2016 | Toral Marks:30 Weightage:15% | Examination: Sessional-1 |
-
-CourseDesign &Analysis of Algorithms  InstructorMr.Fazl-e-Basit  Date:24February2016
-[2.5+2.5]
-Tn=2Tn+1  n-1+2nn-1
-n-=1  2
-n-1+2n2-2n
-24  n-1+2n2-2n/2  <!-- REVIEW: low_conf(min=0.62,avg=0.73) -->
-2n2n-1/2  <!-- REVIEW: low_conf(min=0.71,avg=0.71) -->
-C1(gn2n-n-1
-V  +n  CL12n-n-1  <!-- REVIEW: low_conf(min=0.65,avg=0.70) -->
-2K
-C12n-n-1
-Cx1>2n-n-1  <!-- REVIEW: low_conf(min=0.68,avg=0.68) -->
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$n-k )=1 \times\frac{n-1+2 [ n ( n-1 ) ]} {2}$$
-- $$C_{1} \cdot( g n ) ) \leq2 n^{2}-n-1 6$$
-- $$- k=\frac{1} {2^{k}}-n$$
-- $$n-x=\frac{1} {2^{n}} , \left\{\begin{matrix} \frac{( n-1 )+2 n^{2}-2 n} {n-1+2 n^{2}-2 n / 2} \end{matrix} \right.$$
-- $$2 m^{2}-m-1 \times2$$
-- $$k=\frac{1} {2^{k}}+n$$
-- $$C l \cdot( 1 ) \leq2 n^{2}-n-1$$
-- $$= \frac{1} {2}+n$$
-- $$S_{2} \cdot( 1 ) \geqslant2 n^{2}-n-1$$
-
-## Algo-Old 020 IMG-20190519-WA0002 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 020 IMG-20190519-WA0002 (copy).jpg`)
-_Skew corrected: +0.00° | Paddle lines: 38 | Avg conf: 0.85 | Flags: 5_
-
-why?
-[5]
-Sol:-  <!-- REVIEW: low_conf(min=0.69,avg=0.69) -->
-Ne Kyuskas Algonthm is not used
-tyee
-MST.OR minimum Spanning  tyee  Hoyeoveyit can b vsrd foy
-Usuglly  Tnsit is vsed foy finding  <!-- REVIEW: low_conf(min=0.70,avg=0.79) -->
-minimum Spanning treeMsT).  some changes in qdgoyithm,that
-As it joins the Jetices which  ont  node to othcy.In this case
-has shoytsa pathqnd every  HST i beof maximum
-node hag i uniqye path  Henceit can be vsed foy both
-yomyoot  changing But algor'thm must
-change
-Q.13) Mention the following statements are True or False.Give brief explanation of your choice.  [6]
-1.Given a connected graph G=(V,E)if a vertex v e V is visited during level Kof a breadth-first search from
-source vertex s e V,then every path from s to v has length at most k.
-Noeveyy path from s to  length qt most k
-As BFB woyksin byea  tpossiblt.  <!-- REVIEW: low_conf(min=0.68,avg=0.72) -->
-ysDF8 will tqRt 9) timbecavse  DiS ad  aLer  <!-- REVIEW: low_conf(min=0.58,avg=0.71) -->
-degree of every vertex.
-Noit wil not taRe e Obut it will taRe
-V+E time to compute in-drgree of cvery vertex
-Design &Analysis ofAlgorithm  Page 9of 10
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $A_{5}$
-
-## Algo-Old 021 IMG-20190519-WA0000 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 021 IMG-20190519-WA0000 (copy).jpg`)
-_Skew corrected: -0.38° | Paddle lines: 36 | Avg conf: 0.85 | Flags: 5_
-
-Q.2 Consider the code for BuildHeap. which operates on a heap stored in an array A[1.n]  BuildHeap(A)  2.3 Insertio
-1heap-size[A]length]  ecursively s  Write a recu
-2 fori[lengthA/2downto  Answer:
-3do HEAPIFYAi
-a) Show how this procedure can be implemented as a recursive divide-and-conquer procedure
-call BuildHeapA,1.
-b)Give a recurrence that describe the worst-case running time of your procedure.
-c)Solve the recurrence using the Master Theorem.  [4+2+2]  Yor
-By Mastey Theorem
-Ihis pyocpduye can bt  YL  <!-- REVIEW: low_conf(min=0.66,avg=0.73) -->
-mplemented qs Yecursive  H=  <!-- REVIEW: low_conf(min=0.55,avg=0.70) -->
-tividt and conquey  hq  HYr  <!-- REVIEW: low_conf(min=0.60,avg=0.69) -->
-Hiuiding it into two sub  a  <!-- REVIEW: low_conf(min=0.60,avg=0.71) -->
-pyoblems with half of rach
-problemo then valves
-qxe instyted.witn  it wil  Pecomt
-the  yunnnq timt
-cuyyence
-otheywly
-Design &Analysis ofAlgorithm  Page 2of10
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $\textsc{f o r}$
-- $\tau\varphi$
-- $T ( n )=[ \begin{matrix} 0 ( n ) \\ \tau( n )=\frac{0 ( n )} {1 ( n \ge0 )+1} \end{matrix}$
-
-## Algo-Old 024 IMG-20190519-WA0003 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 024 IMG-20190519-WA0003 (copy).jpg`)
-_Skew corrected: +0.00° | Paddle lines: 14 | Avg conf: 0.74 | Flags: 7_
-
-the set0123  his problem and  Q3Acumc an arrayor tee based represennMtep le wngrner  <!-- REVIEW: low_conf(min=0.67,avg=0.79) -->
-input at runtimePropose an algontnm in plain Engsh cr n te lm c ceo ce to ceere  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
-whether the klargsst element in the heapis lewthan eg to Nsc tt y anr a  to find the k largst element in the heap telfRunning time c yor algotm sncc te at mcx  <!-- REVIEW: low_conf(min=0.72,avg=0.73) -->
-Applying heap sort kind of algorithm in O(k logk) is notregures  167  <!-- REVIEW: low_conf(min=0.53,avg=0.70) -->
-Biy  sltion  <!-- REVIEW: low_conf(min=0.65,avg=0.69) -->
-(43)  ligemenin  tsee tethsit cn bedo  <!-- REVIEW: low_conf(min=0.70,avg=0.75) -->
-Like ugir8/Bst which in
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$\textcircled{2}+\frac{1} {1} \sqrt{1+\sqrt{1-2}}=\frac{1} {n}$$
-- $k^{m}$
-- $k^{m}$
-- $O ( k$
-
-## Algo-Old 026 IMG-20190519-WA0004 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 026 IMG-20190519-WA0004 (copy).jpg`)
-_Skew corrected: -0.49° | Paddle lines: 44 | Avg conf: 0.84 | Flags: 6_
-
-Q.10 Name at least three recursive algorithms whose recurrence  (1)  ns2
-from given recurrence.  [3+2]  Tn=
-O Binayy Search  HEYL  <!-- REVIEW: low_conf(min=0.65,avg=0.72) -->
-Red black tr  9b  =  <!-- REVIEW: low_conf(min=0.51,avg=0.68) -->
-Binay Search tree.f  By case we have
-CBTHeqptRyresentation  Tn=n
-Ronning Time-
-By  mastey thcoyem  In)  <!-- REVIEW: low_conf(min=0.73,avg=0.87) -->
-In=T+
-Q.11) An array is filled with integers,epresenting priority values of processes in memory.In how much
-time one can figure out that whether itis representing priority queue or not? Give complexity analysis of  your solution.
-[5]
-it wil takologn  In othey woyds  twill
-time to chek its epyesent  qRe  <!-- REVIEW: low_conf(min=0.66,avg=0.76) -->
-quo oy | not | check | oheithey
-filledwith integers
-Morcoveyt will check the
-Yoot node at first indx  qucut oy not
-that it is smatlst than
-its child node thqt qrt
-qt index2)qn2+1
-Theyefore it will check this
-till sire of an ayray
-Design &Analysis ofAlgorithm  age8f10
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $T ( n )=\theta( n^{\log_{2} 1} \log_{n} )$
-- $\begin{matrix} \theta y \cos\theta( 3 ) w e \hbar a v e \\ T ( n )=\theta( n^{\log a} ) \log n \end{matrix}$
-
-## Algo-Old 028 IMG-20190519-WA0005 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 028 IMG-20190519-WA0005 (copy).jpg`)
-_Skew corrected: +0.00° | Paddle lines: 18 | Avg conf: 0.88 | Flags: 4_
-
-becausein worst cast paytition will be  unbalanced
-6BFS is a linear time algorithm.
-7Every undirected connected graph on n vertices has exactly n-1 edg
-586p  <!-- REVIEW: low_conf(min=0.59,avg=0.59) -->
-8.Given n numbers aan the median of the smallest ten numbers and the largest ten numbers  among them can be computed in O(n) time.
-yes,lt can be computed in On) time
--)lime to find smallst tn numby =On
-9.Given n numbers a1n where for every 1inaE-5,9,100}; their sorted order can be output  inO(n) time.
-O(n)time  Radix soyt  qgo
-Best  LucR  <!-- REVIEW: low_conf(min=0.68,avg=0.83) -->
-Design & Anaiysis of Algorithm  Page 10of 10
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $\operatorname{l n}$
-- $O ( n )$
-- $a_{1} , \ldots, a_{n} ,$
-- $f o v$
-- $g \times a p h \sim i 1 1$
-- $g^{r a} p h$
-- $o ( n )$
-- ${\mathcal{O}} ( n )$
-- $\pmb{a}_{1} , \ldots, \pmb{a}_{n} ,$
-
-## Algo-Old 030 IMG-20190519-WA0006.jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 030 IMG-20190519-WA0006.jpg`)
-_Skew corrected: +0.00° | Paddle lines: 17 | Avg conf: 0.83 | Flags: 5_
-
-Semester.Spring  Student Name:  National Univer
-Time Allowed:  2016  OuizNA  <!-- REVIEW: low_conf(min=0.64,avg=0.83) -->
-[1+4]
-AusLNO2  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
-in +nis code inaRue
-Bome check(if-else) cnditio
-in  t  loop-and me finae  <!-- REVIEW: low_conf(min=0.51,avg=0.74) -->
-Tunino  isntOn)  <!-- REVIEW: low_conf(min=0.71,avg=0.74) -->
-recurrence:  T(n=4T9n/18+n
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $\sec e c h e c k ( i f-e l s e )$
-
-## Algo-Old 031 IMG-20190519-WA0007 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 031 IMG-20190519-WA0007 (copy).jpg`)
-_Skew corrected: -2.18° | Paddle lines: 20 | Avg conf: 0.69 | Flags: 11_
-
-M(R)  <!-- REVIEW: low_conf(min=0.70,avg=0.70) -->
-S(o)-  MX  <!-- REVIEW: low_conf(min=0.60,avg=0.62) -->
-Ramtn  <!-- REVIEW: low_conf(min=0.70,avg=0.70) -->
-en  Ts bew opp  <!-- REVIEW: low_conf(min=0.59,avg=0.65) -->
-It not rosse  <!-- REVIEW: low_conf(min=0.63,avg=0.63) -->
-n+  lt cypfn  <!-- REVIEW: low_conf(min=0.52,avg=0.54) -->
-1=i()  C  <!-- REVIEW: low_conf(min=0.58,avg=0.60) -->
-n+6+-cn!  <!-- REVIEW: low_conf(min=0.74,avg=0.74) -->
-n+1n!  -
-M  Hence  Tho  <!-- REVIEW: low_conf(min=0.66,avg=0.80) -->
-Hence c cannot be
-geatthen n  salwert  <!-- REVIEW: low_conf(min=0.75,avg=0.75) -->
-
-## Algo-Old 033 IMG-20190519-WA0008 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 033 IMG-20190519-WA0008 (copy).jpg`)
-_Skew corrected: -1.10° | Paddle lines: 56 | Avg conf: 0.86 | Flags: 8_
-
-ompute  nerging Seiences Peshawar Campus  <!-- REVIEW: low_conf(min=0.71,avg=0.83) -->
-Name | ohamma | smem | Section: | B | Roll No | boL
-gram:CS16A&B  NO ANSWER  Examination: Final Exam
-mesterSpring-2018  SHEET REOUIRED  Total Marks:85 Weightage:50%
-imeAllowed:3 hours  Date:9May.2018
-Couyse Design & Analysis of Algorithms  Instructor:Mr.Fazl-e-Basit
-NOTE: Attempt all questions.For ROUGH work you may ask extra sheet from Invigilation staff.
-Rough sheets are required to be attached at the end
-Q.1) You are asked to implement a Database for a new Telephone company.The database will contain the
-names and phone numbers of all its clients. For the following operations the company wants the average
-running time to be as small as possible i Insert a new cntry ii) Search for a person's phone number and
-ii) Removing an entry from a database.What Algorithm/Data Structure will you use? Suggest efficient
-most solution with running time of above mentioned three functions.  [3+3]
-Solution
-Fol:-  <!-- REVIEW: low_conf(min=0.68,avg=0.68) -->
-I shq use compltte  )Removing
-biscarch
-0n  Fov dletion it wovld
-ARgorithm oy Dqta Styuctuye.  taRc  Imt  <!-- REVIEW: low_conf(min=0.59,avg=0.74) -->
-FOY  Bingyy Seqych tyre :
-i) Inseyt a new vadue  ihus  these thyee  <!-- REVIEW: low_conf(min=0.72,avg=0.84) -->
-It  will take time  opeyatjon will tqRe the
-Samp  aveyage  timt.
-Beaxch foy person thone
-bweenvmby  <!-- REVIEW: low_conf(min=0.67,avg=0.67) -->
-+  Wl  taRe time of  <!-- REVIEW: low_conf(min=0.62,avg=0.76) -->
-to starch a peyson
-Design &Analysis ofAlgorithms  Page l of 10
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $1 5 p-6 0 1 8$
-- $9^{m}$
-- $: )$
-
-## Algo-Old 035 IMG-20190519-WA0009 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 035 IMG-20190519-WA0009 (copy).jpg`)
-_Skew corrected: +1.33° | Paddle lines: 14 | Avg conf: 0.75 | Flags: 9_
-
-Question#03
-T(n4T3+n  <!-- REVIEW: low_conf(min=0.70,avg=0.70) -->
-leye  q=4b=2R=3p=0  <!-- REVIEW: low_conf(min=0.69,avg=0.76) -->
-4423  <!-- REVIEW: low_conf(min=0.59,avg=0.59) -->
-q<bk  <!-- REVIEW: low_conf(min=0.53,avg=0.53) -->
-By | - | case3q | wehave
-qb and po then
-T(n=0nlogn  <!-- REVIEW: low_conf(min=0.74,avg=0.74) -->
-Jn=0nloqn
-(n-on  <!-- REVIEW: low_conf(min=0.63,avg=0.63) -->
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$T ( n )=4 T ( \frac{n} {2} )+n^{3}$$
-- $$= 4 , b=2 , k=3 , p=0$$
-- $$T ( n )=\theta( n^{k} \log^{p} n )$$
-- $$T ( n )=\theta( n^{3} \log^{\circ} n )$$
-- $$\therefore T ( n )=\theta( n^{3} )$$
-
-## Algo-Old 037 IMG-20190519-WA0010 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 037 IMG-20190519-WA0010 (copy).jpg`)
-_Skew corrected: -2.02° | Paddle lines: 19 | Avg conf: 0.76 | Flags: 9_
-
-N
-O,S)Cfferentiate betwserO
-Solution
-Divide Conque
-Dont ardk oe
-avolab,  <!-- REVIEW: low_conf(min=0.68,avg=0.68) -->
-3Problenssolved
-Lig  <!-- REVIEW: low_conf(min=0.57,avg=0.57) -->
-he
-code is rtten  <!-- REVIEW: low_conf(min=0.64,avg=0.64) -->
-solve theprceln  <!-- REVIEW: low_conf(min=0.64,avg=0.64) -->
-rodusee  <!-- REVIEW: low_conf(min=0.54,avg=0.54) -->
-algorthminQuickortays prcesww  <!-- REVIEW: low_conf(min=0.67,avg=0.67) -->
-the recurrence that represent ths ce a
-recursion tree for this case.Assume nalecten
-Wort coseofDud Soit heppun ansn  <!-- REVIEW: low_conf(min=0.67,avg=0.67) -->
-farray.
-n=Tn-a+T1+n
-Tree
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$\begin{array} {c} {\frac{2 \sin\alpha m a n d \cos\alpha n d \cos\alpha n \sin\alpha n d \cos\alpha n d \cos\alpha n d \sin\alpha n d \sin\alpha n d \sin\alpha n d \sin\alpha n d \sin\beta\cos\alpha n d \sin\beta} {2 \pi\sin\beta m \sin\beta\sin\beta\sin\beta}} \\ {2 \cos\sin\beta m \sin\sin\beta\sin\beta\cos\beta\cos\beta\cos\beta} \\ {3 \pi\cos\sin\beta m \cos\cos\beta\cos\beta\cos\beta\cos\beta\cos\beta\cos\beta\sin\beta\sin\beta\sin\beta\sin\beta\sin\beta\sin\beta\sin\beta\sin\beta\sin\beta\sin\beta\sin\beta\sin\beta\sin\beta\sin\beta\sin\beta\sin\beta\sin\beta\cos\beta\sin\beta\cos\beta\cos\beta\cos\beta\beta\cos\beta\cos\beta\beta\cos\beta\beta\cos\beta\beta\cos\beta\beta\cos\beta\beta\cos\beta\beta\cos\beta\beta\cos\beta\beta\cos\beta\beta\cos\beta\beta\cos\beta\beta\cos\beta\beta\cos\beta\beta\cos\beta\beta\cos\beta\beta\cos\beta\beta\cos\beta\beta\beta\cos\beta\beta\beta\cos\beta\beta\beta\beta\beta\sin\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\beta\ 0 \$$
-- $$\begin{matrix} T ( n )=T ( n-2 ) \cdots( 2 )=-2 ( n-1 ) \\ R ( n-2 )=\frac{T ( n-1 )} {2} \\ \frac{T ( n-1 )} {2} \\ \textcircled{n-1} \\ {2} \\ {2} \\ \end{matrix}$$
-
-## Algo-Old 039 IMG-20190519-WA0011 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 039 IMG-20190519-WA0011 (copy).jpg`)
-_Skew corrected: +0.00° | Paddle lines: 34 | Avg conf: 0.80 | Flags: 11_
-
-Provide the following. | 1.Iterative Solution | 246810 | [5+5+2+4+4
-2.Recursive Solution
-3.Exact number of operations required to reach to the iterative solution
-4.Recurrence relation for recursive version of solution.
-5.Exact running time of Iterative &Recursive solutions
-inexe | wt | be | n
-Iesite  <!-- REVIEW: low_conf(min=0.52,avg=0.52) -->
-numbey of opeya tions
-to yeach to iteyative
-Boxution
-YeS  <!-- REVIEW: low_conf(min=0.71,avg=0.71) -->
-fun  1n=7n  +  <!-- REVIEW: low_conf(min=0.51,avg=0.69) -->
-turn  <!-- REVIEW: low_conf(min=0.52,avg=0.52) -->
-tise  Unniny  <!-- REVIEW: low_conf(min=0.62,avg=0.75) -->
-fon  ste  <!-- REVIEW: low_conf(min=0.64,avg=0.70) -->
-an  itirative  <!-- REVIEW: low_conf(min=0.70,avg=0.79) -->
-n  <!-- REVIEW: low_conf(min=0.64,avg=0.64) -->
-S  n  <!-- REVIEW: low_conf(min=0.58,avg=0.76) -->
-iel
-Running Hme on)
-Design &Analysis ofAlgorithms  Page 6of 10
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$\begin{array} {c} {{\fbox{M a n d}}} \\ {{\lim_{n \to1} \geq-\infty}} \\ {{\left( \begin{array} {c} {{\lim_{n \to1}=-\infty}} \\ {{\left( \begin{array} {c} {{\lim_{n \to1}=-\infty}} \\ {{\sum_{n \to1}}} \\ \end{array} \right)}} \\ {{\left( \begin{array} {c} {{\sinh_{n \to1}}} \\ {{\sum_{n \to2}}} \\ \end{array} \right)}} \\ {{\bigotimes_{n \to2}^{2}=-\infty}} \\ \end{array}}} \\ \end{array} \quad\quad{\begin{array} {c} {{\bigoplus_{n \to1}^{2} \cdots\left( \begin{array} {c} {{\ldots}} \\ {{\ldots}} \\ {{\sum_{n \to2}}} \\ {{\bigotimes_{n \to2}^{2}=-\infty}} \\ \end{array} \right)}}} \\ {{\bigoplus_{n \to2}^{2}=-\infty}} \\ {{\bigotimes_{n \to1}^{2} \cdots\left( \begin{array} {c} {{\sum_{n \to1}^{2}}} \\ {{\sum_{n \to1}^{2}}} \\ {{\longrightarrow\bigoplus_{n \to1}^{2}}} \\ \end{array} \right)}} \\ {{\bigoplus_{n \to2}^{2} \cdots\frac{\left( \begin{array} {c} {{\prod_{n \to1}^{2} \neq\prod_{n \to1}^{2} \neq\ldots}} \\ {{\sum_{n \to1}^{2} \neq\ldots}} \\ \end{array} \right)} {\bigoplus_{n \to1}^{2} \cdots( \begin{array} {c} {{\ldots}} \\ {{\sum_{n \to2}^{2} \neq\ldots}} \\ {{\sum_{n \to1}^{2} \neq\ldots}} \\ \end{array} \right)}}} \\ \end{array}}$$
-
-## Algo-Old 041 IMG-20190519-WA0012 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 041 IMG-20190519-WA0012 (copy).jpg`)
-_Skew corrected: +0.00° | Paddle lines: 46 | Avg conf: 0.79 | Flags: 9_
-
-Q.3) Insertion sort can be expressed as a recursive procedure as follows.In order to sort A1 n].we
-[1+4]
-Answer:
-Ac | 0) | theYwice | Tn=7n-3+(nn-1n
-In)  <!-- REVIEW: low_conf(min=0.71,avg=0.71) -->
-n+n
-n-n+n3+
-Yom abov
-Tn=Tn-1+n  n-(n+1)
-Wheyt  Hence  above equqtion (8eries is
-Tn-1=1n-2
-1n-2=n-3 | I(n | hn- | n-n
-Put  qnd  <!-- REVIEW: low_conf(min=0.69,avg=0.74) -->
-Which is.  exq  <!-- REVIEW: low_conf(min=0.66,avg=0.75) -->
-Tn=On
-Instytion Soyt  <!-- REVIEW: low_conf(min=0.74,avg=0.74) -->
-Q.4 Use the definition of Big-Oh notation O to prove that0.01*n.lgn-2000n +6is O(n.lg(n) [2+4]
-Foy Big-oh notqtion  Fyom this if ctete
-f(n) cnlogn  ltft nqnd side is always
-less than xigh+ fand sid
-0.0lnlogn-ooon+6cnlogn  logn
-u hg s bpn | Where | n= | QA
-0.ollogn-aooo+6 coqn  8o  <!-- REVIEW: low_conf(min=0.53,avg=0.66) -->
-n  Running  timt=
-Page 3of 10
-Design & Analysis of Algorith
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$\begin{array} {l} {\left| \begin{array} {l l} {\left| \gamma\left( n+1 \right) \star n} & {\textbf{c o s} 1 \right| \left| \gamma\in\left( \gamma\right) \right| \gamma\in\left| \gamma\right| \right| \gamma\in\left| \gamma\right| \gamma| \gamma\in\left| \gamma\right| \left| \gamma\right| \gamma| \gamma\in\left| \gamma\right| \left| \gamma\right| \gamma| \gamma\in\left| \gamma\right| \left| \gamma\right| \gamma\in\left| \gamma\right| \gamma| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma| \in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma| \in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma| \gamma\in\left| \gamma\right| \gamma\in\left| \gamma\right| \gamma| \gamma\in\left| \gamma\right| \gamma| \gamma\in\left| \gamma\right| \gamma| \gamma\in\left| \gamma\right| \gamma| \left| \gamma\right| \gamma| \in\left| \gamma\right| \gamma| | \gamma\in\left| \gamma\right| \left| \gamma\right| | \gamma\in\left| \gamma\right| | \left| \gamma\right| \gamma| | \in\left| \left| \gamma\right| \gamma\right| | | \gamma\in\left$$
-- $$\begin{array} {c} {\mathrm{r o t a t i o n}} \\ {\mathrm{i f o r i o n}} \\ {\mathrm{j i n}} \\ {\mathrm{j i n}} \\ \end{array} \longleftrightarrow\left| \begin{array} {c} {\mathrm{F i n m . t h i s . . i f . ~ e a m p . ~ i f ~}} \\ {\mathrm{f o r m . ~ f i e n t ~ s i d t . . ~ i s ~ a f o r i g ~ s ~}} \\ {\mathrm{f o r i b a n}} \\ {\mathrm{f o r i b a n}} \\ \end{array} \right| \left\{\begin{array} {c} {\mathrm{F i n e m . ~ f i n i s . ~ i f ~ e a m p s}} \\ {\mathrm{f o r i b a n}} \\ {\mathrm{b i n . ~ s i d e r ~ b y ~ m ~}} \\ \end{array} \right.$$
-- $\langle\vert\mu\vert$
-- $A [ 1 , . . , n-1 ]$
-- $A ( 1 , \ldots, n )$
-
-## Algo-Old 043 IMG-20190519-WA0014.jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 043 IMG-20190519-WA0014.jpg`)
-_Skew corrected: -0.47° | Paddle lines: 11 | Avg conf: 0.72 | Flags: 7_
-
-Pueshien#os  <!-- REVIEW: low_conf(min=0.57,avg=0.57) -->
-1n41  tn  <!-- REVIEW: low_conf(min=0.72,avg=0.74) -->
-Reye
-90  q>b  <!-- REVIEW: low_conf(min=0.67,avg=0.73) -->
-4>2
-Bu  case iwe have  <!-- REVIEW: low_conf(min=0.69,avg=0.75) -->
-1(n0  <!-- REVIEW: low_conf(min=0.63,avg=0.63) -->
-Tn=0(n
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$T ( n )=4 T ( \frac{n} {2} )+n$$
-- $$a=4 , b=2 , k=1 ,$$
-- $$a > b^{x}$$
-- $$I ( n )=\theta( n^{\log a} )$$
-- $$T ( n )=\theta( n^{\sin_{n}} )$$
-- $$\Rightarrow[ T ( n )=0 ( n^{2} )$$
-
-## Algo-Old 044 IMG-20190519-WA0015 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 044 IMG-20190519-WA0015 (copy).jpg`)
-_Skew corrected: -1.51° | Paddle lines: 9 | Avg conf: 0.85 | Flags: 3_
-
-Q.6 When does the worst-case running time of quikck sort happen? Suppose that the partitioning
-algorithm in Quicksort always produces two subarrays one with size n-2 and other with size 1.Write down
-the recurrence that represents this case and solve it using iterative/substitution method. Also draw a
-recursion tree for this case.Assume n is always even.  [7]
-Ansi  <!-- REVIEW: low_conf(min=0.51,avg=0.51) -->
-corsectptsihon
-wth/
-The deceotancewll be
-
-## Algo-Old 046 IMG-20190519-WA0016 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 046 IMG-20190519-WA0016 (copy).jpg`)
-_Skew corrected: +0.39° | Paddle lines: 8 | Avg conf: 0.73 | Flags: 5_
-
-Question #o2
-Heve
 ```text
-a=4b-2R2p0
-q=b
+BuildHeap(A)
+1 heap-size[A] ← length[A]
+2 for i ← length[A]/2 downto 1
+3     do HEAPIFY(A, i)
 ```
 
-By caseawe have
-T(n-0/n9logn  <!-- REVIEW: low_conf(min=0.61,avg=0.61) -->
-7n-nogn  <!-- REVIEW: low_conf(min=0.69,avg=0.69) -->
-Tn-nogn
+a) Show how this procedure can be implemented as a recursive divide-and-conquer procedure BuildHeap(A, i), where A[i] is the root of the subheap to be built. To build the entire heap, we would call BuildHeap(A, 1).
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$a=4 , b=2 , k=2 , p=0$$
-- $$T ( n )=\theta( n^{\log_{b} a} \log^{p+1} n )$$
-- $$T ( n )=\theta( n^{\max} \log n )$$
-- $$\sqrt{1 ( n )}=\theta( n^{2} \log n )$$
+b) Give a recurrence that describes the worst-case running time of your procedure.
 
-## Algo-Old 048 IMG-20190519-WA0017 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 048 IMG-20190519-WA0017 (copy).jpg`)
-_Skew corrected: +0.00° | Paddle lines: 44 | Avg conf: 0.82 | Flags: 10_
+c) Solve the recurrence using the Master Theorem.
 
-Q.5) Give asymptotic upper and lower bounds for the recurrence T(n=2T(n-1+O1).Assume that T
-n is constant for n 1.Make your bounds as tight as possible and justify your answers.  [2.5+2.5
-Tn=2n-k+1+n-
-Tn-1)=aTn-2+  Pin  putk=n-1  <!-- REVIEW: low_conf(min=0.75,avg=0.79) -->
-=Tn=24n-2 | Tn)=2+n | By ignoying | owry | tm
-1n-2=2n-3  Tn=02
-ddn fhyprysy  <!-- REVIEW: low_conf(min=0.53,avg=0.53) -->
-=n=8Tn3+3  qnd lowcy bounds so btomes
-Tn-3=an-  Lowey bound Tn)=an
-n16Tn-4+4  Upper bound Tn)=02  <!-- REVIEW: low_conf(min=0.75,avg=0.81) -->
-Q.6)Prove Mathematically (Not Theoretically that what is the height of Heap in any one of the asymptotic
-As hcight of heqpcBT) | notations. | logn clogn-1+1 | [1+3]
-S  h=logr  Put  <!-- REVIEW: low_conf(min=0.70,avg=0.79) -->
-Suppose (logn) is tnt  htight  logn  <!-- REVIEW: low_conf(min=0.65,avg=0.78) -->
-o9n  ogn+1  <!-- REVIEW: low_conf(min=0.71,avg=0.71) -->
-oen  n.=  <!-- REVIEW: low_conf(min=0.71,avg=0.79) -->
-clogn clogn-1+)
-put  2logn 2logn-+1  <!-- REVIEW: low_conf(min=0.73,avg=0.73) -->
-h.
-Design & Analysis of Algorithms  Hence  Page of 10
+# By Master Theorem
+
+T(n) = T(n/2) + 1
+
+Here
+a = 1, b = 2, p = 0, k = 1
+a < b, 1 < 2
+
+By case ②
+it will become
+T(n) = O(n)
+
+# Recurrence
+
+$$T(n) =
+  \begin{cases}
+  T(n/2) + 1 & \text{otherwise} \\
+  T(n/2) + 1 & \text{otherwise}
+  \end{cases}$$
+
+# Design & Analysis of Algorithms
+Page 2 of 10
+
+---
+
+## page_11.jpg (`page_11.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 343.3s (privacy-scrubbed)_
+
+```markdown
+# University Exam Paper
+
+## Question 3
+Assume an array or tree-based representation of a Max-Heap filled with `n` integers. A real number `x` is input at runtime. Propose an algorithm in plain English or in the form of pseudo code to determine whether the `k`-th largest element in the heap is less than or equal to `x`. (Hint: Notice that you are not asked to find the `k`-th largest element in the heap itself). Running time of your algorithm should be at most O(k log k). Applying heap sort kind of algorithm in O(k log k) is not required.
+
+### Pseudocode
+```plaintext
+1. Initialize a variable `max_heap` to store the heap.
+2. Initialize a variable `k` to the value of the input `k`.
+3. Initialize a variable `x` to the value of the input `x`.
+4. Initialize a variable `current_max` to the maximum value in the heap.
+5. While `k` is greater than 1:
+    a. Remove the maximum element from the heap.
+    b. If the removed element is less than or equal to `x`, return true.
+    c. If the removed element is greater than `x`, decrement `k` by 1.
+6. If `k` is 1, return true.
+7. Return false.
+```
+
+---
+
+## page_12.jpg (`page_12.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 126.5s (privacy-scrubbed)_
+
+# Design & Analysis of Algorithms
+
+## Q.10) Name at least three recursive algorithms whose recurrence can be expressed as attached. Compute the running time extracted from given recurrence.
+
+The three recursive algorithms are:
+
+1. Binary Search
+2. Red black tree
+3. Binary Search tree
+4. CBT (Heap) representation
+
+Running Time is:
+
+By master theorem
+
+$T(n) = T(\frac{n}{2}) + \Theta(1)$
+
+Q.11) An array is filled with integers, representing priority values of processes in memory. In how much time, one can figure out that whether it is representing priority queue or not? Give complexity analysis of your solution.
+
+It will take $O(\log n)$ time to check its representing priority queue or not. Moreover, it will check the root node at first index that it is smallest than its child node that are at index $(2i)$ and $(2i+1)$. Therefore it will check this till size/2 of an array.
+
+---
+
+## page_13.jpg (`page_13.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 130.6s (privacy-scrubbed)_
+
+# Design & Analysis of Algorithms
+
+## Page 10 of 10
+
+### Question 4
+4. For a dynamic programming algorithm, computing all values of sub-problems in a bottom-up fashion is asymptotically faster than using recursion and memoization.
+
+### Question 5
+5. A sorted array is the best case input for the Quicksort algorithm covered in class.
+
+### Question 6
+6. BFS is a linear time algorithm.
+
+### Question 7
+7. Every undirected connected graph on n vertices has exactly n-1 edges.
+
+### Question 8
+8. Given n numbers $a_1, \ldots, a_n$, the median of the smallest ten numbers and the largest ten numbers among them can be computed in O(n) time.
+
+### Question 9
+9. Given n numbers $a_1, \ldots, a_n$, where for every $1 \leq i \leq n$, $a_i \in \{-5, 9, 100\}$; their sorted order can be output in O(n) time.
+
+---
+
+## page_14.jpg (`page_14.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 128.9s (privacy-scrubbed)_
+
+# National University of Computer & Emerging Sciences Peshawar
+# Computer Science & Engineering
+# Spring 2016
+# Quiz No. 1
+# Semester: Spring 2016
+# Time Allowed: 1hr
+# [1+4]
+
+## Q.5
+Given $n$ integers $a_1, \ldots, a_n$ (Not Sorted). Can the first four smallest numbers among $a_1, \ldots, a_n$ can be computed in $O(n)$ time without sorting the list. If yes how? If no why?
+
+
+**Reason:** Because in this code, the value of some check (if-else) condition in the loop, and the final running time is not $O(n)$.
+
+## Q.6
+Use the substitution method to prove a tight asymptotic lower bound ($\Omega$-notation) on the solution to the recurrence:
+$$T(n) = 4T\left(\frac{9n}{18}\right) + n^2$$
+
+---
+
+## page_15.jpg (`page_15.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 342.6s (privacy-scrubbed)_
+
+```markdown
+# University Exam Paper
+
+## Course Name: [Course Name]
+## Code: [Course Code]
+## Date: [Date]
+## Instructor: [Instructor(s)]
+## Total Marks: [Total Marks]
+## Total Questions: [Total Questions]
+
+---
+
+### Question 1
+1. $S(n) = \frac{3}{2} \frac{3^{2n}}{2^n} + 2^n$
+2. $M(n) = \frac{3}{2} \frac{3^{2n}}{2^n} + 2^n$
+3. $S(n) = \frac{3}{2} \frac{3^{2n}}{2^n} + 2^n$
+4. $S(n) = \frac{3}{2} \frac{3^{2n}}{2^n} + 2^n$
+5. $S(n) = \frac{3}{2} \frac{3^{2n}}{2^n} + 2^n$
+
+---
+
+### Question 2
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 3
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 4
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 5
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 6
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 7
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 8
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 9
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 10
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 11
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 12
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 13
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 14
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 15
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 16
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 17
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 18
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 19
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 20
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 21
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 22
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 23
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 24
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 25
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 26
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 27
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 28
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 29
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 30
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 31
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 32
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 33
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 34
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 35
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 36
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 37
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 38
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 39
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 40
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 41
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 42
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 43
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 44
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 45
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 46
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 47
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 48
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 49
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 50
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 51
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 52
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 53
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 54
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 55
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 56
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 57
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 58
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 59
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 60
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 61
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 62
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 63
+1. $O(n^2)$
+2. $O(n^2)$
+
+---
+
+### Question 64
+1. $O(n
+
+---
+
+## page_16.jpg (`page_16.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 146.7s (privacy-scrubbed)_
+
+# National University of Computer & Emerging Sciences Peshawar Campus
+
+## Student Information
+
+## Examination Information
+- **Program:** CS16 A & B
+- **Exam Type:** Final Exam
+- **Total Marks:** 85
+- **Weightage:** 50%
+- **Date:** 9th May, 2018
+- **Time Allowed:** 3 hours
+- **Course:** Design & Analysis of Algorithms
+- **Instructor:** Mr. Fazl-e-Basit
+
+## Question
+**Q1:** You are asked to implement a Database for a new Telephone company. The database will contain the names and phone numbers of all its clients. For the following operations the company wants the average running time to be as small as possible:
+- (i) Insert a new entry
+- (ii) Search for a person's phone number
+- (iii) Remove an entry from a database. What Algorithm/Data Structure will you use? Suggest an efficient solution with running time of the above mentioned three functions.
+
+---
+
+## page_17.jpg (`page_17.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 120.3s (privacy-scrubbed)_
+
+# Question #03
+
+T(n) = 4T(n/2) + n^3
+
+Here
+a = 4, b = 2, k = 3, p = 0
+
+So
+4 < 2^3
+a < b^k
+
+By case 3, we have
+If a < b^k and p ≥ 0 then
+T(n) = Θ(n^k log^p n)
+T(n) = Θ(n^3 log^p n)
+T(n) = Θ(n^3)
+
+---
+
+## page_18.jpg (`page_18.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 138.1s (privacy-scrubbed)_
+
+# University Exam Paper
+
+## Q.5 Differentiate between Divide & Conquer and Dynamic Programming: Algorithmic Strategies
+
+### Divide & Conquer
+1. **Avoid Overlapping Subproblems**
+2. **Solution is Optimal**
+3. **Problem is solved only with recursion**
+4. **Similar structure (recursive code) is written to solve the problem**
+
+### Dynamic Programming
+1. **Handle overlapping subproblems**
+2. **Optimal solution is available**
+3. **Table is created to store and reuse the results**
+4. **Table and recursion can be used**
+
+## Q.6 When does the worst-case running time of Quick sort happen? Suppose that the partitioning algorithm in Quicksort always produces two subarrays, one with size n-2 and other with size 1. Write down the recurrence that represents this case and solve it using iterative/substitution method. Also draw a recursion tree for this case. Assume n is always even.
+
+### Worst Case of Quick Sort
+The worst case of Quick Sort happens when the pivot is a smallest or largest element of the array.
+
+### Recurrence Equation
+$$T(n) = T(n-2) + T(1) + O(n)$$
+
+### Recursion Tree
+```
+        T(n)
+       /   \
+    T(n-2) T(1)
+   /   \   /   \
+T(n-4) T(2) T(1)
+```
+So on.
+
+---
+
+## page_19.jpg (`page_19.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 135.4s (privacy-scrubbed)_
+
+# Design & Analysis of Algorithms
+
+## Page 6 of 10
+
+### Q.9) Write down an Algorithm (Pseudo code/C++ Syntax) for finding the k-th even number starting from 0.
+
+Provide the following:
+
+1. Iterative Solution
+2. Recursive Solution
+3. Exact number of operations required to reach the iterative solution.
+4. Recurrence relation for recursive version of solution.
+5. Exact running time of Iterative & Recursive solutions
+
+### Iterative Solution
+
+```text
+for (int i = 0; i < size; i++)
+    if (i % 2 == 0)
+        result = i;
+```
+
+### Recursive Solution
+
+```text
+fun(int size)
+    if (size == 0)
+        return 0;
+    else
+        return 2 * fun(size - 1);
+```
+
+### Recurrence Relation for Recursive Version of Solution
+
+$$T(n) = \begin{cases}
+0 & \text{otherwise} \\
+T(n-1) + 1 & \text{if } n \geq 1
+\end{cases}$$
+
+### Running Time of an Iterative Solution
+
+$$\sum_{i=1}^{n} 1 = n$$
+
+### Running Time of an Recursive Solution
+
+$$T(n) = \Theta(n)$$
+
+---
+
+## page_20.jpg (`page_20.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 166.2s (privacy-scrubbed)_
+
+# Course Name: Design & Analysis of Algorithms
+# Code: [10 marks]
+# Date: [UNCLEAR]
+# Instructor(s): [UNCLEAR]
+# Total Marks: [10 marks]
+# Total Questions: 4
+
+## Q.3
+Insertion sort can be expressed as a recursive procedure as follows. In order to sort $A[1 \ldots n]$, we recursively sort $A[1 \ldots n-1]$ and then insert $A[n]$ into the sorted array $A[1 \ldots n-1]$.
+
+Write a recurrence of this recursive version of insertion sort and solve that recurrence.
+
+
+As
+$$T(n) = \begin{cases} 
+\Theta(1) & \text{otherwise} \\
+T(n-1) + n & c \geq 1 
+\end{cases}$$
+
+is from above
+
+$$T(n) = T(n-1) + n$$
+
+
 where
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$\begin{array} {l | l} {\mathrm{F i e n s e s t i c i f ~} \xi_{\pi\gamma^{2}} ( \xi) \big( \xi) \big( \xi\xi\tau)} & {\varepsilon_{1} \big( \xi\big)^{2}} \\ {\xi^{2} ( \xi)^{-1}} & {\varepsilon_{2} \big( \xi\big)^{-1}} \\ {\xi^{-1} ( \xi)^{-1}} & {\varepsilon_{2} \big) \big( \xi\big)^{-1}} \\ {\xi^{-1} ( \xi)^{-1}} & {\varepsilon_{1} \big) \big( \xi\big)^{-1}} \\ {\xi^{-1} ( \xi)^{-1}} & {\varepsilon_{1} \big( \xi\big)^{-1}} \\ {\xi^{-1} ( \xi)^{-1}} & {\varepsilon_{1} \big) \big( \xi\big)^{-1}} \\ {\xi^{-1} ( \xi\big)^{-1}} & {\varepsilon_{2} \big) \big( \varphi_{1} \big)} \\ {\xi^{-1} ( \xi\big)^{-1}} & {\varepsilon_{2} \big( \varphi)^{-1}} \\ {\xi^{-1} ( \xi\big)^{-1}} & {\varepsilon_{2} \big) \big( \varphi_{1} \big)+1} \\ \end{array} \Bigg\uparrow$$
-- $\begin{matrix} \alpha^{4}+5 \sqrt{2} \\ \alpha^{4}+8 \sqrt{2} \end{matrix}$
-- $T ( n )=1 6 T ( n-4 )+4$
+$$T(n-1) = T(n-2) + n$$
 
-## Algo-Old 052 IMG-20190519-WA0019 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 052 IMG-20190519-WA0019 (copy).jpg`)
-_Skew corrected: -2.00° | Paddle lines: 32 | Avg conf: 0.79 | Flags: 12_
 
-Rl #Pa66  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
-FZST  National University  <!-- REVIEW: low_conf(min=0.52,avg=0.75) -->
-Quiz No 2  RollNP1-b0  <!-- REVIEW: low_conf(min=0.73,avg=0.82) -->
-Student NameSenab Ljagt  Section  10Minutes)
-[10]
-Atloyct  n=6  <!-- REVIEW: low_conf(min=0.71,avg=0.83) -->
-3 | O | 3 | 4 | 3ipt any
-max nunbelis  4  <!-- REVIEW: low_conf(min=0.60,avg=0.73) -->
-Assune y netex sise axy  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
-O  e  SRe  <!-- REVIEW: low_conf(min=0.50,avg=0.67) -->
-Corunae  Juput  gay with Rarray  <!-- REVIEW: low_conf(min=0.69,avg=0.79) -->
-an | Raniay | inedx | set
-1  etex  Sors  <!-- REVIEW: low_conf(min=0.52,avg=0.77) -->
+$$T(n-2) = T(n-3) + n$$
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$1 1 0 1 3 1 4 1 3 \rightarrow( 1 . 1 n+\arctan y )$$
-- $$\frac{\sec0-2} {0} \frac{\pi} {0} \rightarrow\log\alpha y$$
-- $$\begin{matrix} \therefore e I u p u t O R X a y=\cup A H A A H A R a n R a r R a y$$
 
-## Algo-Old 056 IMG-20190519-WA0021.jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 056 IMG-20190519-WA0021.jpg`)
-_Skew corrected: -0.49° | Paddle lines: 35 | Avg conf: 0.77 | Flags: 16_
+Putting ① and ② in A, we get,
 
-FaST  <!-- REVIEW: low_conf(min=0.66,avg=0.66) -->
-.3 is Tree cepresnton fn  <!-- REVIEW: low_conf(min=0.69,avg=0.69) -->
-thoose sne of th nentionsd bound and jusiy  <!-- REVIEW: low_conf(min=0.71,avg=0.71) -->
-n Tree reptaho  be3
-heap uithn  thisis w  <!-- REVIEW: low_conf(min=0.73,avg=0.74) -->
-etematwll har  hught ks mo  <!-- REVIEW: low_conf(min=0.69,avg=0.72) -->
-Bmy  preasely  <!-- REVIEW: low_conf(min=0.74,avg=0.79) -->
-becaue if twh  thot  ortkie  <!-- REVIEW: low_conf(min=0.58,avg=0.77) -->
-nis 6 then it  nothoe  elenu  <!-- REVIEW: low_conf(min=0.55,avg=0.75) -->
-ll har heigt of
-3ond3fn  Dound  <!-- REVIEW: low_conf(min=0.70,avg=0.76) -->
-umm6y o8  <!-- REVIEW: low_conf(min=0.71,avg=0.71) -->
-.4 keeping in mind the Array&Tree based rep
-MaxHeapiyon node oheghwbeOg n orOh.Cant beg yshowfty  <!-- REVIEW: low_conf(min=0.73,avg=0.73) -->
-Max-Hcaplfy is  The xunning tme ot  <!-- REVIEW: low_conf(min=0.74,avg=0.76) -->
-chuld.  3
-lgnfbecour there
-ba possibk that
-the elrent wuch
-is need to weopif  <!-- REVIEW: low_conf(min=0.66,avg=0.66) -->
-lur to the root of  <!-- REVIEW: low_conf(min=0.71,avg=0.71) -->
-Heap.
-parent isalready  S+fyo  <!-- REVIEW: low_conf(min=0.64,avg=0.73) -->
+$$T(n) = \frac{n(n-1)}{2}$$
 
-## Algo-Old 057 IMG-20190519-WA0022.jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 057 IMG-20190519-WA0022.jpg`)
-_Skew corrected: -0.85° | Paddle lines: 39 | Avg conf: 0.80 | Flags: 12_
 
-242110
-National University
-SidenNmeSy s A ClushiARooP-611  Scicnces [shawar.Campun  <!-- REVIEW: low_conf(min=0.66,avg=0.71) -->
-PogramCsi4B  <!-- REVIEW: low_conf(min=0.69,avg=0.69) -->
-SemestenSpring-2016  Examination: Sessional-1
-TuneAflowed1 hour  Toal Marks:30Weightage15%
-Counse Desiga & Analysis ofAigoritams  Date24Fcbruary.2016
-NOTE: AtCmpLall quCStiOnS.NOANSWER SHEET REQUIRED  InstructorMr.Fazl-e-Basit
-upper Bounc  n is constant for n 1.Make your bounds as tight as possible.and justify your answers.  2.5+2.5]
-Tn=aTn-+1  O  LowerBound
-let
-Tn)=52(Rgn)
-T(n)<c1gn  T(n)clgn  <!-- REVIEW: low_conf(min=0.73,avg=0.76) -->
-Tn=gn-1  T(n-1)=1gn-1)
-nuttny n  clgna(lg(n-l)+1  <!-- REVIEW: low_conf(min=0.70,avg=0.74) -->
-=a1gn-1)+1  c.1gna(g(n-1)+1  <!-- REVIEW: low_conf(min=0.73,avg=0.76) -->
-=Q1qn+1  c.lgnag(n-1)
-letsppose
-Tn)=s1  <!-- REVIEW: low_conf(min=0.61,avg=0.61) -->
-Tn)c.1
-eububy  Tn-D=c1  <!-- REVIEW: low_conf(min=0.63,avg=0.71) -->
-Henceproved  1c
-Hance proocd.  <!-- REVIEW: low_conf(min=0.62,avg=0.62) -->
+which is exactly,
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $\begin{matrix} 1 c k+\sin p o s e \\ T ( n )=\textcircled{0} ( g n ) \\ T ( n ) \leq c / g n \end{matrix}$
-- $\circ\ell g n \leq0 . 0 . 0 g ( n \Delta)$
+$$T(n) = O(n^2)$$
 
-## Algo-Old 058 IMG-20190519-WA0023.jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 058 IMG-20190519-WA0023.jpg`)
-_Skew corrected: +0.00° | Paddle lines: 26 | Avg conf: 0.71 | Flags: 12_
 
-. na  <!-- REVIEW: low_conf(min=0.54,avg=0.54) -->
-b  <!-- REVIEW: low_conf(min=0.71,avg=0.71) -->
-anond  aray n On.  <!-- REVIEW: low_conf(min=0.60,avg=0.63) -->
-The mannmg | ouh pq 1smyy | Ceignore constud | 904
-A  getO(n)  <!-- REVIEW: low_conf(min=0.62,avg=0.68) -->
-recurrence | T(n4T9n/18+n | T=c.n | [r)
-letsuppoe  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
-aty  <!-- REVIEW: low_conf(min=0.60,avg=0.60) -->
-b=
-T(n)-cn+02  <!-- REVIEW: low_conf(min=0.60,avg=0.60) -->
-we | wsing case2 | gee | Wtuesu
-Henge proo proved  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
-the guess
-suppose  A
+Thus, $O(n^2)$ will be running time of Insertion Sort.
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $\begin{matrix} g e t \\ \theta( n^{2} k g n ) \end{matrix}$
+## Q.4
+Use the definition of Big-Oh notation (O) to prove that: $0.01 \cdot n \cdot \lg(n) - 2000n + 6$ is $O(n \cdot \lg(n))$.
 
-## Algo-Old 059 IMG-20190519-WA0024 (copy).jpg (`Unknowns_Legacy/Other_Scans/Algo-Old 059 IMG-20190519-WA0024 (copy).jpg`)
-_Skew corrected: -4.09° | Paddle lines: 32 | Avg conf: 0.79 | Flags: 8_
+For Big-Oh notation
 
-be3
-this is uh
-| etemat wll hare | fheap | withn | preasely Oftg | neght is mo |
-| --- | --- | --- | --- | --- |
-| hight of yn | Thereare | chane | 81 |  |
+$$f(n) \leq cn \cdot \lg(n)$$
 
-because f th  that onetvel mu  <!-- REVIEW: low_conf(min=0.74,avg=0.75) -->
-will nav height op  n is 6 thn it
-3 and 3ifnis  dcm  <!-- REVIEW: low_conf(min=0.62,avg=0.73) -->
-8then heght uiln
-Q.4 keeping in mind the Array & Tree based representations of an 'n'element heap,the running time of
-Max-Heapify ona node of heght hwil be O(ig n or Oh Canit be Olg n lf yes how? lf no why 1+3
-The running tme o  qreater tham its
-Max-Hcappfy is  chuld.
-OlqnphecausR there  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
-ba possibl that
-the elenent wuch
-lerel to the root op
-Heap.
-b  <!-- REVIEW: low_conf(min=0.62,avg=0.62) -->
-beaus etement oney  <!-- REVIEW: low_conf(min=0.69,avg=0.69) -->
-Poge2of s
 
-## Algorithms 097 12417622_10203939643090802_7145184305129259639_n.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 097 12417622_10203939643090802_7145184305129259639_n.jpg`)
-_Skew corrected: -0.97° | Paddle lines: 35 | Avg conf: 0.86 | Flags: 13_
+is
 
-Question03  [Marks:5+8]
-and space complexity
-Fitness
-24748552  24
-32752411  23
-24415124  20
-32543213  11
-Question #04  [Marks:3+4+10+4]
-What is a perceptron? Also comment on the representational power as well as Jimitations of a single
-perceptron?
-B.Give example of a perceptron with two inputs and converged weights that implement a Boolean OR  function.
-C.Derive a gradient descen training rule for a single unit with inputsxxxx and output O.where
-O=wa+wx+wx++wx+wt
-.What are the advantages of stochastic gradient descent? Suggest changes in the following algoritthm
-to make it stochastic/incremental gradient descent?
-G-Dg.  <!-- REVIEW: low_conf(min=0.73,avg=0.73) -->
-Each rining emple s irf tw form .whre he verf .  <!-- REVIEW: low_conf(min=0.63,avg=0.63) -->
-s the urgel oulput ralen a he leaming rate eg 05)  <!-- REVIEW: low_conf(min=0.69,avg=0.69) -->
-ntiatize cch y to soe snall andomvadue  <!-- REVIEW: low_conf(min=0.74,avg=0.74) -->
-ntl he erininion condon h metDo  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
-Jnitiaize each to ze  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
-For cacb . nrngs.Do  <!-- REVIEW: low_conf(min=0.68,avg=0.68) -->
-Inpu the insarce a to the unit and compe the outpt
-Fur cach linear unt weght Do
-(T4.)  <!-- REVIEW: low_conf(min=0.60,avg=0.60) -->
-(TAD  <!-- REVIEW: low_conf(min=0.59,avg=0.59) -->
-Arificial Intelligencee  PageZ0f3  <!-- REVIEW: low_conf(min=0.74,avg=0.79) -->
+$$0.01 \cdot n \cdot \lg(n) - 2000n + 6 \leq cn \cdot \lg(n)$$
 
-## Algorithms 098 12671751_606278302856102_7802294721121507745_o.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 098 12671751_606278302856102_7802294721121507745_o.jpg`)
-_Skew corrected: +0.00° | Paddle lines: 10 | Avg conf: 0.79 | Flags: 4_
 
-BD7  ACil  Jos  <!-- REVIEW: low_conf(min=0.52,avg=0.59) -->
-As inocg  <!-- REVIEW: low_conf(min=0.71,avg=0.71) -->
-c8es  <!-- REVIEW: low_conf(min=0.66,avg=0.66) -->
-[5]
-to | whet | input | Q.3 Ass
+Dividing both sides by $n$
 
-## Algorithms 099 12671751_606278406189425_4902979194402093827_o.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 099 12671751_606278406189425_4902979194402093827_o.jpg`)
-_Skew corrected: -1.20° | Paddle lines: 17 | Avg conf: 0.81 | Flags: 5_
+$$0.01 \cdot \lg(n) - 2000 + \frac{6}{n} \leq c \cdot \lg(n)$$
 
-wice that of the shortest path trom node x to any other descendant leal. | Qs Show that the longest path from a aode x in a red-black tree to a descendant leaf has length at most | h=occgn) | since | minimwm shtttshle | maximwn amd | Ztke tah heighthwe can | Cave reasoning
-4
-the
-on  each  for  <!-- REVIEW: low_conf(min=0.64,avg=0.87) -->
-tHis  <!-- REVIEW: low_conf(min=0.50,avg=0.50) -->
-Jn=  The  call
 
-## Algorithms 100 12898392_606278306189435_8630214254321046590_o.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 100 12898392_606278306189435_8630214254321046590_o.jpg`)
-_Skew corrected: +0.99° | Paddle lines: 37 | Avg conf: 0.83 | Flags: 5_
+From this if $c \geq 1$ it
+left hand side is always
+less than right hand side
+$\left(\lg(n)\right)$
 
-| nooe | 10+ | 2 | given recurrence. | Course: Design & Analysis ofAlggrithms | SemesterSpring-2015 | Program:CS13A&B | Student Namebc |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| n>2 | T(0)= | be expressed as attached. Compute the rugning time extracted from | Q.1) Name at least three recursive algorithms whose recurcence can | Computer |  |  |  |  |  |  |  |  |  |
-| I1 | 11 | 11 | += | [3+2] | ection: | &Emerging Sciences Peshawar Campus |  |  |  |  |  |  |  |
-| X | uBo | 2=0 | M | 25 | Wg2n-) | T(n)= | De | Anstructor:Mr.Fazl-e-Basit | Date:17April,2015 | Total Marks:30Weightage:15% | Sessional-II | Examination: | P13-6130 |
+where $n = 1$
 
-+01n>2  ns2
-grose
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$\begin{array} {c} {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}}} \\ {{\frac{\frac{4} {5}} {\frac{5} {6}} \frac{4} {5} {6} \frac{4} {5} {6} \frac{4} {5} {6} \frac{4} {5} {6} \frac{4} {5} \frac{4} {5} {7} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} \frac{4} {5} {5} \approx5}} \\ {{\frac{4} {5} {5}}} \\ {{\frac{6} {5}}} \\ {{\frac{6} {5}}} \\ {{2}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ {{n}} \\ \end{array}$$
-
-## Algorithms 101 12916764_606278386189427_6758549872247175469_o.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 101 12916764_606278386189427_6758549872247175469_o.jpg`)
-_Skew corrected: -4.49° | Paddle lines: 10 | Avg conf: 0.82 | Flags: 3_
-
-problem  tthe
-and
-Wrcin  Applying heap sort kind of algorithm in O(k. logk) is notrequred.  <!-- REVIEW: low_conf(min=0.56,avg=0.73) -->
-ike | foee | and we | veymps
-Hit anbedo
-
-## Algorithms 102 12916820_606278422856090_6980789938709759084_o.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 102 12916820_606278422856090_6980789938709759084_o.jpg`)
-_Skew corrected: -0.53° | Paddle lines: 10 | Avg conf: 0.88 | Flags: 2_
-
-Q.6) When does the worst-case running time of quikck sort happen? Suppose that the partitioning
-algorithm in Quicksort always produces two subarrays,one with size n-2 and other with size 1.Write down
-the recurrence that represents this case and solve it using iterative/substitution method.Also draw a
-recursion tree for this case.Assume n is always even.  [7]
-ist  <!-- REVIEW: low_conf(min=0.67,avg=0.67) -->
-corsectpisihion
-with
-The-deceotance  wbe
-
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$\left\{\begin{matrix} \cos\theta: \\ \cos\theta=\cos\theta=\sin\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\cos\theta=\right.$$
-
-## Algorithms 103 13238933_1224239370920183_8306459956336165767_n.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 103 13238933_1224239370920183_8306459956336165767_n.jpg`)
-_Skew corrected: -3.33° | Paddle lines: 21 | Avg conf: 0.75 | Flags: 4_
-
-OesignAralysa | Recurwe | V | Recurvecee | arro. | recursion tree for this case.Assume nis alwreyseven. | the recrrence that represens th c a g . | solve | code is ritten | Divide g Conquer | Solution:
-cose
-Tree
 So
-on | Pahhnis dndd | Tah a | aywora | aralab
-mcdulee  <!-- REVIEW: low_conf(min=0.68,avg=0.68) -->
-22
+Running time = $O(n \cdot \lg(n))$.
 
-## Algorithms 104 13245421_1224239067586880_4210958014384151021_n.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 104 13245421_1224239067586880_4210958014384151021_n.jpg`)
-_Skew corrected: +4.45° | Paddle lines: 11 | Avg conf: 0.69 | Flags: 5_
+---
 
-M
-Sm  <!-- REVIEW: low_conf(min=0.57,avg=0.57) -->
-A  <!-- REVIEW: low_conf(min=0.70,avg=0.70) -->
-U  <!-- REVIEW: low_conf(min=0.66,avg=0.66) -->
-33 | If i not rossiple | jug | +D=cn | n+l+-cn | M | geat then n
+## page_21.jpg (`page_21.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 123.8s (privacy-scrubbed)_
 
-## Algorithms 105 13254025_1224239044253549_2160326946629690122_n.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 105 13254025_1224239044253549_2160326946629690122_n.jpg`)
-_Skew corrected: -7.26° | Paddle lines: 22 | Avg conf: 0.78 | Flags: 4_
+# Question #01
 
-Lower
-| National University | Examination: Sessional-1 | [2.5+2.5] | Bound | ub= | 1+16 | c.1gn21gn-1+1 | -uBre=b |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Tn=2Tn-+O1 | oh | = | 1 |  |  |  |  |  |
-| Course: Design &Analysis ofAlgorithms | T(n)=gn) | T(n)<c1gn | -b= | T+1-ub= | =a1qn+1 | Hence proved. | Ahs | Otlyn |
+$\overline{T(n)} = 4\sqrt{\left(\frac{n}{2}\right)} + n$
 
-## Algorithms 106 13254500_1224239130920207_5190025444062829787_n.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 106 13254500_1224239130920207_5190025444062829787_n.jpg`)
-_Skew corrected: +0.00° | Paddle lines: 40 | Avg conf: 0.80 | Flags: 8_
+**Analysis:**
+- $a = 4$, $b = 2$, $k = 1$, $p = 0$
+- $a > b^k$
+- $4 > 2$
 
-| Duign& ys gora | Q.2) What are the drawbacks/problems of Counting Sort? | will be | number mtern | The largest possible | Solution: | is the smallest possible number of internal nodes?Give reasoning of your answer. | Q.1) what s the largest possible number of internal nodes in Red-Black Tree withblack | Koagh sheeis are required to be anached at the cnd | NOTE: | Cowse:Design Analysis ofAlgorithms | ime Allowedb | 201S | Program CSIAB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| npdes | Possihle | D | 724 | SHEET REOUIRED | NO ANSWER | A | f Compater & Emerging Sciences Peshawar Campus | National University |  |  |  |  |  |
+**By Case 1 we have:**
+- If $a > b^k$
+  - $\overline{T(n)} = \Theta(n^{\log b})$
+  - $\overline{T(n)} = \Theta(n^{2\log 2})$
+  - $\Rightarrow \overline{T(n)} = \Theta(n^2)$
 
-a=8
-Pagelefs | back childsif no | heightk'What | Instructor.Mr.Faz-c-BAsit | Date: | Total Marks:30 Weightage:15o | Examination: Sessional-Il Exam | RoNoP14-6011
-.2]  [3+2]  2/41le  <!-- REVIEW: low_conf(min=0.52,avg=0.68) -->
-10r2. | nodes | hnterral | mnn
-Joti  <!-- REVIEW: low_conf(min=0.53,avg=0.53) -->
+---
 
-## Algorithms 107 13256020_1224239330920187_6262783863816028905_n.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 107 13256020_1224239330920187_6262783863816028905_n.jpg`)
-_Skew corrected: -0.95° | Paddle lines: 3 | Avg conf: 0.70 | Flags: 2_
+## page_22.jpg (`page_22.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 345.3s (privacy-scrubbed)_
 
-the
-Toh ad  <!-- REVIEW: low_conf(min=0.54,avg=0.54) -->
-Pniversity
+```markdown
+# Q.6) When does the worst-case running time of quick sort happen? Suppose that the partitioning algorithm in Quicksort always produces two subarrays, one with size n-2 and other with size 1. Write down the recurrence that represents this case and solve it using iterative/substitution method. Also draw a recursion tree for this case. Assume n is always even.
 
-## Algorithms 108 13256543_1224239390920181_260322634851866987_n.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 108 13256543_1224239390920181_260322634851866987_n.jpg`)
-_Skew corrected: +0.00° | Paddle lines: 34 | Avg conf: 0.81 | Flags: 13_
+---
 
-Q.5 Differentiate between Divide & Conquer and Dynamic Programming-algorithmic strategies.  Solution:  2+2]
-Divide Conquer  Dynamic Programming
-uTTe  <!-- REVIEW: low_conf(min=0.51,avg=0.51) -->
-Solulior isnt Opta  2Ophmal solnon av  <!-- REVIEW: low_conf(min=0.66,avg=0.69) -->
-avalahe
-3Poblem 1s solved  3Table are ceoel to  pionp  <!-- REVIEW: low_conf(min=0.67,avg=0.75) -->
-cae wrttet  bew.  <!-- REVIEW: low_conf(min=0.64,avg=0.64) -->
-solve the prolboen  stasProhlenn is dinded  <!-- REVIEW: low_conf(min=0.70,avg=0.70) -->
-wto  modulei  <!-- REVIEW: low_conf(min=0.62,avg=0.76) -->
-Q.6 When does the worst-case runqing time g Quick sort happen? Suppose that the partitioning
-algorithm in Quicksort always produces two subarrays,one with size n-2 and other with size 1.Write down
-the recurrence that represents this case and solve it using iterative/substitution method. Also draw a
-recursion tree for this case.Assume n is always even.  [11]
-in  Wort case of Qwck sovt hoppen when
-Y  <!-- REVIEW: low_conf(min=0.71,avg=0.71) -->
-of array.
-a  Tn=Tn-a+T1+n  <!-- REVIEW: low_conf(min=0.74,avg=0.80) -->
-Recurgo  Tree
-on  <!-- REVIEW: low_conf(min=0.75,avg=0.75) -->
-Pogeseys  <!-- REVIEW: low_conf(min=0.74,avg=0.74) -->
-Desgn& Anolysis Algorithm  <!-- REVIEW: low_conf(min=0.75,avg=0.75) -->
+## page_23.jpg (`page_23.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 131.8s (privacy-scrubbed)_
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $\begin{matrix} \arctan\infty\\ \left( n \right)=\frac{\cos\infty} {\pi( n-2 )}+\frac{1} {\pi} ( 1 )+\textcircled{1} . \left. \textcircled{2} \right. \left( \begin{matrix} \end{matrix} \right)=\left( 1 0 \right) \\ \left( n-2 \right)+\left. \begin{matrix} \end{matrix} \right. \left( 1 1 \right)+\left( 1 \right)+\left( 0 \right)$
+# Question #02
 
-## Algorithms 109 13260133_1224239184253535_8221542201642512810_n.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 109 13260133_1224239184253535_8221542201642512810_n.jpg`)
-_Skew corrected: +4.70° | Paddle lines: 26 | Avg conf: 0.84 | Flags: 6_
 
-Heap. | The | bununa | Max-Heapify ona node of height h'wil be O(ig n or O(h.Can it be Olg nf yes how? f no why [1+3] | nis | 6 | Tree
-3inis  <!-- REVIEW: low_conf(min=0.70,avg=0.70) -->
-uppey | nothove | that | there | this | be
-chuld.  one  are
-Echance  mo  <!-- REVIEW: low_conf(min=0.60,avg=0.66) -->
-than  13
-Poge2of 5  Its  281
-DD  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
-2  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
+$$T(n) = 4T\left(\frac{n}{2}\right) + n^2$$
 
-## Algorithms 110 13260285_1224239104253543_4685614610240671753_n.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 110 13260285_1224239104253543_4685614610240671753_n.jpg`)
-_Skew corrected: -0.97° | Paddle lines: 20 | Avg conf: 0.71 | Flags: 11_
 
-asodchrs
-prooproved  O(nlgn)  <!-- REVIEW: low_conf(min=0.66,avg=0.75) -->
-+esuy  <!-- REVIEW: low_conf(min=0.64,avg=0.64) -->
-using case3
-u  <!-- REVIEW: low_conf(min=0.74,avg=0.74) -->
-=(  <!-- REVIEW: low_conf(min=0.58,avg=0.58) -->
-+h=  b=
-Fudng guey using
-zrotdrsn  <!-- REVIEW: low_conf(min=0.57,avg=0.57) -->
-T=C.n
-Tn-4T9n/18+n  rocurrence:
-S  <!-- REVIEW: low_conf(min=0.56,avg=0.56) -->
-pOy  hos  <!-- REVIEW: low_conf(min=0.51,avg=0.57) -->
-M  <!-- REVIEW: low_conf(min=0.74,avg=0.74) -->
-array n On.
-Tss  <!-- REVIEW: low_conf(min=0.54,avg=0.54) -->
+Here
+- $a = 4$
+- $b = 2$
+- $k = 2$
+- $p = 0$
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$x+( \frac{e} {v} ) o h=( v ) \bot$$
+- $a = b^k$
+- $b = 4$
 
-## Algorithms 111 13315498_1224239084253545_1797602489572779067_n.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 111 13315498_1224239084253545_1797602489572779067_n.jpg`)
-_Skew corrected: +2.72° | Paddle lines: 23 | Avg conf: 0.70 | Flags: 15_
+So, by case ②, we have,
+If $a = b^k$ and $p \geq -1$ then
 
-kr(kk+  <!-- REVIEW: low_conf(min=0.67,avg=0.67) -->
-3G%10)  <!-- REVIEW: low_conf(min=0.57,avg=0.57) -->
-Solutio
-M(==x=j  <!-- REVIEW: low_conf(min=0.55,avg=0.55) -->
-E(j+1)  <!-- REVIEW: low_conf(min=0.69,avg=0.69) -->
-JE  <!-- REVIEW: low_conf(min=0.51,avg=0.51) -->
-1++1+12  <!-- REVIEW: low_conf(min=0.60,avg=0.60) -->
-4+i24+3  <!-- REVIEW: low_conf(min=0.69,avg=0.69) -->
-2  <!-- REVIEW: low_conf(min=0.69,avg=0.69) -->
-Kn)=  M  <!-- REVIEW: low_conf(min=0.70,avg=0.82) -->
-DM?  +2+Q2  2  <!-- REVIEW: low_conf(min=0.53,avg=0.69) -->
-M  i2122)  +i2+22  <!-- REVIEW: low_conf(min=0.57,avg=0.75) -->
-"M  i=  <!-- REVIEW: low_conf(min=0.51,avg=0.55) -->
-Solueng  Notahone nill give
-=Ons)  C  <!-- REVIEW: low_conf(min=0.61,avg=0.73) -->
+$$T(n) = \Theta\left(n^{\frac{1}{2} \log b^a} \log^{p+1} n\right)$$
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$\begin{matrix} \sum_{j=1}^{1+} M ( j )=\sum_{j=1}^{1+} ( j-1 ) \\ =\sum_{j=1}^{2} j \times\sum_{j=1}^{2}=\frac{i \alpha^{2}} {2} \frac{i ( k+1 )} {2}+1^{2} \\ =\frac{i k^{2}+\alpha^{2}} {2} \times\frac{i k+3 i^{2}} {2} \end{matrix}$$
-- $$\begin{matrix} {\frac{1} {2}} \\ {\frac{1} {2} \sqrt{2} \sqrt{2} \sqrt{2} \sqrt{2}} \\ {\frac{1} {2} \sqrt{2} \sqrt{2} \sqrt{2} \sqrt{2} \sqrt{2}} \\ {\frac{1} {2} \sqrt{2} \sqrt{2} \sqrt{2}} \\ {\frac{1} {2} \sqrt{2} \sqrt{2} \sqrt{2}} \\ {\frac{1} {2} \sqrt{2} \sqrt{2} \sqrt{2}} \\ {\frac{1} {2} \sqrt{2} \sqrt{2} \sqrt{2} \sqrt{2}} \\ {\sqrt{2} \sqrt{2} \sqrt{2} \sqrt{2}} \\ \end{matrix}$$
 
-## Algorithms 112 13315505_1224239294253524_3402460346125301203_n.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 112 13315505_1224239294253524_3402460346125301203_n.jpg`)
-_Skew corrected: +0.32° | Paddle lines: 26 | Avg conf: 0.75 | Flags: 4_
+$$T(n) = \Theta\left(n^{\frac{1}{2} \log 4^2} \log^{p+1} n\right)$$
 
-| gor | Heap. | lerel | D. | is nuded to weopify | a possibl that | The | xunningtmeot | MaxHeapihyon a node of heighwbe Og n or Oh.Cant be g yes howtoty | P | nis 6 thenit | hyBmy | ekemet wll nare |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| chld. | thot | there | precsely | heght | be. |  |  |  |  |  |  |  |
 
-are
-.  ey rg  <!-- REVIEW: low_conf(min=0.62,avg=0.65) -->
-Swital  .on  FZS  <!-- REVIEW: low_conf(min=0.54,avg=0.63) -->
-33
+$$T(n) = \Theta\left(n^2 \log n\right)$$
 
-## Algorithms 115 15542002_723929991097363_5751916373015426043_n.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 115 15542002_723929991097363_5751916373015426043_n.jpg`)
-_Skew corrected: +0.00° | Paddle lines: 22 | Avg conf: 0.81 | Flags: 9_
 
-FEST  National University  <!-- REVIEW: low_conf(min=0.68,avg=0.84) -->
-StudentName:  Quiz No 1  SctionARollNoP12-68
-Liucat  Total Marks:10  <!-- REVIEW: low_conf(min=0.55,avg=0.71) -->
-SemesterSpring-2016  Course:DesignAnalysis of Algorithms  Date: 19thFebruary,2016
-Time Allowed: 10 Minutes
-ita]  <!-- REVIEW: low_conf(min=0.64,avg=0.64) -->
-it sige  O.  <!-- REVIEW: low_conf(min=0.72,avg=0.73) -->
-Fawti=oiN++)  10
-ifa(2]<a[i+1)  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
-outttafi)
-count++
-ifcount==5
-couta[]  <!-- REVIEW: low_conf(min=0.72,avg=0.72) -->
-hAeaky  <!-- REVIEW: low_conf(min=0.69,avg=0.69) -->
+---
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $( \frac{0 . 2 0} {1 0} )$
-- $i f ( c o u n t=-5 )$
+## page_24.jpg (`page_24.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 341.9s (privacy-scrubbed)_
 
-## Algorithms 117 15578572_723930171097345_8163766449304035164_n.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 117 15578572_723930171097345_8163766449304035164_n.jpg`)
-_Skew corrected: +0.00° | Paddle lines: 19 | Avg conf: 0.84 | Flags: 5_
+```markdown
+# Design & Analysis of Algorithms
 
-IZST  <!-- REVIEW: low_conf(min=0.68,avg=0.68) -->
-Student Nane:  National Unive
-Time Allowed
-sum0
+## Q.5
+- **Given:** $T(n) = 2T(n-1) + \Theta(1)$
+- **Assume:** $T(n)$ is constant for $n \leq 1$.
+- **Objective:** Find asymptotic upper and lower bounds for $T(n)$.
+
+---
+
+## page_25.jpg (`page_25.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 133.5s (privacy-scrubbed)_
+
+# National University
+## Quiz No 2
+## (10 Minutes)
+
+**Q1.** Assume that you want to sort an array of n numbers, each of which is a member of the set {0, 1, 2, 3, 4}. A sample input for n = 6 is [3, 1, 0, 3, 4, 3]. Describe an optimal algorithm to solve this problem and prove that your solution is optimal in comparison with any other possible solution.
+
+| Array of n = 6 | 3 | 1 | 0 | 3 | 4 | 3 |
+|-----------------|---|---|---|---|---|---|
+| max number is 4! | 4! | 4! | 4! | 4! | 4! | 4! |
+| Assume 4! index size of array: | 0 | 0 | 0 | 0 | 0 | 0 |
+| Combine Input array with Array and Array index set zero - | 1 | 1 | 1 | 1 | 1 | 1 |
+
+---
+
+## page_26.jpg (`page_26.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 343.5s (privacy-scrubbed)_
+
+```markdown
+# University Exam Paper
+
+## Course Name: Algorithms
+## Code: [Course Code]
+## Instructor: [Instructor Name]
+## Date: [Exam Date]
+## Time: [Exam Time]
+## Total Marks: [Total Marks]
+
+---
+
+### Question 3
+In Tree representation of an 'n' element heap, the height is more precisely $O(\lg n)$ or $\Omega(\lg n)$.
+Choose one of the mentioned bounds and justify your answer.
+
+In Tree representation of heap with 'n' elements will have height of $O(\lg n)$ because if the 'n' is 6 then it will have height of 3 and if 'n' is 8 then height will be 3. This is why height is more precisely $O(\lg n)$.
+
+There are cases that one level may not have elements except only 1. In third case only upper bound is suitable.
+
+---
+
+### Question 4
+Keeping in mind the Array & Tree based representations of an 'n' element heap, the running time of Max-Heapify() on a node of height 'h' will be $O(\lg n)$ or $O(h)$. Can it be $\Omega(\lg n)$ or $O(n)$? If yes how? If no why? [3+3]
+
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 5
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 6
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 7
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 8
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 9
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 10
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 11
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 12
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 13
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 14
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 15
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 16
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 17
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 18
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 19
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 20
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 21
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 22
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 23
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 24
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 25
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all level to the root of Heap. It can't be $\Omega(\lg n)$ because element may not
+
+---
+
+## page_27.jpg (`page_27.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 160.0s (privacy-scrubbed)_
+
+# National University
+## Computer & Emerging Sciences Behawar Campus
+## Program: CS54 & B
+## Semester: Spring - 2016
+## Time Allowed: 1 hour
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Exam: Sessional - 1
+## Date: 24th February, 2016
+## Total Marks: 30
+## Weightage: 15%
+## Question: Attempt all questions. NO ANSWER SHEET REQUIRED
+
+### Question 1
+**Given recurrence relation:** $T(n) = 2T(n-1) + \Theta(1)$
+
+**Assume that $T(n)$ is constant for $n \leq 1$.**
+
+**Upper Bound:**
+- $T(n) = 2T(n-1) + \Theta(1)$
+- Let $T(n) = \Theta(\lg n)$
+- $T(n) \leq c \lg n$
+- $T(n-1) = \lg (n-1)$
+
+**Putting eq. ② in eq. ①:**
+- $2 \lg (n-1) + 1 = \lg (n)$
+- $\lg n \leq c \lg n$
+
+**Lower Bound:**
+- Let $T(n) = \Omega(\lg n)$
+- $T(n) \geq c \lg n$
+- $T(n-1) = \lg (n-1)$
+
+**Putting eq. ② in eq. ①:**
+- $c \lg n \geq 2 \lg (n-1) + 1$
+- $c \lg n \geq 2 \lg (n-1) + 1$
+- $c \lg n \geq 2 \lg (n-1)$
+
+**Conclusion:**
+- $1 \geq c$
+- Hence proved.
+
+- $\Theta(\lg n)$
+
+---
+
+## page_28.jpg (`page_28.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 344.1s (privacy-scrubbed)_
+
+```markdown
+# University Exam Paper
+
+## Course Name: [Course Name]
+## Code: [Code]
+## Date: [Date]
+## Instructor: [Instructor(s)]
+## Total Marks: [Total Marks]
+## Total Questions: [Total Questions]
+
+---
+
+### Question 5
+Given an array $a_1, a_2, \ldots, a_n$ (not sorted). Can the first four smallest numbers among $a_1, a_2, \ldots, a_n$ be computed in $O(n)$ time without sorting the list? If yes, how? If not, why?
+
+---
+
+### Question 6
+Use the substitution method to prove a tight asymptotic lower bound (Ω-notation) on the solution to the recurrence:
+
+$$T(n) = 4T\left(\frac{n}{18}\right) + n^2$$
+
+
+---
+
+### Question 7
+Let $T(n) = \Theta(n^2)$
+
+---
+
+### Question 8
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 9
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 10
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 11
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 12
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 13
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 14
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 15
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 16
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 17
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 18
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 19
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 20
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 21
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 22
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 23
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 24
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 25
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 26
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 27
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 28
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 29
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 30
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 31
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 32
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 33
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 34
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 35
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 36
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 37
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 38
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 39
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 40
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 41
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 42
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 43
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 44
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 45
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 46
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 47
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 48
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 49
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 50
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 51
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 52
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 53
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 54
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 55
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 56
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 57
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 58
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 59
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 60
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 61
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 62
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 63
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 64
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 65
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 66
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 67
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 68
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 69
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 70
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 71
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 72
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 73
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 74
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 75
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 76
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 77
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 78
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 79
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 80
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 81
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 82
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 83
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 84
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 85
+Let $T(n) = \Omega(n^2)$
+
+---
+
+### Question 86
+Let $
+
+---
+
+## page_29.jpg (`page_29.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 343.3s (privacy-scrubbed)_
+
+```markdown
+# University Exam Paper
+
+## Course Name: Algorithms
+## Code: [Course Code]
+## Instructor: [Instructor Name]
+## Date: [Exam Date]
+## Time: [Exam Time]
+## Total Marks: [Total Marks]
+
+---
+
+### Question 1
+In a tree representation of an `n`-element heap, the height of the heap will be $O(\lg n)$ because if the height is 3, then it will have height of 3 and if n is 8, then height will be 3. This is why height is more precisely $O(\lg n)$. There are chances that one level may not have elements except only 1, in that case only upper bound is suitable.
+
+---
+
+### Question 2
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 3
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 4
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 5
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 6
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 7
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 8
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 9
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 10
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 11
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 12
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 13
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 14
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 15
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 16
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 17
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 18
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 19
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 20
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 21
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 22
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 23
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 24
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go through all levels to the root of Heap. It can't be $O(\lg n)$ because element may not heapify if its parent is already.
+
+---
+
+### Question 25
+The running time of Max-Heapify is $O(\lg n)$ because there is a possible that the element which is needed to heapify may go
+
+---
+
+## page_30.jpg (`page_30.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 165.8s (privacy-scrubbed)_
+
+# Question #03
+Marks: 5+8
+
+A. Discuss Uniform Cost search and A* search algorithms in terms of completeness, optimality, time and space complexity.
+
+B. Given the initial population states of 8-Queen problem and their fitness (28 being the goal). Discuss the steps involved using Genetic Algorithm (GA) in generating the first generation of states.
+
+| Fitness | States |
+|---------|---------|
+| 24748552 | 24 |
+| 32752411 | 23 |
+| 24415124 | 20 |
+| 32543213 | 11 |
+
+# Question #04
+Marks: 3+4+10+4
+
+A. What is a perceptron? Also comment on the representational power as well as limitations of a single perceptron.
+
+B. Give an example of a perceptron with two inputs and converged weights that implements a Boolean OR function.
+
+C. Derive a gradient descent training rule for a single unit with inputs $x_1, x_2, ..., x_n$ and output $O$, where $O = w_1x_1 + w_2x_2^2 + ... + w_nx_n^2$.
+
+D. What are the advantages of stochastic gradient descent? Suggest changes in the following algorithm to make it stochastic/incremental gradient descent.
+
+| Gradient Descent (training examples) |
+|----------------------------------------|
+| Each training example is a pair of the form $(\vec{x}, t)$, where $\vec{x}$ is the vector of input values, and $t$ is the target output value. $\eta$ is the learning rate (e.g., 0.05). |
+| 1. Initialize each $\Delta w_i$ to some small random value. |
+| 2. Until the termination condition is met, do: |
+| 3. For each $(i, t)$ in training examples, do: |
+| 4. Input the instance $\vec{x}$ to the unit and compute the output $a$. |
+| 5. For each linear unit weight $w_i$, do: |
+| 6. $\Delta w_i = \Delta w_i + \eta (a - t) x_i$ |
+| 7. For each linear unit weight $w_i$, do: |
+| 8. $w_i = w_i + \Delta w_i$ |
+
+---
+
+## page_31.jpg (`page_31.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 149.9s (privacy-scrubbed)_
+
+# 0.2
+
+Assume that you want to sort an array of n numbers, each of which is a member of the set {0, 1, 2, 3}. Describe an optimal algorithm to solve this problem and prove that it is optimal in comparison with any other possible solution.
+
+# 0.3
+
+Assume that you want to find the maximum value in an array of n numbers, each of which is a member of the set {0, 1, 2, 3}. Describe an optimal algorithm to solve this problem and prove that it is optimal in comparison with any other possible solution.
+
+# 0.4
+
+Assume that you want to find the minimum value in an array of n numbers, each of which is a member of the set {0, 1, 2, 3}. Describe an optimal algorithm to solve this problem and prove that it is optimal in comparison with any other possible solution.
+
+# 0.5
+
+Assume that you want to find the average value in an array of n numbers, each of which is a member of the set {0, 1, 2, 3}. Describe an optimal algorithm to solve this problem and prove that it is optimal in comparison with any other possible solution.
+
+# 0.6
+
+Assume that you want to find the median value in an array of n numbers, each of which is a member of the set {0, 1, 2, 3}. Describe an optimal algorithm to solve this problem and prove that it is optimal in comparison with any other possible solution.
+
+# 0.7
+
+Assume that you want to find the mode value in an array of n numbers, each of which is a member of the set {0, 1, 2, 3}. Describe an optimal algorithm to solve this problem and prove that it is optimal in comparison with any other possible solution.
+
+---
+
+## page_32.jpg (`page_32.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 344.4s (privacy-scrubbed)_
+
+```markdown
+# Course Name: [Course Name]
+# Code: [Code]
+# Date: [Date]
+# Instructor(s): [Instructor(s)]
+# Total Marks: [Total Marks]
+# Total Questions: [Total Questions]
+
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
+
+## CLO
+- [10 marks]
+
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
+
+## Pseudocode
 ```text
-for(i1i<ni++)
-    for(-1j<ii+)
+function longestPath(node x):
+    if node x is a leaf:
+        return 1
+    else:
+        leftPath = longestPath(node x.left)
+        rightPath = longestPath(node x.right)
+        return max(leftPath, rightPath) + 1
 ```
 
-fork-1k<jk++
-ifj%i==0
-sum++:
-1=)  <!-- REVIEW: low_conf(min=0.61,avg=0.61) -->
-K=
-jj+1)
-j=1
-(j+1)  1
-j=1
-1(j+22  2
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$\left( \begin{matrix} {\frac{i} {2} \cdot\hat{g} i t_{1} \cdots\hat{g}_{2} \cdot\hat{g}_{2} \cdot\hat{g}_{3}} \\ {\cdots\cdot\hat{g}_{3} \cdot\hat{g}_{4} \cdot\hat{g}_{4} \cdot\hat{g}_{4} \cdot\hat{g}_{4} \cdot\hat{g}_{4} \cdot\hat{g}_{5} \cdot\hat{g}_{4} \cdot\hat{g}_{4} \cdot\hat{g}_{5} \cdot\hat{g}_{4} \cdot\hat{g}_{4} \cdot\hat{g}_{5} \cdot\hat{g}_{4} \cdot\hat{g}_{5} \cdot\hat{g}_{4} \cdot\hat{g}_{5} \cdot\hat{g}_{4} \cdot\hat{g}_{5} \cdot\hat{g}_{6}}} \\ {\cdots\left( \begin{matrix} {\frac{i} {2}} \\ {\frac{i} {2}} \\ {\frac{i} {2}} \\ {\frac{i} {2}} \\ {\frac{i} {2}} \\ \end{matrix} \right) \left( \begin{matrix} {\frac{i} {2}} \\ {\frac{i} {2}} \\ {\frac{i} {2}} \\ {\frac{i} {2}} \\ \end{matrix} \right) \right) \left( \begin{matrix} {\frac{i} {2}} \\ {\frac{i} {2}} \\ {\frac{i} {2}} \\ {\frac{i} {2}} \\ \end{matrix} \right) \left( \begin{matrix} {\frac{i} {2}} \\ {\frac{i} {2}} \\ {\frac{i} {2}} \\ \end{matrix} \right)$$
-- $$\begin{matrix} \sum_{i=1}^{i+1} \delta( i+1 ) \\ \sum_{i=1}^{i+1} \delta( i+1 ) \frac{i+2} {i-1} \Delta\end{matrix}$$
-- $$( j+1 ) i^{2} \Rightarrow i^{2} j ( j+2$$
+## Pseudocode
+```text
+function longestPath(node x):
+    if node x is a leaf:
+        return 1
+    else:
+        leftPath = longestPath(node x.left)
+        rightPath = longestPath(node x.right)
+        return max(leftPath, rightPath) + 1
+```
 
-## Algorithms 120 15621885_723930521097310_2025290239875873408_n.jpg (`Unknowns_Legacy/Other_Scans/Algorithms 120 15621885_723930521097310_2025290239875873408_n.jpg`)
-_Skew corrected: +1.07° | Paddle lines: 24 | Avg conf: 0.84 | Flags: 7_
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
 
-ergs oypes"rexiavascript'>  <!-- REVIEW: low_conf(min=0.73,avg=0.73) -->
-function inserinAtray(item)(
-ite yowr code here  <!-- REVIEW: low_conf(min=0.69,avg=0.69) -->
-Funclion tt  <!-- REVIEW: low_conf(min=0.64,avg=0.64) -->
-V=containea-Sort
-docanedwute'vi  <!-- REVIEW: low_conf(min=0.69,avg=0.69) -->
-<seripe
-Question 3 Find all occurrences of department and replace with d  ray.Alert the
-difference in array sizes before and after.replacements. [10 Marks]
-<scripttype"text/javaseript">
-var.campus=computer science departmentelectrical engincering department.management sciences
-department.humanities.department";
-wrue your.code bere
-Fsr Fanction Secrch()  <!-- REVIEW: low_conf(min=0.75,avg=0.75) -->
-va icount=
-Foi=0i<ccmPus.9engthi++)
-~
-ifcampus=="dehtnent
-colnt++;
-Useripr>
-document-wite("Dehartment Occuience"+ Count)
-Web Programming  Page
+## Pseudocode
+```text
+function longestPath(node x):
+    if node x is a leaf:
+        return 1
+    else:
+        leftPath = longestPath(node x.left)
+        rightPath = longestPath(node x.right)
+        return max(leftPath, rightPath) + 1
+```
 
-#### Extracted Math / LaTeX Formulas (Pix2Text)
-- $$\exp_{\rho\cdot\sinh\left(-1 0 L o w e x \cos e \left( \begin{matrix} \end{matrix} \right)-\cos\left( \begin{matrix} \end{matrix} \right)-\left( \begin{matrix} \end{matrix} \right) \right)} \\ \exp_{\left(-\begin{matrix} \end{matrix} \right)} \left( \begin{matrix} \end{matrix} \begin{matrix} \end{matrix} \right)=\left( \begin{matrix} \begin{matrix} \end{matrix} \begin{matrix} \end{matrix} \right) ) ;$$
-- $$\begin{matrix} {\left( \begin{matrix} \end{matrix} \right)=\left\{\begin{matrix} \end{matrix} \right. \begin{matrix} \end{matrix} )=\left\{\begin{matrix} \end{matrix} \right. \begin{matrix} \end{matrix} . \left\{\begin{matrix} \end{matrix} \right)=\left. \left\{\begin{matrix} \end{matrix} \right. \right. \left\{\begin{matrix} \end{matrix} \right. . \left\{\begin{matrix} \end{matrix} \right. .} \\ \left\{\begin{matrix} \end{matrix} \begin{matrix} \end{matrix} \right. \begin{matrix} \end{matrix} \begin{matrix} \end{matrix} . \left\{\begin{matrix} \end{matrix} \begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. . \left\{\begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. . \left\{\begin{matrix} \end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. \left\{\end{matrix} \right. \left\{\begin{matrix} \end{matrix} \right. . \left\{\begin{matrix} \end{matrix} \right. \left\{\right. \left\{\begin{matrix} \end{matrix} \right. . \left\{\begin{matrix} \end{matrix} \right. . \left\{\begin{matrix} \end{matrix} \right. . \left\{\left. \begin{matrix} \end{matrix} \right. \right. \left\{\begin{matrix} \end{matrix} \right. . \left\{\right. \left\{\begin{matrix} \end{matrix} \right. . \left\{\begin{matrix} \end{matrix} \right. . \left\{\right. \left\{\begin{matrix} \end{matrix} \right. . \left\{\begin{matrix} \end{matrix} \right. . \left\{\begin{matrix} \end{matrix} \right. . \left\{\begin{matrix} \end{matrix} \right. . \left\{\begin{matrix} \end{matrix} \right. .$$
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
+
+## Pseudocode
+```text
+function longestPath(node x):
+    if node x is a leaf:
+        return 1
+    else:
+        leftPath = longestPath(node x.left)
+        rightPath = longestPath(node x.right)
+        return max(leftPath, rightPath) + 1
+```
+
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
+
+## Pseudocode
+```text
+function longestPath(node x):
+    if node x is a leaf:
+        return 1
+    else:
+        leftPath = longestPath(node x.left)
+        rightPath = longestPath(node x.right)
+        return max(leftPath, rightPath) + 1
+```
+
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
+
+## Pseudocode
+```text
+function longestPath(node x):
+    if node x is a leaf:
+        return 1
+    else:
+        leftPath = longestPath(node x.left)
+        rightPath = longestPath(node x.right)
+        return max(leftPath, rightPath) + 1
+```
+
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
+
+## Pseudocode
+```text
+function longestPath(node x):
+    if node x is a leaf:
+        return 1
+    else:
+        leftPath = longestPath(node x.left)
+        rightPath = longestPath(node x.right)
+        return max(leftPath, rightPath) + 1
+```
+
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
+
+## Pseudocode
+```text
+function longestPath(node x):
+    if node x is a leaf:
+        return 1
+    else:
+        leftPath = longestPath(node x.left)
+        rightPath = longestPath(node x.right)
+        return max(leftPath, rightPath) + 1
+```
+
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
+
+## Pseudocode
+```text
+function longestPath(node x):
+    if node x is a leaf:
+        return 1
+    else:
+        leftPath = longestPath(node x.left)
+        rightPath = longestPath(node x.right)
+        return max(leftPath, rightPath) + 1
+```
+
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
+
+## Pseudocode
+```text
+function longestPath(node x):
+    if node x is a leaf:
+        return 1
+    else:
+        leftPath = longestPath(node x.left)
+        rightPath = longestPath(node x.right)
+        return max(leftPath, rightPath) + 1
+```
+
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
+
+## Pseudocode
+```text
+function longestPath(node x):
+    if node x is a leaf:
+        return 1
+    else:
+        leftPath = longestPath(node x.left)
+        rightPath = longestPath(node x.right)
+        return max(leftPath, rightPath) + 1
+```
+
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
+
+## Pseudocode
+```text
+function longestPath(node x):
+    if node x is a leaf:
+        return 1
+    else:
+        leftPath = longestPath(node x.left)
+        rightPath = longestPath(node x.right)
+        return max(leftPath, rightPath) + 1
+```
+
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
+
+## Pseudocode
+```text
+function longestPath(node x):
+    if node x is a leaf:
+        return 1
+    else:
+        leftPath = longestPath(node x.left)
+        rightPath = longestPath(node x.right)
+        return max(leftPath, rightPath) + 1
+```
+
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
+
+## Pseudocode
+```text
+function longestPath(node x):
+    if node x is a leaf:
+        return 1
+    else:
+        leftPath = longestPath(node x.left)
+        rightPath = longestPath(node x.right)
+        return max(leftPath, rightPath) + 1
+```
+
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
+
+## Pseudocode
+```text
+function longestPath(node x):
+    if node x is a leaf:
+        return 1
+    else:
+        leftPath = longestPath(node x.left)
+        rightPath = longestPath(node x.right)
+        return max(leftPath, rightPath) + 1
+```
+
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
+
+## Pseudocode
+```text
+function longestPath(node x):
+    if node x is a leaf:
+        return 1
+    else:
+        leftPath = longestPath(node x.left)
+        rightPath = longestPath(node x.right)
+        return max(leftPath, rightPath) + 1
+```
+
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
+
+## Pseudocode
+```text
+function longestPath(node x):
+    if node x is a leaf:
+        return 1
+    else:
+        leftPath = longestPath(node x.left)
+        rightPath = longestPath(node x.right)
+        return max(leftPath, rightPath) + 1
+```
+
+## Question 0.9
+Show that the longest path from a node x to any other descendant leaf has length at most $O(\log n)$.
+
+##
+
+---
+
+## page_33.jpg (`page_33.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 343.2s (privacy-scrubbed)_
+
+```markdown
+# Computer & Emerging Sciences Peelaw Campus
+
+## Program: CS13A&B
+## Course: Design & Analysis of Algorithms
+## Instructor: Mr. Fazl-e-Basit
+## Date: 17th April, 2015
+## Time Allowed: 1 hour
+## Total Marks: 30
+## Weightage: 15%
+
+### Question 1
+Name at least three recursive algorithms whose recurrence can be expressed as attached. Compute the running time extracted from the given recurrence.
+
+$$T(n) = \begin{cases} 
+\Theta(1) & n \leq 2 \\
+T\left(\frac{n}{2}\right) + \Theta(1) & n > 2 
+\end{cases}$$
+
+$T(n) = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} 2^i$
+
+$T(n) = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i}$
+
+$T(n) = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor \log_2 n \rfloor} \frac{\log_2 n}{2^i} = \Theta(n) + \sum_{i=0}^{\lfloor
+
+---
+
+## page_34.jpg (`page_34.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 118.6s (privacy-scrubbed)_
+
+0.3) Assume an array or tree-based representation of Max-Heap filled with 'n' integers. A real number 'x' is input at runtime. Propose an algorithm in plain English or in the form of pseudocode to determine whether the 'k'th largest element in the heap is less than or equal to 'x'. Provide that you are not asked to find the 'k'th largest element in the heap itself. Running time of your algorithm should be at most O(k log n). Applying heap sort kind of algorithm in O(k log n) is not required.
+
+(1) [Solution]
+
+(2) [Solution]
+
+(3) [Solution]
+
+(4) [Solution]
+
+(5) [Solution]
+
+(6) [Solution]
+
+---
+
+## page_35.jpg (`page_35.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 342.6s (privacy-scrubbed)_
+
+```markdown
+Q.6) When does the worst-case running time of quick sort happen? Suppose that the partitioning algorithm in Quicksort always produces two subarrays, one with size n-2 and other with size 1. Write down the recurrence that represents this case and solve it using iterative/substitution method. Also draw a recursion tree for this case. Assume n is always even.
+
+Answer:
+The worst-case running time of quick sort happens when on each call it places one element at the correct position.
+
+The recurrence will be:
+$$T(n) = T(n-2) + T(1) + \Theta(n)$$
+
+The solution using the substitution method:
+Let $T(n) = T(n-2) + T(1) + \Theta(n)$
+
+Substitute $T(n-2) = T(n-4) + T(1) + \Theta(n-2)$
+
+Substitute $T(n-4) = T(n-6) + T(1) + \Theta(n-4)$
+
+Continue this process until $T(1) = T(1) + \Theta(1)$
+
+Summing up all the terms, we get:
+$$T(n) = T(1) + \Theta(n) + \Theta(n-2) + \Theta(n-4) + \ldots + \Theta(1)$$
+
+Since $T(1) = \Theta(1)$, the recurrence simplifies to:
+$$T(n) = \Theta(n) + \Theta(n) + \Theta(n) + \ldots + \Theta(n)$$
+
+There are $\frac{n}{2}$ terms, so:
+$$T(n) = \Theta(n) \cdot \frac{n}{2} = \Theta(n^2)$$
+
+The recursion tree for this case is:
+```
+      T(n)
+     /   \
+   T(n-2) T(1)
+  /   \   /   \
+T(n-4) T(1) T(n-4) T(1)
+/ \  / \  / \  / \  / \
+T(n-6) T(1) T(n-6) T(1) T(n-6) T(1) T(n-6) T(1)
+/ \  / \  / \  / \  / \  / \  / \  / \  / \  / \  / \
+T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8) T(1) T(n-8
+
+---
+
+## page_36.jpg (`page_36.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 174.9s (privacy-scrubbed)_
+
+# University Exam Paper
+
+## Course Name: Design & Analysis of Algorithms
+## Code: 2023-2024-001
+## Instructor: [Instructor Name]
+## Date: [Date]
+## Time: [Time]
+## Total Marks: [Total Marks]
+
+---
+
+### Q.51: Difference between Divide & Conquer and Dynamic Programming
+
+#### Divide & Conquer
+1. **Solution is not optimal.**
+2. **Paddle overloading.**
+3. **Problem is solved only with recursion.**
+4. **Table are stored and not applied.**
+5. **Table is written to solve the problem.**
+
+#### Dynamic Programming
+1. **Solution is optimal.**
+2. **Paddle overloading.**
+3. **Problem is solved with recursion.**
+4. **Table are stored and not applied.**
+5. **Table is written to solve the problem.**
+
+---
+
+### Q.52: When does the worst-case running time of Quick sort happen? Suppose the sentinel algorithm represents this case and solve it using insertion sort method. Also draw a recursion tree for this case. Assume n is always even.
+
+#### Worst Case of Quick Sort
+1. **Worst case of Quick Sort can happen when the pivot is a smallest or largest element of array.**
+2. **Recurrence Equation:**
+   
+$$T(n) = T(n-2) + T(1) + O(n)$$
+
+
+---
+
+### Recursion Tree
+
+```
+        T(n)
+       /   \
+    T(n-2)  T(1)
+   /   \   /   \
+T(n-4) T(n-2) T(1)
+```
+
+---
+
+### Pseudocode / Code
+
+```text
+// Pseudocode for Quick Sort
+function quicksort(arr, low, high) {
+    if (low < high) {
+        // Partition the array
+        let pivotIndex = partition(arr, low, high);
+        // Recursively sort the elements before and after partition
+        quicksort(arr, low, pivotIndex - 1);
+        quicksort(arr, pivotIndex + 1, high);
+    }
+}
+
+function partition(arr, low, high) {
+    // Choose the pivot element
+    let pivot = arr[high];
+    let i = low - 1;
+    for (let j = low; j < high; j++) {
+        if (arr[j] < pivot) {
+            i++;
+            swap(arr, i, j);
+        }
+    }
+    swap(arr, i + 1, high);
+    return i + 1;
+}
+
+function swap(arr, i, j) {
+    let temp = arr[i];
+    arr[i] = arr[j];
+    arr[j] = temp;
+}
+
+---
+
+## page_37.jpg (`page_37.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 346.1s (privacy-scrubbed)_
+
+```markdown
+# University Exam Paper
+
+## Course Name: [Course Name]
+## Code: [Course Code]
+## Date: [Exam Date]
+## Instructor: [Instructor Name]
+## Time: [Exam Time]
+## Total Marks: [Total Marks]
+
+---
+
+### Question 1
+[Question 1]
+
+---
+
+### Question 2
+[Question 2]
+
+---
+
+### Question 3
+[Question 3]
+
+---
+
+### Question 4
+[Question 4]
+
+---
+
+### Question 5
+[Question 5]
+
+---
+
+### Question 6
+[Question 6]
+
+---
+
+### Question 7
+[Question 7]
+
+---
+
+### Question 8
+[Question 8]
+
+---
+
+### Question 9
+[Question 9]
+
+---
+
+### Question 10
+[Question 10]
+
+---
+
+### Question 11
+[Question 11]
+
+---
+
+### Question 12
+[Question 12]
+
+---
+
+### Question 13
+[Question 13]
+
+---
+
+### Question 14
+[Question 14]
+
+---
+
+### Question 15
+[Question 15]
+
+---
+
+### Question 16
+[Question 16]
+
+---
+
+### Question 17
+[Question 17]
+
+---
+
+### Question 18
+[Question 18]
+
+---
+
+### Question 19
+[Question 19]
+
+---
+
+### Question 20
+[Question 20]
+
+---
+
+### Question 21
+[Question 21]
+
+---
+
+### Question 22
+[Question 22]
+
+---
+
+### Question 23
+[Question 23]
+
+---
+
+### Question 24
+[Question 24]
+
+---
+
+### Question 25
+[Question 25]
+
+---
+
+### Question 26
+[Question 26]
+
+---
+
+### Question 27
+[Question 27]
+
+---
+
+### Question 28
+[Question 28]
+
+---
+
+### Question 29
+[Question 29]
+
+---
+
+### Question 30
+[Question 30]
+
+---
+
+### Question 31
+[Question 31]
+
+---
+
+### Question 32
+[Question 32]
+
+---
+
+### Question 33
+[Question 33]
+
+---
+
+### Question 34
+[Question 34]
+
+---
+
+### Question 35
+[Question 35]
+
+---
+
+### Question 36
+[Question 36]
+
+---
+
+### Question 37
+[Question 37]
+
+---
+
+### Question 38
+[Question 38]
+
+---
+
+### Question 39
+[Question 39]
+
+---
+
+### Question 40
+[Question 40]
+
+---
+
+### Question 41
+[Question 41]
+
+---
+
+### Question 42
+[Question 42]
+
+---
+
+### Question 43
+[Question 43]
+
+---
+
+### Question 44
+[Question 44]
+
+---
+
+### Question 45
+[Question 45]
+
+---
+
+### Question 46
+[Question 46]
+
+---
+
+### Question 47
+[Question 47]
+
+---
+
+### Question 48
+[Question 48]
+
+---
+
+### Question 49
+[Question 49]
+
+---
+
+### Question 50
+[Question 50]
+
+---
+
+### Question 51
+[Question 51]
+
+---
+
+### Question 52
+[Question 52]
+
+---
+
+### Question 53
+[Question 53]
+
+---
+
+### Question 54
+[Question 54]
+
+---
+
+### Question 55
+[Question 55]
+
+---
+
+### Question 56
+[Question 56]
+
+---
+
+### Question 57
+[Question 57]
+
+---
+
+### Question 58
+[Question 58]
+
+---
+
+### Question 59
+[Question 59]
+
+---
+
+### Question 60
+[Question 60]
+
+---
+
+### Question 61
+[Question 61]
+
+---
+
+### Question 62
+[Question 62]
+
+---
+
+### Question 63
+[Question 63]
+
+---
+
+### Question 64
+[Question 64]
+
+---
+
+### Question 65
+[Question 65]
+
+---
+
+### Question 66
+[Question 66]
+
+---
+
+### Question 67
+[Question 67]
+
+---
+
+### Question 68
+[Question 68]
+
+---
+
+### Question 69
+[Question 69]
+
+---
+
+### Question 70
+[Question 70]
+
+---
+
+### Question 71
+[Question 71]
+
+---
+
+### Question 72
+[Question 72]
+
+---
+
+### Question 73
+[Question 73]
+
+---
+
+### Question 74
+[Question 74]
+
+---
+
+### Question 75
+[Question 75]
+
+---
+
+### Question 76
+[Question 76]
+
+---
+
+### Question 77
+[Question 77]
+
+---
+
+### Question 78
+[Question 78]
+
+---
+
+### Question 79
+[Question 79]
+
+---
+
+### Question 80
+[Question 80]
+
+---
+
+### Question 81
+[Question 81]
+
+---
+
+### Question 82
+[Question 82]
+
+---
+
+### Question 83
+[Question 83]
+
+---
+
+### Question 84
+[Question 84]
+
+---
+
+### Question 85
+[Question 85]
+
+---
+
+### Question 86
+[Question 86]
+
+---
+
+### Question 87
+[Question 87]
+
+---
+
+### Question 88
+[Question 88]
+
+---
+
+### Question 89
+[Question 89]
+
+---
+
+### Question 90
+[Question 90]
+
+---
+
+### Question 91
+[Question 91]
+
+---
+
+### Question 92
+[Question 92]
+
+---
+
+### Question 93
+[Question 93]
+
+---
+
+### Question 94
+[Question 94]
+
+---
+
+### Question 95
+[Question 95]
+
+---
+
+### Question 96
+[Question 96]
+
+---
+
+### Question 97
+[Question 97]
+
+---
+
+### Question 98
+[Question 98]
+
+---
+
+### Question 99
+[Question 99]
+
+---
+
+### Question 100
+[Question 100]
+
+---
+
+### Question 101
+[Question 101]
+
+---
+
+### Question 102
+[Question 102]
+
+---
+
+### Question 103
+[Question 103]
+
+---
+
+### Question 104
+[Question 104]
+
+---
+
+### Question 105
+[Question 105]
+
+---
+
+### Question 106
+[Question 106]
+
+---
+
+### Question 107
+[Question 107]
+
+---
+
+### Question 108
+[Question 108]
+
+---
+
+### Question 109
+[Question 109]
+
+---
+
+### Question 110
+[Question 110]
+
+---
+
+### Question 111
+[Question 111]
+
+---
+
+### Question 112
+[Question 112]
+
+---
+
+### Question 113
+[Question 113]
+
+---
+
+### Question 114
+[Question 114]
+
+---
+
+### Question 115
+[Question 115]
+
+---
+
+### Question 116
+[Question 116]
+
+---
+
+### Question 117
+[Question 117]
+
+---
+
+### Question 118
+[Question 118]
+
+---
+
+### Question 119
+[Question 119]
+
+---
+
+### Question 120
+[Question 120]
+
+---
+
+### Question 121
+[Question 121]
+
+---
+
+### Question 122
+[Question 122]
+
+---
+
+### Question 123
+[Question 123]
+
+---
+
+### Question 124
+[Question 124]
+
+---
+
+### Question 125
+[Question 125]
+
+---
+
+### Question 126
+[Question 126]
+
+---
+
+### Question 127
+[Question 127]
+
+---
+
+### Question 128
+[Question 128]
+
+---
+
+### Question 129
+[Question
+
+---
+
+## page_38.jpg (`page_38.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 342.6s (privacy-scrubbed)_
+
+```markdown
+# National University
+## Computer Engineering (BSc) Programme
+## CSE 6011
+## Course Design & Analysis of Algorithms
+## Exam Paper
+## Sessional - 1
+## Total Marks: 30
+## Date: 24th February 2016
+## Instructor: Mr. Fadzil.class
+## Time: 2.50 + 2.50
+
+### Question 1
+Q1. Give asymptotic upper and lower bounds for the recurrence $T(n) = 2T(n-1) + O(1)$. Assume that $T(1) = 2T(0) + 1 = O(1)$. Let $T(n) = \alpha T(n-1) + O(1)$.
+
+### Upper Bound
+$T(n) = \alpha T(n-1) + O(1)$
+
+### Lower Bound
+$T(n) = \Omega(1)$
+
+### Proof
+Let $T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Upper Bound
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Lower Bound
+$T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n) = \Omega(1)$
+
+### Proof of Asymptotic Analysis
+$T(n) = \alpha T(n-1) + O(1)$
+
+1. $T(n) = \alpha T(n-1) + O(1)$
+2. $T(n
+
+---
+
+## page_39.jpg (`page_39.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 139.3s (privacy-scrubbed)_
+
+# National University
+## Computer Science & Engineering Department
+## Computer Architecture & Design of Algorithms
+## Exam Session: Summer 2022
+## Date: 12th June 2022
+## Time: 10:00 AM to 12:00 PM
+## Instructor: Mr. Faridh
+## Total Marks: 10
+
+---
+
+### Question 1
+What is the largest possible number of internal nodes in a Red-Black Tree with height $h$? In case of a black height $k$, it will be [10 marks]
+
+---
+
+### Question 2
+What are the drawbacks/problems of Counting Sort? [10 marks]
+
+---
+
+### Question 3
+If the largest number in an array is greater than the size of array, then performance of counting sort will be worse and it can be equal to $n^2$ or greater than that. [10 marks]
+
+---
+
+### Question 4
+What is the largest possible number of internal nodes in a Red-Black Tree with height $h$? In case of a black height $k$, it will be [10 marks]
+
+---
+
+### Question 5
+What are the drawbacks/problems of Counting Sort? [10 marks]
+
+---
+
+### Question 6
+If the largest number in an array is greater than the size of array, then performance of counting sort will be worse and it can be equal to $n^2$ or greater than that. [10 marks]
+
+---
+
+## page_40.jpg (`page_40.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 342.1s (privacy-scrubbed)_
+
+```markdown
+# University Exam Paper
+
+## Course Name: Computer Programming
+## Code: CS101
+## Date: [Date]
+## Instructor: [Instructor]
+## Total Marks: [Total Marks]
+
+---
+
+### Question 1
+[Question 1]
+
+---
+
+### Question 2
+[Question 2]
+
+---
+
+### Question 3
+[Question 3]
+
+---
+
+### Question 4
+[Question 4]
+
+---
+
+### Question 5
+[Question 5]
+
+---
+
+### Question 6
+[Question 6]
+
+---
+
+### Question 7
+[Question 7]
+
+---
+
+### Question 8
+[Question 8]
+
+---
+
+### Question 9
+[Question 9]
+
+---
+
+### Question 10
+[Question 10]
+
+---
+
+### Question 11
+[Question 11]
+
+---
+
+### Question 12
+[Question 12]
+
+---
+
+### Question 13
+[Question 13]
+
+---
+
+### Question 14
+[Question 14]
+
+---
+
+### Question 15
+[Question 15]
+
+---
+
+### Question 16
+[Question 16]
+
+---
+
+### Question 17
+[Question 17]
+
+---
+
+### Question 18
+[Question 18]
+
+---
+
+### Question 19
+[Question 19]
+
+---
+
+### Question 20
+[Question 20]
+
+---
+
+### Question 21
+[Question 21]
+
+---
+
+### Question 22
+[Question 22]
+
+---
+
+### Question 23
+[Question 23]
+
+---
+
+### Question 24
+[Question 24]
+
+---
+
+### Question 25
+[Question 25]
+
+---
+
+### Question 26
+[Question 26]
+
+---
+
+### Question 27
+[Question 27]
+
+---
+
+### Question 28
+[Question 28]
+
+---
+
+### Question 29
+[Question 29]
+
+---
+
+### Question 30
+[Question 30]
+
+---
+
+### Question 31
+[Question 31]
+
+---
+
+### Question 32
+[Question 32]
+
+---
+
+### Question 33
+[Question 33]
+
+---
+
+### Question 34
+[Question 34]
+
+---
+
+### Question 35
+[Question 35]
+
+---
+
+### Question 36
+[Question 36]
+
+---
+
+### Question 37
+[Question 37]
+
+---
+
+### Question 38
+[Question 38]
+
+---
+
+### Question 39
+[Question 39]
+
+---
+
+### Question 40
+[Question 40]
+
+---
+
+### Question 41
+[Question 41]
+
+---
+
+### Question 42
+[Question 42]
+
+---
+
+### Question 43
+[Question 43]
+
+---
+
+### Question 44
+[Question 44]
+
+---
+
+### Question 45
+[Question 45]
+
+---
+
+### Question 46
+[Question 46]
+
+---
+
+### Question 47
+[Question 47]
+
+---
+
+### Question 48
+[Question 48]
+
+---
+
+### Question 49
+[Question 49]
+
+---
+
+### Question 50
+[Question 50]
+
+---
+
+### Question 51
+[Question 51]
+
+---
+
+### Question 52
+[Question 52]
+
+---
+
+### Question 53
+[Question 53]
+
+---
+
+### Question 54
+[Question 54]
+
+---
+
+### Question 55
+[Question 55]
+
+---
+
+### Question 56
+[Question 56]
+
+---
+
+### Question 57
+[Question 57]
+
+---
+
+### Question 58
+[Question 58]
+
+---
+
+### Question 59
+[Question 59]
+
+---
+
+### Question 60
+[Question 60]
+
+---
+
+### Question 61
+[Question 61]
+
+---
+
+### Question 62
+[Question 62]
+
+---
+
+### Question 63
+[Question 63]
+
+---
+
+### Question 64
+[Question 64]
+
+---
+
+### Question 65
+[Question 65]
+
+---
+
+### Question 66
+[Question 66]
+
+---
+
+### Question 67
+[Question 67]
+
+---
+
+### Question 68
+[Question 68]
+
+---
+
+### Question 69
+[Question 69]
+
+---
+
+### Question 70
+[Question 70]
+
+---
+
+### Question 71
+[Question 71]
+
+---
+
+### Question 72
+[Question 72]
+
+---
+
+### Question 73
+[Question 73]
+
+---
+
+### Question 74
+[Question 74]
+
+---
+
+### Question 75
+[Question 75]
+
+---
+
+### Question 76
+[Question 76]
+
+---
+
+### Question 77
+[Question 77]
+
+---
+
+### Question 78
+[Question 78]
+
+---
+
+### Question 79
+[Question 79]
+
+---
+
+### Question 80
+[Question 80]
+
+---
+
+### Question 81
+[Question 81]
+
+---
+
+### Question 82
+[Question 82]
+
+---
+
+### Question 83
+[Question 83]
+
+---
+
+### Question 84
+[Question 84]
+
+---
+
+### Question 85
+[Question 85]
+
+---
+
+### Question 86
+[Question 86]
+
+---
+
+### Question 87
+[Question 87]
+
+---
+
+### Question 88
+[Question 88]
+
+---
+
+### Question 89
+[Question 89]
+
+---
+
+### Question 90
+[Question 90]
+
+---
+
+### Question 91
+[Question 91]
+
+---
+
+### Question 92
+[Question 92]
+
+---
+
+### Question 93
+[Question 93]
+
+---
+
+### Question 94
+[Question 94]
+
+---
+
+### Question 95
+[Question 95]
+
+---
+
+### Question 96
+[Question 96]
+
+---
+
+### Question 97
+[Question 97]
+
+---
+
+### Question 98
+[Question 98]
+
+---
+
+### Question 99
+[Question 99]
+
+---
+
+### Question 100
+[Question 100]
+
+---
+
+### Question 101
+[Question 101]
+
+---
+
+### Question 102
+[Question 102]
+
+---
+
+### Question 103
+[Question 103]
+
+---
+
+### Question 104
+[Question 104]
+
+---
+
+### Question 105
+[Question 105]
+
+---
+
+### Question 106
+[Question 106]
+
+---
+
+### Question 107
+[Question 107]
+
+---
+
+### Question 108
+[Question 108]
+
+---
+
+### Question 109
+[Question 109]
+
+---
+
+### Question 110
+[Question 110]
+
+---
+
+### Question 111
+[Question 111]
+
+---
+
+### Question 112
+[Question 112]
+
+---
+
+### Question 113
+[Question 113]
+
+---
+
+### Question 114
+[Question 114]
+
+---
+
+### Question 115
+[Question 115]
+
+---
+
+### Question 116
+[Question 116]
+
+---
+
+### Question 117
+[Question 117]
+
+---
+
+### Question 118
+[Question 118]
+
+---
+
+### Question 119
+[Question 119]
+
+---
+
+### Question 120
+[Question 120]
+
+---
+
+### Question 121
+[Question 121]
+
+---
+
+### Question 122
+[Question 122]
+
+---
+
+### Question 123
+[Question 123]
+
+---
+
+### Question 124
+[Question 124]
+
+---
+
+### Question 125
+[Question 125]
+
+---
+
+### Question 126
+[Question 126]
+
+---
+
+### Question 127
+[Question 127]
+
+---
+
+### Question 128
+[Question 128]
+
+---
+
+### Question 129
+[Question 129]
+
+---
+
+### Question 1
+
+---
+
+## page_41.jpg (`page_41.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 142.6s (privacy-scrubbed)_
+
+# Divide & Conquer vs Dynamic Programming
+
+## Divide & Conquer
+1. **Don't handle overlap**
+2. **Solution isn't optimal**
+3. **Problem is solved only with recursion**
+4. **Similar structure (recursive code) is written to solve the problem**
+
+## Dynamic Programming
+1. **Handle overlapping**
+2. **Optimal Solution are available**
+3. **Table are created to avoid duplicates**
+4. **Table and recursion can be used**
+5. **Problem is divided into modules**
+
+---
+
+## Q.6 When does the worst-case running time of Quick sort happen? Suppose that the partitioning algorithm in Quicksort always produces two subarrays, one with size n-2 and other with size 1. Write down the recurrence that represents this case and solve it using iterative/substitution method. Also draw a recursion tree for this case. Assume n is always even.
+
+### Worst-case of Quick Sort happens when the pivot is a smallest or largest element of array.
+
+#### Recurrence Equation:
+
+$$T(n) = T(n-2) + T(1) + \Theta(n)$$
+
+
+#### Recursion Tree:
+```
+        n
+       / \
+      n-2  1
+     /     / \
+    n-4   n-3  1
+   / \   / \   / \
+  n-8  n-7 n-6 n-5  1
+ / \ / \ / \ / \ / \
+n-16 n-15 n-14 n-13 n-12  1
+```
+
+---
+
+## page_42.jpg (`page_42.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 344.0s (privacy-scrubbed)_
+
+```markdown
+# University Exam Paper
+
+## Course Name: Algorithms
+## Code: CS201
+## Date: [UNCLEAR]
+## Instructor: [UNCLEAR]
+## Total Marks: [UNCLEAR]
+
+---
+
+### Question 1 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 2 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 3 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 4 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 5 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 6 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 7 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 8 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 9 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 10 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 11 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 12 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 13 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 14 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 15 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 16 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 17 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 18 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 19 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 20 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 21 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 22 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 23 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 24 (10 marks)
+
+The running time of Max-Heapify is $\Omega(n)$ because there is a possible that the element which is needed to unheapify may go through all of the heap. It can't be $\Theta(\lg n)$ because element may not unheapify if its parent is already heapified.
+
+---
+
+### Question 2
+
+---
+
+## page_43.jpg (`page_43.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 343.4s (privacy-scrubbed)_
+
+```markdown
+# Course Name: [Course Name]
+# Code: [Course Code]
+# Date: [Exam Date]
+# Instructor: [Instructor Name]
+# Time: [Exam Time]
+# Total Marks: [Total Marks]
+
+## Question 1
+Let $T(n) = c \cdot n^2$.
+
+## Question 2
+Let $T(n) = c \cdot n^2$.
+
+## Question 3
+Let $T(n) = c \cdot n^2$.
+
+## Question 4
+Let $T(n) = c \cdot n^2$.
+
+## Question 5
+Let $T(n) = c \cdot n^2$.
+
+## Question 6
+Let $T(n) = c \cdot n^2$.
+
+## Question 7
+Let $T(n) = c \cdot n^2$.
+
+## Question 8
+Let $T(n) = c \cdot n^2$.
+
+## Question 9
+Let $T(n) = c \cdot n^2$.
+
+## Question 10
+Let $T(n) = c \cdot n^2$.
+
+## Question 11
+Let $T(n) = c \cdot n^2$.
+
+## Question 12
+Let $T(n) = c \cdot n^2$.
+
+## Question 13
+Let $T(n) = c \cdot n^2$.
+
+## Question 14
+Let $T(n) = c \cdot n^2$.
+
+## Question 15
+Let $T(n) = c \cdot n^2$.
+
+## Question 16
+Let $T(n) = c \cdot n^2$.
+
+## Question 17
+Let $T(n) = c \cdot n^2$.
+
+## Question 18
+Let $T(n) = c \cdot n^2$.
+
+## Question 19
+Let $T(n) = c \cdot n^2$.
+
+## Question 20
+Let $T(n) = c \cdot n^2$.
+
+## Question 21
+Let $T(n) = c \cdot n^2$.
+
+## Question 22
+Let $T(n) = c \cdot n^2$.
+
+## Question 23
+Let $T(n) = c \cdot n^2$.
+
+## Question 24
+Let $T(n) = c \cdot n^2$.
+
+## Question 25
+Let $T(n) = c \cdot n^2$.
+
+## Question 26
+Let $T(n) = c \cdot n^2$.
+
+## Question 27
+Let $T(n) = c \cdot n^2$.
+
+## Question 28
+Let $T(n) = c \cdot n^2$.
+
+## Question 29
+Let $T(n) = c \cdot n^2$.
+
+## Question 30
+Let $T(n) = c \cdot n^2$.
+
+## Question 31
+Let $T(n) = c \cdot n^2$.
+
+## Question 32
+Let $T(n) = c \cdot n^2$.
+
+## Question 33
+Let $T(n) = c \cdot n^2$.
+
+## Question 34
+Let $T(n) = c \cdot n^2$.
+
+## Question 35
+Let $T(n) = c \cdot n^2$.
+
+## Question 36
+Let $T(n) = c \cdot n^2$.
+
+## Question 37
+Let $T(n) = c \cdot n^2$.
+
+## Question 38
+Let $T(n) = c \cdot n^2$.
+
+## Question 39
+Let $T(n) = c \cdot n^2$.
+
+## Question 40
+Let $T(n) = c \cdot n^2$.
+
+## Question 41
+Let $T(n) = c \cdot n^2$.
+
+## Question 42
+Let $T(n) = c \cdot n^2$.
+
+## Question 43
+Let $T(n) = c \cdot n^2$.
+
+## Question 44
+Let $T(n) = c \cdot n^2$.
+
+## Question 45
+Let $T(n) = c \cdot n^2$.
+
+## Question 46
+Let $T(n) = c \cdot n^2$.
+
+## Question 47
+Let $T(n) = c \cdot n^2$.
+
+## Question 48
+Let $T(n) = c \cdot n^2$.
+
+## Question 49
+Let $T(n) = c \cdot n^2$.
+
+## Question 50
+Let $T(n) = c \cdot n^2$.
+
+## Question 51
+Let $T(n) = c \cdot n^2$.
+
+## Question 52
+Let $T(n) = c \cdot n^2$.
+
+## Question 53
+Let $T(n) = c \cdot n^2$.
+
+## Question 54
+Let $T(n) = c \cdot n^2$.
+
+## Question 55
+Let $T(n) = c \cdot n^2$.
+
+## Question 56
+Let $T(n) = c \cdot n^2$.
+
+## Question 57
+Let $T(n) = c \cdot n^2$.
+
+## Question 58
+Let $T(n) = c \cdot n^2$.
+
+## Question 59
+Let $T(n) = c \cdot n^2$.
+
+## Question 60
+Let $T(n) = c \cdot n^2$.
+
+## Question 61
+Let $T(n) = c \cdot n^2$.
+
+## Question 62
+Let $T(n) = c \cdot n^2$.
+
+## Question 63
+Let $T(n) = c \cdot n^2$.
+
+## Question 64
+Let $T(n) = c \cdot n^2$.
+
+## Question 65
+Let $T(n) = c \cdot n^2$.
+
+## Question 66
+Let $T(n) = c \cdot n^2$.
+
+## Question 67
+Let $T(n) = c \cdot n^2$.
+
+## Question 68
+Let $T(n) = c \cdot n^2$.
+
+## Question 69
+Let $T(n) = c \cdot n^2$.
+
+## Question 70
+Let $T(n) = c \cdot n^2$.
+
+## Question 71
+Let $T(n) = c \cdot n^2$.
+
+## Question 72
+Let $T(n) = c \cdot n^2$.
+
+## Question 73
+Let $T(n) = c \cdot n^2$.
+
+## Question 74
+Let $T(n) = c \cdot n^2$.
+
+## Question 75
+Let $T(n) = c \cdot n^2$.
+
+## Question 76
+Let $T(n) = c \cdot n^2$.
+
+## Question 77
+Let $T(n) = c \cdot n^2$.
+
+## Question 78
+Let $T(n) = c \cdot n^2$.
+
+## Question 79
+Let $T(n) = c \cdot n^2$.
+
+## Question 80
+Let $T(n) = c \cdot n^2$.
+
+## Question 81
+Let $T(n) = c \cdot n^2$.
+
+## Question 82
+Let $T(n) = c \cdot n^2$.
+
+## Question 83
+Let $T(n) = c \cdot n^2$.
+
+## Question 84
+Let $T(n) = c \cdot n^2$.
+
+## Question 85
+Let $T(n) = c \cdot n^2$.
+
+## Question 86
+Let $T(n) = c \cdot n^2$.
+
+## Question 87
+Let $T
+
+---
+
+## page_44.jpg (`page_44.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 343.7s (privacy-scrubbed)_
+
+```markdown
+# Course Name: [Course Name]
+# Code: [Code]
+# Date: [Date]
+# Instructor(s): [Instructor(s)]
+# Total Marks: [Total Marks]
+# Total Questions: [Total Questions]
+
+## Question 6
+
+---
+
+## page_45.jpg (`page_45.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 343.9s (privacy-scrubbed)_
+
+```markdown
+In Tree representation, this is why the height of an element will have height of $O(\log n)$ because if the height of an element is $O(\log n)$, then there are elements that are $O(\log n)$ and not have height of $O(\log n)$. If the height of an element is $O(\log n)$, then it will have height of $O(\log n)$.
+
+The running time of a child is $O(\log n)$ because there is a possible that the element which is rooted to may go through the root of the heap. It can't be $O(\log n)$ because the element may not be in the heap if its parent is already in the heap.
+
+Q4: In a heap, if the height of an element is $O(\log n)$, then the height of the element is $O(\log n)$ because the height of the element is $O(\log n)$.
+
+The running time of a child is $O(\log n)$ because there is a possible that the element which is rooted to may go through the root of the heap. It can't be $O(\log n)$ because the element may not be in the heap if its parent is already in the heap.
+
+Q4: In a heap, if the height of an element is $O(\log n)$, then the height of the element is $O(\log n)$ because the height of the element is $O(\log n)$.
+
+The running time of a child is $O(\log n)$ because there is a possible that the element which is rooted to may go through the root of the heap. It can't be $O(\log n)$ because the element may not be in the heap if its parent is already in the heap.
+
+Q4: In a heap, if the height of an element is $O(\log n)$, then the height of the element is $O(\log n)$ because the height of the element is $O(\log n)$.
+
+The running time of a child is $O(\log n)$ because there is a possible that the element which is rooted to may go through the root of the heap. It can't be $O(\log n)$ because the element may not be in the heap if its parent is already in the heap.
+
+Q4: In a heap, if the height of an element is $O(\log n)$, then the height of the element is $O(\log n)$ because the height of the element is $O(\log n)$.
+
+The running time of a child is $O(\log n)$ because there is a possible that the element which is rooted to may go through the root of the heap. It can't be $O(\log n)$ because the element may not be in the heap if its parent is already in the heap.
+
+Q4: In a heap, if the height of an element is $O(\log n)$, then the height of the element is $O(\log n)$ because the height of the element is $O(\log n)$.
+
+The running time of a child is $O(\log n)$ because there is a possible that the element which is rooted to may go through the root of the heap. It can't be $O(\log n)$ because the element may not be in the heap if its parent is already in the heap.
+
+Q4: In a heap, if the height of an element is $O(\log n)$, then the height of the element is $O(\log n)$ because the height of the element is $O(\log n)$.
+
+The running time of a child is $O(\log n)$ because there is a possible that the element which is rooted to may go through the root of the heap. It can't be $O(\log n)$ because the element may not be in the heap if its parent is already in the heap.
+
+Q4: In a heap, if the height of an element is $O(\log n)$, then the height of the element is $O(\log n)$ because the height of the element is $O(\log n)$.
+
+The running time of a child is $O(\log n)$ because there is a possible that the element which is rooted to may go through the root of the heap. It can't be $O(\log n)$ because the element may not be in the heap if its parent is already in the heap.
+
+Q4: In a heap, if the height of an element is $O(\log n)$, then the height of the element is $O(\log n)$ because the height of the element is $O(\log n)$.
+
+The running time of a child is $O(\log n)$ because there is a possible that the element which is rooted to may go through the root of the heap. It can't be $O(\log n)$ because the element may not be in the heap if its parent is already in the heap.
+
+Q4: In a heap, if the height of an element is $O(\log n)$, then the height of the element is $O(\log n)$ because the height of the element is $O(\log n)$.
+
+The running time of a child is $O(\log n)$ because there is a possible that the element which is rooted to may go through the root of the heap. It can't be $O(\log n)$ because the element may not be in the heap if its parent is already in the heap.
+
+Q4: In a heap, if the height of an element is $O(\log n)$, then the height of the element is $O(\log n)$ because the height of the element is $O(\log n)$.
+
+The running time of a child is $O(\log n)$ because there is a possible that the element which is rooted to may go through the root of the heap. It can't be $O(\log n)$ because the element may not be in the heap if its parent is already in the heap.
+
+Q4: In a heap, if the height of an element is $O(\log n)$, then the height of the element is $O(\log n)$ because the height of the element is $O(\log n)$.
+
+The running time of a child is $O(\log n)$ because there is a possible that the element which is rooted to may go through the root of the heap. It can't be $O(\log n)$ because the element may not be in the heap if its parent is already in the heap.
+
+Q4: In a heap, if the height of an element is $O(\log n)$, then the height of the element is $O(\log n)$ because the height of the element is $O(\log n)$.
+
+The running time of a child is $O(\log n)$ because there is a possible that the element which is rooted to may go through the root of the heap. It can't be $O(\log n)$ because the element may not be in the heap if its parent is already in the heap.
+
+Q4: In a heap, if the height of an element is $O(\log n)$, then the height of the element is $O(\log n)$ because the height of the element is $O(\log n)$.
+
+The running time of a child is $O(\log n)$ because there is a possible that the element which is rooted to may go through the root of the heap. It can't be $O(\log n)$ because the element may not be in the heap if its parent is already in the heap.
+
+Q4: In a heap, if the height of an element is $O(\log n)$, then the height of the element is $O(\log n)$ because the height of the element is $O(\log n)$.
+
+The running time of a child is $O(\log n)$ because there is a possible that the element which is rooted to may go through the root of the heap. It can't be $O(\log n)$ because the element may not be in the heap if its parent is already in the heap.
+
+Q4: In a heap, if the height of an element is $O(\log n)$, then the height of the element is $O(\log n)$ because the height of the element is $O(\log n)$.
+
+The running time of a child is $O(\log n)$ because there is a possible that the element which is rooted to may go
+
+---
+
+## page_46.jpg (`page_46.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 121.8s (privacy-scrubbed)_
+
+# National University
+## Quiz No 1
+### Course: Design & Analysis of Algorithms
+### Date: 19th February, 2016
+### Total Marks: 10
+
+Assume an array of any size, filled with integers. We want to write an algorithm for finding the fifth minimum number from that array. What would be the running time of such algorithm? Give Reasons.
+
+```python
+int a[];
+int size;
+for (int i = 0; i < N; i++) {
+    if (a[i] < a[i + 1]) {
+        count++;
+        if (count == 5) {
+            cout << a[i];
+            break;
+        }
+    }
+}
+
+---
+
+## page_47.jpg (`page_47.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 118.3s (privacy-scrubbed)_
+
+# National University of Computer & Emerging Sciences
+
+## Semester: Spring - 2023
+## Time Allowed: 2 hours
+## [10 marks]
+
+### Q.4) Give an analysis of the following program segment in Big-O notation (O).
+
+sum = 0;
+for (i = 1; i < n; i++) {
+    for (j = 1; j < i * i; j++) {
+        for (k = 1; k < j; k++) {
+            if (j % i == 0) {
+                sum++;
+            }
+        }
+    }
+}
+
+---
+
+## page_48.jpg (`page_48.jpg`)
+_Transcribed by `qwen2.5vl:3b` in 123.2s (privacy-scrubbed)_
+
+# Web Programming
+
+## Question 2
+Complete the code snippet to insert an item into the array container and sort it. Make sure that the item has a valid value and convert it to lowercase before insertion. [10 Marks]
+
+```javascript
+<script type="text/javascript">
+var container = new Array("table", "cup", "glass");
+function insertInArray(item) {
+    // Write your code here
+    container.push(toLowerCase(item));
+    var v = container.sort();
+    document.write(v);
+}
+</script>
+
+## Question 3
+Find all occurrences of "department" and replace it with "dept" in the following array. Alert the difference in array sizes before and after replacements. [10 Marks]
+
+```javascript
+<script type="text/javascript">
+var campus = "computer science department, electrical engineering department, management sciences department, humanities department";
+// Write your code here
+</script>

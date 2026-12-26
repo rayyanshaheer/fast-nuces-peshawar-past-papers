@@ -8,11 +8,11 @@ exam: Sessional_1
 instructors: ["Dr. Bilal Khan"]
 total_marks: 24
 pages: 2
-printed_header_verified: false
+printed_header_verified: true
 transcribed_by: qwen2.5vl:3b
 source_folder: "Sessional_1/2025_Fall_DrBilalKhan"
 raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2009-design-and-analysis-of-algorithms/2025-fall-sessional-1-bilal-khan"
-notes: ""
+notes: "Verified printed header: Fall 2025, Sessional I, Mon 22nd Sep 2025, 24 marks, 5 questions."
 sha256:
   - e37f0c972ee731f311b52982136e91d943e198f42ea17a32ed3fa185848791d2
   - aecee60f7f4595a0dd6ed5f773b22fcb386dc1491404824610873436ef3dc7d8

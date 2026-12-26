@@ -1,0 +1,297 @@
+{
+  "header": {
+    "title": "Analysis of Algorithms",
+    "exam_type": "Sessional-1",
+    "date": "Spring 2024",
+    "instructors": "Dr Awais Adnan",
+    "total_time": "01 hour",
+    "total_marks": "30",
+    "total_questions": "4",
+    "university": "National University",
+    "campus": "Peshawar Campus",
+    "course_code": "CS2009",
+    "program": "",
+    "semester": "Spring-2024",
+    "weightage": "15",
+    "student_fields_left": [
+      "Roll No",
+      "Section"
+    ],
+    "student_fields_right": [
+      "Student Signature"
+    ]
+  },
+  "sections": [
+    {
+      "heading": null,
+      "questions": [
+        {
+          "label": "Q1",
+          "prompt_latex": "Consider the following figure where the solid line is the function and the dotted lines are the asymptotic notations.",
+          "marks": null,
+          "time_hint": null,
+          "clo_tag": "CLO2",
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": [
+            {
+              "type": "subparts",
+              "style": "a)",
+              "items": [
+                "What is the notation shown in the dotted line with large dots, mention $n_0$ (approximately) in this case.",
+                "Which notation is represented with the small dots, also mention $n_0$ (approximately) in this case.",
+                "What notation is represented if both the dotted lines are considered together. What will be approximate $n_0$ in this case.",
+                "Explain the significance of these notations in analyzing algorithms for both time and space."
+              ],
+              "marks": [
+                "2",
+                "2",
+                "2",
+                "4"
+              ]
+            },
+            {
+              "type": "figure",
+              "mode": "crop_clean",
+              "source_page_idx": 0,
+              "norm_box": [
+                0.3,
+                0.37,
+                0.67,
+                0.56
+              ],
+              "width_frac": 0.55,
+              "caption": "Shadow-flattened diagram cropped from original Sessional-1 scan"
+            }
+          ]
+        },
+        {
+          "label": "Q2",
+          "prompt_latex": "Calculate the time complexity (big-O) of the following codes.",
+          "marks": "5",
+          "time_hint": null,
+          "clo_tag": "CLO1",
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": [
+            {
+              "type": "subparts",
+              "style": "a)",
+              "items": [
+                "\\texttt{for i = n; i >= 1; i = i - 2}",
+                "\\texttt{for i = 1; i <= n; i = i * 2}",
+                "\\texttt{for i = 1; i >= 2 * n; i++}"
+              ]
+            },
+            {
+              "type": "code",
+              "align": "left",
+              "code": "k = 2\nfor i = 1; i <= k; i++\n    for j = 1; j <= i; j++\n        for k = 100; k <= 200; k++\n            statement;"
+            }
+          ]
+        },
+        {
+          "label": "Q3",
+          "prompt_latex": "Write a pseudo code to sort a data of size $N$ using bubble-sort and selection-sort. And calculate the complexity of the two codes.",
+          "marks": "5 + 5",
+          "time_hint": null,
+          "clo_tag": "CLO3",
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": []
+        },
+        {
+          "label": "Q4",
+          "prompt_latex": "Consider the following code, analyze the time complexity of the code by inspecting each statement. What is the time complexity of the function (best, worse and average).",
+          "marks": "5",
+          "time_hint": null,
+          "clo_tag": "CLO2",
+          "subitems": [],
+          "table_headers": null,
+          "table_rows": null,
+          "code_block": null,
+          "figure_path": null,
+          "tikz_code": null,
+          "blocks": [
+            {
+              "type": "page_break"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "#",
+                "Code",
+                "Complexity"
+              ],
+              "rows": [
+                [
+                  "1.",
+                  "\\textbf{Function BuildBinaryTree(arr)}",
+                  ""
+                ],
+                [
+                  "2.",
+                  "\\quad If arr Is Empty Then Return Null // Base Case: empty array",
+                  ""
+                ],
+                [
+                  "3.",
+                  "",
+                  ""
+                ],
+                [
+                  "4.",
+                  "\\quad root = New Node(arr[0]) // Create node at index 0 as the root",
+                  ""
+                ],
+                [
+                  "5.",
+                  "\\quad queue = Queue() // Initialize a queue to store new nodes",
+                  ""
+                ],
+                [
+                  "6.",
+                  "\\quad queue.Enqueue(root) // Enqueue the root node",
+                  ""
+                ],
+                [
+                  "7.",
+                  "",
+                  ""
+                ],
+                [
+                  "8.",
+                  "\\quad i = 1 // Index for traversal through the array",
+                  ""
+                ],
+                [
+                  "9.",
+                  "\\quad While Not queue.IsEmpty() Do",
+                  ""
+                ],
+                [
+                  "10.",
+                  "\\quad\\quad current\\_node = queue.Dequeue() // Dequeue the front element",
+                  ""
+                ],
+                [
+                  "11.",
+                  "",
+                  ""
+                ],
+                [
+                  "12.",
+                  "\\quad\\quad If 2 * i - 1 <= Length(arr) And arr[2*i-1] != null Then",
+                  ""
+                ],
+                [
+                  "13.",
+                  "\\quad\\quad\\quad left\\_child = New Node(arr[2*i-1])",
+                  ""
+                ],
+                [
+                  "14.",
+                  "\\quad\\quad\\quad AddChildToNode(current\\_node, left\\_child)",
+                  ""
+                ],
+                [
+                  "15.",
+                  "\\quad\\quad\\quad queue.Enqueue(left\\_child)",
+                  ""
+                ],
+                [
+                  "16.",
+                  "\\quad\\quad EndIf",
+                  ""
+                ],
+                [
+                  "17.",
+                  "",
+                  ""
+                ],
+                [
+                  "18.",
+                  "\\quad\\quad i++",
+                  ""
+                ],
+                [
+                  "19.",
+                  "\\quad\\quad If 2 * i <= Length(arr) And arr[2*i] != null Then",
+                  ""
+                ],
+                [
+                  "20.",
+                  "\\quad\\quad\\quad right\\_child = New Node(arr[2*i])",
+                  ""
+                ],
+                [
+                  "21.",
+                  "\\quad\\quad\\quad AddChildToNode(current\\_node, right\\_child)",
+                  ""
+                ],
+                [
+                  "22.",
+                  "\\quad\\quad\\quad queue.Enqueue(right\\_child)",
+                  ""
+                ],
+                [
+                  "23.",
+                  "\\quad\\quad EndIf",
+                  ""
+                ],
+                [
+                  "24.",
+                  "",
+                  ""
+                ],
+                [
+                  "25.",
+                  "\\quad\\quad i++",
+                  ""
+                ],
+                [
+                  "26.",
+                  "\\quad EndWhile",
+                  ""
+                ],
+                [
+                  "27.",
+                  "\\textbf{End Function}",
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "preset": "fast_classic_letterhead",
+    "font_family": "serif",
+    "font_size_pt": 10,
+    "columns": 1,
+    "show_logos": true,
+    "logo_left_path": null,
+    "logo_right_path": null,
+    "note_title": "NOTE:",
+    "note_lines": [
+      "Attempt all questions."
+    ],
+    "do_not_write_line": false,
+    "footer_text": "Page \\thepage\\ of \\numpages"
+  },
+  "page_footer": "Page \\thepage\\ of \\numpages"
+}

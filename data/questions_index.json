@@ -1035,6 +1035,20 @@
   },
   {
     "course": "CS2009",
+    "paper_slug": "legacy-quiz-old",
+    "year": 2018,
+    "semester": "Spring",
+    "exam": "Quiz",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": true,
+    "label": "Question 1",
+    "path": "courses/CS2009-design-and-analysis-of-algorithms/papers/legacy-quiz-old/paper.md",
+    "snippet": "### Question 1 Prove mathematically the time complexity of given $f(n)$ found from some algorithm: $7n^2 + 100n + 210$"
+  },
+  {
+    "course": "CS2009",
     "paper_slug": "legacy-sessional-2-old",
     "year": 2017,
     "semester": "Spring",

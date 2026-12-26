@@ -5,6 +5,9 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: write
+
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -15,3 +18,27 @@ jobs:
           python-version: "3.12"
       - name: Validate meta.yaml schema and rebuild indices
         run: python3 scripts/validate_and_index.py
+      - name: Publish live index branch
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          rm -rf /tmp/idx-repo
+          if git ls-remote --exit-code --heads origin index >/dev/null 2>&1; then
+            git clone --depth 1 --branch index "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/idx-repo
+          else
+            mkdir -p /tmp/idx-repo
+            git -C /tmp/idx-repo init -b index
+            git -C /tmp/idx-repo remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          fi
+          mkdir -p /tmp/idx-repo/data
+          cp data/catalog.json data/questions_index.json /tmp/idx-repo/data/
+          cd /tmp/idx-repo
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/catalog.json data/questions_index.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update live catalog & questions index (${GITHUB_SHA::7})"
+            git push origin HEAD:refs/heads/index
+          fi

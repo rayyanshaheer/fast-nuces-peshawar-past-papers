@@ -12,7 +12,7 @@ printed_header_verified: false
 transcribed_by: qwen2.5vl:3b
 source_folder: "Unknowns_Legacy/Finals_Old"
 raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2009-design-and-analysis-of-algorithms/legacy-final-old"
-notes: "Distinct legacy Final exam; shares 9 verbatim questions with Spring 2022 Final."
+notes: "Distinct legacy Final exam; shares 9 verbatim questions with Spring 2022 Final. No institutional letterhead header on page 1 (starts at NOTE / Q.1), so printed_header_verified remains false."
 sha256:
   - 072c2ea235a60b7fe012604296bcc359e989b3887b62cc76e1ba91d3c8a2d734
   - 76b8283bfc602acf1d8aa93cf2ef341c0dcd088a295fde45f9634cca67ee3e7e

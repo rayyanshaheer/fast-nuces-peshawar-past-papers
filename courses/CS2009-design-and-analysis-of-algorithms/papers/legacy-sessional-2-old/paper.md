@@ -9,7 +9,7 @@ _Transcribed by `qwen2.5vl:3b` (privacy-scrubbed; handwritten solutions removed)
 ### Examination Information
 - **Program:** CS13 A & B
 - **Semester:** Spring 2017
-- **Time Allowed:** 2 hours
+- **Time Allowed:** 1 hour
 - **Course:** Design & Analysis of Algorithms
 - **Instructor:** Mr. Fazl-e-Basit
 - **Exam Type:** Sessional - II

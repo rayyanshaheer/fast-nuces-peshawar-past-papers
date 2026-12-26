@@ -8,11 +8,11 @@ exam: Sessional_2
 instructors: ["Mr. Fazl-e-Basit"]
 total_marks: 30
 pages: 4
-printed_header_verified: false
+printed_header_verified: true
 transcribed_by: qwen2.5vl:3b
 source_folder: "Unknowns_Legacy/S2_Old"
 raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2009-design-and-analysis-of-algorithms/legacy-sessional-2-old"
-notes: "Legacy 4-page Sessional 2."
+notes: "Legacy 4-page Sessional 2 (CS13 A & B, Mr. Fazl-e-Basit, Time: 1 hour, 30 marks, Weightage: 15%). Template typo on scan: printed Semester Spring - 2017 with Date 4th April, 2019."
 sha256:
   - 372af015f81fc43286791faba702ceb3d0f2d88c4afcc8c5de3c8efe4657e755
   - 1eed926cb3f227c901b77610c24ad3174a4cf4b541c4c6bd58312f8ed4c530b1

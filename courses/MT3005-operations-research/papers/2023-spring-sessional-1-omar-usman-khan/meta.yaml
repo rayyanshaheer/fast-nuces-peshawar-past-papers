@@ -1,0 +1,17 @@
+course: MT3005
+title: Operations Research
+campus: Peshawar
+slug: 2023-spring-sessional-1-omar-usman-khan
+source_scan_slug: 2023-spring
+year: 2023
+semester: Spring
+exam: Sessional_1
+instructors: ["Dr. Omar Usman Khan"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT3005-operations-research/2023-spring"
+notes: ""
+sha256:
+  - bf2eb6f35830df1dae771ccb00b85d8091bf36fbfe44e08026237a923d4c2975

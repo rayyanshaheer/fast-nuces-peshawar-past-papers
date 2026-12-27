@@ -1,0 +1,16 @@
+course: AI2002
+title: Artificial Intelligence
+campus: Peshawar
+slug: 2022-sessional-2
+year: 2022
+semester: Spring
+exam: Sessional_2
+instructors: ["Dr. Hafeez ur Rehman"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI2002-artificial-intelligence/2022-sessional-2"
+notes: ""
+sha256:
+  - eabe712338bc673370292a17455a102268a188e03e54f0cb9bdd5719e7f8fe0c

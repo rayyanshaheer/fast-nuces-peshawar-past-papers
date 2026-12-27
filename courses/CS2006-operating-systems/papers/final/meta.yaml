@@ -1,0 +1,23 @@
+course: CS2006
+title: Operating Systems
+campus: Peshawar
+slug: final
+year: null
+semester: Spring
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 8
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2006-operating-systems/final"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 11ede21422c204bacd904463d3d80503801825bad3c276f9dd07b71deef5e586
+  - c79c494f066968b7c61aef8dd99060ae00749281df2459e59f52bcae0e4b1469
+  - 1f6df980961904b7e8bb108085464b4678cb7fe6e4915517ef053c884be81ea8
+  - 552b5f405a21299ef8e00645fa5b82e6ce67a3a08a74c85f77209317b03d5f02
+  - c4b7cbb2359a2ffa386505acb0fb22ed165f75ba52814bbdc2c04342d5087a68
+  - 9d28efae239fcc44362a2a474d40d71ff4b91e02b8196a585feed08b7e1e2745
+  - d4e765812905dfd38cb49bd38b9bb90d33404ef79101d30279469959b5bde599
+  - dae72d34f4a21619407c1ca120c5900395819e504f321e3a53e40e01842d2b97

@@ -1,0 +1,19 @@
+course: CS2006
+title: Operating Systems
+campus: Peshawar
+slug: 2025-spring-final-muhammad-amin
+source_scan_slug: 2025-spring-final
+year: 2025
+semester: Spring
+exam: Final
+instructors: ["Dr. Muhammad Amin"]
+total_marks: 80
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2006-operating-systems/2025-spring-final"
+notes: ""
+sha256:
+  - 2038e6a7708e28edd2dba77c01276aa5cc08729ce47eb817cb5a4c04cae0e01e
+  - 793d648c6688fcc0b81e14f5a64030eadbe1a2c8720a2b0191b3c209d56e2e45
+  - d04f43d0330ee797c7b867ce5bc36910aba909fa29e4778fd93aa39a1b6b80e3

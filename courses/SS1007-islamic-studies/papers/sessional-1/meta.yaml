@@ -1,0 +1,17 @@
+course: SS1007
+title: Islamic Studies
+campus: Peshawar
+slug: sessional-1
+year: null
+semester: Unknown
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1007-islamic-studies/sessional-1"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - dd61d094f2e1e6a3afd5c9c0e0b1335b34a217704dbda0a88beaf759d992e784
+  - 01dfa310b915612a8f31bcb84b68fbd45924e3e713b6ba88d36a052e4698a48e

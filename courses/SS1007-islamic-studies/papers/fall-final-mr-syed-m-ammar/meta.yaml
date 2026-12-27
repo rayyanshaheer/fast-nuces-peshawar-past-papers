@@ -1,0 +1,16 @@
+course: SS1007
+title: Islamic Studies
+campus: Peshawar
+slug: fall-final-mr-syed-m-ammar
+year: null
+semester: Fall
+exam: Final
+instructors: ["Mr. Syed M Ammar"]
+total_marks: 50
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1007-islamic-studies/fall-final-mr-syed-m-ammar"
+notes: ""
+sha256:
+  - 907e91af3dc5fa38f42b50aee0a266688974311d1b59f7f011098284aa529111

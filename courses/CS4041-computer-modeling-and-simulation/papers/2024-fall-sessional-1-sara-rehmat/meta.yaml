@@ -1,0 +1,18 @@
+course: CS4041
+title: Computer Modeling And Simulation
+campus: Peshawar
+slug: 2024-fall-sessional-1-sara-rehmat
+source_scan_slug: 2024-fall
+year: 2024
+semester: Fall
+exam: Sessional_1
+instructors: ["Sara Rehmat"]
+total_marks: 30
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4041-computer-modeling-and-simulation/2024-fall"
+notes: ""
+sha256:
+  - 4448ec8fe060f4d5f71259337d65dde4b138f584ebcf7d0a60843bb62b34e2aa
+  - 72738c292364e23bdc35c916fb052faadb46e3dccfe32046718170168ac76846

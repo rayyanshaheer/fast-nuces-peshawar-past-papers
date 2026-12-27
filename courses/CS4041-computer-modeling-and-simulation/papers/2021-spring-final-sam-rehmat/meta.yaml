@@ -1,0 +1,19 @@
+course: CS4041
+title: Computer Modeling And Simulation
+campus: Peshawar
+slug: 2021-spring-final-sam-rehmat
+source_scan_slug: final
+year: 2021
+semester: Spring
+exam: Final
+instructors: ["Name: Sam Rehmat"]
+total_marks: 65
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4041-computer-modeling-and-simulation/final"
+notes: ""
+sha256:
+  - 8965792b35c8f6a7a24b1893928eac55fa7efdde28791fd5c252544b15de18ba
+  - 784037cd5774de59cf28eb0fe56b992a3e448945aec132880f41c77e976fb266
+  - 9db05f425b8cdf44322331c9d6c5ad9333e07a57de24bc7aaef306f1699e331c

@@ -1,0 +1,17 @@
+course: CS1002
+title: Programming Fundamentals
+campus: Peshawar
+slug: 2026-final
+year: 2026
+semester: Unknown
+exam: Final
+instructors: ["Syed Muhammad Behram Shah"]
+total_marks: 60
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2026-final"
+notes: ""
+sha256:
+  - 6337a6ae54e057f3b23c4db8402d45bd137737a930350038d7e49d3f2a12139f
+  - 963103d2bcfde74cf6dc0fecce885820adb94d23038afd22d7b9297f51b32a0a

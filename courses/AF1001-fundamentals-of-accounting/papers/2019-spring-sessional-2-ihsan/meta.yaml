@@ -1,0 +1,19 @@
+course: AF1001
+title: Fundamentals Of Accounting
+campus: Peshawar
+slug: 2019-spring-sessional-2-ihsan
+source_scan_slug: sessional-2
+year: 2019
+semester: Spring
+exam: Sessional_2
+instructors: ["Ihsan"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AF1001-fundamentals-of-accounting/sessional-2"
+notes: ""
+sha256:
+  - d0fb045448d159377ea5aa68e1c52cfeed173c92dadeca98d19dc48e5a8b7ee3
+  - 04089d92db78972b404b757c869909eb5855cdd618834bf8c7a662925e7a96fa
+  - 61f0bb356658dd6f7c5d8bd06eec2fe0d088d71199a247e58449ff8ae17848da

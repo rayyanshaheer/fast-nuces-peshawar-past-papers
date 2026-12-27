@@ -1,0 +1,18 @@
+course: AF1001
+title: Fundamentals Of Accounting
+campus: Peshawar
+slug: 2024-fall-sessional-1-sami-ullah
+source_scan_slug: 2024-fall
+year: 2024
+semester: Fall
+exam: Sessional_1
+instructors: ["Mr. Sami Ullah"]
+total_marks: 30
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AF1001-fundamentals-of-accounting/2024-fall"
+notes: ""
+sha256:
+  - 0d04588610a53dd661db22e62106d004df27a4591a6c14430f268bca77505efb
+  - 2e0a6bb717c70613a4d6068693d3f3b59e00a3da1aed760ab9a640868cb41c3b

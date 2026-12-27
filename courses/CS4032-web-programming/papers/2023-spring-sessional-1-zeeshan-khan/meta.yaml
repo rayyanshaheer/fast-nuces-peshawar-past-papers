@@ -1,0 +1,17 @@
+course: CS4032
+title: Web Programming
+campus: Peshawar
+slug: 2023-spring-sessional-1-zeeshan-khan
+source_scan_slug: 2023-spring
+year: 2023
+semester: Spring
+exam: Sessional_1
+instructors: ["Name: Zeeshan Khan"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4032-web-programming/2023-spring"
+notes: ""
+sha256:
+  - 0bac062e33665aee445f3387f84465e31b4b744e308b4ab4350b29f7c6f667f6

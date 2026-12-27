@@ -1,0 +1,20 @@
+course: CS4032
+title: Web Programming
+campus: Peshawar
+slug: sessional-1
+year: null
+semester: Unknown
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: null
+pages: 5
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4032-web-programming/sessional-1"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 5470d4047c2f0bdb30ea2d8b2e4760a906976ee7d6ec0cece379b3950de6d617
+  - 0c8ababa94c44692d2a350634d02140740f5247bd7b00d6c925571de0df19fd3
+  - 7f66f29f6be378a085559fd1e1048722b59c5ef508fc448cfa64501a75807813
+  - 771ae05d2338df9adc34b8d18b93b2e6cb4fa434c555144529477b89248130c6
+  - 766e37f77bc2c01cbb5520487bdc97d772a02605c8e1111e9db60f53df369207

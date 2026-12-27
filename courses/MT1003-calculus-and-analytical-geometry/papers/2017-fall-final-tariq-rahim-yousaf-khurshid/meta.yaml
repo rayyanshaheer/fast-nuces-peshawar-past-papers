@@ -1,0 +1,19 @@
+course: MT1003
+title: Calculus And Analytical Geometry
+campus: Peshawar
+slug: 2017-fall-final-tariq-rahim-yousaf-khurshid
+source_scan_slug: final
+year: 2017
+semester: Fall
+exam: Final
+instructors: ["Dr. Tariq Rahim, Mr. Yousaf Khurshid"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1003-calculus-and-analytical-geometry/final"
+notes: ""
+sha256:
+  - d4c44a45be1d74ce9d1d5e6de7f5d3d0c92e3d41eab793a38e9eebb98bbe2fe4
+  - 7fb082074842d56103c14b4f7abbac357694f71c8ed5b67256bd4a76cedcf6fd
+  - db42a5694a59a55b01402fe51d39ad368f925c2441782dcafdea059c16bac1c0

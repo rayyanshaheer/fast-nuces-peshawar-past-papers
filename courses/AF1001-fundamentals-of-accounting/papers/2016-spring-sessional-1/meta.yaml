@@ -1,0 +1,17 @@
+course: AF1001
+title: Fundamentals Of Accounting
+campus: Peshawar
+slug: 2016-spring-sessional-1
+source_scan_slug: 2016-spring
+year: 2016
+semester: Spring
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AF1001-fundamentals-of-accounting/2016-spring"
+notes: ""
+sha256:
+  - a7b519e77a130da49fa4eae0163a5e4ab32234507388417bc797519417df25db

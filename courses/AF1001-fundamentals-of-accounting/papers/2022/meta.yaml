@@ -1,0 +1,20 @@
+course: AF1001
+title: Fundamentals Of Accounting
+campus: Peshawar
+slug: 2022
+source_scan_slug: 2022
+year: 2022
+semester: Fall
+exam: Final
+instructors: ["Dr. Ihsan"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AF1001-fundamentals-of-accounting/2022"
+notes: ""
+sha256:
+  - 3d86dcd0ffbc484a14233d8050b7a90a6930d9ed81daf8c4f05d9e3a3119c0f1
+  - f7d1836c9cbf69efab476a8edc1e7c6b9fe8c2afe090ba755d12cda9fad5d462
+  - 2fb63631efb068e643d444203d957546285424772d9d8b1e9466ad69b121aa27
+  - 482f37c2d9c12586392bab3edbe4f79a476dc4dc143a131b04b4bb36c86603dc

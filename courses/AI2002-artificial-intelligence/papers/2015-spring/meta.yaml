@@ -1,0 +1,17 @@
+course: AI2002
+title: Artificial Intelligence
+campus: Peshawar
+slug: 2015-spring
+source_scan_slug: 2015-spring
+year: 2015
+semester: Spring
+exam: Sessional_2
+instructors: ["Dr. Hafeez"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI2002-artificial-intelligence/2015-spring"
+notes: ""
+sha256:
+  - 5c3b244a9aad096a134087e06641272d874ca11d6ae333e18b76f113ccc201ef

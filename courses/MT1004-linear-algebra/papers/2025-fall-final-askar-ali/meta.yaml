@@ -1,0 +1,18 @@
+course: MT1004
+title: Linear Algebra
+campus: Peshawar
+slug: 2025-fall-final-askar-ali
+source_scan_slug: 2025-fall-final
+year: 2025
+semester: Fall
+exam: Final
+instructors: ["Dr. Askar Ali"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1004-linear-algebra/2025-fall-final"
+notes: ""
+sha256:
+  - cbece63e199ef8bf011f276b5897f90068b9684c09f340a9a37682a420e96a0c
+  - 5100c503996d8a9a90277aa28eaae35f2142404c3a596700650f5ed54d01d39c

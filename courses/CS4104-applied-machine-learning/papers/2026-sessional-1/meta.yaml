@@ -1,0 +1,17 @@
+course: CS4104
+title: Applied Machine Learning
+campus: Peshawar
+slug: 2026-sessional-1
+year: 2026
+semester: Unknown
+exam: Sessional_1
+instructors: ["Mr. shoaib khan"]
+total_marks: 35
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4104-applied-machine-learning/2026-sessional-1"
+notes: ""
+sha256:
+  - 774b5283c936c99cd8bfa367a5b4c15271db41055d03a9a36d41e218ed3908a5
+  - 5c64aa3155b266839d4bc04266e219a51ba76756a9bbfe7ffb90e96c26ba40e8

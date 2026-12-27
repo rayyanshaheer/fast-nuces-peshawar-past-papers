@@ -1,0 +1,16 @@
+course: MT1004
+title: Linear Algebra
+campus: Peshawar
+slug: sessional-2
+year: null
+semester: Unknown
+exam: Sessional_2
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1004-linear-algebra/sessional-2"
+notes: ""
+sha256:
+  - 946e1bf9753f1f77b7eba74b6c6f6ee1ed4f0e25a7a48966f3a239e781527be4

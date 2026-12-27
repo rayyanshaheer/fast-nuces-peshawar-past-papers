@@ -1,0 +1,17 @@
+course: SS1012
+title: Functional English
+campus: Peshawar
+slug: 2022-final
+year: 2022
+semester: Fall
+exam: Final
+instructors: ["Name: Noreen Shun & Sana Gul"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/2022-final"
+notes: ""
+sha256:
+  - 0835fca7652e5ea0d60d1879b3ea390dedbde341928b3756e7e577c247658811
+  - b1d83d011d32fa5b43cf16031c23df48ed381b499422d8ebc22a6ad48daaa085

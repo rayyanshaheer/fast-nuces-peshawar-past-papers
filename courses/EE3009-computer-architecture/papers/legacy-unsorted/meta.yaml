@@ -1,0 +1,18 @@
+course: EE3009
+title: Computer Architecture
+campus: Peshawar
+slug: legacy-unsorted
+year: null
+semester: Unknown
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE3009-computer-architecture/legacy-unsorted"
+notes: ""
+sha256:
+  - 858fc201c7933351592c924a7169e141cbc6a6e169678de122e0a366215a5f7c
+  - 4b31fd4290c62663d849c7b622eb3c6b8f40f4b24d6c3bbc60f7f557d611e608
+  - 5f10d2a7de42c309b26e7fab332796c2e365cd6cbf67bd55353e36562131b75d

@@ -1,0 +1,16 @@
+course: AI2002
+title: Artificial Intelligence
+campus: Peshawar
+slug: 2026-final
+year: 2026
+semester: Spring
+exam: Final
+instructors: ["Unknown"]
+total_marks: 80
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI2002-artificial-intelligence/2026-final"
+notes: ""
+sha256:
+  - ad45b90a25e6f27794d93f7099848fc0ebe59ed14ee2dc7777a55553030cff95

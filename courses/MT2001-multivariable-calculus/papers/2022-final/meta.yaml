@@ -1,0 +1,17 @@
+course: MT2001
+title: Multivariable Calculus
+campus: Peshawar
+slug: 2022-final
+year: 2022
+semester: Unknown
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2001-multivariable-calculus/2022-final"
+notes: ""
+sha256:
+  - ceec7e13457d6df0521c60c2ba03053b2c87bd38b4509e0427df63b8965c58be
+  - bba69b92c30c934222a9625fe9aa755360a267ac00d9bec0f20e917defb87c5a

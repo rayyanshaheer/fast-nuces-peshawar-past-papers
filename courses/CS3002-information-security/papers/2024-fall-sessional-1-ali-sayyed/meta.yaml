@@ -1,0 +1,18 @@
+course: CS3002
+title: Information Security
+campus: Peshawar
+slug: 2024-fall-sessional-1-ali-sayyed
+source_scan_slug: 2024-fall
+year: 2024
+semester: Fall
+exam: Sessional_1
+instructors: ["Dr. Ali Sayyed"]
+total_marks: 30
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3002-information-security/2024-fall"
+notes: ""
+sha256:
+  - 9829c77970dd2a0a0e4f60f5c00a58a1e29f77a02b83072732f8af6d78ceca10
+  - 585cdafba6fad16663235504d1c55c411bbcb4a7abd1b0f4f2d97ba6a85000bf

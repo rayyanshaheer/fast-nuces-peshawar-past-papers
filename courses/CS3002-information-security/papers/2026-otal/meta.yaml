@@ -1,0 +1,16 @@
+course: CS3002
+title: Information Security
+campus: Peshawar
+slug: 2026-otal
+year: 2026
+semester: Unknown
+exam: Sessional_2
+instructors: ["Dr. Muhammad Amin, Ms. Sanaa Jeehan"]
+total_marks: 45
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3002-information-security/2026-otal"
+notes: ""
+sha256:
+  - 4f0c3e949a0509c11b4467446fbcbbdef6b82c1e40a80595b3c484c6a3d0c295

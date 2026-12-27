@@ -1,0 +1,17 @@
+course: CS2006
+title: Operating Systems
+campus: Peshawar
+slug: sessional-1
+year: null
+semester: Spring
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2006-operating-systems/sessional-1"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 9d6d09d82b555a3e3e3f70330aa1af3afd922d2f4ad62265a964ef1ff45b02f0
+  - d91e2e06f0004615a8e1c634726cf0a8609e463ef4b5463c69479e5b001d5fc2

@@ -1,0 +1,16 @@
+course: CS2006
+title: Operating Systems
+campus: Peshawar
+slug: 2022-spring-sessional-2
+year: 2022
+semester: Spring
+exam: Sessional_2
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2006-operating-systems/2022-spring-sessional-2"
+notes: ""
+sha256:
+  - 005e92d9a9dc1a7be305bb12ce75a006e0a84b388c07b439e62ecabda99f6881

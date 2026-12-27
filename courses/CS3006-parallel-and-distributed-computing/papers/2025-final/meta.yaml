@@ -1,0 +1,18 @@
+course: CS3006
+title: Parallel And Distributed Computing
+campus: Peshawar
+slug: 2025-final
+year: 2025
+semester: Spring
+exam: Final
+instructors: ["Dr. Ali Sayyed"]
+total_marks: 100
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3006-parallel-and-distributed-computing/2025-final"
+notes: ""
+sha256:
+  - 825eb12571c23a03a449632d936c8840d33b782519ee2711240dafc97532cc91
+  - 8b820a9da5551699b40fb0770b6f4f764fe2a05b4db0061df6ce649cb0698136
+  - 637ea06ba6fe7bafe0c5919b1ad23a56d72913ad63758b91432216ac910d7f5a

@@ -1,0 +1,16 @@
+course: EE2003
+title: Computer Organization And Assembly Language
+campus: Peshawar
+slug: 2026-fall-final
+year: 2026
+semester: Fall
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE2003-computer-organization-and-assembly-language/2026-fall-final"
+notes: ""
+sha256:
+  - ab860689c8e628f6b23d4a145a54900c5f836465da0e98e496a030acc429373e

@@ -1,0 +1,20 @@
+course: CS1001
+title: Introduction To Computing
+campus: Peshawar
+slug: sessional-1
+year: null
+semester: Unknown
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: null
+pages: 5
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1001-introduction-to-computing/sessional-1"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 61308f41169ec0fff56383854077d3b458472b92b9be1ef68c275e4e1eeb668c
+  - e6a3a6e49527df52c5df29fc3197e39a393f672177336c4be643a4afbee9f163
+  - 5032d7b2fbe36f6f41ffd8db0f2ec1e9013200b2b82ea6003c467ff0f82e3c9c
+  - f186c5f7068ab4c42df316681383ff5a5f2e9c6b79a7630e43b066a661cb9e2b
+  - e58ae03bfafe84d573e76bc7aa6cd1f3ec33ed702064650b0ba188411fba56dd

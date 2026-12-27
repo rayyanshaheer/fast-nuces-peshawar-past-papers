@@ -1,0 +1,17 @@
+course: MT1004
+title: Linear Algebra
+campus: Peshawar
+slug: 2026-fall-sessional-1-askar-ali
+source_scan_slug: 2026-fall-sessional-1
+year: 2026
+semester: Fall
+exam: Sessional_1
+instructors: ["Dr. Askar Ali"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1004-linear-algebra/2026-fall-sessional-1"
+notes: ""
+sha256:
+  - af81e001c5e6fa656b91dbad6ee53e354c124ca23da132f2db285262f8a5aedb

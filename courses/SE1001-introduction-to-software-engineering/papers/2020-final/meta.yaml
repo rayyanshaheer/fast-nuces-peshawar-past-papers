@@ -1,0 +1,19 @@
+course: SE1001
+title: Introduction To Software Engineering
+campus: Peshawar
+slug: 2020-final
+year: 2020
+semester: Unknown
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE1001-introduction-to-software-engineering/2020-final"
+notes: ""
+sha256:
+  - 91f2cde9c1d7c1263d70677cfee9b6609e94a5a593aa1a541c1a959aba3c0d3b
+  - f181049d4dca105dcc0675f846e491fc6987cce655adc42ede4301e0ac6236df
+  - 0ea605197fd33c51ed1a9f56f687d1d575bb3717ceead1d64c412dd01990b53c
+  - f0ed32d31bde7b4ab178d26ded772ada0f71b3c94fce39419b0f34e7eee57355

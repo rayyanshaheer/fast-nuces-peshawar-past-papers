@@ -1,0 +1,17 @@
+course: SE1001
+title: Introduction To Software Engineering
+campus: Peshawar
+slug: 2021-spring-final-usama-musharaf
+source_scan_slug: 2021-spring-final
+year: 2021
+semester: Spring
+exam: Final
+instructors: ["Name: Usama Musharaf"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE1001-introduction-to-software-engineering/2021-spring-final"
+notes: ""
+sha256:
+  - 17b3cb5a77a6754dd808ec75264980dcebf5c491b11f55a7063dd57a15b9f50a

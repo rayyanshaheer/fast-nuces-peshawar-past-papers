@@ -1,0 +1,17 @@
+course: SE1001
+title: Introduction To Software Engineering
+campus: Peshawar
+slug: 2020-spring-final-sara-rehmat
+source_scan_slug: 2020-spring-final
+year: 2020
+semester: Spring
+exam: Final
+instructors: ["Name: Sara Rehmat"]
+total_marks: 55
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE1001-introduction-to-software-engineering/2020-spring-final"
+notes: ""
+sha256:
+  - 147f4e4899c858f79b4144219175a39bbc1c5180f74775621cd0fb4be91b9312

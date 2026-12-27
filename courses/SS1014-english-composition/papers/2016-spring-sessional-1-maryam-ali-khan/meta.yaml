@@ -1,0 +1,17 @@
+course: SS1014
+title: English Composition
+campus: Peshawar
+slug: 2016-spring-sessional-1-maryam-ali-khan
+source_scan_slug: legacy-unsorted
+year: 2016
+semester: Spring
+exam: Sessional_1
+instructors: ["Ms. Maryam Ali Khan"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1014-english-composition/legacy-unsorted"
+notes: ""
+sha256:
+  - 4d7e1d523810f89830f105a08d4a8836a16bacd6d8016908af41caa0baac755f

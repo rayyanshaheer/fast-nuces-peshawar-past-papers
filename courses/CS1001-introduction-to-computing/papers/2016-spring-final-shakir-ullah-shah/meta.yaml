@@ -1,0 +1,17 @@
+course: CS1001
+title: Introduction To Computing
+campus: Peshawar
+slug: 2016-spring-final-shakir-ullah-shah
+source_scan_slug: 2016-spring
+year: 2016
+semester: Spring
+exam: Final
+instructors: ["Shakir Ullah Shah"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1001-introduction-to-computing/2016-spring"
+notes: ""
+sha256:
+  - ae459451d9b60a2d5aac6a251e4e5ea8e9e37489bcb41fd2b885893a8f83de89

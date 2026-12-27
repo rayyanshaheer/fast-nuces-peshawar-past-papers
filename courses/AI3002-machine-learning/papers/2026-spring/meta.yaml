@@ -1,0 +1,16 @@
+course: AI3002
+title: Machine Learning
+campus: Peshawar
+slug: 2026-spring
+year: 2026
+semester: Spring
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI3002-machine-learning/2026-spring"
+notes: ""
+sha256:
+  - ddf75eb3e4ba84401caf928d51184f4eeb12781e56221071d6053911ca70a3b3

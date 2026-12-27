@@ -1,0 +1,17 @@
+course: MT3001
+title: Numerical Computing
+campus: Peshawar
+slug: 2019-spring-final-mubashir-qayyum
+source_scan_slug: 2019-spring-final
+year: 2019
+semester: Spring
+exam: Final
+instructors: ["Dr. Mubashir Qayyum"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT3001-numerical-computing/2019-spring-final"
+notes: ""
+sha256:
+  - 317286e4f75bfefcfcb9925bf00c3c976dc6b0e7f2bca4b616f33d82f771fdb7

@@ -1,0 +1,17 @@
+course: DS2002
+title: Programming For Data Science
+campus: Peshawar
+slug: 2021-final
+year: 2021
+semester: Fall
+exam: Final
+instructors: ["Dr. Omar Usman Khan"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/DS2002-programming-for-data-science/2021-final"
+notes: ""
+sha256:
+  - 0a26ccb87d405d1600759122036816b691ddcf8e305b264a0391d1e8255bc28f
+  - 730da2e864d2632c4eb68d80b44956e723d77176ee0b50a828dbfb66fc492173

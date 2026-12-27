@@ -1,0 +1,16 @@
+course: EL2003
+title: Coal Lab
+campus: Peshawar
+slug: 2018
+year: 2018
+semester: Fall
+exam: Unknown
+instructors: ["Muhammad Yousaf"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EL2003-coal-lab/2018"
+notes: ""
+sha256:
+  - ff78adab25119817bf3a8b6bdedbe403e24f389324887f36f14101ec6eccbeb6

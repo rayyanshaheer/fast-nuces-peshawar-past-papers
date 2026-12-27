@@ -1,0 +1,20 @@
+course: CS1005
+title: Discrete Structures
+campus: Peshawar
+slug: 2026-fall-final-nouman-azam
+source_scan_slug: 2026-fall-final
+year: 2026
+semester: Fall
+exam: Final
+instructors: ["Dr. Nouman Azam"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1005-discrete-structures/2026-fall-final"
+notes: ""
+sha256:
+  - d4dcccfa1a9925ad9521c1169b47d73d2864f0611455f1a4a4a252280c360b75
+  - d7713ade7a83e21cff529e9759b2c7792e270e50ea12ed25b296a00652acb036
+  - aa19de43ffb4b9d473570e45c7e4ae1b742826e628b966cf21705468d1e3ab15
+  - 2d3ccbff218a6e4ee7ff7c3ad795613647f4030228a29bbe7e7815a48a73a070

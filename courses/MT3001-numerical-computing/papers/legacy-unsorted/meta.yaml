@@ -1,0 +1,17 @@
+course: MT3001
+title: Numerical Computing
+campus: Peshawar
+slug: legacy-unsorted
+year: null
+semester: Unknown
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT3001-numerical-computing/legacy-unsorted"
+notes: ""
+sha256:
+  - 7f0f3306fc3ba4733402642a2f32055239309fb4537818c9b58ef5201c70300d
+  - 962ee88ddff609ff1d3ae4edbf43267efd57b0029493726b1bcb52a830277dc4

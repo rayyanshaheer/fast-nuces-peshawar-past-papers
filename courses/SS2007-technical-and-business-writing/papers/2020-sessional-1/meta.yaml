@@ -1,0 +1,16 @@
+course: SS2007
+title: Technical And Business Writing
+campus: Peshawar
+slug: 2020-sessional-1
+year: 2020
+semester: Spring
+exam: Sessional_1
+instructors: ["Name: Ms. Maryam Ali Khan"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2007-technical-and-business-writing/2020-sessional-1"
+notes: ""
+sha256:
+  - c58ba8d02d7ff4aaec9f126e79f9712679fe2a8e4ae4088bc30569cecacde90c

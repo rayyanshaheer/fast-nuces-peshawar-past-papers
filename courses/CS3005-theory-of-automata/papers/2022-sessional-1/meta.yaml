@@ -1,0 +1,16 @@
+course: CS3005
+title: Theory Of Automata
+campus: Peshawar
+slug: 2022-sessional-1
+year: 2022
+semester: Fall
+exam: Sessional_1
+instructors: ["Name: Dr. Nouman"]
+total_marks: 20
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3005-theory-of-automata/2022-sessional-1"
+notes: ""
+sha256:
+  - faf6b12601ebb1b6b9250c1903f07b0b986e0624980e77e9e79bc2ddee0c5e30

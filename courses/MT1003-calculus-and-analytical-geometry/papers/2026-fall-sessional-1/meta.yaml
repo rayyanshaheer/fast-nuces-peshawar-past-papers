@@ -1,0 +1,18 @@
+course: MT1003
+title: Calculus And Analytical Geometry
+campus: Peshawar
+slug: 2026-fall-sessional-1
+source_scan_slug: 2026-fall
+year: 2026
+semester: Fall
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: 50
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1003-calculus-and-analytical-geometry/2026-fall"
+notes: ""
+sha256:
+  - 14e8614a0a5c5ff66ffc45f3355c8018499a8b73d5c5e367bbe409184d48f78b
+  - 6c412d3e0c1e2a8a703701c6ddcaab49c3601b73f740e94745fe43fd76b794e1

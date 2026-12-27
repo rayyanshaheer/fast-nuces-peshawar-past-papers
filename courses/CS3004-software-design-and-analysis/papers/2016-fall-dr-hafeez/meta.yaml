@@ -1,0 +1,16 @@
+course: CS3004
+title: Software Design And Analysis
+campus: Peshawar
+slug: 2016-fall-dr-hafeez
+year: 2016
+semester: Fall
+exam: Sessional_2
+instructors: ["Dr. Hafeez"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3004-software-design-and-analysis/2016-fall-dr-hafeez"
+notes: ""
+sha256:
+  - 5c1393f48ebdc79e51aa6aff3e844b05f26ef82ffb7654e17c8bcab200cfe4eb

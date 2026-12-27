@@ -1,0 +1,17 @@
+course: MT1004
+title: Linear Algebra
+campus: Peshawar
+slug: 2022-sessional-1
+year: 2022
+semester: Fall
+exam: Sessional_1
+instructors: ["Name: Asker Ali"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1004-linear-algebra/2022-sessional-1"
+notes: ""
+sha256:
+  - 3a5a911bba1132cee8841697eba30352f0bffc640d480bbf9577f2651c795384
+  - a3c220fb59034f67dcb6ed6757af6c84c0d3b6b2e6c2910a2acd36820ae3429e

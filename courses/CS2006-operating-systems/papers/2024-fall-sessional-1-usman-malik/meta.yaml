@@ -1,0 +1,18 @@
+course: CS2006
+title: Operating Systems
+campus: Peshawar
+slug: 2024-fall-sessional-1-usman-malik
+source_scan_slug: 2024-fall
+year: 2024
+semester: Fall
+exam: Sessional_1
+instructors: ["Engr. M. Usman Malik"]
+total_marks: 30
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2006-operating-systems/2024-fall"
+notes: ""
+sha256:
+  - ea108f7c99fa9b2c8c424b08348dfe6d0e04e46b7b0bdae2ebf83d68493686af
+  - 1f8ecee192dea2cde779c4f84ba433c44827f35a4e0a089ab5370a5cf9691ed6

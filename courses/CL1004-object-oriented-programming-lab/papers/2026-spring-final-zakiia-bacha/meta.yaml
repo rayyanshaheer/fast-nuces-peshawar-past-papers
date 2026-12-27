@@ -1,0 +1,17 @@
+course: CL1004
+title: Object Oriented Programming Lab
+campus: Peshawar
+slug: 2026-spring-final-zakiia-bacha
+source_scan_slug: 2026-spring-final
+year: 2026
+semester: Spring
+exam: Final
+instructors: ["Mr. Zakiia Bacha"]
+total_marks: 50
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL1004-object-oriented-programming-lab/2026-spring-final"
+notes: ""
+sha256:
+  - 22b78b6b8ad2455a7c5c19ec79323fde3c319163a5faabeb865602b3b3eb0ae7

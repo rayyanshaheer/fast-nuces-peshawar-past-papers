@@ -1,0 +1,18 @@
+course: AI4002
+title: Natural Language Processing
+campus: Peshawar
+slug: 2025-fall-final-omar-khan
+source_scan_slug: 2025-fall-final
+year: 2025
+semester: Fall
+exam: Final
+instructors: ["Dr. Omar Khan"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/2025-fall-final"
+notes: ""
+sha256:
+  - f54d74e10e38a4b3e56436a705c8b9873e65ae9aa504d67c57cf87aac92b0e34
+  - da51336cc6b2b332bbdfc292ca16a1795bdea5243d20aac7c7ffb1bdfa440bd8

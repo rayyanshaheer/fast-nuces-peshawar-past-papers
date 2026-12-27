@@ -1,0 +1,18 @@
+course: AI4002
+title: Natural Language Processing
+campus: Peshawar
+slug: 2021-spring-final-taimoor-khan
+source_scan_slug: final
+year: 2021
+semester: Spring
+exam: Final
+instructors: ["Name: Taimoor Khan"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/final"
+notes: ""
+sha256:
+  - 50c8bdfbeedc8bcb2ed2bed70020303f354e69749c616fc99c7666a1200c3a55
+  - 30d6eb0255c30fd5dce916998cd927c3933d767b04ad103fb6216ff575df7051

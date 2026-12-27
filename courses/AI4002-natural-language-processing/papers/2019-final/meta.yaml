@@ -1,0 +1,16 @@
+course: AI4002
+title: Natural Language Processing
+campus: Peshawar
+slug: 2019-final
+year: 2019
+semester: Spring
+exam: Final
+instructors: ["Taimoor Khan"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/2019-final"
+notes: ""
+sha256:
+  - c1befb48e617ae5082ac1bb098bcbb80858458a9e670a336e2b0a80d8bfd5f9d

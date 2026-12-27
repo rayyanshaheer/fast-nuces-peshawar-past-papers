@@ -1,0 +1,17 @@
+course: EE1005
+title: Digital Logic Design
+campus: Peshawar
+slug: 2023-spring-sessional-1-suleman-mir
+source_scan_slug: 2023-spring
+year: 2023
+semester: Spring
+exam: Sessional_1
+instructors: ["Dr. Suleman Mir"]
+total_marks: 30
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE1005-digital-logic-design/2023-spring"
+notes: ""
+sha256:
+  - f28a013af9493498ba1fa8d4b737161193b52bdb4820f5c6ab5e6088c8553e3c

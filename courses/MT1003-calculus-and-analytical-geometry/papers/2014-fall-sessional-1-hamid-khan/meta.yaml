@@ -1,0 +1,17 @@
+course: MT1003
+title: Calculus And Analytical Geometry
+campus: Peshawar
+slug: 2014-fall-sessional-1-hamid-khan
+source_scan_slug: sessional-1
+year: 2014
+semester: Fall
+exam: Sessional_1
+instructors: ["Dr. Hamid Khan"]
+total_marks: 15
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1003-calculus-and-analytical-geometry/sessional-1"
+notes: ""
+sha256:
+  - dfdebd4e34984cb27bcca0edead2f5d0dc7b903630d0904fa27395456a5a7f26

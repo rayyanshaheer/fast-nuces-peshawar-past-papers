@@ -1,0 +1,16 @@
+course: MG3002
+title: Entrepreneurship
+campus: Peshawar
+slug: quiz
+year: null
+semester: Unknown
+exam: Quiz
+instructors: ["Unknown"]
+total_marks: 20
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MG3002-entrepreneurship/quiz"
+notes: ""
+sha256:
+  - 9cc501f85919ba09396534906f25a822a4daf7731d98de8a557d798bfb3abfa9

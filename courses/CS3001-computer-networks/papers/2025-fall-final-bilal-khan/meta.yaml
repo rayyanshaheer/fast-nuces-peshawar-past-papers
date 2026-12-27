@@ -1,0 +1,19 @@
+course: CS3001
+title: Computer Networks
+campus: Peshawar
+slug: 2025-fall-final-bilal-khan
+source_scan_slug: 2025-fall-final
+year: 2025
+semester: Fall
+exam: Final
+instructors: ["Dr. Bilal Khan"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3001-computer-networks/2025-fall-final"
+notes: ""
+sha256:
+  - 3a4ee910284af20e58425ef27334e305b4b12886d0238c8ae5112a501d2a9b8a
+  - 963fa71ba5d68accbb27a7973099e65da19400b479c17c9ff4caf9a49cd48f01
+  - 6c635b305992f915492035c2f55fed8587c3656e7c0c076e6c753492a303d586

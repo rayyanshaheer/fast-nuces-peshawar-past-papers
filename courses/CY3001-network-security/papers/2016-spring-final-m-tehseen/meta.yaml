@@ -1,0 +1,16 @@
+course: CY3001
+title: Network Security
+campus: Peshawar
+slug: 2016-spring-final-m-tehseen
+year: 2016
+semester: Spring
+exam: Final
+instructors: ["M. Tehseen"]
+total_marks: 50
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CY3001-network-security/2016-spring-final-m-tehseen"
+notes: ""
+sha256:
+  - f820b6d5b2245c8ca2f28dbe2e03c83ede910a70c37a03a9cf8195ca599aa21a

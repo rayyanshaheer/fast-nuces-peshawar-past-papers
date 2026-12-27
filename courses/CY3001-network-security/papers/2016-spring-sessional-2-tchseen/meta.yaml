@@ -1,0 +1,17 @@
+course: CY3001
+title: Network Security
+campus: Peshawar
+slug: 2016-spring-sessional-2-tchseen
+source_scan_slug: 2016
+year: 2016
+semester: Spring
+exam: Sessional_2
+instructors: ["M. Tchseen"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CY3001-network-security/2016"
+notes: ""
+sha256:
+  - d970ef60a9b5b085e5bccf192c78cbd137053f88fbd5e60f6a17d56f3b5aa2e1

@@ -1,0 +1,18 @@
+course: MT3004
+title: Graph Theory
+campus: Peshawar
+slug: 2025-fall-sessional-1-sanaa-jeehan
+source_scan_slug: 2025-fall
+year: 2025
+semester: Fall
+exam: Sessional_1
+instructors: ["Sanaa Jeehan"]
+total_marks: 45
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT3004-graph-theory/2025-fall"
+notes: ""
+sha256:
+  - 86e38268f3721ce8550c67a51a429c391e4b5e100a72c01ac2d5f53caed735be
+  - 7a995c93425c3227b068919043d6a50efbb24440ed0dccf4d1e2dba9fbb40b81

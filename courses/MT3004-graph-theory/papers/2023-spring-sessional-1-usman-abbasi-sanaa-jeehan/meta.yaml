@@ -1,0 +1,18 @@
+course: MT3004
+title: Graph Theory
+campus: Peshawar
+slug: 2023-spring-sessional-1-usman-abbasi-sanaa-jeehan
+source_scan_slug: 2023-spring
+year: 2023
+semester: Spring
+exam: Sessional_1
+instructors: ["Dr. Usman Abbasi / Sanaa Jeehan"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT3004-graph-theory/2023-spring"
+notes: ""
+sha256:
+  - a86abdaf15cee5c601d89b209d5d9b48e2583fa471908be142a5248f98c93a79
+  - 9a347f0d034ded9f3b262167ca6892b5464e2bb9a5d60e74f2c4ea208d518a1e

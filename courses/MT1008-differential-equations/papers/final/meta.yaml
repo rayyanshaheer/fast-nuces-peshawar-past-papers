@@ -1,0 +1,18 @@
+course: MT1008
+title: Differential Equations
+campus: Peshawar
+slug: final
+year: null
+semester: Unknown
+exam: Final
+instructors: ["Unknown"]
+total_marks: 100
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1008-differential-equations/final"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 82c989a18a9f3d127b0c6faab6f9aff9fa6804dceef1f96f5fb63902e645e809
+  - 8c4f7d65a468ae8b6f6b81c973a2f5e5df3cd15274b12925c29a2d673c7f0d81
+  - 554f6cc9367b6354ae8d459f3cd7c6b6feedcecaed70e762795aa8258b592546

@@ -1,0 +1,17 @@
+course: AI4002
+title: Natural Language Processing
+campus: Peshawar
+slug: sessional-1
+year: null
+semester: Spring
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: 15
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/sessional-1"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 8102a53556c4c01ad8afd9dced8e9c60e446b249055388731ae38eb0ae422041
+  - c4d1eb2b72bb9fe1da5fb96faec6be3bf6afc2073dc8fd333fa3da0027bb8e3f

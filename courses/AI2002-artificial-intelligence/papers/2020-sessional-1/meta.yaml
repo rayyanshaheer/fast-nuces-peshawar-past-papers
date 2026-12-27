@@ -1,0 +1,16 @@
+course: AI2002
+title: Artificial Intelligence
+campus: Peshawar
+slug: 2020-sessional-1
+year: 2020
+semester: Spring
+exam: Sessional_1
+instructors: ["Dr. Hafeez Ur Rehman"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI2002-artificial-intelligence/2020-sessional-1"
+notes: ""
+sha256:
+  - b74779f873f70c915bfa6632eb2e583d10f30ad5cb45d8a67bd19954ce9c7c48

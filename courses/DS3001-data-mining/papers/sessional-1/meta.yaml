@@ -1,0 +1,17 @@
+course: DS3001
+title: Data Mining
+campus: Peshawar
+slug: sessional-1
+year: null
+semester: Fall
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/DS3001-data-mining/sessional-1"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - f227b11ee33617710f9e13beb1819dd6915e5b341b8161686682b9f50a5dde2d
+  - 40eb01d1b7ba731d2c259ada27a7edfc33b74862b0745e76ce1de5962aaa8d34

@@ -1,0 +1,16 @@
+course: DS3001
+title: Data Mining
+campus: Peshawar
+slug: 2015-spring-sessional-1-engr-mutammad-was
+year: 2015
+semester: Spring
+exam: Sessional_1
+instructors: ["Engr. Muhammad Waqas"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/DS3001-data-mining/2015-spring-sessional-1-engr-mutammad-was"
+notes: ""
+sha256:
+  - 0ec6b6f078bd1ce109a2807abf10e28c8c0085cf96fccc8f1d7be045b85c9224

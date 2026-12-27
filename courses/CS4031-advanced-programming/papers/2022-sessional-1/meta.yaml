@@ -1,0 +1,16 @@
+course: CS4031
+title: Advanced Programming
+campus: Peshawar
+slug: 2022-sessional-1
+year: 2022
+semester: Spring
+exam: Sessional_1
+instructors: ["Dr. Omar Usman Khan"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4031-advanced-programming/2022-sessional-1"
+notes: ""
+sha256:
+  - 187ed4f505436c7f29ff7836c788f33731e8d983ef0241dea2a3de2c0973bb0e

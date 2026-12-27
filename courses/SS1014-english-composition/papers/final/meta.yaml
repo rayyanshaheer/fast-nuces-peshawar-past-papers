@@ -1,0 +1,17 @@
+course: SS1014
+title: English Composition
+campus: Peshawar
+slug: final
+year: null
+semester: Spring
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1014-english-composition/final"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 8798ad21cbd476ba376bf77b1dcb9188f89c12b35ed29ba484ac86a6a61b7561
+  - fcfeb0ad29ed5759989f9f3ad0f6c4b83ddaab38b44c0aa5fc95eb2a91caff1e

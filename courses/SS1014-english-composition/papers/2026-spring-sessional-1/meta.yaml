@@ -1,0 +1,16 @@
+course: SS1014
+title: English Composition
+campus: Peshawar
+slug: 2026-spring-sessional-1
+year: 2026
+semester: Spring
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: 30
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1014-english-composition/2026-spring-sessional-1"
+notes: ""
+sha256:
+  - f45c635cf3f8c416f71289a1ac184c4b4c416fc00f562c39e31e30c7251a2193

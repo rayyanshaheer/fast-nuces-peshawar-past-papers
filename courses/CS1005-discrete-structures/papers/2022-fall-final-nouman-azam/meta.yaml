@@ -1,0 +1,18 @@
+course: CS1005
+title: Discrete Structures
+campus: Peshawar
+slug: 2022-fall-final-nouman-azam
+source_scan_slug: 2022
+year: 2022
+semester: Fall
+exam: Final
+instructors: ["Dr. Nouman Azam"]
+total_marks: 53
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1005-discrete-structures/2022"
+notes: ""
+sha256:
+  - 533b7faae9dedeaf57d78ecd43fd1d8c0d1389fba7bd5ceab4675cd4574921f5
+  - d53726c3d1ed6e4da1bc25e8c11ee79ec03194c802d858ae18c4588fa0f50435

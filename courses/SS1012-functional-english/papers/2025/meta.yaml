@@ -1,0 +1,16 @@
+course: SS1012
+title: Functional English
+campus: Peshawar
+slug: 2025
+year: 2025
+semester: Unknown
+exam: Sessional_1
+instructors: ["Ms. Maryam Ali Khan"]
+total_marks: 50
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/2025"
+notes: ""
+sha256:
+  - e73fb076ab6a2726d9b6a1337549bb6ceddce983ac6c1d5f24f891acc4897c6c

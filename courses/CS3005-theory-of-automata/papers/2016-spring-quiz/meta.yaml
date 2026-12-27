@@ -1,0 +1,16 @@
+course: CS3005
+title: Theory Of Automata
+campus: Peshawar
+slug: 2016-spring-quiz
+year: 2016
+semester: Spring
+exam: Quiz
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3005-theory-of-automata/2016-spring-quiz"
+notes: ""
+sha256:
+  - efbb17c7f229e64db20756613979edd4bdc6cb698dcf5a5c25a467a591a425f1

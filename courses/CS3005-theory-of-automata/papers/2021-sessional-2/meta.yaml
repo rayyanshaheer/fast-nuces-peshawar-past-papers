@@ -1,0 +1,16 @@
+course: CS3005
+title: Theory Of Automata
+campus: Peshawar
+slug: 2021-sessional-2
+year: 2021
+semester: Fall
+exam: Sessional_2
+instructors: ["Name: Shakir"]
+total_marks: 26
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3005-theory-of-automata/2021-sessional-2"
+notes: ""
+sha256:
+  - e548dad0af6cd846cf1e891f8fea1cb155f78a3d12d57096bc6e45e0bcd76b08

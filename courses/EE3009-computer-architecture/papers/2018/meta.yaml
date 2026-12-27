@@ -1,0 +1,17 @@
+course: EE3009
+title: Computer Architecture
+campus: Peshawar
+slug: 2018
+source_scan_slug: 2018
+year: 2018
+semester: Fall
+exam: Sessional_1
+instructors: ["Muhammad Amin"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE3009-computer-architecture/2018"
+notes: ""
+sha256:
+  - 920d76afd0d7b1b6a7b8b41f72b8f3fe4cb94425a4845dfb6551bab2e5773c22

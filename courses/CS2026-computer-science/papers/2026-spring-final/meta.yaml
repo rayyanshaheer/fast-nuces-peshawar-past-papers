@@ -1,0 +1,16 @@
+course: CS2026
+title: Computer Science
+campus: Peshawar
+slug: 2026-spring-final
+year: 2026
+semester: Spring
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2026-computer-science/2026-spring-final"
+notes: ""
+sha256:
+  - 9baaec8f94a23f8a0d531d861dacffcfb2145732a727808b9c80db04ee32d1ca

@@ -1,0 +1,16 @@
+course: MT3001
+title: Numerical Computing
+campus: Peshawar
+slug: 2015-spring-sessional-1-mubashir-qayyum
+year: 2015
+semester: Spring
+exam: Sessional_1
+instructors: ["Mubashir Qayyum"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT3001-numerical-computing/2015-spring-sessional-1-mubashir-qayyum"
+notes: ""
+sha256:
+  - ed43faac30408d76685d0ed611b4de9a10fc6973f0264cc8d00fa240284f87ec

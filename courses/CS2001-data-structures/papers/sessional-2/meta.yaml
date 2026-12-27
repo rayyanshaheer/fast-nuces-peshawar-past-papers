@@ -1,0 +1,16 @@
+course: CS2001
+title: Data Structures
+campus: Peshawar
+slug: sessional-2
+year: null
+semester: Unknown
+exam: Sessional_2
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2001-data-structures/sessional-2"
+notes: ""
+sha256:
+  - 0b3f3280a60659d089be5912cfada55f71a645b4e2a950718bf8ffa3fd41464c

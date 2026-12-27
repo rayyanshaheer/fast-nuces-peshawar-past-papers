@@ -1,0 +1,19 @@
+course: DS3001
+title: Data Mining
+campus: Peshawar
+slug: 2015-spring-sessional-2-muhammad-waqas
+source_scan_slug: legacy-unsorted
+year: 2015
+semester: Spring
+exam: Sessional_2
+instructors: ["Engr. Muhammad Waqas"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/DS3001-data-mining/legacy-unsorted"
+notes: ""
+sha256:
+  - 8efb1b114345798151089ddc0984370ab775ebf76b770eace071914f9c4bb0de
+  - e94b04b92044bbda11a6478efe4d1652374a76a19031c7f6bf73f626f68fbe36
+  - 8c91a49add7eb787f443b9ae26b900ccace5ac4e3201c4d11bcff95e69c889c2

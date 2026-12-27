@@ -1,0 +1,20 @@
+course: CS1004
+title: Object Oriented Programming
+campus: Peshawar
+slug: 2025-fall
+year: 2025
+semester: Fall
+exam: Unknown
+instructors: ["Hamza Raziq"]
+total_marks: null
+pages: 5
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1004-object-oriented-programming/2025-fall"
+notes: ""
+sha256:
+  - 8e12ac2cc1e4896e982b97f281fd051e999eb41c2c2d6e0f44250844148aa2ee
+  - 2a7e1b5209592b5633bd59695f72ffd225bb8ad566ba7d2dea0afb6860b69f33
+  - c0b408c216be60d82b838ece46de3f564baf219ceae7be42f548a3435ba97ead
+  - 1f226451e398ef3ab79b059ddb35cfd6d2d00741eb83f8ad41335427ea979aec
+  - 5fa83eca226c1abf39f3eb6fd3fbb88cc6773d4fd416cd0d2d149afd659d9adc

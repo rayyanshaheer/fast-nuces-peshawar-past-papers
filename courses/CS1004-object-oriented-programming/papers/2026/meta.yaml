@@ -1,0 +1,18 @@
+course: CS1004
+title: Object Oriented Programming
+campus: Peshawar
+slug: 2026
+year: null
+semester: Spring
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: 100
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1004-object-oriented-programming/2026"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - dcdd3ad31bffa6181c8552eb40aa4d74bb15c90955c2ce78ac56118f6042a9d6
+  - 6e5066cf2ab97ac573e975eb2e1df5e9128682e36eaa6f3afacd13d72ea1df43
+  - 4b9bfb563f941c5a3649fdb91050875687be9be1153b977b6a5d7c3e0f366fc1

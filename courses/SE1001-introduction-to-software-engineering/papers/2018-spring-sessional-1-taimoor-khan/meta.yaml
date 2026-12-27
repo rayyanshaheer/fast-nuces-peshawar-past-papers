@@ -1,0 +1,17 @@
+course: SE1001
+title: Introduction To Software Engineering
+campus: Peshawar
+slug: 2018-spring-sessional-1-taimoor-khan
+source_scan_slug: 2018-spring-sessional-1
+year: 2018
+semester: Spring
+exam: Sessional_1
+instructors: ["Name: Taimoor Khan"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE1001-introduction-to-software-engineering/2018-spring-sessional-1"
+notes: ""
+sha256:
+  - cf3dec3388a10d0b0a431226f9446ec5881b754a2feb9fda5be227ebe84a8b7e

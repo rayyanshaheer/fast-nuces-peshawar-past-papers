@@ -1,0 +1,21 @@
+course: CS3006
+title: Parallel And Distributed Computing
+campus: Peshawar
+slug: final
+source_scan_slug: final
+year: 2021
+semester: Spring
+exam: Final
+instructors: ["Muhammad Amin"]
+total_marks: 80
+pages: 5
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3006-parallel-and-distributed-computing/final"
+notes: ""
+sha256:
+  - 58c0bf4671307e6f43debef4dac4894e04e8939fd4973ee1b1aed8cd7488f2b6
+  - 0e7ee142a96f136d5688394d50dcc3dc649107dc57d7a0c4cb5f6a7735522afe
+  - e8860a767d63f7eaff28bf6a48363cdf7b0e3365ea024b6a7e9550d47225c829
+  - 76bfa4f1bc86b9bad32ee4433b074783f2755920bf94700a19a16ccb670f6945
+  - e67c19c80508e2824ba6c674b1b5bb5389471da3a68b4adfb14d23c466bdada4

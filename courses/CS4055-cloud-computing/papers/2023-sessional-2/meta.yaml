@@ -1,0 +1,16 @@
+course: CS4055
+title: Cloud Computing
+campus: Peshawar
+slug: 2023-sessional-2
+year: 2023
+semester: Fall
+exam: Sessional_2
+instructors: ["Name: Usama Musharaf"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4055-cloud-computing/2023-sessional-2"
+notes: ""
+sha256:
+  - 36eb7134a33bfc8e3b3d9ba8b4e07d18f5033fcbb6bc50b3ffeb892a8382a374

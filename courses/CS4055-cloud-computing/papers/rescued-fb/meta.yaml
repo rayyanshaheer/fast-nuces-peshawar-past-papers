@@ -1,0 +1,18 @@
+course: CS4055
+title: Cloud Computing
+campus: Peshawar
+slug: rescued-fb
+year: 2026
+semester: Unknown
+exam: Sessional_1
+instructors: ["Dr. Ali Sayyed, M. Zulqarnain"]
+total_marks: 40
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4055-cloud-computing/rescued-fb"
+notes: ""
+sha256:
+  - 6f6a384e34e7da66d80570fd1b36249f34a360af9ed30c4e44fb55980caf7dfc
+  - 3ddf2d32525ce2ddcdf48eb590c8b0fe5e54d0d4b98a19708ecadfe617d0683b
+  - c9e5204a7771e013629aa7cfa1f7c077141aa3aa1053313f24b6063630970599

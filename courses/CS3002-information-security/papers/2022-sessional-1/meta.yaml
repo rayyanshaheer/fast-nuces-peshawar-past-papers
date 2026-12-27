@@ -1,0 +1,16 @@
+course: CS3002
+title: Information Security
+campus: Peshawar
+slug: 2022-sessional-1
+year: 2022
+semester: Fall
+exam: Sessional_1
+instructors: ["Waqas Ali"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3002-information-security/2022-sessional-1"
+notes: ""
+sha256:
+  - 4d4aa9e75ecdc0e4d50eca5f64886467ee2557fd82cc4109e676aefad8c42f15

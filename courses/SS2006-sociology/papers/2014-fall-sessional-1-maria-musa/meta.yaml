@@ -1,0 +1,17 @@
+course: SS2006
+title: Sociology
+campus: Peshawar
+slug: 2014-fall-sessional-1-maria-musa
+source_scan_slug: sessional-1
+year: 2014
+semester: Fall
+exam: Sessional_1
+instructors: ["Mrs. Maria Musa"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2006-sociology/sessional-1"
+notes: ""
+sha256:
+  - 87db10e60bc41d8e0e6d7cd972219fd7989adfc9f10d1723991e6e92f74a67ef

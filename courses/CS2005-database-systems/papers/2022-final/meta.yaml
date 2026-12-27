@@ -1,0 +1,18 @@
+course: CS2005
+title: Database Systems
+campus: Peshawar
+slug: 2022-final
+year: 2022
+semester: Spring
+exam: Final
+instructors: ["Shoaib M. Khan"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2005-database-systems/2022-final"
+notes: ""
+sha256:
+  - a0d042ab5a319a986470910247ce760660e99418127c5e49eec189c922e8bdc9
+  - 6c9b111cfddabe5a805cb1670982248c00d3d29145984d964d95d1bc70a5d32d
+  - 5ac17a6e538d69278dafb87f97003e5a853f00de8353b7c79a744498ff2202bf

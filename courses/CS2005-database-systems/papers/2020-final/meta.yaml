@@ -1,0 +1,18 @@
+course: CS2005
+title: Database Systems
+campus: Peshawar
+slug: 2020-final
+year: 2020
+semester: Spring
+exam: Final
+instructors: ["Shoaib M. Khan"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2005-database-systems/2020-final"
+notes: ""
+sha256:
+  - 49b7789cc9ae0aca8afbb9f244981f4864d08c6eb8f69396fae62d80dc098965
+  - 192ee218fcb0df42651abf901db1fd67a0026e623b9de743f1940307643cc23e
+  - 2d5686b44ece086b4bdf0cb672212efe8e3a43ebb059b41d64e10599655f7d35

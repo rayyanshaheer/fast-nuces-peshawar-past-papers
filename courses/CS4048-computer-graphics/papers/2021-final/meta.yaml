@@ -1,0 +1,17 @@
+course: CS4048
+title: Computer Graphics
+campus: Peshawar
+slug: 2021-final
+year: 2021
+semester: Fall
+exam: Final
+instructors: ["Dr. Omar Usman Khan"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4048-computer-graphics/2021-final"
+notes: ""
+sha256:
+  - aea6b9b263dd3cda208e3d4b8ceb5813d7544932f05235b2e6d9301196d14edc
+  - 7c204a2ed3814440def3fe4a1c1f4f212a745498d685fe2a1ab75a8657b50f4f

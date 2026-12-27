@@ -1,0 +1,17 @@
+course: CS4048
+title: Computer Graphics
+campus: Peshawar
+slug: 2022-final
+year: 2022
+semester: Fall
+exam: Final
+instructors: ["Dr. Omar Usman Khan"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4048-computer-graphics/2022-final"
+notes: ""
+sha256:
+  - b81b4357b811b64f2f1a76184bbe8f38fa729275e457265b75613d84d05fee8d
+  - b4456708741d8aa71a2f9a842c422fcbfaa5d6850e2c24608dad99129d347570

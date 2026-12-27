@@ -1,0 +1,17 @@
+course: CS2005
+title: Database Systems
+campus: Peshawar
+slug: 2015-spring-sessional-2-taimoor-khan
+source_scan_slug: 2015-spring
+year: 2015
+semester: Spring
+exam: Sessional_2
+instructors: ["M. Taimoor Khan"]
+total_marks: 70
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2005-database-systems/2015-spring"
+notes: ""
+sha256:
+  - ba7f30975c220bbd513a32c9e81b9daacea81037f8e917d8c92fa62042468d2d

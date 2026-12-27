@@ -1,0 +1,20 @@
+course: CS2005
+title: Database Systems
+campus: Peshawar
+slug: 2016-spring-sessional-2-taimoor-khan
+source_scan_slug: legacy-unsorted
+year: 2016
+semester: Spring
+exam: Sessional_2
+instructors: ["M. Taimoor khan"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2005-database-systems/legacy-unsorted"
+notes: ""
+sha256:
+  - 839930cca82bf0fe42957c67d08a07242cb7d074a180f300f565481fbbdd4965
+  - 5c2c6ee49493b31cdf948d4e39c4ae1ceaf58f9744bc9f410c2b62225b2e0c14
+  - 4a35bcd6f10ed7fc4212ece15ce50963f74e052faa9b7350db24c8a7681604ab
+  - ded3541013a9e574877d3815d17cc37c0b0864ad313cbb2991f1fabd6ddd1e7f

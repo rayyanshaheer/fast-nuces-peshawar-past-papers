@@ -1,0 +1,16 @@
+course: MT2005
+title: Probability And Statistics
+campus: Peshawar
+slug: 2016-final
+year: 2016
+semester: Spring
+exam: Final
+instructors: ["Dr. Khalil Ullah"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/2016-final"
+notes: ""
+sha256:
+  - e98a89392f14508704fce606dce11d4c7b7f8234c2090035ad1f8bfa8f2c72c5

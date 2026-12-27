@@ -1,0 +1,17 @@
+course: MT2005
+title: Probability And Statistics
+campus: Peshawar
+slug: 2022-spring-final-osama-sohrab-askar-ali
+source_scan_slug: 2022-spring-final
+year: 2022
+semester: Spring
+exam: Final
+instructors: ["Osama Sohrab & Askar Ali"]
+total_marks: 100
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/2022-spring-final"
+notes: ""
+sha256:
+  - f6b465a570dab99aa5b2571ef36e0c9a61a8578f67758bdc7c0c76360ead8ab6

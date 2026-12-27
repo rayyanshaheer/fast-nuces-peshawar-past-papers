@@ -1,0 +1,17 @@
+course: CS3005
+title: Theory Of Automata
+campus: Peshawar
+slug: 2019-final
+year: 2019
+semester: Fall
+exam: Final
+instructors: ["Name: Shakir"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3005-theory-of-automata/2019-final"
+notes: ""
+sha256:
+  - 9332e5050169bf56016af742588950d1ae6a7861bde35676c00746ced89608dd
+  - 279bdfe3b432455f8fd6d45c500a81591a5b01f49ce15374cc3388045336dd39

@@ -1,0 +1,19 @@
+course: CS1004
+title: Object Oriented Programming
+campus: Peshawar
+slug: 2023-final
+year: 2023
+semester: Unknown
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1004-object-oriented-programming/2023-final"
+notes: ""
+sha256:
+  - cce1580d77ee5ae29518ffffd8c8854afaf25bc72b7350661f40f7384e42eacb
+  - 29a0f9e080bcdc7910233c656c8a6ab203f5ac23b64424f3f1617645909af510
+  - 107ec6fb0d4e21843911a3912c751933b52a05645cb1950c33b186c207c3f1c7
+  - 30904f4a1faf692f52df9fe2e5b5d464a459996b59488364c35917117f3a6183

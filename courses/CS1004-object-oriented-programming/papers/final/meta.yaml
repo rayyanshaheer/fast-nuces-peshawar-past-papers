@@ -1,0 +1,18 @@
+course: CS1004
+title: Object Oriented Programming
+campus: Peshawar
+slug: final
+year: 2018
+semester: Unknown
+exam: Final
+instructors: ["Shoaib M. Khan"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1004-object-oriented-programming/final"
+notes: ""
+sha256:
+  - 707baafa8d2992b8ee53e3d285531b4ef806128a15fee4c7f08c9ee19d0d0f45
+  - d5574717c55173b05cb7da7904bfbab81df1d3664dec71dd80c4c55b48e81c9b
+  - b838af1de617078666c5caeeeec387ce5876aaa660c3f06a2f0a6027dbd4508e

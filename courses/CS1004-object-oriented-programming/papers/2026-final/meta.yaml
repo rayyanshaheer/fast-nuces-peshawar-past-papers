@@ -1,0 +1,16 @@
+course: CS1004
+title: Object Oriented Programming
+campus: Peshawar
+slug: 2026-final
+year: 2026
+semester: Unknown
+exam: Final
+instructors: ["M. Zulqarnain"]
+total_marks: 100
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1004-object-oriented-programming/2026-final"
+notes: ""
+sha256:
+  - b47797d8bdda548e84c4bc1529988c1bc4989686194a7421c4166a36e1093940

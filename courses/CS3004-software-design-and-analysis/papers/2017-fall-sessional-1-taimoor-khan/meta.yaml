@@ -1,0 +1,17 @@
+course: CS3004
+title: Software Design And Analysis
+campus: Peshawar
+slug: 2017-fall-sessional-1-taimoor-khan
+source_scan_slug: 2017-fall-sessional-1
+year: 2017
+semester: Fall
+exam: Sessional_1
+instructors: ["Name: M. Taimoor Khan"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3004-software-design-and-analysis/2017-fall-sessional-1"
+notes: ""
+sha256:
+  - 5f7b8637439e0a7e7b7d7d4edf697cb12a5ed89d63a8bbe8c4900ec520f80902

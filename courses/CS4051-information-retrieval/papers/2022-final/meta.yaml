@@ -1,0 +1,17 @@
+course: CS4051
+title: Information Retrieval
+campus: Peshawar
+slug: 2022-final
+year: 2022
+semester: Unknown
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4051-information-retrieval/2022-final"
+notes: ""
+sha256:
+  - c15a4550885735aae07b50b8fc690eab2834b0d98974ba78a419e78446eb29d8
+  - 22ea59eea864bf67db5a448429ddbcf39b29ea9de07489be642dcf421785ad36

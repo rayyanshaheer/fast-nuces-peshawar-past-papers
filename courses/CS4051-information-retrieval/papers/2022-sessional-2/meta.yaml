@@ -1,0 +1,17 @@
+course: CS4051
+title: Information Retrieval
+campus: Peshawar
+slug: 2022-sessional-2
+year: 2022
+semester: Spring
+exam: Sessional_2
+instructors: ["Waqas Ali"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4051-information-retrieval/2022-sessional-2"
+notes: ""
+sha256:
+  - 6020faa600c41d614f6d30f5c9a4156bc7c3a0e8f60d0c15a0256aeed109437b
+  - 7a8bdfbff80f7ac86012f18b00b7624948d3c2d3ce04235ce29e92df4386b1e5

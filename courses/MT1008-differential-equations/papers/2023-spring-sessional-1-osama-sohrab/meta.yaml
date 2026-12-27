@@ -1,0 +1,17 @@
+course: MT1008
+title: Differential Equations
+campus: Peshawar
+slug: 2023-spring-sessional-1-osama-sohrab
+source_scan_slug: 2023-spring
+year: 2023
+semester: Spring
+exam: Sessional_1
+instructors: ["Mr. Osama Sohrab"]
+total_marks: 30
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1008-differential-equations/2023-spring"
+notes: ""
+sha256:
+  - 1bdc219527b288b54e89f5831fd2ab2b424ca66af89d56fb22a24f2af28ab5ee

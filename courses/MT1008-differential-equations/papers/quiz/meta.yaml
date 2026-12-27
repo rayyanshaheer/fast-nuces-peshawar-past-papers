@@ -1,0 +1,16 @@
+course: MT1008
+title: Differential Equations
+campus: Peshawar
+slug: quiz
+year: null
+semester: Unknown
+exam: Quiz
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1008-differential-equations/quiz"
+notes: ""
+sha256:
+  - c3935937e29c86f4f050ef4d7f617d0b8bcbe4a15fdf60cba777de575c52c51b

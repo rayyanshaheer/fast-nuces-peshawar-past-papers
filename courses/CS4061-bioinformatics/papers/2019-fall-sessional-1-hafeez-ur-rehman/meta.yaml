@@ -1,0 +1,17 @@
+course: CS4061
+title: Bioinformatics
+campus: Peshawar
+slug: 2019-fall-sessional-1-hafeez-ur-rehman
+source_scan_slug: sessional-1
+year: 2019
+semester: Fall
+exam: Sessional_1
+instructors: ["Dr. Hafeez Ur Rehman"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4061-bioinformatics/sessional-1"
+notes: ""
+sha256:
+  - 80936ab61d5384f44539079d8cf2e3260ea6d8b86a341623255f36dc0c75dec1

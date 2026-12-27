@@ -1,0 +1,20 @@
+course: AI3002
+title: Machine Learning
+campus: Peshawar
+slug: 2016-fall-sessional-2-nauman
+source_scan_slug: sessional-2
+year: 2016
+semester: Fall
+exam: Sessional_2
+instructors: ["Dr. Nauman"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI3002-machine-learning/sessional-2"
+notes: ""
+sha256:
+  - bdc2552d8c5b3846bf0fa2c8de5ef31b542e06f00fa856a12700161712cc6376
+  - 0223d6dc61fcabcf9add7ae64e48277b6095fb3ab1c871b3e73bd9ff58494ac9
+  - 8a02dfa10e3267bec22f27e8a70e68c8a0f6aff1173f68fa8fc2488d118f8cba
+  - 1973f21fe12fe46bdfd969501b871eba9f924e9e990a6b8ee2990ddc3c959143

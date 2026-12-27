@@ -1,0 +1,20 @@
+course: CS4056
+title: Devops
+campus: Peshawar
+slug: 2026-fall-final-usama-musharaf
+source_scan_slug: 2026-fall-final
+year: 2026
+semester: Fall
+exam: Final
+instructors: ["Usama Musharaf"]
+total_marks: 90
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4056-devops/2026-fall-final"
+notes: ""
+sha256:
+  - 5d49bec98d55e0f98c78126c92ef38c4151ef4ff69e7baec7354ae31aba63261
+  - 241f3bb1f3d51555c43d3ab3f1f51b76bad3250a2da412193a85e8ea892158b9
+  - 0d556f327a2f79e4ec4b7eb48c82096afad6d5cc4986c645446d47a8caa5062b
+  - 2c18e39217626613bffe02873c454ab2931c0eeb225dfd5353eefe3cec3331c4

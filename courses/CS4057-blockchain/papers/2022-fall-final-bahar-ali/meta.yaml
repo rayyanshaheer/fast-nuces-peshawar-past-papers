@@ -1,0 +1,17 @@
+course: CS4057
+title: Blockchain
+campus: Peshawar
+slug: 2022-fall-final-bahar-ali
+source_scan_slug: 2022-fall-final
+year: 2022
+semester: Fall
+exam: Final
+instructors: ["Name: Dr. Bahar Ali"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4057-blockchain/2022-fall-final"
+notes: ""
+sha256:
+  - 658e7136c0f60a1d859597c4ee32dea576aeec2a1d06b15cf955c3371387d189

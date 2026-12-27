@@ -1,0 +1,16 @@
+course: MT1008
+title: Differential Equations
+campus: Peshawar
+slug: 2017-final
+year: 2017
+semester: Spring
+exam: Final
+instructors: ["Dr. M. Tariq Rahim"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1008-differential-equations/2017-final"
+notes: ""
+sha256:
+  - 3680e2ed1791f52f0fb953b21cd1c55b10a77c8f7a7d62374b47e88aababf966

@@ -1,0 +1,19 @@
+course: EE2003
+title: Computer Organization And Assembly Language
+campus: Peshawar
+slug: 2025-fall
+year: 2025
+semester: Fall
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: 40
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE2003-computer-organization-and-assembly-language/2025-fall"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - d3d5808e947d753b77247fbf8062bcad1991b855058d4c63a5fb931202b57b02
+  - 2d18988026a562c55432af03fa6b896f700683018cb63a4b10ed4879052f93b3
+  - cd736c0d2b8c19fa6eecf05b9ea4ee05f317527524828413a7ab45bba069dcbe
+  - aecb2b09d5a2d7833d1ff08fbbe55c2dcc89e5177b26644c207ad76e1b005e50

@@ -1,0 +1,17 @@
+course: MG1001
+title: Fundamentals Of Management
+campus: Peshawar
+slug: 2015-fall-final-oaisar-bilal
+source_scan_slug: 2015-fall-final
+year: 2015
+semester: Fall
+exam: Final
+instructors: ["Oaisar Bilal"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MG1001-fundamentals-of-management/2015-fall-final"
+notes: ""
+sha256:
+  - cdcd627b5c92ca59a2230b347914bb3a9b27e8910fd509e61e9d052615700a19

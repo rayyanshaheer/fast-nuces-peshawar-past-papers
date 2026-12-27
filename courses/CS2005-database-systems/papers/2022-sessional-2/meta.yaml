@@ -1,0 +1,16 @@
+course: CS2005
+title: Database Systems
+campus: Peshawar
+slug: 2022-sessional-2
+year: 2022
+semester: Spring
+exam: Sessional_2
+instructors: ["Shoaib M. Khan"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2005-database-systems/2022-sessional-2"
+notes: ""
+sha256:
+  - 70ca72ad297735d68be9de0213714e27d0a70375086c15ff7c4e5fddaf4a7f64

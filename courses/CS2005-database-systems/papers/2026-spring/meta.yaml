@@ -1,0 +1,16 @@
+course: CS2005
+title: Database Systems
+campus: Peshawar
+slug: 2026-spring
+year: 2026
+semester: Spring
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2005-database-systems/2026-spring"
+notes: ""
+sha256:
+  - 80ebe9ce80e0966ba0713090af51ba4b4319d9c1c77bcd90340b73e1d1194b35

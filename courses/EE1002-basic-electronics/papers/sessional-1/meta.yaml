@@ -1,0 +1,19 @@
+course: EE1002
+title: Basic Electronics
+campus: Peshawar
+slug: sessional-1
+year: null
+semester: Unknown
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE1002-basic-electronics/sessional-1"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 4ddf0b41a3801ee9007dea075853e0233822e29c560d0cfdb4beaab0c5de37f3
+  - 036d3891d95f9602bb54585f9ffafde4635cd5b0c0085711fa6cf23779520278
+  - bb029cf920a91e8cf153f907737d777fec8c99a45b0207db1fb71e5ec299ab73
+  - b894656667426ce2b622e6f87ba90aaa6e86df88cc05518f9df501d9f23b9733

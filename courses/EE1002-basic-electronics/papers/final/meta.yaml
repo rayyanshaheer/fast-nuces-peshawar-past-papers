@@ -1,0 +1,22 @@
+course: EE1002
+title: Basic Electronics
+campus: Peshawar
+slug: final
+year: null
+semester: Fall
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 7
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE1002-basic-electronics/final"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - edcf97e45a77451d7739e500e02f735acf16382dc7e18875f34fd79a8afa6ab8
+  - d3e10ca6ded2ee06ec1d520684b5d8fdf81a1712398e6f852532c87a87d6cf6b
+  - bb6fbdf481223996ca37a6d6638c896955f8dc86356ee19c752f413714b24c2f
+  - e26732739f4649daa7564de708ba69d50aee296bef4ee888f9ed2ec06377484e
+  - 92be2464639b400418178193fc8b3e128583db6219d8b32851f2de6b70eb58d5
+  - f0bf53e1c240adc56b9943d3cbc89821d7c0e4073fd7e9416eee0dc22041fa8a
+  - 993adaa5a421750f67e7e079e340494ca8953a15b37f740af590628a986447a1

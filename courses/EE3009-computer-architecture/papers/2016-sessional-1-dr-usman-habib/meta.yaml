@@ -1,0 +1,16 @@
+course: EE3009
+title: Computer Architecture
+campus: Peshawar
+slug: 2016-sessional-1-dr-usman-habib
+year: 2016
+semester: Fall
+exam: Sessional_1
+instructors: ["Dr. Usman Habib"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE3009-computer-architecture/2016-sessional-1-dr-usman-habib"
+notes: ""
+sha256:
+  - e0bf43af24c7ee43fbf6866fbaad9b3f3a15e60697b5e5b4634920cf04322aec

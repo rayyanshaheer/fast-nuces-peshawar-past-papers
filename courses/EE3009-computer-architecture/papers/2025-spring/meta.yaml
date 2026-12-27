@@ -1,0 +1,16 @@
+course: EE3009
+title: Computer Architecture
+campus: Peshawar
+slug: 2025-spring
+year: 2025
+semester: Spring
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE3009-computer-architecture/2025-spring"
+notes: ""
+sha256:
+  - ae710703c8dbd3a3c497505e24a93b8a4004c8e21a75a35b03b93f97ae13a90f

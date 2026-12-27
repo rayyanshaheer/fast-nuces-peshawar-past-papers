@@ -1,0 +1,16 @@
+course: SE1001
+title: Introduction To Software Engineering
+campus: Peshawar
+slug: 2026-spring-final
+year: 2026
+semester: Spring
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE1001-introduction-to-software-engineering/2026-spring-final"
+notes: ""
+sha256:
+  - 6908be22ebd614fd92ae77335a7cfec577b7cce05e6b734c82e7c00b9f72b84e

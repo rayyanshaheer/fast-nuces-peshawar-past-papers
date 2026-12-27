@@ -1,0 +1,19 @@
+course: SE1001
+title: Introduction To Software Engineering
+campus: Peshawar
+slug: 2022-final
+year: 2022
+semester: Unknown
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE1001-introduction-to-software-engineering/2022-final"
+notes: ""
+sha256:
+  - 934c22e378b3e850c9af0f1fa1cacd48fbf37d459b32e1e9b2e864cbb40e584c
+  - 5bfd7c0ddf25beb4f8728ddd1cb08a9da849e7151096dc4d0f8052a332e95d32
+  - e135c5b4077f75f8a88cf2143e656c404a3b893d860b437b3ae06be39e325949
+  - 8931d7ac53dc84ecfd5389dd2a86d2d1c5561ac7fa34702d8693fb56c41d9971

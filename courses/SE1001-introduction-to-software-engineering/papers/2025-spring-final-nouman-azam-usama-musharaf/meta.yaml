@@ -1,0 +1,20 @@
+course: SE1001
+title: Introduction To Software Engineering
+campus: Peshawar
+slug: 2025-spring-final-nouman-azam-usama-musharaf
+source_scan_slug: 2025-spring-final
+year: 2025
+semester: Spring
+exam: Final
+instructors: ["Dr. Nouman Azam / Usama Musharaf"]
+total_marks: 100
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE1001-introduction-to-software-engineering/2025-spring-final"
+notes: ""
+sha256:
+  - c53b7f5c72b4fecaa79adf85eb48378c1f26a1f976a795b2c3e65b391ba72dd7
+  - 9c67a34d84e4fb13fa33fb138f323fb2f4ebf84f6b650331ac6a406ac2bf9205
+  - 5471e281557e785413cbfc27271069f8d961e05fe64c1572967986de506984e7
+  - a0c467051fd467f51cb9e414986d2f6aa5215c8f8a31deb35bceda9c9aeb53b8

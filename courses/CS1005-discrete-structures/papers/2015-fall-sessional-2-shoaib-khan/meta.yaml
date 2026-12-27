@@ -1,0 +1,20 @@
+course: CS1005
+title: Discrete Structures
+campus: Peshawar
+slug: 2015-fall-sessional-2-shoaib-khan
+source_scan_slug: sessional-2
+year: 2015
+semester: Fall
+exam: Sessional_2
+instructors: ["Shoaib M. Khan"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1005-discrete-structures/sessional-2"
+notes: ""
+sha256:
+  - b7fb5a302d6f17ffe0b7124eae05306cadd84fee1d3ce85da7d9b6b8f26a93fc
+  - a526f8925f6654c76d2ff350c71b224c9aeee4f039218119c7b3fe9521a40715
+  - e8e625d6b64056c590ab84ff75e22493eb4ddd8155690d3db315af836a06c56a
+  - 926c23c5cb7fefb86877c37952512ff57444c8180ac487d025e79b70ceb0e24a

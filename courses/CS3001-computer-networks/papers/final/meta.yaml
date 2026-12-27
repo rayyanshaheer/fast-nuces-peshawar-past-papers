@@ -1,0 +1,18 @@
+course: CS3001
+title: Computer Networks
+campus: Peshawar
+slug: final
+year: null
+semester: Fall
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3001-computer-networks/final"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 252fc5acd4794c6ecd2b58b5aad9a86e00cd3b26ea279fcae7b05cd0e0d0b422
+  - 2a6a35305fd3841ec076c610291716d2825ffe30810fcde4f7eaf94c786aba68
+  - 714d4520088e6972c4d1cfb8dee63b9847221df853ebb38a16f0e72257e8b28a

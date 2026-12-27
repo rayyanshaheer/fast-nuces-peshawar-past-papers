@@ -1,0 +1,17 @@
+course: EE1005
+title: Digital Logic Design
+campus: Peshawar
+slug: 2015-spring-sessional-1
+source_scan_slug: spring-sessional-1
+year: 2015
+semester: Spring
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE1005-digital-logic-design/spring-sessional-1"
+notes: ""
+sha256:
+  - 15fe01c2c04d0dd6b8a3a5192f24a1589b8bec9b46a823f77ad588c15279da0e

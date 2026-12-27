@@ -1,0 +1,17 @@
+course: EE1005
+title: Digital Logic Design
+campus: Peshawar
+slug: sessional-1
+year: null
+semester: Unknown
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE1005-digital-logic-design/sessional-1"
+notes: ""
+sha256:
+  - a1d96026e154f959cf92e0a0abac9391def17cc2d39a8b365857cdf95afb2a31
+  - e80c2038471deb29c03dcea341a5ed4565186f7aadf72f0066882b23777c2f1e

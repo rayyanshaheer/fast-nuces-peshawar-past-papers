@@ -1,0 +1,19 @@
+course: MG4001
+title: Software Project Management
+campus: Peshawar
+slug: legacy-unsorted
+source_scan_slug: legacy-unsorted
+year: 2015
+semester: Fall
+exam: Final
+instructors: ["Dr. M. Zeb Khan"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MG4001-software-project-management/legacy-unsorted"
+notes: ""
+sha256:
+  - c14cfdffdca89de30262fb5e3c10f731fb158d57fe9fade0f971c5c57094d34c
+  - 761f06337f0bd3ed603aad6152f175f8985661938ee3f0ed666eed8eae771cd4
+  - e4b2cfa9025728ad3d9828070edab69718fcc34b84b6f7201c6db20467821d60

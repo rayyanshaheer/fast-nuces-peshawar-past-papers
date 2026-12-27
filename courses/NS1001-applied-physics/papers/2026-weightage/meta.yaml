@@ -1,0 +1,16 @@
+course: NS1001
+title: Applied Physics
+campus: Peshawar
+slug: 2026-weightage
+year: 2026
+semester: Unknown
+exam: Sessional_1
+instructors: ["Engr. M Asif Khan"]
+total_marks: 30
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/NS1001-applied-physics/2026-weightage"
+notes: ""
+sha256:
+  - ee22fd41c2b7c4b1def826c77c5a1d840ea0d2bba882ed1f4aa61339f9458cbf

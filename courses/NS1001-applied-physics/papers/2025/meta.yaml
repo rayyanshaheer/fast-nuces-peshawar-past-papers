@@ -1,0 +1,16 @@
+course: NS1001
+title: Applied Physics
+campus: Peshawar
+slug: 2025
+year: 2025
+semester: Unknown
+exam: Sessional_2
+instructors: ["Dr. Suleman Mir / Engr. Asif khan /"]
+total_marks: 15
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/NS1001-applied-physics/2025"
+notes: ""
+sha256:
+  - 76d66cf67f6f688cdab3f9c0012bde94603641f4129baa485ca3028f0800f1a7

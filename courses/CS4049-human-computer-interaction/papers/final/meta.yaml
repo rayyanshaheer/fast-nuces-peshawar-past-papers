@@ -1,0 +1,18 @@
+course: CS4049
+title: Human Computer Interaction
+campus: Peshawar
+slug: final
+year: null
+semester: Fall
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4049-human-computer-interaction/final"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - c6a66c9743ec51b9393a74d294122504d5c14fdd8530acddf5f8cd2b9395ee5e
+  - 1b7c3caafefb9993f1f62688d97a1d1d77f639366cc1419dc4a769fcaf4e8481
+  - 1746ef75c9fa82b6f27150b13093a758ea6990e3457033bd71cc071b52822e0f

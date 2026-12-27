@@ -1,0 +1,19 @@
+course: CS4063
+title: Digital Image Processing
+campus: Peshawar
+slug: final
+year: null
+semester: Fall
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4063-digital-image-processing/final"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 5d981621eb20d5bf9dfe5cd258d29397d09ef4a1fd26301a7ccc0848a79a20a5
+  - db7c7bc473da85386180dfc8e20f05267b36318277df388b7604876ffc676feb
+  - c6d575a26a13ebd1d706deee97fe3628fd3a297ff7ac79f484ddba176a4e5829
+  - 32ce986322fee4f85b2cb961f03d15c0b4b5fd8f9236922fe823b586a14ca758

@@ -1,0 +1,19 @@
+course: CS1002
+title: Programming Fundamentals
+campus: Peshawar
+slug: rescued-fb
+year: null
+semester: Spring
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: 30
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/rescued-fb"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - e1fe8f81e94337dc019e8d9a936d022ca5ee13c7f92f6c77be9a1adddee5705b
+  - 431ca2e7e43a8fa0fb6113d9a25f6e54a0252fb18973b2b7e3061c0732b146fe
+  - cd701d27c004056ecd190355c41c94eae8bd2e4f6f9650a8ba8cf4d99ef77a71
+  - aba839a53eed52c7e8d966c45b660e475ebedb3ddd46e3cc0a68bf7fde34a0ab

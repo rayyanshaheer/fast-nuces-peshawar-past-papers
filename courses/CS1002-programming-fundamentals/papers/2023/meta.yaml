@@ -1,0 +1,18 @@
+course: CS1002
+title: Programming Fundamentals
+campus: Peshawar
+slug: 2023
+source_scan_slug: 2023
+year: 2023
+semester: Fall
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2023"
+notes: ""
+sha256:
+  - 87778020911d1bdb08b19b6ed7a58a56a9ee422ad821c9ee4d638e15c9817558
+  - dbd0e9d16e5ba56a65b207aface1e5d93ad58ff63d233fddb20fa8269de38466

@@ -518,6 +518,384 @@
     "snippet": "## Question 1: [Marks 20] Write a C program for an ATM / Bank system that has the following options. The program must display the menu again and again until the user chooses Exit. 1. Check Balance 2. Deposit Money 3. Withdraw Money 4. Mini Statement 5. Exit The starting balance of the account is 1000. ### Functions to implement: - `void checkBalance()` prints the current balance. - `void deposit()` asks for an amount and adds it to the balance. - `void withdraw()` asks for an amount and subtracts it from the balance. - `void miniStatement()` prints the number of deposits, the number of withdra"
   },
   {
+    "course": "CS1004",
+    "paper_slug": "2018-spring-sessional-1-tehseen",
+    "year": 2018,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "M. Tehseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS1004-object-oriented-programming/papers/2018-spring-sessional-1-tehseen/paper.md",
+    "snippet": "## Q1 **(A)** Make a program to calculate the sum of first 10 even numbers using a recursion. [5] **(B)** Write a program that will make 2 dimensional array of size 4 x 3. This array will be passed as an argument to a function named “Average” that will calculate the average of the values present at every row of the array and will return it to the called function. [5] ---"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "2018-spring-sessional-1-tehseen",
+    "year": 2018,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "M. Tehseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS1004-object-oriented-programming/papers/2018-spring-sessional-1-tehseen/paper.md",
+    "snippet": "## Q2 **(A)** What will be the output of the following code. “strncmp()” compares two strings up to the length given as 3rd argument and returns zero if it matches otherwise returns 1 and “strlen()” returns length of the string. [5] ```cpp int myStrStr(char * str, char * sub) { int flag = 0; int i=0,len1=0,len2=0; len1 = strlen(str); len2 = strlen(sub); while(str[i] != '\\0') { if(str[i] == sub[0]) { if((i+len2)>len1) break; if(strncmp(str+i, sub, len2) == 0) { flag = 1; break; } } i++; } return flag; } ``` **(B)** Make a class “Student” whose object can store name of a student (String), roll n"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "2018-spring-sessional-1-tehseen",
+    "year": 2018,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "M. Tehseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS1004-object-oriented-programming/papers/2018-spring-sessional-1-tehseen/paper.md",
+    "snippet": "## Q3 **(A)** Make a class Sorter containing a function named “Bubble_Sort”, which will sort an array of structure named “Customer”. “Customer” object will contain Name of a customer, Customer Id and Business value of the customer. This array will be passed as an argument to the object and object will return the sorted array in ascending order on the basis of business value of the customer. [10] --- Paper Name"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "2018-spring-sessional-2-tehseen",
+    "year": 2018,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Tehseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS1004-object-oriented-programming/papers/2018-spring-sessional-2-tehseen/paper.md",
+    "snippet": "## Q1 (A) Find out the errors in the following code and write in brief the cause of the errors. Rewrite the code after removing the errors and show the output of the code. [10] ```cpp class Distance{ private: int km, m; Distance(int k=0, int met=0) { km = k; m = met; } public: static int i; void getDistance(){ cout<<\"Enter Kilo Meter : \"; cin>>km; cout<<\"Enter Meter : \"; cin>>m; } void showDistance(){ cout<<km<<\".\"<<m<<\" Km\"; } static int getI(){ return i; } static void showI(){ cout<<i<<\" \"<<km<<\" \"<<m; } }; int main(void){ Distance::i = 10; Distance d1, d2(3); d1.i = 20; d2.i = 30; Distance:"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "2018-spring-sessional-2-tehseen",
+    "year": 2018,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Tehseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS1004-object-oriented-programming/papers/2018-spring-sessional-2-tehseen/paper.md",
+    "snippet": "## Q2 (A) Make a class by the name of “Search” which will contain a function named “searchItem()”. This method will search a particular item present in a two dimensional array passed as argument and will return both the row and column indexes of the location of the item. [5] ## (B) Make three classes by the name of Bank, Customer and Account. Your implementation should depict the following relation between the classes. **Relation:** Bank has Customers and Customers has Accounts. [5] --- Paper Name: Base <!-- page 2 --> Q3 (A) Make a class Fraction, which can store any fraction in the form of N"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "2023-final",
+    "year": 2023,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 3",
+    "path": "courses/CS1004-object-oriented-programming/papers/2023-final/paper.md",
+    "snippet": "Q 3. Design and implement a class Day that implements the day of the week in a program. The class Day should store one day, such as Sun for Sunday. The program should be able to perform the following operations on an object of type Day: 1) Set the day. 2) Print the day. 3) Return the day. 4) Return the next day. 5) Return the previous day. NOTE: To implement the “Return the day” operation, add certain days to the current day. For example, if the current day is Monday and we add 4 days, the day to be returned is Friday. Similarly, if today is Tuesday and we add 13 days, the day to be returned i"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "2023-final",
+    "year": 2023,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 4",
+    "path": "courses/CS1004-object-oriented-programming/papers/2023-final/paper.md",
+    "snippet": "Q 4. Implement a “Time” class in C++ with attributes: second(int), minute(int), and hour(int). The class should provide overloaded operators for addition (+) and subtraction (-). The addition (+) operator will sum the two Times and will return a new Time as a “Time object”. While the subtraction (-) operator will return the difference between two Times and will return a new Time as a “Time object”. NOTE: Consider the hours to be in 24 hours format only. Consider the given code for demonstration purposes. ```cpp int main(){ Time time1(10, 11, 22); Time time2(30, 12, 11); Time resultAdd = time1 "
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "2023-final",
+    "year": 2023,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 5",
+    "path": "courses/CS1004-object-oriented-programming/papers/2023-final/paper.md",
+    "snippet": "Q 5. A company has six salespeople. Every month, they go on road trips to sell the company’s products. At the end of each month, the total sales for each salesperson, together with that salesperson’s ID and the month, is recorded in a file. At the end of each year, the manager of the company wants to see this report in the following tabular format: **OUTPUT:** ![Annual Sales Report table](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> | ID | QT1 | QT2 | QT3 | QT4 | Total | |------|------|------|------|------|--------| | 2708 | 1892 | 0 | 494 | 322 | 2708 | | 102"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "2023-final",
+    "year": 2023,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 6",
+    "path": "courses/CS1004-object-oriented-programming/papers/2023-final/paper.md",
+    "snippet": "Q 6. The following code does not follow good programming practices. a) Rewrite the code according to good programming practices. b) The changes must be highlighted in the form of comments in the revised code. c) Finally, mention all those practices you have incorporated into the code. ```cpp class shape { private: int Id; public: shape(int value) : Id(value) { cout << Id << \" Constructor of Shape\\n\"; } int getId() { return Id; } void Draw() { cout << Id << \" Drawing a Shape\\n\"; } }; class traingle : public shape { public: int* points = new int[3]; // Dynamically allocated array - potential mem"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "2023-sessional-2",
+    "year": 2023,
+    "semester": "Unknown",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 4",
+    "path": "courses/CS1004-object-oriented-programming/papers/2023-sessional-2/paper.md",
+    "snippet": "Q 4. Look at the given C++ code having classes Base, PublicDerived, ProtectedDerived, and PrivateDerived. The code includes several lines numbered from (1) to (15). For each numbered line, determine and explain whether the access is legal or not based on the type of inheritance and the visibility of the variables. Also, provide a reason for each case (legal/ illegal). NOTE// Answers without reason will receive 0 marks. ```cpp class Base { public: int publicVar = 10; protected: int protectedVar = 20; private: int privateVar = 30; }; class PublicDerived : public Base { public: void display() { c"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "2023-spring-sessional-1-sara-rehmat",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Name: Sara Rehmat"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS1004-object-oriented-programming/papers/2023-spring-sessional-1-sara-rehmat/paper.md",
+    "snippet": "## Question 1: **Marks: 10, Estimated Time: 15 minutes, CLO: 3** a. Define an enumerated type `etype` with values that indicate an employee type within an organization. An employee can be a laborer, secretary, manager, accountant, executive or researcher. [1] b. Create a structure of type `dateType` that contains three members: the month, the day of the month, and the year, all of type int. [2] c. Create a structure called `employeeType` that contains four members: an employee number (type int), the employee’s compensation (in dollars; type float), a variable of type enum `etype` indicating th"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "2023-spring-sessional-1-sara-rehmat",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Name: Sara Rehmat"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS1004-object-oriented-programming/papers/2023-spring-sessional-1-sara-rehmat/paper.md",
+    "snippet": "## Question 2: **Marks: 7, Estimated Time: 5 minutes, CLO: 1** Give short answers to the following questions: a. In which situations do we need to explicitly define the destructor and a copy constructor in a class? [3] b. Name four principles of Object Oriented Programming. Explain two of them using not more than two lines for each. [4] ---"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "2023-spring-sessional-1-sara-rehmat",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Name: Sara Rehmat"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS1004-object-oriented-programming/papers/2023-spring-sessional-1-sara-rehmat/paper.md",
+    "snippet": "## Question 3: **Marks: 10, Estimated Time: 15 minutes, CLO: 2** The following code contains syntactical errors. Rewrite the entire program correctly and highlight the corrections. ```cpp #include <iostream> using namespace std class rectangleType { int length; int width; static int count; public: void rectangleType(int length, int width) { ``` <!-- page 2 --> count++; setDimensions(length, width); } void setDimensions(int l, int w) const { if(l > 0) length = l; else length = 0; if(w > 0) width = w; else width = 0; } void printDimensions() const { cout << \"The length of the rectangle is \" << l"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "2023-spring-sessional-1-sara-rehmat",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Name: Sara Rehmat"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS1004-object-oriented-programming/papers/2023-spring-sessional-1-sara-rehmat/paper.md",
+    "snippet": "Question 4: Marks: 10, Estimated Time: 15 minutes, CLO: 4 As discussed in the class, it is not a good programming practice to include the specification and implementation details of a class in the user’s program. a. Using the principle of separation of concerns, divide the corrected code of Question 3 into three files: a header file named “rectangleType.h” containing only class specification, a file “rectangleType.cpp” containing the methods’ definition and a user file called “rectangleTest.cpp” containing the main function. [7] b. Write statements to compile the rectangleType.cpp and rectangl"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "2023-spring-sessional-1-sara-rehmat",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Name: Sara Rehmat"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/CS1004-object-oriented-programming/papers/2023-spring-sessional-1-sara-rehmat/paper.md",
+    "snippet": "Question 5: Marks: 8, Estimated Time: 5 minutes, CLO: 2 Add code to the main function of Question 3 that: a. Allocates dynamic memory for an object of class rectangleType named rectangle. [2] b. Sets the data members of the object rectangle by calling the setDimensions() method. [2] c. Write statements to avoid memory leak and dangling pointers in the code. [2] d. What will be the final value of data member count? Justify your answer? [2]"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "2025-fall",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Hamza Raziq"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS1004-object-oriented-programming/papers/2025-fall/paper.md",
+    "snippet": "Question 1: The GameObject Class - Difficulty: Easy - Marks: 5 - Estimated Time: 20 minutes <!-- page 2 --> Task: Write a C++ class named `GameObject` to represent a basic object in a 2D video game. Requirements: 1. The class should have three **private** member variables: - `name` (a string) - `xPosition` (an integer) - `yPosition` (an integer) 2. Implement a **default constructor** that sets the `name` to `\"Unnamed\"` and both positions to `0`. 3. Implement a **parameterized constructor** that takes a `string` for the name and two integers for the x and y positions. 4. Implement a public meth"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "2025-fall",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Hamza Raziq"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS1004-object-oriented-programming/papers/2025-fall/paper.md",
+    "snippet": "Question 2: The Inventory Class - Difficulty: Medium - Marks: 10 - Estimated Time: 30 minutes Task: Write a C++ class named `Inventory` that stores a list of items a character is carrying. The list of items will be stored in dynamically allocated memory. Requirements: 1. The class should have two **private** member variables: - `items` (a pointer to a string, i.e., `string*`) - `capacity` (an integer) <!-- page 3 --> 2. Implement a parameterized constructor that takes an integer size. It should: - Set the capacity. - Dynamically allocate an array of strings of the given size and assign it to t"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "final",
+    "year": 2018,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Shoaib M. Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS1004-object-oriented-programming/papers/final/paper.md",
+    "snippet": "## Q1. a. Consider a class A given below, if we derive classes B and C from class A. Consider the class D and main() given below. Comment whether highlighted function call objD.show() will execute without any problem or not. If not then explain what is the problem and how it can be resolved. ```cpp class A{ protected: int a; public: void show(){ cout<<a; } }; class D: public B, public C{ public: void show(){ cout<<\"D class.\"; } }; void main(void){ D objD; objD.show(); // highlighted function call } ``` **b. Elaborate for what purpose we can use this module.** ```cpp void abc(char dest[], char "
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "final",
+    "year": 2018,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Shoaib M. Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS1004-object-oriented-programming/papers/final/paper.md",
+    "snippet": "## Q2. a. Write a program that takes a string at runtime and displays it in reverse order using recursion. **b. Make a class “Queue” with QInsert() method for insertion of elements in “Queue”. Make it a general queue and its object should be able to declare a “Queue” for any data type.** ---"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "final",
+    "year": 2018,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Shoaib M. Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS1004-object-oriented-programming/papers/final/paper.md",
+    "snippet": "## Q3. Make a class Matrix_2D that will be used to store a 2 x 2 matrix and overload the following operators for it. a. Insertion and Extraction Operator. b. Unary Decrement Operator both Postfix and Prefix Form. c. Binary Addition and Subtraction Operator. d. Relational Greater than and Equality Operator. --- Computer Programming"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "legacy-unsorted",
+    "year": 2018,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Muhammad Yousaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CS1004-object-oriented-programming/papers/legacy-unsorted/paper.md",
+    "snippet": "Q4. a. Elaborate polymorphism with the help of proper example. [5] b. What will be printed on the output screen if we execute this code. [5] ```cpp void showdata1(int i) { int counter = 1; cout<<\"\\n counter in showdata1()is \"<<counter; counter++; } void showdata2() { static int counter = 1; cout<<\"\\n counter in showdata2()is \"<<counter; counter++; } void main() { showdata1(); showdata1(); showdata1(); cout<<\"\\n ------------ \\n \"; showdata2(); showdata2(); showdata2(); showdata2(); getch(); } ```"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "legacy-unsorted",
+    "year": 2018,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Muhammad Yousaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/CS1004-object-oriented-programming/papers/legacy-unsorted/paper.md",
+    "snippet": "Q5. a. Write a program to make an abstract class, which can store the distance in Kilometer and Meters [5] with the following functions in it. a. To read the distance at run time and to show it. b. Mutator and Accessor functions to change and return both the data members. Write the full code to utilize this class functionality. b. Explain function overloading with the help of proper example. [5] Computer Programming Page 2 of <!-- page 2 --> # National University of Computer & Emerging Sciences Peshawar Campus --- **Name:** _________________________ **Program:** CS **Semester:** Spring – 2018 "
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "legacy-unsorted",
+    "year": 2018,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Muhammad Yousaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 1",
+    "path": "courses/CS1004-object-oriented-programming/papers/legacy-unsorted/paper.md",
+    "snippet": "## Q 1. Write a recursive function `sortString` having one parameter of string type that will sort all the alphabets in ascending order and return the updated string."
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "legacy-unsorted",
+    "year": 2018,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Muhammad Yousaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 2",
+    "path": "courses/CS1004-object-oriented-programming/papers/legacy-unsorted/paper.md",
+    "snippet": "## Q 2. Create an **abstract class** `list` with two private members, a pointer to double (`ptr`), size of integer type, `initialize` and `print` function as pure virtual. Create default, parameterized constructors and destructor. Make a derived class `newList` inherited from `list` with following five overloaded member operators: ``` +, !=, ++ (post-inc), >>, << ``` Create an object of `newList` class in main program and call all of the above functions."
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "legacy-unsorted",
+    "year": 2018,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Muhammad Yousaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 3",
+    "path": "courses/CS1004-object-oriented-programming/papers/legacy-unsorted/paper.md",
+    "snippet": "## Q 3. A point on three dimensional space has three values i.e. x,y,z etc. Create a class `point1` with private members as `x1, y1, z1` of int type and another class `point2` with private members as `x2, y2, z2` of int type. Make the following common friend functions of both classes: - `int euclid_distance(point1 obj1, point2 obj2);` - We can constitute another point by multiplying the corresponding `x1, y1, z1` with `x2, y2, z2`. Overload multiply (`*`) operator as non-member function having two parameters of `point1`, `point2` classes that will return the resultant point."
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "legacy-unsorted",
+    "year": 2018,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Muhammad Yousaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 4",
+    "path": "courses/CS1004-object-oriented-programming/papers/legacy-unsorted/paper.md",
+    "snippet": "## Q 4. Implement the following relationships using inheritance & composition. Must create constructors, destructors and print functions of each base and derived classes. `Item` is an abstract class with `play()` as pure virtual function. Create an object `player` class in main function and call the `play` function. - Show the concept of polymorphism using pointers of base and derived classes? - Think if there is diamond problem or not in above diagram, if yes then resolve it. ![UML class diagram showing inheritance hierarchy: Item (abstract) with subclasses CD, DVD, Game; DVD and Game further"
+  },
+  {
+    "course": "CS1004",
+    "paper_slug": "legacy-unsorted",
+    "year": 2018,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Muhammad Yousaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 5",
+    "path": "courses/CS1004-object-oriented-programming/papers/legacy-unsorted/paper.md",
+    "snippet": "Q 5. Create a class `matrix` with following members, a double pointer (`**ptr`) of integer type, `row` & `col` as integer variables. Create default constructor to declare 2D dynamic array, constructor with parameters and destructor to destroy the dynamic array. Implement the following functions; - Initialize function to input values from file. - Print function using recursion. Zero credit for using any loop! - Multiply function to calculate matrix multiplication of two objects of `matrix` type. - Symmetric function to tell whether a matrix is symmetric or not. - Rotate function to copy each ro"
+  },
+  {
     "course": "CS2009",
     "paper_slug": "2015-spring-sessional-2-batch14",
     "year": 2015,

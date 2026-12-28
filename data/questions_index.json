@@ -2478,6 +2478,300 @@
     "snippet": "Q3: You are given two sorted singly linked lists (non-circular). Complete the function below so that it: [10] a. Merges both lists in-place into a single sorted linked list and preserves the order of the duplicates. Do not create any new nodes. Reuse the existing nodes by rearranging their next pointers only. [7] b. Converts the merged list into a circular singly linked list. [2] c. Return the head of the final circular merged list. [1] The prototype of the function is given as: ```cpp Node* mergeAndMakeCircular(Node* head1, Node* head2); ``` Consider the following two lists are passed to the "
   },
   {
+    "course": "CS2006",
+    "paper_slug": "2019-spring-sessional-2-tehseen",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Name: M. Tehseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS2006-operating-systems/papers/2019-spring-sessional-2-tehseen/paper.md",
+    "snippet": "## Q1. Consider the following set of processes, with the length of the CPU-burst time given in milli seconds. [10] | Process | Burst Time | Priority | |---------|------------|----------| | P1 | 10 | 3 | | P2 | 1 | 1 | | P3 | 2 | 3 | | P4 | 1 | 4 | | P5 | 5 | 2 | The processes are assumed to have arrived in the order P1, P2, P3, P4, P5, all at time 0. (a) Draw Gantt charts illustrating the execution of these processes using FCFS, SJF, a nonpreemptive priority (a smaller priority number implies a higher priority), and RR (quantum = 1) scheduling. (b) What is the turnaround time of each process f"
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "2019-spring-sessional-2-tehseen",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Name: M. Tehseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS2006-operating-systems/papers/2019-spring-sessional-2-tehseen/paper.md",
+    "snippet": "## Q2. Write a program to make a child process, parent process will send “Hello Child” message to child [10] Using pipes and child will print it on the screen. ---"
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "2019-spring-sessional-2-tehseen",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Name: M. Tehseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS2006-operating-systems/papers/2019-spring-sessional-2-tehseen/paper.md",
+    "snippet": "## Q3. (a) What are threads and explain the difference between the user level and kernel level thread. [3] (b) Differentiate between process and thread. [2] (c) Write a program to make two functions “Even” and “Odd”. Functions will print even and odd numbers uptill N, where N is passed as an argument. Convert these functions to threads and execute them. [5]"
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Name: Salma Kulsoom"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS2006-operating-systems/papers/2022-final/paper.md",
+    "snippet": "## Question 1: Write one to three-line answers to each of the following questions. [Marks 3x5=15] a. What is meant by ‘fragmentation’ in memory? Differentiate between internal and external fragmentation. [CLO 5] b. What are the components that all threads within a process share with each other? [CLO 2] c. What is the function of ‘Translation Look aside Buffer’ or TLB? [CLO 4] d. What is meant by ‘protection domain’ in the context of system security? Can a process move from one domain to another? [CLO 1] e. What do you know about ‘cache-coherence’? [CLO 5] ---"
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Name: Salma Kulsoom"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS2006-operating-systems/papers/2022-final/paper.md",
+    "snippet": "## Question 2: [CLO 5] [Marks 5 + 3 + 2 =10] a. In a virtual memory, some of the pages of a process are kept on a hard disk. Reading and writing from a hard disk are computationally very slow operations. What strategy is adopted to avoid frequent ‘Swap-in’ and ‘Swap-out’ of pages? b. What is meant by ‘thrashing’ in a virtual memory? c. While replacing pages, how a processor identifies that the page has been modified inside the main memory? ---"
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Name: Salma Kulsoom"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS2006-operating-systems/papers/2022-final/paper.md",
+    "snippet": "## Question 3: [CLO 5] [Marks 2 + 3 +5 +5=20] Given the following state of a Banker’s algorithm: - There are six processes from P₁ to P₆ - Four resource types are there from R₁ to R₄ with the following number of instances: ```text [Data for resource instances not visible in image] ``` ```markdown [Continuation of Question 3 data not visible in image] ``` ```markdown [Continuation of Question 3 data not visible in image] ``` ```markdown [Continuation of Question 3 data not visible in image] ``` ```markdown [Continuation of Question 3 data not visible in image] ``` ```markdown [Continuation of Q"
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Name: Salma Kulsoom"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/CS2006-operating-systems/papers/2022-final/paper.md",
+    "snippet": "Question 5: [CLO 3] [Marks =10] Let m[1], m[2], m[3], and m[4] are binary semaphores shared among four processes P1, P2, P3, and P4. Suppose each process executes the following operations on the semaphores: ``` wait (m[i]); wait (m[(i+1) mod 4]); ...... release (m[i]); release (m[(i+1) mod 4]); ``` Considering the dining philosophers problem, is the above solution valid? Will the processes suffer from deadlock or starvation? Justify with a specific example."
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Name: Salma Kulsoom"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 6",
+    "path": "courses/CS2006-operating-systems/papers/2022-final/paper.md",
+    "snippet": "Question 6: [CLO 5] [Marks 5 +5 = 10] Suppose a process P1 is currently executed on a CPU and process references five pages A, B, C, D, and E in the following order: The main memory has four frames and initially following pages have been loaded into the frames: | Frame 1 | A | |---------|---| | Frame 2 | B | | Frame 3 | C | | Frame 4 | D | Once all frames are full, the next page reference is to be made by replacing one of the page currently residing in frames. A newly referenced page does not need to be loaded again if it is already in a frame. Calculate the hit-ratio and miss-ratio for the ab"
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "2025-spring-final-muhammad-amin",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS2006-operating-systems/papers/2025-spring-final-muhammad-amin/paper.md",
+    "snippet": "Q1. [20 marks] Two important facilities provided by a conventional operating system (OS) are protection between different parts of the system, convenient programming interfaces by abstraction from the basic facilities exposed by the hardware. Illustrate how these facilities are provided for the following four resources. In each case you should describe how protection is enforced and outline the interface that the hardware provides to the OS and an interface that the OS may provide to an application: (i) ordering the processes for CPU in terms of time. (ii) access to a device, such as a serial "
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "2025-spring-final-muhammad-amin",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS2006-operating-systems/papers/2025-spring-final-muhammad-amin/paper.md",
+    "snippet": "Q2: [10 marks] Following code fragments are given in the context of BUSY WAITING. Read the codes and identify the problem in it and devise (Write code) a solution via TSL. Mention which critical section conditions are violated here, if any. Process 1 while(TRUE) { // wait while (turn != 1); critical_section(); turn = 2; noncritical_section(); } Process 2 while(TRUE) { // wait while (turn != 2); critical_section(); turn = 1; noncritical_section(); }"
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "2025-spring-final-muhammad-amin",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS2006-operating-systems/papers/2025-spring-final-muhammad-amin/paper.md",
+    "snippet": "Q3: Explain and write what the output will be at LINE A. <!-- page 2 --> Peshawar Campus ```cpp #include <sys/types.h> #include <stdio.h> #include <unistd.h> int value = 5; int main() { pid_t pid; pid = fork(); if (pid == 0) { /* child process */ value += 15; return 0; } else if (pid > 0) { /* parent process */ wait(NULL); printf(\"PARENT: value = %d\", value); /* LINE A */ return 0; } } ``` CLO #3: Compare and contrast the commonly used for scheduling tasks in operating systems and analyze different synchronization issues and implement synchronization mechanisms like Semaphores, Monitors"
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "2025-spring-final-muhammad-amin",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CS2006-operating-systems/papers/2025-spring-final-muhammad-amin/paper.md",
+    "snippet": "Q4: [10 marks] Consider the following set of processes, with the length of the CPU burst time given in millisecond | Process | Burst Time | Priority | |---------|------------|----------| | P₁ | 2 | 2 | | P₂ | 1 | 1 | | P₃ | 8 | 4 | | P₄ | 4 | 2 | | P₅ | 5 | 3 | The processes are assumed to have arrived in the order P₁, P₂, P₃, P₄, P₅, all at time 0. a. Draw three Gantt charts that illustrate the execution of these processes using the following scheduling algorithms: FCFS, SJF, and RR (quantum = 2). b. What is the turnaround time of each process for each of the scheduling algorithms in part a? "
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "2025-spring-final-muhammad-amin",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/CS2006-operating-systems/papers/2025-spring-final-muhammad-amin/paper.md",
+    "snippet": "Q5: Solve the producer/Consumer Problem which satisfies the following conditions with the help of Semaphores (Give complete code): [10 marks] - Consumer must wait for producer to fill buffers, if none full (scheduling constraint) - Producer must wait for consumer to empty buffers, if all full (scheduling constraint) - Only one thread can manipulate buffer queue at a time (mutual exclusion) - Use a separate semaphore for each constraint 2025 Department of Computer Science Page 2 of 3 <!-- page 3 --> National University of Computer and Emerging Sciences Peshawar Campus --- **CLO #4:** Understand"
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS2006-operating-systems/papers/final/paper.md",
+    "snippet": "## Q1. **(a)** Differentiate between: 1. Swapping and I/O Bound Processes 2. Zombie Process and Threads **(b)** In five state process model, how we can implement the blocked state and what is the way to minimize the searching of process in side blocked state. **(c)** What is file descriptive table and how it is maintained and associated with a process. ---"
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS2006-operating-systems/papers/final/paper.md",
+    "snippet": "## Q2. Given is sequence of page reference string: `1, 2, 3, 4, 2, 1, 5, 6, 2, 1, 2, 3, 7, 6, 3, 2, 1, 2, 3, 6` Consider system has seven frames available? Remember all frames are initially empty, so your first pages will all cost one fault each. Considering page replacement policies: **LRU**, **FIFO** and **Optimal**, answer the following queries. **(a)** Provide number of page faults generated by each policy at the end of reference string. **(b)** Provide status of frames containing pages for each policy at the end of reference string. ---"
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS2006-operating-systems/papers/final/paper.md",
+    "snippet": "## Q3. **(a)** Write a program to make three functions \"Even\", \"Odd\" and \"Prime\". Functions will print first N even, odd and prime numbers, where N is passed as an argument. Convert these functions to threads and execute them. **(b)** In part (a) above if we run these threads for a large value of N, sequences will intermix with one another that is there will be some prime numbers, even numbers then prime then odd then even again and so on. You have to modify the code in a way that first of all prime numbers should print on the screen followed by odd and then even numbers. Justify your solution"
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CS2006-operating-systems/papers/final/paper.md",
+    "snippet": "## Q4. **(a)** What are the four necessary conditions for deadlock to be held? Explain in detail how we can find out if there circular wait condition will arise in the system or not. Give proper example. **(b)** What is a difference between `fork()` and `execv()` system calls. Use proper programming example to elaborate the difference between the two system calls. **(c)** Differentiate between Page and Frame. --- **Paper Name:** Operating System <!-- page 8 -->"
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/CS2006-operating-systems/papers/final/paper.md",
+    "snippet": "Q5. Consider the following set of processes, with the length of the CPU-burst time given in milli seconds. | Process | Burst Time | Priority | Arrival Time | |---------|------------|----------|--------------| | P1 | 8 | 2 | 0 | | P2 | 5 | 1 | 3 | | P3 | 2 | 3 | 4 | | P4 | 10 | 4 | 6 | | P5 | 5 | 5 | 2 | (a) Draw Gantt charts illustrating the execution of these processes using SJF, a non-preemptive priority (a smaller priority number implies a higher priority), and RR (quantum = 3) scheduling. (b) What is the turnaround time of each process for each of the scheduling algorithms in part a? (c) W"
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS2006-operating-systems/papers/sessional-1/paper.md",
+    "snippet": "## Q1. **(a)** Differentiate between: 1. Multiprogramming and Time Sharing Systems. 2. Time and Space Multiplexing. 3. Data and Address Bus. **(6)** **(b)** What is five states process model, explain briefly? **(4)** ---"
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS2006-operating-systems/papers/sessional-1/paper.md",
+    "snippet": "## Q2. **(a)** Discuss the role of Process Control Block, CPU State, Address Space. How it is important in converting a process from running to ready state and vice versa. **(4)** **(b)** Write a code that will explain the use of `fork()`, `wait()`, `exit()` system calls. Make a child process that will print first ten even numbers and parent will print odd numbers. **(6)** ---"
+  },
+  {
+    "course": "CS2006",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS2006-operating-systems/papers/sessional-1/paper.md",
+    "snippet": "## Q3. **(a)** What is a role of dispatcher, scheduler and swapper. **(3)** **(b)** Explain concept of virtual machine and its role in OS development. **(3)** **(c)** How many segments do we have in address space explain them purpose briefly. **(4)**"
+  },
+  {
     "course": "CS2009",
     "paper_slug": "2015-spring-sessional-2-batch14",
     "year": 2015,

@@ -1,0 +1,18 @@
+course: CS1001
+title: Introduction To Computing
+campus: Peshawar
+slug: 2017-fall-quiz-nauman
+source_scan_slug: quiz
+year: 2017
+semester: Fall
+exam: Quiz
+instructors: ["Dr. Nauman"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1001-introduction-to-computing/quiz"
+notes: ""
+sha256:
+  - f9b96dcb3e564dda6361e42b561a7087a7e13a9d7d7d166e0d0fd7592d498abb
+  - 759c4812d214393b60b9f33355c3f387d4f1906be7cfc37479c7bed51912c8de

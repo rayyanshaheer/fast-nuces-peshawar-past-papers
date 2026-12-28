@@ -1,0 +1,18 @@
+course: CS1001
+title: Introduction To Computing
+campus: Peshawar
+slug: 2014-fall-sessional-2
+source_scan_slug: sessional-2
+year: 2014
+semester: Fall
+exam: Sessional_2
+instructors: ["Unknown"]
+total_marks: 170
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1001-introduction-to-computing/sessional-2"
+notes: ""
+sha256:
+  - d14076a3f938930c34cda9f04dde45b8e4cde4e37438765d3f4f52e8d3ac8fc2
+  - 0b9d54563d960111d058bd6291852f202ba9de105b1dfd28e01b033a87eda8c7

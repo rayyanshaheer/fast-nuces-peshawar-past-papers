@@ -1,0 +1,17 @@
+course: CS1001
+title: Introduction To Computing
+campus: Peshawar
+slug: legacy-unsorted
+year: null
+semester: Unknown
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1001-introduction-to-computing/legacy-unsorted"
+notes: ""
+sha256:
+  - d16f9ec48a5c88f9463fc39123ee378a45fd3c435e99a985cf1d318477b833eb
+  - a8a61b67a16987a15b162fdd457abbaafae1217679acb7953ea618a76f13dcd4

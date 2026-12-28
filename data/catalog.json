@@ -1,7 +1,7 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 67,
-  "total_papers": 624,
+  "course_count": 68,
+  "total_papers": 625,
   "total_indexed_questions": 1573,
   "courses": [
     {
@@ -14530,6 +14530,37 @@
           "page_hashes_count": 4,
           "paper_md": "courses/SS1014-english-composition/papers/sessional-1/paper.md",
           "paper_pdf": "courses/SS1014-english-composition/papers/sessional-1/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "SS1022-understanding-of-quran",
+      "paper_count": 1,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "SS1022",
+          "title": "Understanding Of Quran",
+          "campus": "Peshawar",
+          "slug": "2026-fall-sessional-1-muhammad-anwar",
+          "source_scan_slug": "2026-fall-sessional-1",
+          "year": 2026,
+          "semester": "Fall",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Mr. Muhammad Anwar"
+          ],
+          "total_marks": 30,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1022-understanding-of-quran/2026-fall-sessional-1",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/SS1022-understanding-of-quran/papers/2026-fall-sessional-1-muhammad-anwar/paper.md",
+          "paper_pdf": "courses/SS1022-understanding-of-quran/papers/2026-fall-sessional-1-muhammad-anwar/paper.pdf",
           "paper_tex": null
         }
       ]

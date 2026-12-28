@@ -1,0 +1,17 @@
+course: CS4055
+title: Cloud Computing
+campus: Peshawar
+slug: 2026-spring-final-sameed-ur-rehman
+source_scan_slug: 2026-spring-final
+year: 2026
+semester: Spring
+exam: Final
+instructors: ["Mr. Sameed Ur Rehman"]
+total_marks: 100
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4055-cloud-computing/2026-spring-final"
+notes: ""
+sha256:
+  - 37f111ea14970745e15815268762ee2043d1fb30774a3080af664630e10684b3

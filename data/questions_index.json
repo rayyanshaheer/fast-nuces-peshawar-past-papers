@@ -1,5 +1,243 @@
 [
   {
+    "course": "AI2002",
+    "paper_slug": "2015-fall-sessional-2-tehseen",
+    "year": 2015,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Tehseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/AI2002-artificial-intelligence/papers/2015-fall-sessional-2-tehseen/paper.md",
+    "snippet": "## Q1. a. Write a program that generates a random integer and sort out whether it is prime or not by using user defined procedure. [10]"
+  },
+  {
+    "course": "AI2002",
+    "paper_slug": "2015-fall-sessional-2-tehseen",
+    "year": 2015,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Tehseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/AI2002-artificial-intelligence/papers/2015-fall-sessional-2-tehseen/paper.md",
+    "snippet": "## Q2. a. Implement the following C++ code without using .if and .while directive. [6] ```cpp a = 1; sum = 0; while(a <= 20) { if(a%2 == 0) sum = sum + 2; a++; } ``` b. What will the output of the following code. [4] ```asm .code mov esi, OFFSET array mov ecx, LENGTHOF array next: test WORD PTR [esi], 8000h pushfd add esi, TYPE array popfd loopnz next jnz quit sub esi, TYPE array quit: ```"
+  },
+  {
+    "course": "AI2002",
+    "paper_slug": "2015-fall-sessional-2-tehseen",
+    "year": 2015,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Tehseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/AI2002-artificial-intelligence/papers/2015-fall-sessional-2-tehseen/paper.md",
+    "snippet": "## Q3. a. Write a program that takes a string at runtime and convert all the characters to upper case using indexed operand with index scaling technique. [7] b. What will be the value in the register against the instructions. [3] ```asm myDouble DWORD 87654321h mov al, BYTE PTR myDouble ; AL = mov al, BYTE PTR [myDouble+1] ; AL = mov al, BYTE PTR [myDouble+2] ; AL = mov ax, WORD PTR myDouble ; AX = mov ax, WORD PTR [myDouble+2] ; AX = mov al, BYTE PTR [myDouble+3] ; AL = ``` --- Paper Name"
+  },
+  {
+    "course": "AI2002",
+    "paper_slug": "2025-spring-final-waqas-ali-shahzeb-khan",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Waqas Ali / Shahzeb Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/AI2002-artificial-intelligence/papers/2025-spring-final-waqas-ali-shahzeb-khan/paper.md",
+    "snippet": "Q4: You are helping a new student schedule four courses for the semester. The student has some unavailable time slots (grayed out in Table 2), and each course offers several options for lectures and/or recitations as shown in Table 1. Lecture times use the following format: MWF = Monday, Wednesday, Friday and TR = Tuesday, Thursday. Table 1: Available Class Times | Course | Lecture Times | Recitation Times | |------------|--------------------------------|------------------------------| | English | 11, 12 (MWF) | 10, 11, 12, 1 (TR) | | Physics | 12, 1 (MWF) | 11, 1, 2 (TR) | | Chemistry | 10, 1"
+  },
+  {
+    "course": "AI2002",
+    "paper_slug": "2025-spring-final-waqas-ali-shahzeb-khan",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Waqas Ali / Shahzeb Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/AI2002-artificial-intelligence/papers/2025-spring-final-waqas-ali-shahzeb-khan/paper.md",
+    "snippet": "Q5: Before swimming in an unknown river, you want to determine which animals are dangerous. [10] The following rules and facts are provided: | Rules | Facts (Assertions) | |-------|--------------------| | • P0: If (?x) is a mammal → then (?x) is not a crocodile<br>• P1: If (?x) is not a crocodile and (?x) lives underwater → then (?x) is a manatee<br>• P2: If (?x) is a mammal and (?x) lives underwater → then (?x) is a hippo<br>• P3: If (?x) is a crocodile or (?x) is a hippo → then (?x) is dangerous | • A0: Spike is a mammal<br>• A1: Fido is a mammal<br>• A2: Fido lives underwater<br>• A3: Rover"
+  },
+  {
+    "course": "AI2002",
+    "paper_slug": "2025-spring-final-waqas-ali-shahzeb-khan",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Waqas Ali / Shahzeb Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/AI2002-artificial-intelligence/papers/2025-spring-final-waqas-ali-shahzeb-khan/paper.md",
+    "snippet": "Q6: You are provided with customer data from an online store. Each customer is described by two features: Annual Income (in $1000s) and Spending Score (on a scale from 0 to 100). The data for 6 customers is shown below: [10] | Customer ID | Annual Income | Spending Score | |-------------|---------------|----------------| | 1 | 15 | 39 | | 2 | 16 | 81 | | 3 | 17 | 6 | | 4 | 22 | 94 | | 5 | 23 | 3 | | 6 | 24 | 72 | Spring 2025 Department of Computer Science <!-- page 4 --> National University of Computer and Emerging Sciences Peshawar Campus Apply K-Means Clustering with k = 2 using the followin"
+  },
+  {
+    "course": "AI2002",
+    "paper_slug": "2025-spring-final-waqas-ali-shahzeb-khan",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Waqas Ali / Shahzeb Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q7",
+    "path": "courses/AI2002-artificial-intelligence/papers/2025-spring-final-waqas-ali-shahzeb-khan/paper.md",
+    "snippet": "Q7: Consider the following feedforward neural network: [10] ![Feedforward neural network diagram with Input Layer (X₁, X₂), Hidden Layer (a₁, a₂), Output Layer (y'), and weights w₁ to w₆](assets/fig_p04_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph LR subgraph Input Layer X1[X₁] X2[X₂] end subgraph Hidden Layer a1[a₁] a2[a₂] end subgraph Output Layer y'[y'] end X1 -->|w₁| a1 X2 -->|w₂| a1 X1 -->|w₃| a2 X2 -->|w₄| a2 a1 -->|w₅| y' a2 -->|w₆| y' ``` - The diagram shows a feedforward neural network with 2 input nodes, 2 hidden nodes, and 1 output node. - All con"
+  },
+  {
+    "course": "AI2002",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/AI2002-artificial-intelligence/papers/2026-fall/paper.md",
+    "snippet": "Q3: A food delivery app stores the IDs of active orders in a hash table, so the support team can find any order instantly. All order IDs end in 0 or 5. The developers made these choices: [20] - Table size 25, with $h(x) = x \\bmod 25$ - Collisions are handled with linear probing - When an order is delivered, its slot is set back to -1 (empty) - The table is rehashed only when an insert fails Do the following: a. Evaluate $h(x) = x \\bmod 25$ for these IDs. Explain what went wrong and how many different slots can an ID hash to? Suggest a better table size and explain why it helps. [4] b. Using th"
+  },
+  {
+    "course": "AI2002",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/AI2002-artificial-intelligence/papers/2026-fall/paper.md",
+    "snippet": "Q4: Ali has a deck of n cards. He repeats the following two steps, in order: (i) Put the top card of the deck on top of a pile on the table, (ii) Move the top card of the deck to the bottom of the deck. He stops as soon as the deck is empty. Design and implement the following function to find the [15] Fall 2026 Department of Computer Science <!-- page 2 --> National University of Computer and Emerging Sciences Peshawar Campus However, technological advancement also introduces challenges that require careful attention and responsible decision-making. Artificial Intelligence, for example, can (6"
+  },
+  {
+    "course": "AI2002",
+    "paper_slug": "2026-spring",
+    "year": 2026,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q7",
+    "path": "courses/AI2002-artificial-intelligence/papers/2026-spring/paper.md",
+    "snippet": "Q7: An autonomous expert system analyzes network telemetry to decide whether to trigger Isolate Subnet [Z]. Rules are evaluated in strict order (R1 to R9). During conflict resolution, all matching rules in a pass fire before the next pass begins. Consider the following table of symbols and their meaning, among these the following is the set of known facts: { A, B, C, D, E, F }. | Symbol | Meaning | Symbol | Meaning | |--------|--------------------------|--------|--------------------------| | A | Signature Match Found | H | Malware Detected | | B | Executable Downloaded | I | Lateral Movement D"
+  },
+  {
+    "course": "AI2002",
+    "paper_slug": "2026-spring",
+    "year": 2026,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q8",
+    "path": "courses/AI2002-artificial-intelligence/papers/2026-spring/paper.md",
+    "snippet": "Q8: Consider that you are asked to build a neural network to classify grayscale images of clothing items into 10 categories (e.g., T-shirt, trousers, shoes, etc.), i.e., it is a multiclass classification problem. Each image is 28 x 28 pixels, resulting in a 784-dimensional input vector. Suppose you create a 2-hidden layer neural network for this task. Let Hidden Layer 1 has 128 neurons and Hidden Layer 2 has 64 neurons. a. Assuming a fully connected network with biases included for every neuron, calculate the total number of trainable parameters (weights + biases) in this network. Show step by"
+  },
+  {
+    "course": "AI2002",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/AI2002-artificial-intelligence/papers/final/paper.md",
+    "snippet": "## Q1 **(A)** Create a procedure named `Difference` that subtracts the first argument from the second one. Following is a sample call: ```text push 14 ; Second Argument push 30 ; First Argument call Difference ; EAX = 16 ``` **(B)** Create a `Swap` procedure that will receive two pointer parameters named `XPTR` and `YPTR`, which contain the addresses of data to be exchanged. ---"
+  },
+  {
+    "course": "AI2002",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/AI2002-artificial-intelligence/papers/final/paper.md",
+    "snippet": "## Q2 **(A)** Write a procedure named `Sub_String` that will receive `Source Offset`, `Target Offset`, `StartIndex`, and `EndIndex`, from source array will copy the characters from start index up to end index in the target array. **(B)** Elaborate the output of the following code: ```text mov edi, OFFSET string1 mov eax, 0 L1: cmp BYTE PTR [edi], 0 je L2 inc edi inc eax jmp L1 L2: ret ``` ---"
+  },
+  {
+    "course": "AI2002",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/AI2002-artificial-intelligence/papers/final/paper.md",
+    "snippet": "## Q3 Implement the following C++ code in assembly language. Without using any directives. ```cpp for (i = 9; i >= 0; i--) { for (j = 0; j <= i; j++) { if (Array[j] > Array[j+1]) { Swap(Array, j); } } } void Swap(int Arr[], int j) { int temp; temp = Arr[j]; Arr[j] = Arr[j+1]; Arr[j+1] = temp; } ``` --- Paper Name Page 1 of <!-- page 2 --> Q4 (A) Write a program to display the sum of first 10 even numbers with yellow foreground and blue background colors. [6] (B) Considering the following sequence of statements write down the status of zero, carry, sign and overflow flags. [4] ```asm MOV ax, 0f"
+  },
+  {
+    "course": "AI2002",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/AI2002-artificial-intelligence/papers/sessional-1/paper.md",
+    "snippet": "## Q1. (a) Write down the function of the following. (7) 1. Carry Flag. 2. Instruction Pointer Register. 3. Sign Flag. 4. Overflow Flag. 5. Extended Accumulator Register 6. Code Segment Register. 7. Zero Flag. (b) Differentiate between. (3) 1. Listing File and MAP File. 2. Fetch and Decode Cycle. 3. Linker and Debugger. ---"
+  },
+  {
+    "course": "AI2002",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/AI2002-artificial-intelligence/papers/sessional-1/paper.md",
+    "snippet": "## Q2. (a) Calculate the following. (10) 1. Linear Address: If CS = 8000h and IP = 1234h. 2. Size of address bus: Maximum memory up to 16GB can be attached. 3. Number of segments: If we divide the 4GB memory into 128KB segments. 4. Number of Pages: If the segment of 64 KB is divided into 4KB Pages. 5. Linear Address size in bits: If 8MB memory is supported. ---"
+  },
+  {
+    "course": "AI2002",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/AI2002-artificial-intelligence/papers/sessional-1/paper.md",
+    "snippet": "## Q3. (a) Write a program to calculate the sum and difference of 45671234h and 56745h. (4) (b) Write a program to demonstrate the use of Symbolic Constants using Equal Sign, EQU and TEXTEQU directives. (6) --- Page 1 of <!-- page 3 --> # National University of Computer & Emerging Sciences Peshawar Campus --- **Program:** BS (CS) **Semester:** SPRING – 2022 **Time Allowed:** 1:00 hour **Course:** Artificial Intelligence (AI 2002) **Examination:** Sessional - I **Total Marks:** 45 **Weightage:** 15 **Date:** 18/03/2022 **Instructor:** Dr. Hafeez Ur Rehman --- **NOTE:** Attempt all questions. --"
+  },
+  {
     "course": "CS2009",
     "paper_slug": "2015-spring-sessional-2-batch14",
     "year": 2015,

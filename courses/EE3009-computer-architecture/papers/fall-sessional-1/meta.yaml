@@ -1,0 +1,17 @@
+course: EE3009
+title: Computer Architecture
+campus: Peshawar
+slug: fall-sessional-1
+year: null
+semester: Fall
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE3009-computer-architecture/fall-sessional-1"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - f71e5be4ea3499330a6a995054cbba796782e100a63ce9696d771b41310ca509
+  - 955df799d388bb61c74280c268d20a0beff34e7ced03614514fce99e867c539e

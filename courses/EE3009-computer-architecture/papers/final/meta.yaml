@@ -1,0 +1,19 @@
+course: EE3009
+title: Computer Architecture
+campus: Peshawar
+slug: final
+year: 2016
+semester: Unknown
+exam: Final
+instructors: ["Muhammad Amin"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE3009-computer-architecture/final"
+notes: ""
+sha256:
+  - a8343644d1d0594d4877eeaabbca958c50468ff180f8e35a601b2b15e4c0c878
+  - 7de04d9d80a5442710495229f6168830897c73ed471b8ba272c87f047aea80e9
+  - 8957c79351a776d9d1e849254061ad856ab69aa42178f520737ed7934ec0680a
+  - cba055c370010c7c03becfe2493ed4048ca42ee465dd6b73200c2a94cc745884

@@ -1,0 +1,18 @@
+course: CS1004
+title: Object Oriented Programming
+campus: Peshawar
+slug: legacy-unsorted
+year: 2018
+semester: Spring
+exam: Unknown
+instructors: ["Muhammad Yousaf"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1004-object-oriented-programming/legacy-unsorted"
+notes: ""
+sha256:
+  - 4a5e5c7b47479321a21dd63b5ffec27fcd2e6182b606df9e0b9d418be64b8753
+  - 40d6fa7611ffea280f21ab08acc016e8f0cafc4d33e884af7641f85056c1a5f3
+  - 60bad595bada4b8b3da912bc8f6e64b8da2a60a0c189f236c23bf49ca2e37418

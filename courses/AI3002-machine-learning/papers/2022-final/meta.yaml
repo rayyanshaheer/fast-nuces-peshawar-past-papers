@@ -1,0 +1,17 @@
+course: AI3002
+title: Machine Learning
+campus: Peshawar
+slug: 2022-final
+year: 2022
+semester: Unknown
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI3002-machine-learning/2022-final"
+notes: ""
+sha256:
+  - 59c342ad6ba2f9d2b3e5d60020ecf4795a44701d8be905ac41695a61e9fae3a8
+  - 9f11ed9f5343a1c27fef3977059ef4c16b40275b732f8380dbe99a740ae288bf

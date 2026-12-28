@@ -1,0 +1,17 @@
+course: AI3002
+title: Machine Learning
+campus: Peshawar
+slug: 2021-fall-sessional-1-zeshan-khan
+source_scan_slug: 2021-fall-sessional-1
+year: 2021
+semester: Fall
+exam: Sessional_1
+instructors: ["Name: Zeshan Khan"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI3002-machine-learning/2021-fall-sessional-1"
+notes: ""
+sha256:
+  - ea61b3e2fa740fc8ca13139c8cb0ab677e6df571436a3afae17b78752da6ba70

@@ -1,0 +1,19 @@
+course: AI3002
+title: Machine Learning
+campus: Peshawar
+slug: 2026-fall
+year: 2026
+semester: Fall
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: 35
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI3002-machine-learning/2026-fall"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 90d89a37f50ada059f86960cd6abe20891bdde7ef6ad6b1946c7bf1d3b73d3ea
+  - 8671fcce763360d6965e495dbb709edbae7fa419e6fe40f7f5333de5fdde93b7
+  - e0c2abfb55a1e056696c9904528fe8d0a267c18e6861df0986e28ce1c30a75ff
+  - 481394544ba5c934d10fbb225d64a24359121f6863debf95606ad2accc4052bd

@@ -1,7 +1,7 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 51,
-  "total_papers": 535,
+  "course_count": 52,
+  "total_papers": 536,
   "total_indexed_questions": 1505,
   "courses": [
     {
@@ -7789,6 +7789,36 @@
           "page_hashes_count": 2,
           "paper_md": "courses/DS2001-introduction-to-data-science/papers/2023-spring-sessional-1-musadaq-mansoor/paper.md",
           "paper_pdf": "courses/DS2001-introduction-to-data-science/papers/2023-spring-sessional-1-musadaq-mansoor/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "DS2002-programming-for-data-science",
+      "paper_count": 1,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "DS2002",
+          "title": "Programming For Data Science",
+          "campus": "Peshawar",
+          "slug": "2021-final",
+          "year": 2021,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Dr. Omar Usman Khan"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/DS2002-programming-for-data-science/2021-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/DS2002-programming-for-data-science/papers/2021-final/paper.md",
+          "paper_pdf": "courses/DS2002-programming-for-data-science/papers/2021-final/paper.pdf",
           "paper_tex": null
         }
       ]

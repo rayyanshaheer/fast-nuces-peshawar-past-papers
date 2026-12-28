@@ -1,0 +1,17 @@
+course: CS3005
+title: Theory Of Automata
+campus: Peshawar
+slug: 2020-fall-sessional-1-shakir
+source_scan_slug: fall-sessional-1
+year: 2020
+semester: Fall
+exam: Sessional_1
+instructors: ["Name: Shakir"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3005-theory-of-automata/fall-sessional-1"
+notes: ""
+sha256:
+  - 4a6ec3d068d1652a39d0db47d7087212dbeb778df1a9bc296051fca4601eeda1

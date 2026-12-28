@@ -1,0 +1,20 @@
+course: CS3005
+title: Theory Of Automata
+campus: Peshawar
+slug: sessional-1
+year: null
+semester: Fall
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: 30
+pages: 5
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3005-theory-of-automata/sessional-1"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 5bbe63ef046ff459c1ac9cb4d56f2fcbd0cc8c30b96ae6b2673e1e5e487ed306
+  - a6fe14259e6e667c363e72961e028ce27049671b9d11bf4fbca001aac1c36b0c
+  - 69ecbd7485c622fc0ce6051616f48612db41d261fef3a947fd0c44cbc28d3c1f
+  - 7c2d8bf7f034c146cf64af33bfacf43b122716441aad00fc6717f6f4cea06517
+  - a410ef09bb00e2042990b5f0f3c9cbac5162f0e82fe6c34876d822a2faf47eb9

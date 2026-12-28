@@ -1,0 +1,16 @@
+course: CS3005
+title: Theory Of Automata
+campus: Peshawar
+slug: 2015-fall-shakir
+year: 2015
+semester: Fall
+exam: Sessional_1
+instructors: ["Shakir"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3005-theory-of-automata/2015-fall-shakir"
+notes: ""
+sha256:
+  - 24f206573faafaa6d7e32847b0e0633eae3ee4b3c5474c2789dfe50e88cc1c62

@@ -1,0 +1,18 @@
+course: CS3005
+title: Theory Of Automata
+campus: Peshawar
+slug: 2023-fall-final-sanaa-jeehan
+source_scan_slug: 2023
+year: 2023
+semester: Fall
+exam: Final
+instructors: ["Sanaa Jeehan"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3005-theory-of-automata/2023"
+notes: ""
+sha256:
+  - b178f3180a1227003a29333553fbbc4d923b50f3a538f175574a5cf39d0c8964
+  - 26af240f7091810b77c80d08038d016349a95af66187f511f4b7a47518c7e0f5

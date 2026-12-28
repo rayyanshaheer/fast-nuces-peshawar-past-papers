@@ -1,0 +1,17 @@
+course: CS4049
+title: Human Computer Interaction
+campus: Peshawar
+slug: 2015-fall-final-shakir
+source_scan_slug: fall-final
+year: 2015
+semester: Fall
+exam: Final
+instructors: ["Shakir"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4049-human-computer-interaction/fall-final"
+notes: ""
+sha256:
+  - c0a1cd062311f8392b9e4a30774908a4d2956e8c4299f2e6688f6d8e93148548

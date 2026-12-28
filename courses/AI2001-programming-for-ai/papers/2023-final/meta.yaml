@@ -1,0 +1,16 @@
+course: AI2001
+title: Programming For Ai
+campus: Peshawar
+slug: 2023-final
+year: 2023
+semester: Fall
+exam: Final
+instructors: ["Dr. Waqar Aziz"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI2001-programming-for-ai/2023-final"
+notes: ""
+sha256:
+  - 31b7628185b12a6a1675afe1c305100f3d97c632dbaabdb848e1c97fdd747da3

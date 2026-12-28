@@ -1,0 +1,16 @@
+course: CS1002
+title: Programming Fundamentals
+campus: Peshawar
+slug: 2018
+year: null
+semester: Unknown
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2018"
+notes: ""
+sha256:
+  - 91f3880d42d28713c5e5dd9402852fd111416863575031850f83f5f42f612cd2

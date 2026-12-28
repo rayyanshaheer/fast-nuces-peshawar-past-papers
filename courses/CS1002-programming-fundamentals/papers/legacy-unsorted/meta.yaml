@@ -1,0 +1,18 @@
+course: CS1002
+title: Programming Fundamentals
+campus: Peshawar
+slug: legacy-unsorted
+year: null
+semester: Unknown
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/legacy-unsorted"
+notes: ""
+sha256:
+  - fa07a7383e61564f5e381e99dbee084105763446ab1bb7648256b762d8d9238c
+  - 5196649130a18321206e8bfb60343c02d2ced9b36243339e5d13245b7eb4ea76
+  - 8930116193780d3ef30c21c9483204343721bd0ca279bdf8726f721f69508ad3

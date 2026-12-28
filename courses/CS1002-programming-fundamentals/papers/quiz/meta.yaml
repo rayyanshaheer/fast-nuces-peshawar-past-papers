@@ -1,0 +1,17 @@
+course: CS1002
+title: Programming Fundamentals
+campus: Peshawar
+slug: quiz
+year: null
+semester: Unknown
+exam: Quiz
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/quiz"
+notes: ""
+sha256:
+  - b2e7198c79d6b7ded90a1d423c3f8626e1506e9abed707629e1badf675da70ea
+  - d73e3d7768d253bd0f898db25af69bf0a44ce4f4abd01a0c1779b7f2e84a6769

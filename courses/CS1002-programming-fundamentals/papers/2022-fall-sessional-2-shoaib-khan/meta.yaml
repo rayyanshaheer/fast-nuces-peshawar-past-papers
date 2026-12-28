@@ -1,0 +1,17 @@
+course: CS1002
+title: Programming Fundamentals
+campus: Peshawar
+slug: 2022-fall-sessional-2-shoaib-khan
+source_scan_slug: 2022-fall-sessional-2
+year: 2022
+semester: Fall
+exam: Sessional_2
+instructors: ["Shoaib M. Khan"]
+total_marks: 50
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2022-fall-sessional-2"
+notes: ""
+sha256:
+  - 800665960cb6b6f43a3ef6b0a14c3e86bf0526dc62c3e8ed0f65c8328e323408

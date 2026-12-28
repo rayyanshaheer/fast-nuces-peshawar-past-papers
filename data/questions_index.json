@@ -16725,5 +16725,103 @@
     "label": "Q3",
     "path": "courses/MT1008-differential-equations/papers/sessional-2/paper.md",
     "snippet": "## Q3. a. Find the parametric equations of the line of intersection of the planes $ 3x - 2y + z = 1 $ and $ 2x + y - 3z = 3 $. b. Find the equation of the plane that passes through the point $ (4, -2, 3) $ and is parallel to the plane $ 3x - 7z = 12 $. --- Good Luck"
+  },
+  {
+    "course": "SE1001",
+    "paper_slug": "2020-spring-final-sara-rehmat",
+    "year": 2020,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: Sara Rehmat"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.1",
+    "path": "courses/SE1001-introduction-to-software-engineering/papers/2020-spring-final-sara-rehmat/paper.md",
+    "snippet": "## Q.1 For five out of the following six Java API, mention the design pattern, which you think, has been used in their designs. Give brief reasons for your answer. No marks will be given for just naming the pattern. ### i. JDBC (Java Database Connectivity) is the Java Application Programming Interface (API) that manages connecting to a database, issuing queries and commands, and handling result sets obtained from the database. Classes that implement the API are JDBC drivers, and the applications that rely on these drivers are abstractions that can work with any database for which a JDBC driver"
+  },
+  {
+    "course": "SE1001",
+    "paper_slug": "2021-final",
+    "year": 2021,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/SE1001-introduction-to-software-engineering/papers/2021-final/paper.md",
+    "snippet": "Q3: What do you understand by the term software complexity? Suppose an online shopping system has 5 components A, B, C, D, and E with the following data given below in the table. What would be the total complexity factor in a system and how many components can be considered complex components? [8] | # of components | # of operations | Direct Consumer Calls to this Component | Indirect Consumer Calls to this Component | Consumer Calls to other Components by this Component | |-----------------|-----------------|-----------------------------------------|-------------------------------------------"
+  },
+  {
+    "course": "SE1001",
+    "paper_slug": "2021-final",
+    "year": 2021,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/SE1001-introduction-to-software-engineering/papers/2021-final/paper.md",
+    "snippet": "Q4: Specification: The basic cost of an insurance premium for drivers is $500, however, this premium can increase or decrease depending on four factors i.e (age, gender, marital status, and a number of penalty points). Drivers that are below the age of 25, male and single face an additional premium increase of $1500. If a driver outside of this bracket is married or female, their premium reduces by $200, and if they are aged between 46 and 65 then their premium goes down by $100. Regardless of their status, a driver will be charged an extra $20 for each penalty point they have up to a maximum "
+  },
+  {
+    "course": "SE1001",
+    "paper_slug": "2025-fall-final",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/SE1001-introduction-to-software-engineering/papers/2025-fall-final/paper.md",
+    "snippet": "Q3. (expected time 20 min) a. Fill the following table and also write the steps you used to find these conversions. (6 marks) | Decimal | Binary | Hexadecimal | Octal | |---------|------------|-------------|-------| | | 1100010 | | | b. $(1010)_2 + (110)_2 = (?)_{16}$ (4 marks) --- Fall 2025 Department of Software Engineering"
+  },
+  {
+    "course": "SE1001",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/SE1001-introduction-to-software-engineering/papers/2026-fall/paper.md",
+    "snippet": "## Q3: Consider three projects. [Marks 06] | Project | Description | |---------|-------------| | A | A government tax calculator with fixed, legally approved rules that will not change during development. Requirements are complete and signed off. | | B | A startup online food-ordering app. Customers want menus, cart, payment, tracking, and cancellation. Market feedback changes features every few weeks. | | C | A medium-sized company new to Agile needs better visibility of work, clear team roles, and controlled delivery every few weeks, but does not yet mandate pair programming or test driven d"
+  },
+  {
+    "course": "SE1001",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/SE1001-introduction-to-software-engineering/papers/2026-fall/paper.md",
+    "snippet": "## Q4: Based on your experience with JazzCash / EasyPaisa / any mobile banking app, write three user stories along with test cards. [Marks 05] ---"
+  },
+  {
+    "course": "SE1001",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/SE1001-introduction-to-software-engineering/papers/2026-fall/paper.md",
+    "snippet": "## Q5: As XP team is starting a project similar to inDrive. Consider the following user stories as given below. [Marks 05] 1. As a passenger I want to offer my own fare so that I can travel at a price I accept. 2. As a driver I want to accept/reject a fare offer so that I can choose profitable rides. 3. As a passenger I want to track my driver so that I know arrival time. Draw a CRC card based on the user stories given above. <!-- page 3 --> National University of Computer and Emerging Sciences Peshawar Campus --- **CLO 3: Apply fundamental software design, architecture, and coding principles "
   }
 ]

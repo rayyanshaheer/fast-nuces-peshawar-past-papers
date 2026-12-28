@@ -1,0 +1,19 @@
+course: SS2003
+title: Professional Practices
+campus: Peshawar
+slug: 2025-fall
+year: 2025
+semester: Fall
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2003-professional-practices/2025-fall"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - e2d076aa1eb6ad2cce707812efae88d8c7e8bea227fc09992bc58be397464baf
+  - c8d502bfa31ce9de754cd4384c595be4bf71e30edb5a85d26c48883c4ad3b301
+  - 810c01954de0bab84a46f325027d377ec11803388027f2260e884f275ce8c3bf
+  - 9915f73acba3cadf31d9809367374a1aa453803808241f04606067e2be2358d3

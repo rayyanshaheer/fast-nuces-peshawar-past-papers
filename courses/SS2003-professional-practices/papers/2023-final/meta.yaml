@@ -1,0 +1,17 @@
+course: SS2003
+title: Professional Practices
+campus: Peshawar
+slug: 2023-final
+year: 2023
+semester: Fall
+exam: Final
+instructors: ["Shahzeb Khan"]
+total_marks: 100
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2003-professional-practices/2023-final"
+notes: ""
+sha256:
+  - 82f705d8b4e881d58754abce22453fad7a1abf1b7fae1472b98b6b1f3effee70
+  - 24969ca6f2f54c9ecb5d9a5107e072072e6404b3f6c0b611b2b56d4dea029a05

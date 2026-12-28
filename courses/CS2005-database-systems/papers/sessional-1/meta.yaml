@@ -1,0 +1,17 @@
+course: CS2005
+title: Database Systems
+campus: Peshawar
+slug: sessional-1
+year: null
+semester: Spring
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2005-database-systems/sessional-1"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 4eca09395cc23123ffa0d719d47ae979b2200e7f645d160c0eaa51463fb74a9e
+  - 72cbb7d52be5609d44133413d4d801c65285b721288b7bb53295cd58310d54e3

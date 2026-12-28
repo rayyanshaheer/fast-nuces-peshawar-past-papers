@@ -1,0 +1,17 @@
+course: CS2005
+title: Database Systems
+campus: Peshawar
+slug: 2019-spring-sessional-2-shoaib-khan
+source_scan_slug: sessional-2
+year: 2019
+semester: Spring
+exam: Sessional_2
+instructors: ["Shoaib M. Khan"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2005-database-systems/sessional-2"
+notes: ""
+sha256:
+  - fa7acd0a80b3ceb58186684e164863ee9d7cde55a69847f578275ae69d3676f9

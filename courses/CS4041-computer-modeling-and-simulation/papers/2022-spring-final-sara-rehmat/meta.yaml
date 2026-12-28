@@ -1,0 +1,17 @@
+course: CS4041
+title: Computer Modeling And Simulation
+campus: Peshawar
+slug: 2022-spring-final-sara-rehmat
+source_scan_slug: 2022-spring-final
+year: 2022
+semester: Spring
+exam: Final
+instructors: ["Name: Sara Rehmat"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4041-computer-modeling-and-simulation/2022-spring-final"
+notes: ""
+sha256:
+  - c556b01a5a5aa3541102d78fa8e1a2300fda5e7f0bb3e52835dbe68113b241d7

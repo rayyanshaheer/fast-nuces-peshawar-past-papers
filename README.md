@@ -9,7 +9,7 @@ A clean, deduplicated, **AI-agent-ready** archive of **76 courses / 671 FAST-NUC
 
 > **Sibling Repositories**
 > - Raw compressed scans (**Option A canonical naming**, `1,456` images): [**`fast-nuces-peshawar-past-papers-scans`**](https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans)
-> - Offline & Colab OCR + reconstruction pipeline (**Qwen3-VL Instruct** / **Qwen2.5-VL**): [**`exam-ocr-pipeline`**](https://github.com/rayyanshaheer/exam-ocr-pipeline)
+> - Offline & Colab OCR + reconstruction pipeline (**Qwen3-VL Instruct**): [**`exam-ocr-pipeline`**](https://github.com/rayyanshaheer/exam-ocr-pipeline)
 
 ## Transcription Summary
 

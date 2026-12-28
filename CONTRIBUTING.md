@@ -3,7 +3,7 @@
 1. **Raw images go in `fast-nuces-peshawar-past-papers-scans`** (compressed JPEG, max 2000 px, quality 85, EXIF-oriented). Never commit raw phone photos to this repo.
 2. **Process via `exam-ocr-pipeline` (do not run heavy OCR/VLM models in GitHub Actions):**
    - **Recommended (highest accuracy):** [`notebooks/colab_worker.ipynb`](https://github.com/rayyanshaheer/exam-ocr-pipeline/blob/main/notebooks/colab_worker.ipynb) on Colab/Kaggle GPU — auto-selects **`qwen3-vl` Instruct** (`32b-instruct` on A100/G4, `30b-a3b-instruct` on L4, `8b-instruct` on T4) with `--verify` and course-batched PRs (`ocr/<course_slug>/batch`).
-   - **Local Docker / PC:** `./start.sh` or `start.bat` (auto-selects `qwen2.5vl:3b` on CPU or `qwen2.5vl:7b` on ≥5.25 GB usable VRAM; override with `--model qwen3-vl:...`).
+   - **Local Docker / PC:** `./start.sh` or `start.bat` (auto-selects **`qwen3-vl:4b-instruct`** on CPU, **`qwen3-vl:8b-instruct`** on ≥5.25 GB usable VRAM, **`qwen3-vl:30b-a3b-instruct`** on ≥22 GB, or **`qwen3-vl:32b-instruct`** on ≥38 GB).
 3. Each paper folder lives under `courses/<CODE>-<slug>/papers/<year>-<sem>-<exam>-<instructor>/` containing:
    - `meta.yaml`
    - `paper.md` (with AI-readable Mermaid/coordinate diagram specs inside `<details><summary>Diagram data (AI-readable)</summary>…</details>` and `[SHADED]` table markers where applicable)

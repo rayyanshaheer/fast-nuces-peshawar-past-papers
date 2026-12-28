@@ -1,0 +1,18 @@
+course: DS3001
+title: Data Mining
+campus: Peshawar
+slug: 2017-fall-sessional-2-shoaib-khan
+source_scan_slug: sessional-2
+year: 2017
+semester: Fall
+exam: Sessional_2
+instructors: ["Shoaib M. Khan"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/DS3001-data-mining/sessional-2"
+notes: ""
+sha256:
+  - 91db424f962b3f5f4bb0add38c8ed8a4b7976effc413deaeb8ea58edc9648434
+  - 3bde56ec45884764f960dbe8965f92e23c2d5bcc49a7d79c02db92c53b1b5ddd

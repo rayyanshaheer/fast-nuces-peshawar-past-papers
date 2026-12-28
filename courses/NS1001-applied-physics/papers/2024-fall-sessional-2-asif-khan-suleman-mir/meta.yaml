@@ -1,0 +1,17 @@
+course: NS1001
+title: Applied Physics
+campus: Peshawar
+slug: 2024-fall-sessional-2-asif-khan-suleman-mir
+source_scan_slug: 2024-fall-sessional-2
+year: 2024
+semester: Fall
+exam: Sessional_2
+instructors: ["Engr. Asif khan/Dr Suleman Mir/"]
+total_marks: 15
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/NS1001-applied-physics/2024-fall-sessional-2"
+notes: ""
+sha256:
+  - 64350f4eb4315ceb4636e504a6793055a00fe2ef1a61580c009d1011a7118722

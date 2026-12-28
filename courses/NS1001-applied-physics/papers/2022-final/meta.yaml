@@ -1,0 +1,16 @@
+course: NS1001
+title: Applied Physics
+campus: Peshawar
+slug: 2022-final
+year: 2022
+semester: Unknown
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/NS1001-applied-physics/2022-final"
+notes: ""
+sha256:
+  - 41c1cc84ae1056dd0d656f50bf9c59980eeec960870ab24590fd1a135b2af2f8

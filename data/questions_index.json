@@ -854,6 +854,62 @@
     "snippet": "## Question 4: Write code to convert corpus into TF-IDF representation and train a k-Nearest Neighbors classifier on it, keeping the value of k = 3. [10 Marks] Assume that the dataset is read into the variable corpus as list of strings i.e., corpus = ['...', '...', '...'] **Help:** Class: TfidfVectorizer fit_transform(unstructured data) Class: KNeighborsClassifier fit(structured input, labels)"
   },
   {
+    "course": "AI4009",
+    "paper_slug": "2025-fall-final-usman-abbasi",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Usman Abbasi"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/AI4009-embedded-ai/papers/2025-fall-final-usman-abbasi/paper.md",
+    "snippet": "### Q1: [Marks: 3+3+3] (a) Discuss the key characteristics of microcontrollers that make them suitable for low-power AI applications. (b) Explain the role of TensorFlow Lite Micro in deploying ML models on embedded devices. (c) What are memory and performance constraints in embedded ML systems, and how do they affect model design? ---"
+  },
+  {
+    "course": "AI4009",
+    "paper_slug": "2025-fall-final-usman-abbasi",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Usman Abbasi"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/AI4009-embedded-ai/papers/2025-fall-final-usman-abbasi/paper.md",
+    "snippet": "### Q2: For which TinyML applications is the Arduino Nano 33 BLE Sense best suited? Is this board an appropriate choice for real-time image recognition? If yes, justify your answer; if not, suggest a more suitable hardware platform and explain briefly. [Marks: 10] --- ## CLO 2:"
+  },
+  {
+    "course": "AI4009",
+    "paper_slug": "2025-fall-final-usman-abbasi",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Usman Abbasi"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/AI4009-embedded-ai/papers/2025-fall-final-usman-abbasi/paper.md",
+    "snippet": "### Q3: [Marks: 10] i) Write an assembly language program to generate a 1-second delay for an embedded system operating at a 2 GHz clock frequency, using 8-bit general-purpose registers (GPRs). ii) Draw a basic schematic showing the crystal oscillator and reset circuit required for the AVR ATmega family of microcontrollers. *Hint: Be very careful about the clock frequency* ---"
+  },
+  {
+    "course": "AI4009",
+    "paper_slug": "2025-fall-final-usman-abbasi",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Usman Abbasi"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/AI4009-embedded-ai/papers/2025-fall-final-usman-abbasi/paper.md",
+    "snippet": "### Q4: [Marks: 10] Develop an Arduino program to interface a digital ultrasonic sensor with an Arduino Uno for distance measurement. Formulas (distance, speed of sound) and pinouts (Ultrasonic, Arduino) given. On the right side of the Arduino Uno, the bottom pin is digital pin D0, while the top pin is digital pin D13. On the left side, the pins start with analog pin A5 at the bottom, followed by A4, A3, A2, A1, and A0, and then the power and control pins, including VIN, GND (two pins), 5 V, 3.3 V, RESET, and IOREF. $$ \\text{Distance} = \\frac{\\text{Speed of Sound} \\times \\text{Time}}{2} $$ spe"
+  },
+  {
     "course": "CL1001",
     "paper_slug": "2025-fall-final-muhammad-qasim",
     "year": 2025,

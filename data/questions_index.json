@@ -18924,5 +18924,75 @@
     "label": "Q3",
     "path": "courses/SE3002-software-quality-engineering/papers/quiz/paper.md",
     "snippet": "Q3: Implement the Activity Network model to find the total duration of the project, scenario given below: You are the Project Manager for a critical software migration. The project consists of the following 7 activities mentioned in a table 1. a) Activity E (API Integration) is currently estimated at 5 weeks. However, the vendor has warned that if the Security Audit (D) finds a \"Critical Vulnerability,\" Activity E will be delayed by 3 additional weeks because the API must be rewritten. b) If Activity E is delayed, the team must use \"Crash Logic\" on Activity F, reducing its duration to 2 weeks "
+  },
+  {
+    "course": "SE3004",
+    "paper_slug": "2025-fall-final-bilal-jan",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Bilal Jan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/SE3004-software-construction-and-development/papers/2025-fall-final-bilal-jan/paper.md",
+    "snippet": "Q2: The Notification System Refactoring Part A: Concept & Diagnosis Consider the following Python code snippet for a customer notification system: ```python class EmailService: def send_email(self, message): # Imagine this connects to a real SMTP server print(f\"Sending Email: {message}\") class NotificationManager: def __init__(self): # Direct instantiation inside the constructor self.email_service = EmailService() def notify_user(self, message): self.email_service.send_email(message) # Usage manager = NotificationManager() manager.notify_user(\"This is a test email\") ``` 1. Identify the Depende"
+  },
+  {
+    "course": "SE3004",
+    "paper_slug": "2025-fall-final-bilal-jan",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Bilal Jan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 3",
+    "path": "courses/SE3004-software-construction-and-development/papers/2025-fall-final-bilal-jan/paper.md",
+    "snippet": "Q 3. The Dynamics of E-Type System Evolution Lehman laws of software evolution: In his 1996 paper, M.M. Lehman revisited his laws of software evolution, stating that they specifically relate to \"E-type\" systems i.e. software that solves a problem or implements an application in the real world. He argued that the evolution of these systems is driven by feedback. Keeping in view the concepts and laws proposed and revisited by Lehman, answer the following. A. Defining the E-Type system: i. Define what an E-type system is. ii. According to Lehman, why is the evolution of an E-type system inevitabl"
+  },
+  {
+    "course": "SE3004",
+    "paper_slug": "2025-fall-final-bilal-jan",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Bilal Jan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/SE3004-software-construction-and-development/papers/2025-fall-final-bilal-jan/paper.md",
+    "snippet": "Q4: Question: Software Configuration Management (SCM) Strategy Scenario: You have been hired as the Lead Software Engineer for \"GlobalTech,\" a company developing a complex financial software product. The development team is distributed across three different countries. Recently, the team has faced several critical issues: 1. A developer accidentally overwrote a colleague's critical bug fix because they were working on the same file simultaneously. 2. The testing team wasted three days testing a build that did not actually contain the latest features they were supposed to verify. 3. A customer "
+  },
+  {
+    "course": "SE3004",
+    "paper_slug": "2025-fall-final-bilal-jan",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Bilal Jan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/SE3004-software-construction-and-development/papers/2025-fall-final-bilal-jan/paper.md",
+    "snippet": "Q5: Scenario: A software development team is transitioning from a completely manual workflow (using sticky notes for planning, emailing code for sharing, and manually compiling/deploying applications) to an automated Azure DevOps environment. Task: Provide a detailed explanation of the five fundamental Azure DevOps building blocks required to modernize this workflow. For each of the following services, explain the Concept (specifically what manual process it replaces) and the Implementation (how it is efficiently used as modern approach): 1. Azure Boards 2. Azure Repos 3. Azure Pipelines - Bui"
+  },
+  {
+    "course": "SE3004",
+    "paper_slug": "2025-fall-sessional-2-bilal-jan",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. Bilal Jan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/SE3004-software-construction-and-development/papers/2025-fall-sessional-2-bilal-jan/paper.md",
+    "snippet": "Q4: (Marks 15, CLO-1, CLO-2): Imagine you are designing the software for a Car Rental Company's vehicle management system. You have a Car class that is responsible for assembling a car. The Car class depends on several key components: an Engine, Wheels, and a Steering system. In the initial design, the Car class's constructor directly creates the specific instances of the components it needs. For example, to create a sports car, the constructor might look like this: ```python class SportsCar: def __init__(self): # The car creates its own specific dependencies self.engine = V8Engine() self.whee"
   }
 ]

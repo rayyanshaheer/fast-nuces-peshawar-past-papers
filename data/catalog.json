@@ -1,8 +1,8 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
   "course_count": 76,
-  "total_papers": 671,
-  "total_indexed_questions": 1657,
+  "total_papers": 670,
+  "total_indexed_questions": 1655,
   "courses": [
     {
       "course_slug": "AF1001-fundamentals-of-accounting",
@@ -16251,32 +16251,9 @@
     },
     {
       "course_slug": "SS2043-civics-and-community-engagement",
-      "paper_count": 2,
+      "paper_count": 1,
       "verified_count": 0,
       "papers": [
-        {
-          "course": "SS2043",
-          "title": "Civics And Community Engagement",
-          "campus": "Peshawar",
-          "slug": 2026,
-          "year": 2026,
-          "semester": "Unknown",
-          "exam": "Sessional_1",
-          "instructors": [
-            "Dr. Sami Ullah"
-          ],
-          "total_marks": 30,
-          "pages": 1,
-          "printed_header_verified": false,
-          "transcribed_by": "qwen3-vl:32b-instruct",
-          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2043-civics-and-community-engagement/2026",
-          "notes": "",
-          "status": "vlm",
-          "page_hashes_count": 1,
-          "paper_md": "courses/SS2043-civics-and-community-engagement/papers/2026/paper.md",
-          "paper_pdf": "courses/SS2043-civics-and-community-engagement/papers/2026/paper.pdf",
-          "paper_tex": null
-        },
         {
           "course": "SS2043",
           "title": "Civics And Community Engagement",

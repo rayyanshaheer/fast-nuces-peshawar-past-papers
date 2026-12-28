@@ -1,0 +1,17 @@
+course: MT1008
+title: Differential Equations
+campus: Peshawar
+slug: 2022-final
+year: 2022
+semester: Fall
+exam: Final
+instructors: ["Osama Sohrab"]
+total_marks: 100
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1008-differential-equations/2022-final"
+notes: ""
+sha256:
+  - f350ac70ec80c9e0c92a1d89a297b75dcd882696c1c0fb03c2f445354391bf01
+  - 0ceea00edc1c58ff74dfece9679e1eda4f3960ec24e9dc2307c7a87a528811ab

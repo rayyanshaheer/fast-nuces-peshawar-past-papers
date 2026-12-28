@@ -1,0 +1,18 @@
+course: MT1008
+title: Differential Equations
+campus: Peshawar
+slug: sessional-2
+year: null
+semester: Unknown
+exam: Sessional_2
+instructors: ["Unknown"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1008-differential-equations/sessional-2"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 2b29d53322b442e55b60083ccb27831c78b04711bace81afb97170bcb8171488
+  - ec154c013c99cdacd0da07c817983574897ba660190c3609c6f0ab14e158c14f
+  - 95342277f4438d4c4d9aa96623b7324c2d015e66e833c72340c696dc750e5be7

@@ -2870,6 +2870,216 @@
     "snippet": "Q3: You are given two sorted singly linked lists (non-circular). Complete the function below so that it: [10] a. Merges both lists in-place into a single sorted linked list and preserves the order of the duplicates. Do not create any new nodes. Reuse the existing nodes by rearranging their next pointers only. [7] b. Converts the merged list into a circular singly linked list. [2] c. Return the head of the final circular merged list. [1] The prototype of the function is given as: ```cpp Node* mergeAndMakeCircular(Node* head1, Node* head2); ``` Consider the following two lists are passed to the "
   },
   {
+    "course": "CS2005",
+    "paper_slug": "2015-spring-final-taimoor-khan",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS2005-database-systems/papers/2015-spring-final-taimoor-khan/paper.md",
+    "snippet": "## Question 1: Explain briefly. [25 Marks] a) Define DBMS and its operations b) Data security in File processing system and Database system c) Define Data dictionary and what does it store d) User role of a Bank Manager and type of operations they perform e) What is the purpose of drawing a Context DFD ---"
+  },
+  {
+    "course": "CS2005",
+    "paper_slug": "2015-spring-final-taimoor-khan",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS2005-database-systems/papers/2015-spring-final-taimoor-khan/paper.md",
+    "snippet": "## Question 2: Draw the following scenarios. [30 Marks] a) Highlight environment in Context DFD b) A process reading data from a storage (Level 0 DFD) c) The output of a process going to one of the two processes (Level 0 DFD) d) Unary 1 to 1 relationship (ERD) e) Entity with composite primary key (ERD) f) Patient_History as weak entity dependent on Patient --- ## Case Study (A): In a test conducting system, a teacher submits paper into the system. The system responds to the teacher with the exam schedule. Invigilators perform duties on exam. Students give exams and are provided with their resu"
+  },
+  {
+    "course": "CS2005",
+    "paper_slug": "2015-spring-final-taimoor-khan",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS2005-database-systems/papers/2015-spring-final-taimoor-khan/paper.md",
+    "snippet": "## Question 3: Draw context DFD for the case study (A). [10 Marks] --- ## Case Study (B): A company has several departments. Each department has a supervisor and at least one employee. Employees must be assigned to at least one, but possibly more departments. At least one employee is assigned to a project, but an employee may be on vacation and not assigned to any projects. The important data fields are the names of the departments, projects, supervisors and employees, as well as the supervisor and employee number and a unique project number."
+  },
+  {
+    "course": "CS2005",
+    "paper_slug": "2015-spring-final-taimoor-khan",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS2005-database-systems/papers/2015-spring-final-taimoor-khan/paper.md",
+    "snippet": "## Question 4: Draw ERD for the case study (B). [10 Marks]"
+  },
+  {
+    "course": "CS2005",
+    "paper_slug": "2015-spring-final-taimoor-khan",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/CS2005-database-systems/papers/2015-spring-final-taimoor-khan/paper.md",
+    "snippet": "## Question 5: Write code to create tables Person and advisor in the ERD given below. [10 Marks]"
+  },
+  {
+    "course": "CS2005",
+    "paper_slug": "2015-spring-sessional-2-taimoor-khan",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS2005-database-systems/papers/2015-spring-sessional-2-taimoor-khan/paper.md",
+    "snippet": "### Question 1: Draw ERD for the above case study. [10]"
+  },
+  {
+    "course": "CS2005",
+    "paper_slug": "2015-spring-sessional-2-taimoor-khan",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS2005-database-systems/papers/2015-spring-sessional-2-taimoor-khan/paper.md",
+    "snippet": "### Question 2: What types of relations are used in the above case study. What are their cardinalities? [10]"
+  },
+  {
+    "course": "CS2005",
+    "paper_slug": "2015-spring-sessional-2-taimoor-khan",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS2005-database-systems/papers/2015-spring-sessional-2-taimoor-khan/paper.md",
+    "snippet": "### Question 3: What is candidate key. List all candidate keys for entity Project. [10]"
+  },
+  {
+    "course": "CS2005",
+    "paper_slug": "2015-spring-sessional-2-taimoor-khan",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS2005-database-systems/papers/2015-spring-sessional-2-taimoor-khan/paper.md",
+    "snippet": "### Question 4: Considering the above case study, can we take intersection of tables User and project and why. [10]"
+  },
+  {
+    "course": "CS2005",
+    "paper_slug": "2015-spring-sessional-2-taimoor-khan",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/CS2005-database-systems/papers/2015-spring-sessional-2-taimoor-khan/paper.md",
+    "snippet": "### Question 5: Considering the above case study write queries for the following in Relational Algebra [30] a) Extract email of users that has password 123. b) List of Users who haven't mentioned their date-of-birth c) List of projects started in January 2015 d) List user email, nickname and date-of-birth for those who haven't placed any bid on project 555 e) List of all projects with bids more than 10 or budget less than 5000. f) Display user email and their reviews only if the review has rating more than 3."
+  },
+  {
+    "course": "CS2005",
+    "paper_slug": "2016-spring-sessional-2-taimoor-khan",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Taimoor khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS2005-database-systems/papers/2016-spring-sessional-2-taimoor-khan/paper.md",
+    "snippet": "### Question 1: Draw ERD (with cardinalities) for the given scenario. [10 Marks] --- *(End of Page)* <!-- page 3 --> ![ERD diagram showing entities 'employee' with attributes empID, name, rank, salary, and 'project' with attributes projID, budget, type, startDate, connected by a relationship 'worksOn' with attribute joinedOn](assets/fig_p03_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid erDiagram employee ||--o{ worksOn: \"worksOn\" project ||--o{ worksOn: \"worksOn\" worksOn { date joinedOn } employee { int empID PK string name string rank int salary } project { int pr"
+  },
+  {
+    "course": "CS2005",
+    "paper_slug": "2016-spring-sessional-2-taimoor-khan",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Taimoor khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS2005-database-systems/papers/2016-spring-sessional-2-taimoor-khan/paper.md",
+    "snippet": "Question 4: List all Super keys and Candidate keys for entity employee in given ERD [5 Marks] Answer: Super Keys: empID, empID→rank, empID→salary, empID→name, empID→rank→salary→name Candidate Keys: empID"
+  },
+  {
+    "course": "CS2005",
+    "paper_slug": "2016-spring-sessional-2-taimoor-khan",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Taimoor khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/CS2005-database-systems/papers/2016-spring-sessional-2-taimoor-khan/paper.md",
+    "snippet": "Question 5: Write relational algebra for the following scenarios by using the above diagram. [15 Marks] i) List of employee name, rank and project startDate for projects having budget above 100000. Query: R1 = employee ⋈ project R2 = π name, rank, startDate, budget (R1) R3 = σ budget > 100000 (R2) Result = π name, rank, startDate (R3) ii) List of employees who are not working on any project. Query: R1 = employee ⋈ project R2 = σ ProjectID = NULL (R1) Result = π empID, name, rank, salary (R2) iii) List projects on which employee with empID 15 is working Query: R1 = employee ⋈ project R2 = σ emp"
+  },
+  {
+    "course": "CS2005",
+    "paper_slug": "2016-spring-sessional-2-taimoor-khan",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Taimoor khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS2005-database-systems/papers/2016-spring-sessional-2-taimoor-khan/paper.md",
+    "snippet": "Question 2: What are the total numbers of Unary, Binary and Ternary relations in the above ERD. [10 Marks] Answer: Unary Relations: 1 Binary Relations: 6 Ternary Relations: 0"
+  },
+  {
+    "course": "CS2005",
+    "paper_slug": "2016-spring-sessional-2-taimoor-khan",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Taimoor khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS2005-database-systems/papers/2016-spring-sessional-2-taimoor-khan/paper.md",
+    "snippet": "Question 3: If we have two relations having faculty members from the table faculty where one relation represents faculty teaching courses and the other represents the faculty invigilating in exams. Are they union compatible and Why? [5 Marks] Answer: Yes, the union of two tables will be possible because rest of the attributes in faculty table (if exist) will be same and the datatype of the two columns faculty in invigilating and teaching courses is also same. Database Systems"
+  },
+  {
     "course": "CS2006",
     "paper_slug": "2019-spring-sessional-2-tehseen",
     "year": 2019,

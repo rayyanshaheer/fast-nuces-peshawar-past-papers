@@ -1,7 +1,7 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 71,
-  "total_papers": 630,
+  "course_count": 73,
+  "total_papers": 632,
   "total_indexed_questions": 1579,
   "courses": [
     {
@@ -1427,6 +1427,37 @@
           "page_hashes_count": 2,
           "paper_md": "courses/AI4002-natural-language-processing/papers/sessional-1/paper.md",
           "paper_pdf": "courses/AI4002-natural-language-processing/papers/sessional-1/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "AI4005-computer-vision",
+      "paper_count": 1,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "AI4005",
+          "title": "Computer Vision",
+          "campus": "Peshawar",
+          "slug": "2025-fall-sessional-2-muhammad-tahir",
+          "source_scan_slug": "2025-fall",
+          "year": 2025,
+          "semester": "Fall",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Dr. Muhammad Tahir"
+          ],
+          "total_marks": 25,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4005-computer-vision/2025-fall",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/AI4005-computer-vision/papers/2025-fall-sessional-2-muhammad-tahir/paper.md",
+          "paper_pdf": "courses/AI4005-computer-vision/papers/2025-fall-sessional-2-muhammad-tahir/paper.pdf",
           "paper_tex": null
         }
       ]
@@ -12975,6 +13006,37 @@
           "page_hashes_count": 2,
           "paper_md": "courses/MT3004-graph-theory/papers/2026-fall-sessional-2-sanaa-jeehan/paper.md",
           "paper_pdf": "courses/MT3004-graph-theory/papers/2026-fall-sessional-2-sanaa-jeehan/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "MT3005-operations-research",
+      "paper_count": 1,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "MT3005",
+          "title": "Operations Research",
+          "campus": "Peshawar",
+          "slug": "2023-spring-sessional-1-omar-usman-khan",
+          "source_scan_slug": "2023-spring",
+          "year": 2023,
+          "semester": "Spring",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Dr. Omar Usman Khan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT3005-operations-research/2023-spring",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/MT3005-operations-research/papers/2023-spring-sessional-1-omar-usman-khan/paper.md",
+          "paper_pdf": "courses/MT3005-operations-research/papers/2023-spring-sessional-1-omar-usman-khan/paper.pdf",
           "paper_tex": null
         }
       ]

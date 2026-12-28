@@ -1,7 +1,7 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 75,
-  "total_papers": 635,
+  "course_count": 76,
+  "total_papers": 636,
   "total_indexed_questions": 1585,
   "courses": [
     {
@@ -10216,6 +10216,36 @@
           "page_hashes_count": 2,
           "paper_md": "courses/EE3009-computer-architecture/papers/rescued-fb/paper.md",
           "paper_pdf": "courses/EE3009-computer-architecture/papers/rescued-fb/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "EL2003-coal-lab",
+      "paper_count": 1,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "EL2003",
+          "title": "Coal Lab",
+          "campus": "Peshawar",
+          "slug": 2018,
+          "year": 2018,
+          "semester": "Fall",
+          "exam": "Unknown",
+          "instructors": [
+            "Muhammad Yousaf"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EL2003-coal-lab/2018",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/EL2003-coal-lab/papers/2018/paper.md",
+          "paper_pdf": "courses/EL2003-coal-lab/papers/2018/paper.pdf",
           "paper_tex": null
         }
       ]

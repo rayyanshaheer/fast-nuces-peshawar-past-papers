@@ -1,8 +1,8 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 58,
-  "total_papers": 584,
-  "total_indexed_questions": 1536,
+  "course_count": 59,
+  "total_papers": 591,
+  "total_indexed_questions": 1553,
   "courses": [
     {
       "course_slug": "AF3004-financial-derivatives",
@@ -8216,6 +8216,178 @@
           "page_hashes_count": 2,
           "paper_md": "courses/DS2002-programming-for-data-science/papers/2021-final/paper.md",
           "paper_pdf": "courses/DS2002-programming-for-data-science/papers/2021-final/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "DS3001-data-mining",
+      "paper_count": 7,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "DS3001",
+          "title": "Data Mining",
+          "campus": "Peshawar",
+          "slug": "2015-spring-sessional-1-engr-mutammad-was",
+          "year": 2015,
+          "semester": "Spring",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Engr. Muhammad Waqas"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/DS3001-data-mining/2015-spring-sessional-1-engr-mutammad-was",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/DS3001-data-mining/papers/2015-spring-sessional-1-engr-mutammad-was/paper.md",
+          "paper_pdf": "courses/DS3001-data-mining/papers/2015-spring-sessional-1-engr-mutammad-was/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "DS3001",
+          "title": "Data Mining",
+          "campus": "Peshawar",
+          "slug": "2015-spring-sessional-1-muhammad-waqas",
+          "source_scan_slug": "2015-spring-sessional-1",
+          "year": 2015,
+          "semester": "Spring",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Engr. Muhammad Waqas"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/DS3001-data-mining/2015-spring-sessional-1",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/DS3001-data-mining/papers/2015-spring-sessional-1-muhammad-waqas/paper.md",
+          "paper_pdf": "courses/DS3001-data-mining/papers/2015-spring-sessional-1-muhammad-waqas/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "DS3001",
+          "title": "Data Mining",
+          "campus": "Peshawar",
+          "slug": "2015-spring-sessional-2-muhammad-waqas",
+          "source_scan_slug": "legacy-unsorted",
+          "year": 2015,
+          "semester": "Spring",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Engr. Muhammad Waqas"
+          ],
+          "total_marks": null,
+          "pages": 3,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/DS3001-data-mining/legacy-unsorted",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 3,
+          "paper_md": "courses/DS3001-data-mining/papers/2015-spring-sessional-2-muhammad-waqas/paper.md",
+          "paper_pdf": "courses/DS3001-data-mining/papers/2015-spring-sessional-2-muhammad-waqas/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "DS3001",
+          "title": "Data Mining",
+          "campus": "Peshawar",
+          "slug": "2016-fall-final-taimoor-khan",
+          "source_scan_slug": "2016-fall-final",
+          "year": 2016,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Taimoor Khan"
+          ],
+          "total_marks": 90,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/DS3001-data-mining/2016-fall-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/DS3001-data-mining/papers/2016-fall-final-taimoor-khan/paper.md",
+          "paper_pdf": "courses/DS3001-data-mining/papers/2016-fall-final-taimoor-khan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "DS3001",
+          "title": "Data Mining",
+          "campus": "Peshawar",
+          "slug": "2017-fall-sessional-2-shoaib-khan",
+          "source_scan_slug": "sessional-2",
+          "year": 2017,
+          "semester": "Fall",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Shoaib M. Khan"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/DS3001-data-mining/sessional-2",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/DS3001-data-mining/papers/2017-fall-sessional-2-shoaib-khan/paper.md",
+          "paper_pdf": "courses/DS3001-data-mining/papers/2017-fall-sessional-2-shoaib-khan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "DS3001",
+          "title": "Data Mining",
+          "campus": "Peshawar",
+          "slug": "final",
+          "year": null,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 4,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/DS3001-data-mining/final",
+          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
+          "status": "vlm",
+          "page_hashes_count": 4,
+          "paper_md": "courses/DS3001-data-mining/papers/final/paper.md",
+          "paper_pdf": "courses/DS3001-data-mining/papers/final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "DS3001",
+          "title": "Data Mining",
+          "campus": "Peshawar",
+          "slug": "sessional-1",
+          "year": null,
+          "semester": "Fall",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/DS3001-data-mining/sessional-1",
+          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/DS3001-data-mining/papers/sessional-1/paper.md",
+          "paper_pdf": "courses/DS3001-data-mining/papers/sessional-1/paper.pdf",
           "paper_tex": null
         }
       ]

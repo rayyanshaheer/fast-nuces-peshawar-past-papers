@@ -16061,6 +16061,244 @@
     "snippet": "## Q3. Consider the following html and answer the questions at the end. (CLO-IV, Marks 11) ```html html_doc = \"\"\"\"<html><head><title>The Dormouse's story</title></head> <body> <p class=\"title\"><b>The Dormouse's story</b></p> <p class=\"story\">Once upon a time there were three little sisters; and their names were <a href=\"http://example.com/elsie\" class=\"link\" id=\"link1\">Elsie</a>, <a href=\"http://example.com/lacie\" class=\"link\" id=\"link1\">Lacie</a> and <a href=\"http://example.com/tillie\" class=\"oldlink\" id=\"oldlink\">Tillie</a>; and they lived at the bottom of a well.</p> <img src=\"first.jpg\" al"
   },
   {
+    "course": "DS3001",
+    "paper_slug": "2015-spring-sessional-1-engr-mutammad-was",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Engr. Muhammad Waqas"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/DS3001-data-mining/papers/2015-spring-sessional-1-engr-mutammad-was/paper.md",
+    "snippet": "## Question 1: (5 marks) What is Data Mining? Give an example of how data mining may be used by banks. ---"
+  },
+  {
+    "course": "DS3001",
+    "paper_slug": "2015-spring-sessional-1-engr-mutammad-was",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Engr. Muhammad Waqas"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/DS3001-data-mining/papers/2015-spring-sessional-1-engr-mutammad-was/paper.md",
+    "snippet": "## Question 2: (5 marks) Suppose that a patient record table contains the attributes *name*, *gender*, *fever*, *cough*, *test-1*, *test-2*, *test-3*, and *test-4*, where *name* is an object identifier, *gender* is a symmetric attribute, and the remaining attributes are asymmetric binary. For asymmetric attribute values, let the values *Y*(yes) and *P*(positive) be set to 1, and the value *N*(no or negative) be set to 0. Suppose that the distance between objects (patients) is computed based only on the asymmetric attributes. Compute the dissimilarity distance between Jack & Mary. | name | gend"
+  },
+  {
+    "course": "DS3001",
+    "paper_slug": "2015-spring-sessional-1-engr-mutammad-was",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Engr. Muhammad Waqas"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/DS3001-data-mining/papers/2015-spring-sessional-1-engr-mutammad-was/paper.md",
+    "snippet": "## Question 3: (10 marks) Consider the following 9 transactions and 5 items in the table given below. Construct a FP-Growth tree for finding the frequent item-sets. | ID | Transactions | |----|----------------------| | 1 | BOOKS, CD, VIDEO | | 2 | CD, GAMES | | 3 | CD, DVD | | 4 | BOOKS, CD, GAMES | | 5 | BOOKS, DVD | | 6 | CD, DVD | | 7 | BOOKS, DVD | | 8 | BOOKS, CD, DVD, VIDEO| | 9 | BOOKS, CD, DVD | ![Hand-drawn sketch of a partial FP-tree with nodes labeled 'C', 'D', 'V', and branching structure](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid gra"
+  },
+  {
+    "course": "DS3001",
+    "paper_slug": "2015-spring-sessional-1-muhammad-waqas",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Engr. Muhammad Waqas"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/DS3001-data-mining/papers/2015-spring-sessional-1-muhammad-waqas/paper.md",
+    "snippet": "## Question 1: (5 marks) What is Data Mining? Give an example of how data mining may be used by banks. ---"
+  },
+  {
+    "course": "DS3001",
+    "paper_slug": "2015-spring-sessional-1-muhammad-waqas",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Engr. Muhammad Waqas"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/DS3001-data-mining/papers/2015-spring-sessional-1-muhammad-waqas/paper.md",
+    "snippet": "## Question 2: (5 marks) Suppose that a patient record table contains the attributes *name*, *gender*, *fever*, *cough*, *test-1*, *test-2*, *test-3*, and *test-4*, where *name* is an object identifier, *gender* is a symmetric attribute, and the remaining attributes are asymmetric binary. For asymmetric attribute values, let the values *Y*(yes) and *P*(positive) be set to 1, and the value *N*(no or negative) be set to 0. Suppose that the distance between objects (patients) is computed based only on the asymmetric attributes. Compute the dissimilarity distance between Jack & Mary. | name | gend"
+  },
+  {
+    "course": "DS3001",
+    "paper_slug": "2015-spring-sessional-1-muhammad-waqas",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Engr. Muhammad Waqas"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/DS3001-data-mining/papers/2015-spring-sessional-1-muhammad-waqas/paper.md",
+    "snippet": "## Question 3: (10 marks) Consider the following 9 transactions and 5 items in the table given below. Construct a FP-Growth tree for finding the frequent item-sets. | ID | Transactions | |----|----------------------| | 1 | BOOKS, CD, VIDEO | | 2 | CD, GAMES | | 3 | CD, DVD | | 4 | BOOKS, CD, GAMES | | 5 | BOOKS, DVD | | 6 | CD, DVD | | 7 | BOOKS, DVD | | 8 | BOOKS, CD, DVD, VIDEO| | 9 | BOOKS, CD, DVD | ![Hand-drawn sketch of a partial FP-Growth tree with nodes labeled 'C', 'D', 'V', and branching structure](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```merm"
+  },
+  {
+    "course": "DS3001",
+    "paper_slug": "2015-spring-sessional-2-muhammad-waqas",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Engr. Muhammad Waqas"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/DS3001-data-mining/papers/2015-spring-sessional-2-muhammad-waqas/paper.md",
+    "snippet": "Question 3: (2+2+2+2+2 = 10 marks) Consider the Following Confusion Matrix: | | Predicted: NO | Predicted: YES | | |---------------------|---------------|----------------|-------| | **Actual: NO** | TN = 50 | FP = 10 | 60 | | **Actual: YES** | FN = 5 | TP = 100 | 105 | | | 55 | 110 | 165 | Calculate the following considering the above confusion matrix: a. Accuracy b. Error-Rate c. Sensitivity d. Specificity e. Precision"
+  },
+  {
+    "course": "DS3001",
+    "paper_slug": "2015-spring-sessional-2-muhammad-waqas",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Engr. Muhammad Waqas"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/DS3001-data-mining/papers/2015-spring-sessional-2-muhammad-waqas/paper.md",
+    "snippet": "Question 4: (20 + 20 = 40 marks) Consider the Following ANN Architecture ![Neural network diagram with inputs A=0.1 and B=0.7, hidden neurons C and D, output neuron E, and weights: A→C=0.1, A→D=0.5, B→C=0.3, B→D=0.2, C→E=0.3, D→E=0.4](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph LR A[Input A=0.1] -->|0.1| C((C)) A -->|0.5| D((D)) B[Input B=0.7] -->|0.3| C B -->|0.2| D C -->|0.3| E((E)) D -->|0.4| E E --> Output[Output] ``` - Nodes C and D are hidden neurons; E is the output neuron. - All edges are directed with weights as labeled. - Inputs A a"
+  },
+  {
+    "course": "DS3001",
+    "paper_slug": "2015-spring-sessional-2-muhammad-waqas",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Engr. Muhammad Waqas"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/DS3001-data-mining/papers/2015-spring-sessional-2-muhammad-waqas/paper.md",
+    "snippet": "## Question 1: (10 marks) Explain briefly (in few lines) the effect of Training Data, Number of attributes and Number of classes on the overall performance of Classifier. ---"
+  },
+  {
+    "course": "DS3001",
+    "paper_slug": "2015-spring-sessional-2-muhammad-waqas",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Engr. Muhammad Waqas"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/DS3001-data-mining/papers/2015-spring-sessional-2-muhammad-waqas/paper.md",
+    "snippet": "## Question 2: (20 + 10 = 30 marks) Consider the Following Table: | S.No | Name | Body Temperature | Gives-Birth? | Four-legged? | Hibernates? | Class Label | |------|----------------|--------------------|--------------|--------------|-------------|-------------| | 1 | Porcupine | Warm-blooded | Yes | Yes | Yes | Yes | | 2 | Cat | Warm-blooded | Yes | Yes | No | Yes | | 3 | Bat | Warm-blooded | Yes | No | Yes | No | | 4 | Whale | Warm-blooded | Yes | No | No | No | | 5 | Salamander | Cold-blooded | No | Yes | Yes | No | | 6 | Komodo dragon | Cold-blooded | No | Yes | No | Yes | | 7 | Python | "
+  },
+  {
+    "course": "DS3001",
+    "paper_slug": "2015-spring-sessional-2-muhammad-waqas",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Engr. Muhammad Waqas"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 6",
+    "path": "courses/DS3001-data-mining/papers/2015-spring-sessional-2-muhammad-waqas/paper.md",
+    "snippet": "Question 6: In decision tree classifier the training data is separated by branching on attribute values. [10 Marks] a) What are the possible stopping conditions for branching b) How decision tree classifier deals with outliers"
+  },
+  {
+    "course": "DS3001",
+    "paper_slug": "2015-spring-sessional-2-muhammad-waqas",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Engr. Muhammad Waqas"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 7",
+    "path": "courses/DS3001-data-mining/papers/2015-spring-sessional-2-muhammad-waqas/paper.md",
+    "snippet": "Question 7: In clustering algorithms [10 Marks] a) How “knee finding” or “elbow finding” helps to find the optimum number of clusters b) In order to reduce the number of clusters, how do we merge clusters"
+  },
+  {
+    "course": "DS3001",
+    "paper_slug": "2015-spring-sessional-2-muhammad-waqas",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Engr. Muhammad Waqas"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 8",
+    "path": "courses/DS3001-data-mining/papers/2015-spring-sessional-2-muhammad-waqas/paper.md",
+    "snippet": "Question 8: While applying data mining algorithms to text [10 Marks] a) In Vector Space Model (VSM) a document is represented as a vector having specific values for each word in the vocabulary. What are the possible schemes to calculate this value i.e. the contribution of a word in a document b) Why sublinear transformation for term frequency is preferred for VSM presentation"
+  },
+  {
+    "course": "DS3001",
+    "paper_slug": "2015-spring-sessional-2-muhammad-waqas",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Engr. Muhammad Waqas"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 9",
+    "path": "courses/DS3001-data-mining/papers/2015-spring-sessional-2-muhammad-waqas/paper.md",
+    "snippet": "Question 9: Syntagmatic relationships can be evaluated using conditional entropy. If the conditional entropy of H(meat | cat) = 0.5 and the entropy of H(meat) = 0.8 [10 Marks] a) What would be the Mutual Information I(meat; cat) b) Can syntagmatic associations help to find paradigmatically associated words Data Warehousing and Data Mining"
+  },
+  {
+    "course": "DS3001",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/DS3001-data-mining/papers/final/paper.md",
+    "snippet": "## Question 1 (10 Marks) Describe the principles and ideas regarding Agglomerative Hierarchical Clustering. Show the different steps of the algorithm using the dissimilarity matrix below and single link clustering. Give partial results after each step. $$ \\begin{array}{c|ccccc} & 1 & 2 & 3 & 4 & 5 \\\\ \\hline 1 & 0 & 2 & 4 & 10 & 8 \\\\ 2 & 2 & 0 & 3 & 7 & 5 \\\\ 3 & 4 & 3 & 0 & 9 & 6 \\\\ 4 & 10 & 7 & 9 & 0 & 1 \\\\ 5 & 8 & 5 & 6 & 1 & 0 \\\\ \\end{array} $$ ---"
+  },
+  {
+    "course": "DS3001",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/DS3001-data-mining/papers/final/paper.md",
+    "snippet": "## Question 2 (10 Marks) Clearly show the steps from chromosome encoding to best solution for classification of decision attribute in the given table after three generations. Population size should be 3, use only crossover. | | Diploma | Experience | French | Reference | Decision | |---------|---------|------------|--------|-----------|----------| | $x_1$ | MBA | Medium | Yes | Excellent | Accept | | $x_2$ | MBA | Low | Yes | Neutral | Reject | | $x_3$ | MCE | Low | Yes | Good | Reject | | $x_4$ | MSc | High | Yes | Neutral | Accept | | $x_5$ | MSc | Medium | Yes | Neutral | Reject | | $x_6$ |"
+  },
+  {
+    "course": "DS3001",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/DS3001-data-mining/papers/final/paper.md",
+    "snippet": "## Question 3 (5 Marks) Construct FP-Tree for the following transactions, consider support count = 2. | tid | items | |-----|---------------| | 1 | {A, B} | | 2 | {A, B, D} | | 3 | {B, D, E} | | 4 | {B, C, D, E} | | 5 | {A, B, C} | --- PTO <!-- page 3 --> # National University of Computer & Emerging Sciences FAST Peshawar Campus --- **Name:** M. Waman J. Khas **Program:** BS (CS) **Semester:** Fall 2018 **Time Allowed:** 3:00 hour **Course:** Data Mining **Examination:** Final **Total Marks:** 95 **Date:** Jan 1, 2019 **Instructor:** Shoaib M. Khan --- **NOTE:** Attempt all questions. --- ## B"
+  },
+  {
     "course": "EE1005",
     "paper_slug": "2023-spring-sessional-1-suleman-mir",
     "year": 2023,

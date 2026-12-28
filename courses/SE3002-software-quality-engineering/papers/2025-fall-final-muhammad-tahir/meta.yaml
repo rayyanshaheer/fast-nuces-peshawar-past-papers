@@ -1,0 +1,19 @@
+course: SE3002
+title: Software Quality Engineering
+campus: Peshawar
+slug: 2025-fall-final-muhammad-tahir
+source_scan_slug: 2025-fall-final
+year: 2025
+semester: Fall
+exam: Final
+instructors: ["Dr. Muhammad Tahir"]
+total_marks: 75
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE3002-software-quality-engineering/2025-fall-final"
+notes: ""
+sha256:
+  - b42a4dcece8778e2218047f3bec1eaa38d33637d87a57279f39c3607186a95d5
+  - a2f1ec24c6a912e2ecd632e31fafdbacfcee281169e3eae62a7152ad4d14c139
+  - cee4f6842a3189c44eb70f0194028f7e8e5fad30d564d02d57179fb7fa0d231e

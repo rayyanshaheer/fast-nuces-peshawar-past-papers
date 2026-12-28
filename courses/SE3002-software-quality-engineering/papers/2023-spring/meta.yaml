@@ -1,0 +1,16 @@
+course: SE3002
+title: Software Quality Engineering
+campus: Peshawar
+slug: 2023-spring
+year: 2023
+semester: Spring
+exam: Unknown
+instructors: ["Name: Muhammad Umer Haroon"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE3002-software-quality-engineering/2023-spring"
+notes: ""
+sha256:
+  - 3a2109ef89b1dd3a1147a569ff820df78bce432d4847cb70959034e1f18c0eda

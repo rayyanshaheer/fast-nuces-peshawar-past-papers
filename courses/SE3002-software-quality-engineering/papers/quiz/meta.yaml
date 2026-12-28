@@ -1,0 +1,16 @@
+course: SE3002
+title: Software Quality Engineering
+campus: Peshawar
+slug: quiz
+year: null
+semester: Unknown
+exam: Quiz
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE3002-software-quality-engineering/quiz"
+notes: ""
+sha256:
+  - f09833baacc3255273b9df21145eb7561ce508c7e1ca735ff3e1840c30b4f8e4

@@ -1,0 +1,19 @@
+course: SE3002
+title: Software Quality Engineering
+campus: Peshawar
+slug: 2025-fall
+year: 2025
+semester: Fall
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: 30
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE3002-software-quality-engineering/2025-fall"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - b60bb4a9ca29c95b9e5a0d5b29bff508eca15cf04576b74597e14978a1b5e018
+  - 7ba81bc6fe8fea5b2b9ab51cd928bebb80e9fc1d8175de29741442543e5cf6af
+  - 43b93bf7cc4b00bd9228cc28fa026c20e78ff10105510770b0a179e4a13646e4
+  - 1dcca2bbd03658bfb037ba279abe287b44e7ee9f12a42873d08f53291739bbf0

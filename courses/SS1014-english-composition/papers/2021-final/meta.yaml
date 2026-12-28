@@ -1,0 +1,18 @@
+course: SS1014
+title: English Composition
+campus: Peshawar
+slug: 2021-final
+year: 2021
+semester: Fall
+exam: Final
+instructors: ["Name: Noreen Shah"]
+total_marks: 70
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1014-english-composition/2021-final"
+notes: ""
+sha256:
+  - ea9899bf1a80fcd9a7691a1979f12d6b5bdade4f8af0c18798cc7b965425ad9f
+  - f7952c4aba40970ab2f44a873affe097baffba309287d4a136642592743e8877
+  - 3309a6c54ea62361c60a4de530ea1118409663494471051ade18a6ad2b42ce80

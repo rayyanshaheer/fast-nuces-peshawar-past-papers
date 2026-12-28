@@ -1,0 +1,19 @@
+course: SS1014
+title: English Composition
+campus: Peshawar
+slug: sessional-1
+year: null
+semester: Spring
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: 40
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1014-english-composition/sessional-1"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 73f765f6492b2b15d3d7d7045b16d593d756d173e1ef346b65b0cb61094b5c78
+  - 59c1cc3689ffb1f10ef1b3055d7a55d0b6f66179477acf48a4e59fa765d96abe
+  - 1aa55ce926dd9c49f30f88b1526397150891afe132bbc8ac4191ab2856eb25ed
+  - 43035d90fea36ad9889ef05669e72f01713e7ade2b8bd81c5d5d18201227dd3f

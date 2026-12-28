@@ -1,0 +1,16 @@
+course: AI4002
+title: Natural Language Processing
+campus: Peshawar
+slug: 2023-sessional-2
+year: 2023
+semester: Unknown
+exam: Sessional_2
+instructors: ["Dr. Omar Khan"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/2023-sessional-2"
+notes: ""
+sha256:
+  - c6669f77c7f83d9c01ad1538633f2f96841c8833487a711ed4499631c941ab7a

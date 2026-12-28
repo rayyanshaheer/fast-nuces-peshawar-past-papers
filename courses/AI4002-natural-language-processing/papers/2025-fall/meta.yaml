@@ -1,0 +1,17 @@
+course: AI4002
+title: Natural Language Processing
+campus: Peshawar
+slug: 2025-fall
+year: 2025
+semester: Fall
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/2025-fall"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 31e54ebaa128eb8f4af018db6492635e0a1ad0635095ee15e8209538244e6bba
+  - 1a1fb4b4f8e72a9aa57493f58aea247dbce9e92393213e77c4f0a9eaf2014dff

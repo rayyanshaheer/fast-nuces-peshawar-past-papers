@@ -1,0 +1,17 @@
+course: AI4002
+title: Natural Language Processing
+campus: Peshawar
+slug: 2022-final
+year: 2022
+semester: Spring
+exam: Final
+instructors: ["Name: M. Taimoor Khan"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/2022-final"
+notes: ""
+sha256:
+  - 5eef4b86711bb515be5d06f3860f35f191d9937103a2a8f7149076cb717a3c3d
+  - f24dccf9c0aa0a449b77132c0b683401d9f49189b9198caad443fcbc13a178aa

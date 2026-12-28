@@ -1,0 +1,17 @@
+course: CS3002
+title: Information Security
+campus: Peshawar
+slug: 2022-final
+year: 2022
+semester: Fall
+exam: Final
+instructors: ["Waqas Ali"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3002-information-security/2022-final"
+notes: ""
+sha256:
+  - aa34666e8134e7b6497d48df6a2b5b8d3a56357a203c21deef7a1cf912c6251a
+  - acc8e67971cfeacb39a12f69d9383ca42d01ec637a994d3957580f24cb850f82

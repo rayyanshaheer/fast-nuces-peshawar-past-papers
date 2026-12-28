@@ -1,0 +1,19 @@
+course: CS3002
+title: Information Security
+campus: Peshawar
+slug: 2026-fall
+year: 2026
+semester: Fall
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: 30
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3002-information-security/2026-fall"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - fca72ce2b1ac7e8acc837e33bfe9930755718958e50b72f563981e5584f6d0ba
+  - 558729b03c7dcd6632f910c5cbfcd512363d2cdacf708d4553335f2c16efeeac
+  - b76d52efaeb65d9204a8f846ebbec5fe09f05ab053b67af7519abfb504d67875
+  - b04e7207fd85d63903b2cb6b34ee178fc2340c2185b56102fa17ebae560786b5

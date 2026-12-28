@@ -1,0 +1,18 @@
+course: CS3004
+title: Software Design And Analysis
+campus: Peshawar
+slug: final
+year: null
+semester: Fall
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3004-software-design-and-analysis/final"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - af64721c33099c3f19c82aa0344ba804dd67e5569358be5490b9ac09d849fd35
+  - 2e0582e89c5ac1d503eaefe1b9423592e5b40d1536a7efe750e6cd41f0f19aa1
+  - 317629af89556fd89f5f253f62f2ca795dc08b04705552d46122b2b37933f9a0

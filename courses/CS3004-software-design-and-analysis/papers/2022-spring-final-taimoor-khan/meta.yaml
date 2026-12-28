@@ -1,0 +1,17 @@
+course: CS3004
+title: Software Design And Analysis
+campus: Peshawar
+slug: 2022-spring-final-taimoor-khan
+source_scan_slug: 2022-spring-final
+year: 2022
+semester: Spring
+exam: Final
+instructors: ["Name: M. Taimoor Khan"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3004-software-design-and-analysis/2022-spring-final"
+notes: ""
+sha256:
+  - c2466d86b9e7f4cb88bb93aa30097e96ffdcab06777e5b302b0385e0fdedb6f3

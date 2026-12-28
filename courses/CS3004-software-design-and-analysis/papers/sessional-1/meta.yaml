@@ -1,0 +1,20 @@
+course: CS3004
+title: Software Design And Analysis
+campus: Peshawar
+slug: sessional-1
+year: null
+semester: Fall
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: null
+pages: 5
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3004-software-design-and-analysis/sessional-1"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 36ee39b9cd5c23a0d4aa684e26a5d6a6a3b33f6eff4da5c413b5e821abf55243
+  - 7a8155aa95309be10d1382bd8052df9bfe202768d7f3eab8ba88afbeb36fd511
+  - 01dd7804c43131a4cacbad529895317488068efab4a82e30dffabdc05842c10d
+  - 46cdbad73577aa4417ccec78276a9b745d1a6fbba24bfd1a40d8cbcebe3fee49
+  - 09e6020048418e38d2ae23a4d271da126e1b1510a6865647f1d78c444ba31bbc

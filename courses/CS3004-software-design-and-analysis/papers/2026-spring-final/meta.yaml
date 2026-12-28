@@ -1,0 +1,16 @@
+course: CS3004
+title: Software Design And Analysis
+campus: Peshawar
+slug: 2026-spring-final
+year: 2026
+semester: Spring
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3004-software-design-and-analysis/2026-spring-final"
+notes: ""
+sha256:
+  - 6350c9ec77107b9bb567e9916a8f27cefd0587a25b3d905689e08e79a7f9e7b4

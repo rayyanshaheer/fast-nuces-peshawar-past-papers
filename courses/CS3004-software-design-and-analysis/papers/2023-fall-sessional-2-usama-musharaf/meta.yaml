@@ -1,0 +1,17 @@
+course: CS3004
+title: Software Design And Analysis
+campus: Peshawar
+slug: 2023-fall-sessional-2-usama-musharaf
+source_scan_slug: 2023-fall-sessional-2
+year: 2023
+semester: Fall
+exam: Sessional_2
+instructors: ["Name: Usama Musharaf"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3004-software-design-and-analysis/2023-fall-sessional-2"
+notes: ""
+sha256:
+  - e1dca89b99d969f74f71b3697c5e132315c008a2029db5dcbc1bca077420cd2e

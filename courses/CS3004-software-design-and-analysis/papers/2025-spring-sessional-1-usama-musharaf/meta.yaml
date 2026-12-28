@@ -1,0 +1,17 @@
+course: CS3004
+title: Software Design And Analysis
+campus: Peshawar
+slug: 2025-spring-sessional-1-usama-musharaf
+source_scan_slug: 2025-spring
+year: 2025
+semester: Spring
+exam: Sessional_1
+instructors: ["Usama Musharaf"]
+total_marks: 40
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3004-software-design-and-analysis/2025-spring"
+notes: ""
+sha256:
+  - 5a4e8d4359268a6a842aa308cf9123ba3cce176fd13c2295e4caae91f8e11ca1

@@ -18674,6 +18674,118 @@
     "snippet": "## Q3. Solve the following linear system using LU-Factorization. $$ \\begin{aligned} 2x + 3y + z &= 9 \\\\ x + 2y + 3z &= 6 \\\\ 3x + y + 2z &= 8 \\end{aligned} $$ [15] --- **The End**"
   },
   {
+    "course": "NS1001",
+    "paper_slug": "2022-fall-final-usman-abbasi",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr M. Usman Abbasi"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/NS1001-applied-physics/papers/2022-fall-final-usman-abbasi/paper.md",
+    "snippet": "## Question 1: Derive the following equation from Hooke’s law in the context of Oscillatory waves. $$ x(t) = A \\cdot \\cos(\\omega t + \\phi) $$ [10 Marks, CLO-3] ---"
+  },
+  {
+    "course": "NS1001",
+    "paper_slug": "2022-fall-final-usman-abbasi",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr M. Usman Abbasi"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/NS1001-applied-physics/papers/2022-fall-final-usman-abbasi/paper.md",
+    "snippet": "## Question 2: While exploring a cave, a spelunker starts at the entrance and moves the following distances in a horizontal plane. She goes 75.0 m north, 250 m east, 125 m at an angle $\\theta = 30.0^\\circ$ north of east, and 150 m south. Find her resultant displacement from the cave entrance. Figure 1 suggests the situation but is not drawn to scale. ![Map showing Chicago, Atlanta, Dallas with distances 560 mi, 730 mi and angles 21.0°, 5.00°](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph LR A[Chicago] <-- 560 mi, 21.0° --> B[Atlanta] B <-- 730 "
+  },
+  {
+    "course": "NS1001",
+    "paper_slug": "2022-fall-final-usman-abbasi",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr M. Usman Abbasi"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/NS1001-applied-physics/papers/2022-fall-final-usman-abbasi/paper.md",
+    "snippet": "## Question 3: A traffic light weighing 122 N hangs from a cable tied to two other cables fastened to a support as in Figure 2. The upper cables make angles of $\\theta_1 = 37.0^\\circ$ and $\\theta_2 = 53.0^\\circ$ with the horizontal. These upper cables are not as strong as the vertical cable and will break if the tension in them exceeds 100 N. Does the traffic light remain hanging in this situation, or will one of the cables break? Hints: Numerically solve for T1 and T2. Simplify the image to vectors. ![Diagram of traffic light suspended by three cables with tensions T1, T2, T3 and angles θ1, θ"
+  },
+  {
+    "course": "NS1001",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/NS1001-applied-physics/papers/2022-final/paper.md",
+    "snippet": "Question 4: The electron and proton of a hydrogen atom are separated (on average) by a distance of approximately $5.3 \\times 10^{-11} \\text{ m}$. Find the magnitudes of the electric force and the gravitational force between the two particles. Given: $$ k_e = 8.988 \\times 10^9 \\ \\frac{\\text{N} \\cdot \\text{m}^2}{\\text{C}^2}, \\quad G = 6.674 \\times 10^{-11} \\ \\frac{\\text{N} \\cdot \\text{m}^2}{\\text{kg}^2} $$ Table 1: Charge and Mass of the Electron, Proton, and Neutron | Particle | Charge (C) | Mass (kg) | |---------------|----------------------------|---------------------------| | Electron (e) | "
+  },
+  {
+    "course": "NS1001",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/NS1001-applied-physics/papers/2022-final/paper.md",
+    "snippet": "Question 5: [10 Marks, CLO-3] Figure 3 is the screenshot of a software that is used to simulate circuits. How would you apply Kirchhoff’s Voltage Law (KVL) and Kirchhoff’s Current Law (KCL) on this circuit? Suggestion: You may redraw the circuit on answer sheet and explain. ![A series-parallel circuit with a 5V battery, resistor R1 (100 ohms) in series with a parallel combination of R2 (100 ohms) and R3 (100 ohms)](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD BATTERY[5 Volts] --> R1[100 Ohm] R1 --> A A --> R2[100 Ohm] A --> R3[100 Ohm] R2 -"
+  },
+  {
+    "course": "NS1001",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 6",
+    "path": "courses/NS1001-applied-physics/papers/2022-final/paper.md",
+    "snippet": "Question 6: [3 Marks, CLO-1] (a) Can the equations of kinematics be used in a situation in which the acceleration varies in time? (b) Can they be used when the acceleration is zero?"
+  },
+  {
+    "course": "NS1001",
+    "paper_slug": "2025-fall-final-suleman-mir-asif-khan",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Suleman Mir / Engr. Asif khan /"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/NS1001-applied-physics/papers/2025-fall-final-suleman-mir-asif-khan/paper.md",
+    "snippet": "Question 3: Compare the following. a) Electric field VS magnetic field VS electro-magnetic field. b) Faraday’s law VS Ampere’s law. c) Terminal voltage VS electromotive force (e.m.f). d) Oscillating charges VS electro-magnetic wave. [8 Marks]"
+  },
+  {
+    "course": "NS1001",
+    "paper_slug": "2025-fall-final-suleman-mir-asif-khan",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Suleman Mir / Engr. Asif khan /"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/NS1001-applied-physics/papers/2025-fall-final-suleman-mir-asif-khan/paper.md",
+    "snippet": "Question 4: a) A battery has an e.m.f of 12V. The terminal voltage of the battery is 10V when it is delivering 15W of power to an external load resistor. Calculate the internal resistance of the battery. [5 Marks] b) Two resistors connected in series have an equivalent resistance of 690Ω. When they are connected in parallel their equivalent resistance is 150Ω. Compute the resistance of each resistor. [5 Marks] Question 5 For the circuit shown in figure 2 where a source mentioned with an arrow in a circle (DC source) is supplying the current to the circuit. Compute: a) The equivalent resistance"
+  },
+  {
     "course": "SE1001",
     "paper_slug": "2020-spring-final-sara-rehmat",
     "year": 2020,

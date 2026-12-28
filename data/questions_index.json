@@ -14602,5 +14602,2128 @@
     "label": "Q. 5",
     "path": "courses/MG4001-software-project-management/papers/2015-fall-final-zeb-khan/paper.md",
     "snippet": "## Q. 5: Analyze the case study (see back page) and answer questions given at the end: --- Scanned by CamScanner"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2015-spring-sessional-2-tariq-rahim",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2015-spring-sessional-2-tariq-rahim/paper.md",
+    "snippet": "## Q1. a. Determine the absolute/conditional convergence or divergence of the series $$ \\sum_{n=1}^{\\infty} \\frac{(-1)^{n+1}(n!)^2}{(2n)!} $$ b. Determine the interval of convergence of the series $$ \\sum_{n=1}^{\\infty} \\frac{(-1)^{n+1}(x+2)^n}{n2^n} $$ ---"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2015-spring-sessional-2-tariq-rahim",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2015-spring-sessional-2-tariq-rahim/paper.md",
+    "snippet": "## Q2. a. Find the equation of the tangent to the curve $x = \\sec t$, $y = \\tan t$, $\\frac{-\\pi}{2} < t < \\frac{\\pi}{2}$ at the point $(\\sqrt{2}, 1)$ where $t = \\frac{\\pi}{4}$. b. Compute the length of the astroid $x = \\cos^3 t$, $y = \\sin^3 t$, $0 \\leq t \\leq 2\\pi$. ---"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2015-spring-sessional-2-tariq-rahim",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2015-spring-sessional-2-tariq-rahim/paper.md",
+    "snippet": "## Q3. a. i. Find the polar equation for the circle $x^2 + (y - 3)^2 = 9$. ii. Graph the set of points whose polar coordinates satisfy $0 \\leq \\theta \\leq \\pi$, $r = -1$. b. Find the area of the region that lies inside the circle $r = 1$ and outside the cardioid $r = 1 - \\cos\\theta$. --- Good Luck 1"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2017-fall-final-tariq-rahim-yousaf-khurshid",
+    "year": 2017,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Tariq Rahim",
+      "Mr. Yousaf Khurshid"
+    ],
+    "printed_header_verified": false,
+    "label": "Q65",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2017-fall-final-tariq-rahim-yousaf-khurshid/paper.md",
+    "snippet": "Q65. (a) The boundaries of the shaded region are the y-axis, the line $y = 1$ and the curve $y = \\sqrt[4]{x}$. Find the area of this shaded region. ![Graph showing shaded region bounded by y-axis, y=1, and y=∜x](assets/fig_p03_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```markdown - Coordinate axes: x-axis labeled from 0 to 1, y-axis labeled from 0 to 1. - Shaded region bounded by: - The y-axis (x = 0), - The horizontal line y = 1, - The curve y = ∜x (fourth root of x). - The curve y = ∜x starts at the origin (0,0) and increases to (1,1), where it meets the line y = 1. - T"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2017-spring-sessional-1-mubashir-qayyum",
+    "year": 2017,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mubashir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2017-spring-sessional-1-mubashir-qayyum/paper.md",
+    "snippet": "## Q1. (A) Starting with the graph of $ y = e^x $, write the equation of the graph that results from (a) shifting 2 units downward (b) shifting 2 units to the right (c) reflecting about the x-axis (d) reflecting about the y-axis (e) reflecting about the x-axis and then about the y-axis **(B)** Use the given graph of $ f $ and $ g $ to evaluate each of the following expressions. (a) $ f(g(2)) $ (b) $ g(f(2)) $ (c) $ g \\circ g(-2) $ ![Graph of two functions f and g on a grid with x and y axes labeled, showing a parabola-like curve for f and a V-shaped curve for g, intersecting at various points]"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2017-spring-sessional-1-mubashir-qayyum",
+    "year": 2017,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mubashir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2017-spring-sessional-1-mubashir-qayyum/paper.md",
+    "snippet": "## Q2. (A) For the function $ f(t) $ graphed here, find the following limits or explain why they do not exist. a. $ \\lim_{t \\to -2} f(t) $ b. $ \\lim_{t \\to -1} f(t) $ c. $ \\lim_{t \\to 0} f(t) $ ![Graph of a piecewise function f(t) with a V-shape from t=-3 to t=-1, a horizontal line at y=-1 from t=-1 to t=0 (open circle at t=0), and a horizontal line at y=1 for t>0 (open circle at t=0). The graph has open circles at t=-2, t=-1, and t=0, and a filled circle at t=-1, y=-1. Axes labeled s = f(t) and t.](assets/fig_p01_02.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2023-fall-final-osama-sohrab",
+    "year": 2023,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Osama Sohrab"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.1",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2023-fall-final-osama-sohrab/paper.md",
+    "snippet": "## Q.1. According to some scientists of Air Quality Management, the level of nitrogen dioxide, a brown gas that impairs breathing, present in the atmosphere on a certain day is approximated by $$ A(t) = 0.03t^3(t - 7)^4 + 62.7 \\quad 0 \\leq t \\leq 7 $$ where $A(t)$ is measured in pollutant standard index and $t$ is measured in hours with $t = 0$ corresponding to 7 A.M. What is the average level of nitrogen dioxide present in the atmosphere from 7 A.M. to 1 P.M. on that day? [10][CLO 3] ---"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2023-fall-final-osama-sohrab",
+    "year": 2023,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Osama Sohrab"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.2",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2023-fall-final-osama-sohrab/paper.md",
+    "snippet": "## Q.2. Calculate the first order derivatives of the following functions: (a) $y = \\left[1 + \\sin x^{\\cos x}\\right]^{10}$ (b) $h(t) = \\displaystyle \\int_{\\cos t}^{\\sin t} \\ln(1 + 2v) \\, dv$ [20][CLO 2] ---"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2023-fall-final-osama-sohrab",
+    "year": 2023,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Osama Sohrab"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.3",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2023-fall-final-osama-sohrab/paper.md",
+    "snippet": "## Q.3. The area of the region labeled $B$ is three times the area of the region labeled $A$. ![Graph of $y = e^x$ with shaded region A from x=0 to x=a under the curve.](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph LR subgraph Coordinate Plane A[Origin (0,0)] --> B[x-axis] A --> C[y-axis] B --> D[Point (a, 0)] C --> E[Point (0, e^0) = (0,1)] D --> F[Point (a, e^a)] E --> G[Curve: y = e^x] G --> F end subgraph Shaded Region A H[Region A: bounded by x=0, x=a, y=0, and y=e^x] H --> I[Area under curve from x=0 to x=a] end style A fill:#ffffff,stro"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2023-fall-final-osama-sohrab",
+    "year": 2023,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Osama Sohrab"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.4",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2023-fall-final-osama-sohrab/paper.md",
+    "snippet": "Q.4. Evaluate the following integrals: [30][CLO 3] (a) $\\displaystyle \\int_{-\\infty}^{\\infty} x e^{-x^2} \\, dx$ (b) $\\displaystyle \\int t^4 \\ln t \\, dt$ (c) $\\displaystyle \\int \\sin^7(x) \\cos^4(x) \\, dx$"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2023-fall-final-osama-sohrab",
+    "year": 2023,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Osama Sohrab"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.5",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2023-fall-final-osama-sohrab/paper.md",
+    "snippet": "Q.5. Consider the function $h(x) = x^4 - 2x^2 + 3$. [15][CLO 2] Identify: (a) the interval on which $h$ is increasing or decreasing. (b) the local extreme values of the function $h$. (c) the interval of concavity and inflection points of $h$."
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2023-fall-final-osama-sohrab",
+    "year": 2023,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Osama Sohrab"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.6",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2023-fall-final-osama-sohrab/paper.md",
+    "snippet": "Q.6. (a) Compute $\\displaystyle \\lim_{x \\to 0^+} \\left( \\frac{1}{x} \\right)^{\\sin x}$. [20][CLO 2] (b) The van der Waals equation for $n$ moles of a gas is $$ \\left( P + \\frac{n^2 a}{V^2} \\right) (V - nb) = nRT $$ where $P$ is the pressure, $V$ is the volume, and $T$ is the temperature of the gas. The constant $R$ is the universal gas constant and $a$ and $b$ are positive constants that are characteristic of a particular gas. If $T$ remains constant, use implicit differentiation to find $dV/dP$."
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2023-fall-final-osama-sohrab",
+    "year": 2023,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Osama Sohrab"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.7",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2023-fall-final-osama-sohrab/paper.md",
+    "snippet": "Q.7. Differentiate the following function. [10][CLO 2] $$ y = \\frac{91x \\cdot 2^{\\sin x} \\ln(\\sin^{-1} x)}{\\tan x \\sin x (x^3 + x^2 + 1)} $$"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2023-fall-final-osama-sohrab",
+    "year": 2023,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Osama Sohrab"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.8",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2023-fall-final-osama-sohrab/paper.md",
+    "snippet": "Q.8. The manager of a furniture factory finds that it costs \\$2200 to manufacture 100 chairs in 1 day and \\$4800 to produce 300 chairs in 1 day. [10][CLO 1] (a) Express the cost as a function of the number of chairs produced, assuming that the relationship is linear. (b) What does the slope represent in the context of this problem? The End"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-fall-final",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-fall-final/paper.md",
+    "snippet": "Q1. Apply the limit of the following function $$ \\lim_{x \\to \\infty} \\frac{2x^{\\frac{5}{3}} - x^{\\frac{1}{3}} + 7}{x^{\\frac{6}{5}} + 3x + \\sqrt{x}} $$ CLO #2: Apply differentiation techniques to analyze rates of change, determine extreme values, and study the overall shape and behavior of graphs."
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-fall-final",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-fall-final/paper.md",
+    "snippet": "Q2. Compute derivative of the following function $$ \\tan(y) = \\sin(x\\sqrt{x}) + \\ln\\left(x^{x^2}\\right) + \\pi^{\\cos(x)} $$"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-fall-final",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-fall-final/paper.md",
+    "snippet": "Q3. Consider the following function $$ 2x - 3x^{\\frac{2}{3}} $$ (a) Compute the critical points (b) Find the interval(s) where the function is increasing or decreasing (c) Find local maxima and local minima. <!-- page 2 -->"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-fall-final",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-fall-final/paper.md",
+    "snippet": "Q4. Let $ y = f(g(x)) $. Compute $ y'(x) $ at $ x = 2 $, given that $$ f'(3) = -1, \\quad g'(2) = 5, \\quad \\text{and} \\quad g(2) = 3. $$ CLO # 3: Apply integration techniques to solve problems involving areas, curve lengths, and related applications."
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-fall-final",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-fall-final/paper.md",
+    "snippet": "Q5. Use fundamental theorem of calculus to find $ \\frac{\\mathrm{d}y}{\\mathrm{d}x} $ if $$ 5xy = \\cos y + \\int_{\\sqrt{x}}^{x} \\frac{e^t}{t} \\, dt $$"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-fall-final",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-fall-final/paper.md",
+    "snippet": "Q6. Let the function $ f(t) $ be defined as $$ f(t) = \\begin{cases} \\displaystyle \\frac{t}{\\sqrt{t^2 + \\sqrt{3}}}, & \\text{if } 0 \\leq t < 1 \\\\ \\displaystyle \\frac{1}{2t + 1} + |2t - 3|, & \\text{if } 1 \\leq t \\leq 2 \\end{cases} $$ Compute the definite integral $ \\displaystyle \\int_{0}^{2} f(t) \\, dt $."
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-fall-final",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q7",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-fall-final/paper.md",
+    "snippet": "Q7. First make a substitution and then use integration by parts to find the integral $$ \\int \\cos(\\ln x) \\, dx $$"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-fall-final",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q8",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-fall-final/paper.md",
+    "snippet": "Q8. Write out the form of the partial fraction decomposition of the function and evaluate the integral $$ \\int \\frac{x^3 + 4}{x^3 - 3x^2 + 2x} \\, dx $$"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-fall-final",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q9",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-fall-final/paper.md",
+    "snippet": "Q9. Find the integral of the following $$ \\int \\sin^9(z) \\cot^3(z) \\, dz $$ Good Luck"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-fall-sessional-2-shams-ul-arifeen",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. Shams Ul Arifeen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-fall-sessional-2-shams-ul-arifeen/paper.md",
+    "snippet": "Q1. In machine learning, the sigmoid function is commonly used as an activation function and is defined by $$ \\sigma(x) = \\frac{1}{1 + e^{-x}} $$ Compute the range (outputs) by using horizontal asymptotes. CLO #2: Apply differentiation techniques to analyze rates of change, compute extreme values and predict behavior of graphs."
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-fall-sessional-2-shams-ul-arifeen",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. Shams Ul Arifeen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-fall-sessional-2-shams-ul-arifeen/paper.md",
+    "snippet": "Q2. Apply the right-hand and left-hand derivatives as limits to show that the function is not differentiable at the point $P$. ![Graph of piecewise function y = f(x) with two parts: line y = x for x ≤ 1 and curve y = 1/x for x > 1, meeting at point P(1,1)](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```markdown - x-axis labeled with tick at 1 - y-axis labeled with tick at 1 - Graph of piecewise function y = f(x): - For x ≤ 1: straight line y = x, passing through origin (0,0) and point P(1,1) - For x > 1: curve y = 1/x, starting at point P(1,1) and decreasing "
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-fall-sessional-2-shams-ul-arifeen",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. Shams Ul Arifeen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-fall-sessional-2-shams-ul-arifeen/paper.md",
+    "snippet": "Q3. Find the linearization of the function $\\sqrt[3]{1 + x}$ at $a = 0$, and use it to approximate the numbers $\\sqrt[3]{0.95}$. Are these approximations overestimates or underestimates?"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-fall-sessional-2-shams-ul-arifeen",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. Shams Ul Arifeen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-fall-sessional-2-shams-ul-arifeen/paper.md",
+    "snippet": "Q4. Compute derivative of the following $$ y^{x^2} = \\frac{\\sec(x^2) \\ln(x^3) e^{-5x}}{\\sqrt{x^2 + 1}} $$"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-fall-sessional-2-shams-ul-arifeen",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. Shams Ul Arifeen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-fall-sessional-2-shams-ul-arifeen/paper.md",
+    "snippet": "Q5. Find the equations of tangent line $x^3 + y^3 - 9xy = 0$ at $(2, 4)$ and slope of horizontal tangent line. Department of Computer Engineering"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-sessional-1",
+    "year": 2025,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-sessional-1/paper.md",
+    "snippet": "Q1. For what value of $k$ the function $f(x)$ is continuous on $\\mathbb{R}$ $$ f(x) = \\begin{cases} kx^2 + 2x, & \\text{if } x \\leq 2, \\\\ x^3 - kx, & \\text{if } x > 2 \\end{cases} $$"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-sessional-1",
+    "year": 2025,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-sessional-1/paper.md",
+    "snippet": "Q2. Find the horizontal and vertical asymptotes of the following function $$ g(x) = \\frac{x^3 - x}{x^2 - 6x + 5} $$ CLO #2: Apply differentiation techniques to analyze rates of change, determine extreme values, and study the overall shape and behaviour of graphs."
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-sessional-1",
+    "year": 2025,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-sessional-1/paper.md",
+    "snippet": "Q3. Use the definition to show that the derivative of $h(x)$ does not exist at $x = \\frac{7}{2}$ $$ h(x) = |2x - 7| $$"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-sessional-1",
+    "year": 2025,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-sessional-1/paper.md",
+    "snippet": "Q4. Differentiate $e^y = (x^2 + 1)^{\\sin x} \\tan^{-1}(x^2)$"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2025-sessional-1",
+    "year": 2025,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2025-sessional-1/paper.md",
+    "snippet": "Q5. Find the equation of tangent line to the curve $y = \\sqrt{1 + 4 \\sin x}$ at $x = 0$ <!-- page 2 --> National University of Computer & Emerging Sciences Peshawar Campus Calculus & Analytical Geometry (MT1003) Exam: Sessional I Date: September 22, 2025 Total Time (Hrs): 1 Course Instructor(s) Anasr Rehman, Shams Ul Arifeen, Hafeez Ur Rehman Total Marks: 50 Total Questions: 5 Do not write below this line. Attempt all the questions. Each question carries equal marks. CLO # 1: Apply knowledge of mathematics, science and appropriate knowledge domain to mathematically model and conceptualize defi"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": 2026,
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2026/paper.md",
+    "snippet": "Q4: Consider $$ F(x) = \\begin{cases} x^2 + 1 & \\text{if } x < 1 \\\\ (x - 2)^2 & \\text{if } x \\geq 1 \\end{cases} $$ (a) Find $\\lim_{x \\to 1^-} F(x)$ and $\\lim_{x \\to 1^+} F(x)$. (b) Does $\\lim_{x \\to 1} F(x)$ exist? (c) Sketch the graph of $F(x)$. ---"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": 2026,
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2026/paper.md",
+    "snippet": "Q5: Evaluate the following limit. (Do not use L’Hôpital’s rule) $$ \\lim_{x \\to 1} \\frac{\\sqrt[3]{x} - 1}{\\sqrt{x} - 1} $$ Good Luck"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2026-fall-sessional-1",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2026-fall-sessional-1/paper.md",
+    "snippet": "Q4: Find the vertical and horizontal asymptotes of the following function. (a) $$ k(x) = \\frac{x^2 - 5x + 6}{x - 3} $$ (b) $$ p(x) = \\ln(x^2 - 9) $$ --- CLO # 2: Apply differential, integral and coordinate methods to problems in one and several variables. ---"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2026-fall-sessional-1",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2026-fall-sessional-1/paper.md",
+    "snippet": "Q5: Find the derivative of $h(x) = \\sqrt{x}$ by using definition. --- Good Luck"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2026-final",
+    "year": 2026,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Ansar Rehman",
+      "Askar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2026-final/paper.md",
+    "snippet": "Q2: Evaluate: $$ \\iint_R (x^2 + y^2)^2 \\, dA $$ where $R$ is bounded by $x^2 + y^2 = 4x$."
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2026-final",
+    "year": 2026,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Ansar Rehman",
+      "Askar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2026-final/paper.md",
+    "snippet": "Q3: Find the surface area of: $$ z = \\sqrt{x^2 + y^2} $$ between $z = 1$ and $z = 3$."
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2026-final",
+    "year": 2026,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Ansar Rehman",
+      "Askar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2026-final/paper.md",
+    "snippet": "Q4: Evaluate the triple integral $$ \\iiint_E z \\, dV $$ where $E$ lies inside the cylinder: $x^2 + y^2 \\leq 4$ and is bounded below and above by: $z = 0$ and $z = x + y + 4$."
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2026-spring-final",
+    "year": 2026,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2026-spring-final/paper.md",
+    "snippet": "Q3: A university wants to group students based on their study hours per week and assignment scores. The following dataset is available: [10] | Student | Study Hours (per week) | Assignment Score | |---------|------------------------|------------------| | S1 | 2 | 9 | | S2 | 3 | 8 | | S3 | 3 | 3 | | S4 | 8 | 8 | | S5 | 9 | 5 | | S6 | 8 | 2 | Apply K-Means Clustering with k = 2 using the following initial centroids: Cluster A (C₁): Student S1 = (2, 9) and Cluster B (C₂): Student S6 = (8, 2). You are required to: a. Run the K-Means algorithm for one iteration. In this iteration: [7] - Assign each"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2026-spring-final",
+    "year": 2026,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2026-spring-final/paper.md",
+    "snippet": "Q4: A delivery robot needs to find the shortest path to a package drop-off point while avoiding obstacles. The robot’s navigation system uses a cost function to determine the best move at each step. The robot can only move up, down, left, or right on a 5x5 grid (given below) satisfying the following rules: [10] - The robot must always move to the adjacent node with the lowest cost value. - If no adjacent node has a lower cost value, the robot cannot move. - Obstacles (denoted as X) cannot be passed. Spring 2026 Department of Computer Science <!-- page 2 --> CLO # 3: Solve problems involving li"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2026-spring-final",
+    "year": 2026,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2026-spring-final/paper.md",
+    "snippet": "Q5: If possible, find a function $ f $, such that $ \\vec{F} = \\nabla f $ where $$ \\vec{F}(x, y, z) = \\left( yz e^{x y},\\ xz e^{x y},\\ xy e^{x y} + z \\right). $$ ---"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2026-spring-final",
+    "year": 2026,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2026-spring-final/paper.md",
+    "snippet": "Q6: Evaluate the line integral $$ \\int_C \\vec{F} \\cdot d\\vec{r} $$ where $ \\vec{F}(x, y) = \\left( xy,\\ x^2 \\right) $, and the curve $ C $ consists of the line segment from $ (0, 0) $ to $ (2, 1) $ and the curve $ y = \\sqrt{x} $ from $ (2, 1) $ to $ (4, 2) $. ---"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "2026-spring-final",
+    "year": 2026,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q7",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/2026-spring-final/paper.md",
+    "snippet": "Q7: Determine whether the vector field is conservative. $$ \\vec{F}(x, y, z) = \\left( 2xy + z^2,\\ x^2 + 2yz,\\ 2xz + y^2 \\right) $$ If it is, find a potential function $ f(x, y, z) $, and evaluate the line integral $$ \\int_C \\vec{F} \\cdot d\\vec{r} $$ from $ (0, 0, 0) $ to $ (1, 1, 1) $. --- Good Luck"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/legacy-unsorted/paper.md",
+    "snippet": "## Q1. a. Find a formula for the general term of the sequence $$ \\left\\{ \\frac{1}{4}, \\frac{2}{9}, \\frac{3}{16}, \\frac{4}{25}, \\cdots \\right\\} $$ b. Determine whether the sequence with the general term $$ a_n = \\frac{(n+1)^2 n^2}{n^4 + 2n^2 + 1} $$ converges or diverges. If it converges, find its limit. c. Show that the sequence with general term $$ a_n = \\frac{1}{n^2} $$ is decreasing. ---"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/legacy-unsorted/paper.md",
+    "snippet": "## Q2. a. For the series $$ \\sum_{n=1}^{\\infty} \\frac{1}{n(n+1)} $$ construct the sequence of partial sums. Find a formula for the general term of the sequence of partial sums. From the general term of the sequence of partial sums, determine the convergence or divergence of the given series. b. Show that the series $$ \\sum_{n=1}^{\\infty} \\frac{n^2}{n^2 - 1} $$ diverges. ---"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/legacy-unsorted/paper.md",
+    "snippet": "## Q3. a. Use integral test to determine the convergence or divergence of the series $$ \\sum_{n=1}^{\\infty} \\frac{1}{n^2 + 1} $$ b. Test the series $$ \\sum_{n=1}^{\\infty} \\frac{(n+1)^2}{n^3} $$ for convergence or divergence. --- Good Luck <!-- page 2 --> # National University of Computer & Emerging Sciences Peshawar Campus --- **Program:** BS (EE) **Semester:** Fall-2019 **Time Allowed:** 3 hours **Course:** MT203-Differential Equations **Examination:** Final **Total Marks:** 100, **Weightage:** 50 **Date:** 10/12/2019 **Instructor:** Mr. Osama Sohrab --- **NOTE:** Attempt all questions. ---"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/legacy-unsorted/paper.md",
+    "snippet": "## Q1. Solve the following differential equation by using an appropriate substitution. $$ y^{1/2} \\frac{dy}{dx} + y^{3/2} = 1 $$ [5] [CLO 1] ---"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/legacy-unsorted/paper.md",
+    "snippet": "## Q2. (a) An LR-series circuit has a variable inductor with the inductance defined by $$ L(t) = \\begin{cases} 1 - \\frac{1}{10}t, & 0 \\leq t \\leq 10 \\\\ 0, & t > 10 \\end{cases} $$ Calculate the current $i(t)$ if the resistance is 0.2 ohm, the impressed voltage is $E(t) = 4$, and $i(0) = 0$. (b) A mass weighing 2 pounds stretches a spring 6 inches. At $t = 0$ the mass is released from a point 8 inches below the equilibrium position with an upward velocity of $\\frac{4}{3}$ ft/s. Determine the equation of motion. ![Diagram showing a spring-mass system with labels: rigid support, unstretched, equil"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/legacy-unsorted/paper.md",
+    "snippet": "## Q3. (a) Use the method of undetermined coefficients-annihilator approach to compute a particular solution of the following differential equation $$ y^{(4)} - 2y''' + y'' = e^x + 1 $$ [6] [CLO 3] <!-- page 3 --> (B) The *signum* (or *sign*) function, denoted by $\\operatorname{sgn}$, is defined by $$ \\operatorname{sgn} x = \\begin{cases} -1 & \\text{if } x < 0 \\\\ 0 & \\text{if } x = 0 \\\\ 1 & \\text{if } x > 0 \\end{cases} $$ (a) Sketch the graph of this function. (b) Find each of the following limits or explain why it does not exist: (i) $\\displaystyle \\lim_{x \\to 0^+} \\operatorname{sgn} x$ (ii) $"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "rescued-fb",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/rescued-fb/paper.md",
+    "snippet": "Q4: Find the vertical and horizontal asymptotes of the following function. (a) $$ k(x) = \\frac{x^2 - 5x + 6}{x - 3} $$ (b) $$ p(x) = \\ln(x^2 - 9) $$ --- CLO #2: Apply differential, integral and coordinate methods to problems in one and several variables. ---"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "rescued-fb",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/rescued-fb/paper.md",
+    "snippet": "Q5: Find the derivative of $h(x) = \\sqrt{x}$ by using definition. --- Good Luck"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "sessional-2",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 1",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/sessional-2/paper.md",
+    "snippet": "## Q 1) **(a)** The position of a particle is given by $$ s = f(t) = t^3 - 6t^2 + 9t $$ where $t$ is measured in seconds and $s$ in meter. i) Find the velocity at time $t$. ii) What is the velocity after 2s? After 4s? iii) When is the particle at rest? iv) When is the particle moving forward (that is, in the positive direction)? [2.5 marks] **(b)** Find the linear approximation of the function $f(x) = \\sqrt{1 - x}$ at $a = 0$ and use it to approximate the value $\\sqrt{0.9}$. [2.5 marks] ---"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "sessional-2",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 2",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/sessional-2/paper.md",
+    "snippet": "## Q 2) **(a)** Find the absolute maximum and absolute minimum values of the function $f(x) = x^3 - 2x^2 + 3$ on $[-2, 3]$. [2.5 marks] **(b)** Show that the equation $x^3 + x - 1 = 0$ has exactly one real root. [2.5 marks] ---"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "sessional-2",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 3",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/sessional-2/paper.md",
+    "snippet": "## Q 3) **(a)** Find the indeterminate limit $$ \\lim_{x \\to 0^+} (1 + \\sin 4x)^{\\cot x} $$ [2.5 marks] **(b)** Let $$ g(x) = \\begin{cases} 2x - x^2, & \\text{if } 0 \\le x \\le 2; \\\\ 2 - x, & \\text{if } 2 < x \\le 3; \\\\ x - 4, & \\text{if } 3 < x < 4; \\\\ \\pi, & \\text{if } x \\ge 4. \\end{cases} $$ Discuss the continuity of this function at $x = 2, 3$ and $4$. [2.5 marks] <!-- page 2 --> # National University of Computer & Emerging Sciences Peshawar Campus Program: CS14 A.B Semester: FALL – 2014 Time Allowed: 1:00 hour Course: Calculus-I Examination: Sessional – II Total Marks: 15 Weightage: 15 Date: "
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "sessional-2",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/sessional-2/paper.md",
+    "snippet": "## Q1 Draw the graph of $$ f(x) = \\begin{cases} x^2 - 1, & -1 \\le x < 0 \\\\ 2x, & 0 \\le x < 1 \\\\ 1, & x = 1 \\\\ -2x + 4, & 1 < x < 2 \\\\ 0, & 2 < x < 3 \\end{cases} $$ and answer the following questions. (a) Is $f$ continuous at $x = 1$? (b) Does $\\lim_{x \\to 1} f(x)$ exist? (c) What value should be assigned to $f(2)$ to make the extended function continuous at $x = 2$? (d) To what new value should $f(1)$ be changed to remove the discontinuity? ---"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "sessional-2",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/sessional-2/paper.md",
+    "snippet": "## Q2 The graph of a function over a closed interval D is shown below. At what domain points does the function appear to be (a) differentiable? (b) Continuous but not differentiable? (c) Neither continuous nor differentiable? ![Graph of a piecewise function with peaks at x=-2 and x=2, a valley at x=0, and a hole at (0,0). The x-axis ranges from -3 to 3, y-axis from 0 to 4. The graph consists of two triangular peaks and a parabolic-like valley. The point at (0,0) is marked as an open circle, indicating a discontinuity.](assets/fig_p02_01.png) <details> <summary>Diagram data (AI-readable)</summa"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "sessional-2",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/sessional-2/paper.md",
+    "snippet": "## Q3 Prove that $\\lim_{\\theta \\to 0} \\frac{\\sin \\theta}{\\theta} = 1$ ($\\theta$ in radians). ---"
+  },
+  {
+    "course": "MT1003",
+    "paper_slug": "sessional-2",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1003-calculus-and-analytical-geometry/papers/sessional-2/paper.md",
+    "snippet": "## Q4 Verify that the given point is on the curve and find the lines that are (a) tangent and (b) normal to the curve at the given point. $$ 6x^2 + 3xy + 2y^2 + 17y - 6 = 0 \\quad (-1, 0) $$ --- **Good Luck**"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2013-spring-quiz-dr-m-tariq-rahim",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1004-linear-algebra/papers/2013-spring-quiz-dr-m-tariq-rahim/paper.md",
+    "snippet": "## Q1. a. Let $ T : \\mathbb{R}^4 \\to \\mathbb{R}^4 $ be a linear transformation whose standard matrix $ A $ is given by: $$ A = \\begin{bmatrix} -5 & 10 & -5 & 4 \\\\ 8 & 3 & -4 & 7 \\\\ 4 & -9 & 5 & -3 \\\\ -3 & -2 & 5 & 4 \\end{bmatrix} $$ Determine whether: a. $ T $ is a one-to-one mapping b. $ T $ maps $ \\mathbb{R}^4 $ onto $ \\mathbb{R}^4 $. ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2013-spring-quiz-dr-m-tariq-rahim",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1004-linear-algebra/papers/2013-spring-quiz-dr-m-tariq-rahim/paper.md",
+    "snippet": "## Q2. a. Suppose you are designing a simple video game where the player controls a shooter to hit a moving target. Say the shooter is an arrowhead whose vertices are $$ S = \\begin{bmatrix} -1 & 0 & 1 \\\\ -1 & 0 & -1 \\\\ 1 & 1 & 1 \\end{bmatrix} $$ If the shooter is at the origin pointing up along the positive $ y $-axis and a target is at the point $ (-15, 5) $, what rotation matrix $ R $ would make $ RS $ point directly at the target? (Show all the details of your work). b. Let $ B $ be the matrix for the unit square whose bottom left corner is at $ (1,1) $. Compute a matrix $ T $ so that $ TB "
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2013-spring-quiz-dr-m-tariq-rahim",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1004-linear-algebra/papers/2013-spring-quiz-dr-m-tariq-rahim/paper.md",
+    "snippet": "## Q3. Let $ A = \\begin{bmatrix} A_{11} & A_{12} \\\\ 0 & A_{22} \\end{bmatrix} $ be a block upper triangular matrix. Assume that $ A_{11} $ is $ p \\times p $, $ A_{22} $ is $ q \\times q $ and $ A $ is invertible. Find a formula for $ A^{-1} $. --- Good Luck"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2016-spring-final-adnan-khan",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Adnan Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1004-linear-algebra/papers/2016-spring-final-adnan-khan/paper.md",
+    "snippet": "### Q1. (a) Let $ T: \\mathbb{R}^2 \\to \\mathbb{R}^3 $ be a linear transformation with $ T(x_1, x_2) = (2x_1 - x_2, \\; -3x_1 + x_2, \\; 2x_1 - 3x_2) $. Find $ \\mathbf{x} $ such that $ T(\\mathbf{x}) = \\begin{bmatrix} 0 \\\\ -1 \\\\ -4 \\end{bmatrix} $. **(5)** ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2016-spring-final-adnan-khan",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Adnan Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1004-linear-algebra/papers/2016-spring-final-adnan-khan/paper.md",
+    "snippet": "### Q1. (b) Intersections in England are often constructed as one-way \"roundabouts\", such as the one shown in figure. Assume the traffic must travel on the directions shown. Find the general solution of the network flow. Find the smallest possible value of $ x_6 $. **(10)** ![Network flow diagram with nodes A, B, C, D, E, F and flows x1 to x6, with given constants 50, 100, 80, 100, 120, 150](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD A -->|x1| F F -->|x6| E E -->|x5| D D -->|x4| C C -->|x3| B B -->|x2| A subgraph Inflows A <-|100| A_in B "
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2016-spring-final-adnan-khan",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Adnan Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1004-linear-algebra/papers/2016-spring-final-adnan-khan/paper.md",
+    "snippet": "### Q2. (a) Construct a $ 3 \\times 3 $ nonzero matrix $ A $ such that the vector $ \\begin{bmatrix} 2 \\\\ -1 \\\\ 1 \\end{bmatrix} $ is a solution of $ A\\mathbf{x} = \\mathbf{0} $. Justify your answer. **(5)** ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2016-spring-final-adnan-khan",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Adnan Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1004-linear-algebra/papers/2016-spring-final-adnan-khan/paper.md",
+    "snippet": "### Q2. (b) The inverse of the partitioned matrix $$ \\begin{bmatrix} 0 & 0 & 0 \\\\ C & I & 0 \\\\ A & B & I \\end{bmatrix} \\quad \\text{is} \\quad \\begin{bmatrix} I & 0 & 0 \\\\ Z & I & 0 \\\\ X & Y & I \\end{bmatrix} $$ Find $ X, Y $ and $ Z $ in terms of $ A, B $ and $ C $. **(5)** ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2016-spring-final-adnan-khan",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Adnan Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1004-linear-algebra/papers/2016-spring-final-adnan-khan/paper.md",
+    "snippet": "### Q2. (c) A rotation on a computer screen is sometimes implemented as the product of two shear-and-scale transformations, which can be calculated as the product of two image actually appears in the terms of screen pixel (the screen consists of row and columns of small dots, called pixels). The first transformation $ A_1 $ shears vertically, and then compresses each column of pixels; the second transformation $ A_2 $ shears horizontally and then stretches. **(10)** --- Linear Algebra MT 104"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2017-fall-final-tariq-rahim",
+    "year": 2017,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1004-linear-algebra/papers/2017-fall-final-tariq-rahim/paper.md",
+    "snippet": "## Q1. a. Suppose that the system $$ \\begin{aligned} x_1 + 3x_2 &= f \\\\ cx_1 + dx_2 &= g \\end{aligned} $$ is consistent for all values of $f$ and $g$. What can you say about the coefficients $c$ and $d$? Justify your answer. b. Suppose that $a, b, c,$ and $d$ are constants such that $a$ is not zero and the system $$ \\begin{aligned} ax_1 + bx_2 &= f \\\\ cx_1 + dx_2 &= g \\end{aligned} $$ is consistent for all possible values of $f$ and $g$. What can you say about the numbers $a, b, c,$ and $d$? Justify your answer. ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2017-fall-final-tariq-rahim",
+    "year": 2017,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1004-linear-algebra/papers/2017-fall-final-tariq-rahim/paper.md",
+    "snippet": "## Q2. Let $\\mathbf{a}_1, \\mathbf{a}_2, \\mathbf{a}_3$ represent the columns of the matrix $$ A = \\begin{bmatrix} 1 & 0 & -4 \\\\ 0 & 3 & -2 \\\\ -2 & 6 & 3 \\end{bmatrix} $$ and let $W = \\text{span}\\{\\mathbf{a}_1, \\mathbf{a}_2, \\mathbf{a}_3\\}$ and $$ \\mathbf{b} = \\begin{bmatrix} 4 \\\\ -1 \\\\ -4 \\end{bmatrix}. $$ i. Is $\\mathbf{b}$ in $\\{\\mathbf{a}_1, \\mathbf{a}_2, \\mathbf{a}_3\\}$? ii. Is $\\mathbf{b}$ in $W$? b. Find the general flow pattern in the network shown in Figure 1 (page 2). ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2017-fall-final-tariq-rahim",
+    "year": 2017,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1004-linear-algebra/papers/2017-fall-final-tariq-rahim/paper.md",
+    "snippet": "## Q3. a. Show that the transformation $T: \\mathbb{R}^2 \\to \\mathbb{R}^2$ defined by $T(\\mathbf{x}) = r\\mathbf{x}$ is linear. Also, give brief geometrical interpretation of $T$ for different values of $r$. b. Let $T: \\mathbb{R}^2 \\to \\mathbb{R}^2$ be a linear transformation that reflects each point in the plane through the origin. Find the standard matrix of $T$. ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2017-fall-final-tariq-rahim",
+    "year": 2017,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1004-linear-algebra/papers/2017-fall-final-tariq-rahim/paper.md",
+    "snippet": "## Q4. a. Find the inverse of $$ A = \\begin{bmatrix} 1 & 0 & -2 \\\\ -3 & 1 & 4 \\\\ 2 & -3 & 4 \\end{bmatrix}. $$ b. Let $a$ and $b$ be positive numbers. Find the area of the region $E$ bounded by the ellipse whose equation is $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$. <!-- page 2 -->"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2017-fall-final-tariq-rahim",
+    "year": 2017,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT1004-linear-algebra/papers/2017-fall-final-tariq-rahim/paper.md",
+    "snippet": "Q5. Let $W$ be the union of first and third quadrant in the $xy$-plane. i). If $\\mathbf{u}$ is in $W$ and $c$ is any scalar, is $c\\mathbf{u}$ in $W$? ii). Find two specific vectors $\\mathbf{u}$ and $\\mathbf{v}$ in $W$ such that $\\mathbf{u} + \\mathbf{v}$ is not in $W$. iii). From part (ii), what do you conclude about $W$?"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2017-fall-final-tariq-rahim",
+    "year": 2017,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/MT1004-linear-algebra/papers/2017-fall-final-tariq-rahim/paper.md",
+    "snippet": "Q6. a. Let $\\mathbf{v}_1 = \\begin{bmatrix} 3 \\\\ 6 \\\\ 2 \\end{bmatrix}$, $\\mathbf{v}_2 = \\begin{bmatrix} -1 \\\\ 0 \\\\ 1 \\end{bmatrix}$ and $\\mathbf{X} = \\begin{bmatrix} 3 \\\\ 12 \\\\ 7 \\end{bmatrix}$. Assume that $\\mathcal{B} = \\{\\mathbf{v}_1, \\mathbf{v}_2\\}$ is a Basis of a subspace $H = \\text{span}\\{\\mathbf{v}_1, \\mathbf{v}_2\\}$ of $\\mathbb{R}^3$. Determine if $\\mathbf{X}$ is in $H$, and if it is, find the coordinates vector of $\\mathbf{X}$ relative to $\\mathcal{B}$, i.e., $[\\mathbf{X}]_{\\mathcal{B}}$. b. Diagonalize the matrix $A = \\begin{bmatrix} 1 & 3 & 3 \\\\ -3 & -5 & -3 \\\\ 3 & 3 & 1 \\end{bmatri"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2017-fall-final-tariq-rahim",
+    "year": 2017,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q7",
+    "path": "courses/MT1004-linear-algebra/papers/2017-fall-final-tariq-rahim/paper.md",
+    "snippet": "Q7. Let $\\mathbf{X}_1 = \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\\\ 1 \\end{bmatrix}$, $\\mathbf{X}_2 = \\begin{bmatrix} 0 \\\\ 1 \\\\ -1 \\\\ 1 \\end{bmatrix}$ and $\\mathbf{X}_3 = \\begin{bmatrix} 0 \\\\ 0 \\\\ 1 \\\\ 1 \\end{bmatrix}$. a. Show that the set $\\{\\mathbf{X}_1, \\mathbf{X}_2, \\mathbf{X}_3\\}$ is a basis for a subspace $W$ of $\\mathbb{R}^4$. b. Use Gram-Schmidt process to construct an orthonormal basis for $W$. ![A diagram showing a network with nodes A, B, C, D, E and edges labeled x1 to x6 with numerical values on axes](assets/fig_p02_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid gr"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2019-fall-sessional-1-osama-sohrab",
+    "year": 2019,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. Osama Sohrab"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1004-linear-algebra/papers/2019-fall-sessional-1-osama-sohrab/paper.md",
+    "snippet": "## Q1. A network of one-way streets is shown in the accompanying diagram. [13 Marks] ![Diagram of a network with intersections A, B, C, D and flows f1 to f6. Flow into A is 500, out of B is 400, out of C is 100. Edges: A→B (f1), A→D (f2), A→C (f3), D→B (f4), D→C (f5), B→D (f6).](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD A[500] -->|f1| B[400] A -->|f2| D A -->|f3| C D -->|f4| B D -->|f5| C B -->|f6| D C -->|100| C ``` - Nodes A, B, C, D represent junctions with external flows: 500 into A, 400 out of B, 100 out of C. - Edges are labeled wi"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2019-fall-sessional-1-osama-sohrab",
+    "year": 2019,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. Osama Sohrab"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1004-linear-algebra/papers/2019-fall-sessional-1-osama-sohrab/paper.md",
+    "snippet": "## Q2. Solve the following system of equations for $x$ and $y$. [06 Marks] $$ \\begin{aligned} x^2 + xy - y^2 &= 1 \\\\ 2x^2 - xy + 3y^2 &= 13 \\\\ x^2 + 3xy + 2y^2 &= 0 \\end{aligned} $$ ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2019-fall-sessional-1-osama-sohrab",
+    "year": 2019,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. Osama Sohrab"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1004-linear-algebra/papers/2019-fall-sessional-1-osama-sohrab/paper.md",
+    "snippet": "## Q3. Determine whether the following sets are subspaces of $\\mathbb{R}^3$ with respect to the standard operation of vector addition and scalar multiplication. [06 Marks] **(a)** $A = \\{(x, y, z) \\in \\mathbb{R}^3 : x + 2y - z = 0 = 3x - 5z\\}$ **(b)** $B = \\{(x, y, z) \\in \\mathbb{R}^3 : x + 2y - z = 1\\}$"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2021-fall-sessional-1-ikram-ullah-askar-ali",
+    "year": 2021,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Ikram Ullah/ Askar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1004-linear-algebra/papers/2021-fall-sessional-1-ikram-ullah-askar-ali/paper.md",
+    "snippet": "## Q1. Show that the matrix $$ A = \\begin{bmatrix} \\cos\\theta & \\sin\\theta & 0 \\\\ -\\sin\\theta & \\cos\\theta & 0 \\\\ 0 & 0 & 1 \\end{bmatrix} $$ is invertible for all values of $\\theta$, then find the inverse. [05] ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2021-fall-sessional-1-ikram-ullah-askar-ali",
+    "year": 2021,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Ikram Ullah/ Askar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1004-linear-algebra/papers/2021-fall-sessional-1-ikram-ullah-askar-ali/paper.md",
+    "snippet": "## Q2. Let $A$, $B$, and $C$ denote $n \\times n$ matrices and assume that $\\det A = -1$, $\\det B = 2$, and $\\det C = 3$. Evaluate (i) $\\det(A^3 B C^T B^{-1})$ (ii) $\\det(B^2 C^{-1} A B^{-1} C^T)$ [05] ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2021-fall-sessional-1-ikram-ullah-askar-ali",
+    "year": 2021,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Ikram Ullah/ Askar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1004-linear-algebra/papers/2021-fall-sessional-1-ikram-ullah-askar-ali/paper.md",
+    "snippet": "## Q3. For what value of $a$ the system has no solution, exactly one solution or infinitely many solutions $$ \\begin{cases} x + 2y - 3z = 4 \\\\ 3x - y + 5z = 2 \\\\ 4x + y + (a^2 - 2)z = a + 4 \\end{cases} $$ [05] --- Good Luck"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2021-sessional-2",
+    "year": 2021,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. Ikram/A. Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1004-linear-algebra/papers/2021-sessional-2/paper.md",
+    "snippet": "## Q1. Consider the bases $B = \\{u_1, u_2, u_3\\}$ and $B' = \\{u'_1, u'_2, u'_3\\}$ for $\\mathbb{R}^3$, where $$ u_1 = \\begin{bmatrix} 2 \\\\ 1 \\\\ 1 \\end{bmatrix}, \\quad u_2 = \\begin{bmatrix} 2 \\\\ -1 \\\\ 1 \\end{bmatrix}, \\quad u_3 = \\begin{bmatrix} 1 \\\\ 2 \\\\ 1 \\end{bmatrix} $$ $$ u'_1 = \\begin{bmatrix} 3 \\\\ 1 \\\\ -5 \\end{bmatrix}, \\quad u'_2 = \\begin{bmatrix} 1 \\\\ 1 \\\\ -3 \\end{bmatrix}, \\quad u'_3 = \\begin{bmatrix} -1 \\\\ 0 \\\\ 2 \\end{bmatrix} $$ (a) Find the transition matrix from $B$ to $B'$. (b) Compute the coordinate vectors $[W]_B$, and $[W]_{B'}$, where $$ W = \\begin{bmatrix} -5 \\\\ 8 \\\\ -5 \\end{"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2021-sessional-2",
+    "year": 2021,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. Ikram/A. Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1004-linear-algebra/papers/2021-sessional-2/paper.md",
+    "snippet": "## Q2. Find the basis for row space of $$ v_1 = (1, -2, 0, 0, 3), \\quad v_2 = (2, -5, -3, -2, 6), \\quad v_3 = (0, 5, 15, 10, 0), \\quad v_4 = (2, 6, 18, 8, 6) $$ ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2021-sessional-2",
+    "year": 2021,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. Ikram/A. Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1004-linear-algebra/papers/2021-sessional-2/paper.md",
+    "snippet": "## Q3. Let $u = (u_1, u_2)$ and $v = (v_1, v_2)$ be vectors in $\\mathbb{R}^2$. Verify that the weighted Euclidean inner product $$ \\langle u, v \\rangle = 3u_1v_1 + 2u_2v_2 $$ satisfies the four inner product axioms. --- Good Luck"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2023-fall-final-askar-hafeez-ur-rehman",
+    "year": 2023,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr Askar",
+      "Hafeez Ur Rehman"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 1",
+    "path": "courses/MT1004-linear-algebra/papers/2023-fall-final-askar-hafeez-ur-rehman/paper.md",
+    "snippet": "## Q 1. [Focused on CLO3] [Marks. 10+10] **(a)** Compute the coordinate vector of $A$ relative to the basis $S = \\{A_1, A_2, A_3, A_4\\}$ for $M_{22}$. $$ A = \\begin{bmatrix} 2 & 0 \\\\ -1 & 3 \\end{bmatrix}, \\quad A_1 = \\begin{bmatrix} -1 & 1 \\\\ 0 & 0 \\end{bmatrix}, \\quad A_2 = \\begin{bmatrix} 1 & 1 \\\\ 0 & 0 \\end{bmatrix}, \\quad A_3 = \\begin{bmatrix} 0 & 0 \\\\ 1 & 0 \\end{bmatrix}, \\quad A_4 = \\begin{bmatrix} 0 & 0 \\\\ 0 & 1 \\end{bmatrix} $$ **(b)** Let $S = \\{e_1, e_2\\}$ be the standard basis of $\\mathbb{R}^2$, let $B = \\{v_1, v_2\\}$ be the basis that results when the vectors in $S$ are reflected a"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2023-fall-final-askar-hafeez-ur-rehman",
+    "year": 2023,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr Askar",
+      "Hafeez Ur Rehman"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 2",
+    "path": "courses/MT1004-linear-algebra/papers/2023-fall-final-askar-hafeez-ur-rehman/paper.md",
+    "snippet": "## Q 2. [Focused on CLO3] [Marks. 10+10] **(a)** Compute standard matrix of transformation $T$ defined by $$ T(x_1, x_2, x_3, x_4) = (7x_1 + 2x_2 - x_3 + x_4, x_2 + x_3, -x_1) $$ **(b)** If $T(x_1, x_2, x_3) = (x_1 + x_2, x_1 - 2x_2)$, determine domain and codomain of $T$. Also find image of $x = (0, -1, 4)$ under $T$. ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2023-fall-final-askar-hafeez-ur-rehman",
+    "year": 2023,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr Askar",
+      "Hafeez Ur Rehman"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 3",
+    "path": "courses/MT1004-linear-algebra/papers/2023-fall-final-askar-hafeez-ur-rehman/paper.md",
+    "snippet": "## Q 3. [Focused on CLO4] [Marks. 10] Compute matrix $P$ that diagonalizes $A$ and calculate $P^{-1}AP$ $$ A = \\begin{bmatrix} -2 & 0 & 0 \\\\ 0 & 1 & 1 \\\\ 0 & 1 & 1 \\end{bmatrix} $$ ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2023-fall-final-askar-hafeez-ur-rehman",
+    "year": 2023,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr Askar",
+      "Hafeez Ur Rehman"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 4",
+    "path": "courses/MT1004-linear-algebra/papers/2023-fall-final-askar-hafeez-ur-rehman/paper.md",
+    "snippet": "## Q 4. [Focused on CLO4] [Marks.10] Determine the eigenvalues and bases for the eigenspace of $A^7$, where $$ A = \\begin{bmatrix} -1 & -2 & -2 \\\\ 1 & 2 & 1 \\\\ -1 & -1 & 0 \\end{bmatrix} $$ ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2023-fall-final-askar-hafeez-ur-rehman",
+    "year": 2023,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr Askar",
+      "Hafeez Ur Rehman"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 5",
+    "path": "courses/MT1004-linear-algebra/papers/2023-fall-final-askar-hafeez-ur-rehman/paper.md",
+    "snippet": "## Q 5. [Focused on CLO5] [Marks.10+10] **(a)** Let $\\mathbb{R}^2$ have weighted inner product defined by $\\langle u, v \\rangle = \\frac{1}{9} u_1 v_1 + \\frac{1}{4} u_2 v_2$. Use Gram-Schmidt process to transform basis $\\{u_1, u_2\\}$ into orthonormal basis. Note that $$ u_1 = (1, -3), \\quad u_2 = (2, 2) $$ **(b)** Determine whether the following set of polynomials in $P_2$ is orthonormal or not. The polynomials are as follows $$ p_1 = 1, \\quad p_2 = \\frac{1}{\\sqrt{2}}(x + x^2), \\quad p_3 = x^2 $$ **Note:** Here $P_2$ has inner product $\\langle p, q \\rangle = \\int_{-1}^{1} p(x) \\cdot q(x) \\, dx$"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2024-fall-sessional-1-hafeez-ur-rehman",
+    "year": 2024,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Hafeez Ur Rehman"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1004-linear-algebra/papers/2024-fall-sessional-1-hafeez-ur-rehman/paper.md",
+    "snippet": "Q4: Solve the linear system by using an appropriate method $$ \\begin{aligned} x_1 + 2x_2 - 3x_3 - 2x_4 + 4x_5 &= 1 \\\\ 2x_1 + 5x_2 - 8x_3 - x_4 + 6x_5 &= 4 \\\\ x_1 + 4x_2 - 7x_3 + 5x_4 + 2x_5 &= 8 \\end{aligned} $$ [Marks 10] Fall 2024 Department of Computer Science"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2025-fall-final-askar-ali",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Askar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT1004-linear-algebra/papers/2025-fall-final-askar-ali/paper.md",
+    "snippet": "Q5. Find the kernel of the linear transformation $ T: \\mathbb{R}^5 \\to \\mathbb{R}^4 $ defined by $ T(x) = Ax $ where $$ A = \\begin{bmatrix} 1 & 2 & 0 & 1 & -1 \\\\ 2 & 1 & 3 & 1 & 0 \\\\ -1 & 0 & -2 & 0 & 1 \\\\ 0 & 0 & 0 & 2 & 8 \\end{bmatrix} $$ [10] ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2025-fall-final-askar-ali",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Askar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/MT1004-linear-algebra/papers/2025-fall-final-askar-ali/paper.md",
+    "snippet": "Q6. Let $ V = P_2 $ with the evaluation inner product defined by the sample points $ x_0 = -1 $, $ x_1 = 0 $, $ x_2 = 1 $. Let $$ S = \\left\\{ v_1 = 1, v_2 = x, v_3 = x^2 - \\frac{2}{3} \\right\\} $$ a) Determine whether $ S $ is an orthogonal set in $ P_2 $. b) If so, find the coordinate vector of $ p(x) = x^2 + x + 1 $ with respect to the basis $ S $. [10] ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2025-fall-final-askar-ali",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Askar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q7",
+    "path": "courses/MT1004-linear-algebra/papers/2025-fall-final-askar-ali/paper.md",
+    "snippet": "Q7. Consider the subspace $ U $ of $ \\mathbb{R}^4 $ spanned by the vectors: $ v_1 = (1,1,1,1) $, $ v_2 = (1,1,2,4) $, $ v_3 = (1,2,-4,-3) $. Find an orthonormal basis of $ U $. [10] --- CLO #: CLO5 ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2025-fall-final-askar-ali",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Askar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q8",
+    "path": "courses/MT1004-linear-algebra/papers/2025-fall-final-askar-ali/paper.md",
+    "snippet": "Q8. For the matrix $ A = \\begin{bmatrix} 1 & -2 & 1 \\\\ 0 & 0 & 0 \\\\ 0 & 1 & 1 \\end{bmatrix} $, determine whether $ v_1 = [1,2,5] $ and $ v_2 = [-3,-1,1] $ are eigenvectors of $ A $. If so, find their corresponding eigenvalues. [10] ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2025-fall-final-askar-ali",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Askar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q9",
+    "path": "courses/MT1004-linear-algebra/papers/2025-fall-final-askar-ali/paper.md",
+    "snippet": "Q9. Let $ A $ be a $ 3 \\times 3 $ matrix with eigenvalues $ \\{-5, 2, -9\\} $. a) Determine whether $ A $ is invertible and justify your answer. b) Suppose $ B = P^{-1}AP $ for some invertible matrix $ P $. Determine whether $ B $ is invertible. c) If $ \\text{Det}(A) = 6 $, $ \\text{tr}(A) = 4 $ and $ \\text{rank}(A) = 8 $, find $ \\text{Det}(B) $ and $ \\text{tr}(B) $. Justify your answer. [10] ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2025-fall-final-askar-ali",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Askar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q10",
+    "path": "courses/MT1004-linear-algebra/papers/2025-fall-final-askar-ali/paper.md",
+    "snippet": "Q10. For the matrix $ A = \\begin{bmatrix} 1 & -1 & -1 \\\\ 1 & 3 & 1 \\\\ -3 & 1 & -1 \\end{bmatrix} $ a) Find the algebraic and geometric multiplicities for the eigenvalues of $ A $. b) Using your answer from (a), conclude whether the matrix $ A $ is diagonalizable. If so, find a matrix $ P $ that diagonalizes $ A $. [10]"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1004-linear-algebra/papers/2026-fall/paper.md",
+    "snippet": "### Q1: By inspection of the coefficient matrices, determine which of the following linear systems has a unique solution. Show your work clearly. **(a)** $$ \\begin{aligned} 2x_2 - x_3 &= -1 \\\\ 3x_1 - 2x_2 + x_3 &= 4 \\\\ 3x_1 + 2x_2 - x_3 &= -4 \\end{aligned} $$ **(b)** $$ \\begin{aligned} 2x_2 - x_3 &= -1 \\\\ 3x_1 - 2x_2 + x_3 &= 4 \\\\ 3x_1 + 2x_2 + x_3 &= -4 \\end{aligned} $$ ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1004-linear-algebra/papers/2026-fall/paper.md",
+    "snippet": "### Q2: Using row reduction, show that $$ \\begin{vmatrix} 1 & a & a^2 \\\\ 1 & b & b^2 \\\\ 1 & c & c^2 \\end{vmatrix} = (b - a)(c - a)(c - b) $$ --- ## CLO #: Classify and Solve various systems of linear equations."
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1004-linear-algebra/papers/2026-fall/paper.md",
+    "snippet": "### Q3: Solve the given linear system $$ \\begin{aligned} y - z &= 0 \\\\ x - 3z &= -1 \\\\ -x + 3y &= 1 \\end{aligned} $$ --- **Fall 2026** **Department of Sciences and Humanities** <!-- page 2 --> **Peshawar Campus** --- **Q4:** Consider the linear system $$ \\begin{aligned} x + 2y - 3z &= 4 \\\\ 3x - y + 5z &= 2 \\\\ 4x + y + (k^2 - 14)z &= k + 2 \\end{aligned} $$ Determine the values of $k$ for which the system has 1. No solutions, 2. Exactly one solution. 3. Infinitely many solutions. <!-- page 3 --> National University of Computer and Emerging Sciences Peshawar Campus **Linear Algebra MT1004** **Ses"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2026-fall-final-askar-ali",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Askar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/MT1004-linear-algebra/papers/2026-fall-final-askar-ali/paper.md",
+    "snippet": "Q6. Let $T: \\mathbb{R}^3 \\to \\mathbb{R}^2$ be the linear transformation defined by $T(x,y,z) = (x+z, y-z)$. Find a basis for the kernel and a basis for the range of $T$, and verify the dimension theorem. [10]"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2026-fall-final-askar-ali",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Askar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q7",
+    "path": "courses/MT1004-linear-algebra/papers/2026-fall-final-askar-ali/paper.md",
+    "snippet": "Q7. Consider the basis $S = \\{v_1, v_2, v_3\\}$ for $\\mathbb{R}^3$, where $v_1 = (1,0,0)$, $v_2 = (1,1,0)$ and $v_3 = (1,1,1)$. Let $T: \\mathbb{R}^3 \\to \\mathbb{R}^2$ be the linear transformation with $$ T(v_1) = (1,2), \\quad T(v_2) = (3,1), \\quad T(v_3) = (0,4) $$ Find a formula for $T(x_1, x_2, x_3)$, and use it to compute $T(2,-1,1)$. [10]"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2026-fall-final-askar-ali",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Askar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q8",
+    "path": "courses/MT1004-linear-algebra/papers/2026-fall-final-askar-ali/paper.md",
+    "snippet": "Q8. In $P_2$ with the standard inner product, find $k$ so that $p = 1 + x + x^2$ and $q = 2 - x + kx^2$ are orthogonal. Then find $\\|p\\|$ and $\\|q\\|$. [5]"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2026-fall-final-askar-ali",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Askar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q9",
+    "path": "courses/MT1004-linear-algebra/papers/2026-fall-final-askar-ali/paper.md",
+    "snippet": "Q9. Let $u_1 = (1,1,0)$, $u_2 = (1,0,1)$ and $u_3 = (2,1,1)$, with the Euclidean inner product. a) Apply the Gram–Schmidt process to $\\{u_1, u_2, u_3\\}$. Does it give an orthogonal basis for $\\mathbb{R}^3$? Justify your answer. [5] b) Let $S = \\{v_1, v_2\\}$ be the orthogonal vectors obtained in part (a). Find the coordinate vector of $u_3$ relative to $S$. [5] CLO #: CLO5"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "2026-fall-final-askar-ali",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Askar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q10",
+    "path": "courses/MT1004-linear-algebra/papers/2026-fall-final-askar-ali/paper.md",
+    "snippet": "Q10. a) Answer each of the following with a reason. i) Let $A$ be a $4 \\times 4$ matrix with eigenvalues $1,2,3,4$. Is $A$ diagonalizable? Justify your answer. ii) Let $A$ be a $3 \\times 3$ matrix such that $P^{-1}AP = \\begin{bmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 5 \\end{bmatrix}$. Find the eigenvalues of $A$ and $\\det(A)$. [5] b) For each matrix, find the algebraic and geometric multiplicity of $\\lambda = 3$, and decide whether it is diagonalizable. $$ M_1 = \\begin{bmatrix} 3 & 1 & 0 \\\\ 0 & 3 & 0 \\\\ 0 & 0 & 3 \\end{bmatrix}, \\quad M_2 = \\begin{bmatrix} 3 & 0 & 0 \\\\ 0 & 3 & 0 \\\\ 0 & 0 & 3 \\"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/MT1004-linear-algebra/papers/legacy-unsorted/paper.md",
+    "snippet": "Q6. Let $$ A = \\begin{pmatrix} 4 & -1 & 6 \\\\ 2 & 1 & 0 \\\\ 2 & -1 & 8 \\end{pmatrix} $$ Find a basis for corresponding Eigen space of $A$."
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q7",
+    "path": "courses/MT1004-linear-algebra/papers/legacy-unsorted/paper.md",
+    "snippet": "Q7. Let $$ A = \\begin{pmatrix} 1 & 3 & 3 \\\\ -3 & -5 & -3 \\\\ 3 & 3 & 1 \\end{pmatrix} $$ Represent $A$ as $PDP^{-1}$, where $D$ is a diagonal matrix and $P$ is an invertible matrix. Also find a formula for $A^k$. Good Luck <!-- page 2 --> **Label:** Linear Algebra MT 104 **Label:** Page 2 of 2 --- Q No:3 (a) Determine by inspection whether the vectors given below are linearly independent. Justify your answer. (i) $\\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix}, \\begin{bmatrix} 2 \\\\ 3 \\\\ 4 \\end{bmatrix}, \\begin{bmatrix} 1 \\\\ 2 \\\\ 3 \\end{bmatrix}$ (ii) $\\begin{bmatrix} 3 \\\\ 0 \\\\ 5 \\end{bmatrix}, \\begin"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1004-linear-algebra/papers/legacy-unsorted/paper.md",
+    "snippet": "Q4. For what value of $ a $ does the system have non-trivial solutions. $$ \\begin{aligned} x + 2y + z &= 0 \\\\ x + 3y + 6z &= 0 \\\\ 2x + 3y + az &= 0 \\end{aligned} $$ [05 Marks] --- The End"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1004-linear-algebra/papers/sessional-1/paper.md",
+    "snippet": "## Q1. Use Fundamental theorem of linear system to check the consistency of the following linear system. If the system is consistent, then find all possible solutions: $$ \\begin{aligned} 8x + 5y + 11z &= 30 \\\\ -x - 4y + 2z &= 3 \\\\ 2x - y + 5z &= 12. \\end{aligned} $$ (7 Marks) ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1004-linear-algebra/papers/sessional-1/paper.md",
+    "snippet": "## Q2. Check whether the following homogenous linear system has non-trivial solutions? $$ \\begin{aligned} 2x + y - z &= 0 \\\\ x + y - z &= 0 \\\\ x + 2y + 2z &= 0. \\end{aligned} $$ (4 Marks) ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1004-linear-algebra/papers/sessional-1/paper.md",
+    "snippet": "## Q3. Show that $W = \\{(x, y, z) \\in \\mathbb{R}^3 : 3x + 2y - z = 0\\}$ is a subspace of the vector space $\\mathbb{R}^3$. (4 Marks) --- *Handwritten notes below the questions (ignored per instructions):* > 8(1) + 5(0) + 11(2) = 30, 30 > -1 + 2(2) = 3 > -1 + 4 = 3 <!-- page 2 --> # National University of Computer & Emerging Sciences Peshawar Campus --- **Program:** EE 14 (A.B), CS R **Semester:** Fall – 2015 **Time Allowed:** 1 Hour **Course:** Linear Algebra **Examination:** Sessional-I **Total Marks:** 48 **Weightage:** 15 **Date:** 15/09/2015 **Instructor:** Adnan Khan --- **NOTE:** Attempt "
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1004-linear-algebra/papers/sessional-1/paper.md",
+    "snippet": "## Q1. a. Determine the value of $ h $ for which the matrix $ A = \\begin{bmatrix} 2 & -3 & h \\\\ -6 & 9 & 5 \\end{bmatrix} $ is the augmented matrix of a consistent system. b. Given a linear system $ x_1 + h x_2 = 2 $, $ 4x_1 + 8x_2 = k $. Find the values of $ h $ and $ k $ so that the system has i). Unique solution ii). Infinitely many solutions iii). No solution. ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1004-linear-algebra/papers/sessional-1/paper.md",
+    "snippet": "## Q2. a. Let $ \\mathbf{a}_1 = \\begin{bmatrix} 1 \\\\ 0 \\\\ -2 \\end{bmatrix} $, $ \\mathbf{a}_2 = \\begin{bmatrix} -3 \\\\ 1 \\\\ 8 \\end{bmatrix} $ and $ \\mathbf{b} = \\begin{bmatrix} h \\\\ -5 \\\\ -3 \\end{bmatrix} $. Determine the value(s) of $ h $ so that $ \\mathbf{b} $ is in the plane generated by $ \\mathbf{a}_1 $ and $ \\mathbf{a}_2 $. b. Determine all the solutions of the linear system $$ \\begin{aligned} 3x_1 + 5x_2 - 4x_3 &= 7 \\\\ -3x_1 - 2x_2 + 4x_3 &= -1 \\\\ 6x_1 + x_2 - 8x_3 &= -4 \\end{aligned} $$ ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1004-linear-algebra/papers/sessional-1/paper.md",
+    "snippet": "## Q3. a. The network in Fig.1 (page 2) shows the traffic flow (in vehicles per hour) over several one-way streets in downtown Baltimore during a typical early afternoon. Determine the general flow pattern for the network. b. Let $ A = \\begin{bmatrix} 1 & -4 & 7 & -5 \\\\ 0 & 1 & -4 & 3 \\\\ 2 & -6 & 6 & -4 \\end{bmatrix} $. Find all $ \\mathbf{x} \\in \\mathbb{R}^4 $ that are mapped into the zero vector by the transformation $ \\mathbf{x} \\mapsto A\\mathbf{x} $. ---"
+  },
+  {
+    "course": "MT1004",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1004-linear-algebra/papers/sessional-1/paper.md",
+    "snippet": "## Q4. a. Let $ T: \\mathbb{R}^2 \\to \\mathbb{R}^2 $ be the transformation that rotates each point in $ \\mathbb{R}^2 $ about the origin through an angle $ \\phi $ in positive sense. Find the standard matrix of the transformation."
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2015-spring-sessional-1-tariq-rahim",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1008-differential-equations/papers/2015-spring-sessional-1-tariq-rahim/paper.md",
+    "snippet": "## Q1. a. Find a formula for the general term of the sequence $\\left\\{ \\frac{1}{4}, \\frac{2}{9}, \\frac{3}{16}, \\frac{4}{25}, \\cdots \\right\\}$ b. Determine whether the sequence with the general term $a_n = \\frac{(-1)^n n^3}{n^4 + 2n^2 + 1}$ converges or diverges. If it converges, find its limit. c. Show that the sequence with general term $a_n = \\frac{3}{n+5}$ is decreasing. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2015-spring-sessional-1-tariq-rahim",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1008-differential-equations/papers/2015-spring-sessional-1-tariq-rahim/paper.md",
+    "snippet": "## Q2. a. For the series $\\sum_{n=1}^{\\infty} \\frac{1}{n(n+1)}$ construct the sequence of partial sums. Find a formula for the general term of the sequence of partial sums. From the general term of the sequence of partial sums, determine the convergence or divergence of the given series. b. Show that the series $\\sum_{n=1}^{\\infty} \\frac{n^2}{5n^2 + 4}$ diverges. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2015-spring-sessional-1-tariq-rahim",
+    "year": 2015,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1008-differential-equations/papers/2015-spring-sessional-1-tariq-rahim/paper.md",
+    "snippet": "## Q3. a. Use integral test to determine the convergence or divergence of the series $\\sum_{n=1}^{\\infty} \\frac{1}{n^2 + 1}$. b. Test the series $\\sum_{n=1}^{\\infty} \\frac{(2n)!}{n! n!}$ for convergence or divergence. --- Good Luck"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2016-final",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1008-differential-equations/papers/2016-final/paper.md",
+    "snippet": "## Q1. a. Apply integral test to determine the convergence or divergence of the series $$ \\sum_{n=1}^{\\infty} \\frac{1}{n^2} $$ b. Determine if the series $$ \\sum_{n=1}^{\\infty} (-1)^{n+1} \\frac{n!}{2^n} $$ converges absolutely/conditionally or diverges. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2016-final",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1008-differential-equations/papers/2016-final/paper.md",
+    "snippet": "## Q2. a. Determine the interval of convergence of the power series $$ \\sum_{n=0}^{\\infty} \\frac{n(x+3)^n}{5^n} $$ b. Find the length of the cardioid $ r = 1 - \\cos\\theta $. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2016-final",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1008-differential-equations/papers/2016-final/paper.md",
+    "snippet": "## Q3. a. Find the parametric equations for the line passing through the point $ (3, -2, 1) $ and parallel to the line $ x = 1 + 2t, y = 2 - t, z = 3t $. b. Find a vector that is parallel to the line of intersection of the planes: $ 3x - 6y - 2z = 15 $ and $ 2x + y - 2z = 5 $. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2016-final",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1008-differential-equations/papers/2016-final/paper.md",
+    "snippet": "## Q4. a. Use different paths of approach to show that the function $$ f(x, y) = \\frac{x^4 - y^2}{x^4 + y^2} $$ has no limit as $ (x, y) \\to (0, 0) $. b. Find the absolute maximum and minimum of the function $$ f(x, y) = 2x^2 - 4x + y^2 - 4y + 1 $$ on the closed triangular plate bounded by the lines $ x = 0 $, $ y = 2 $, and $ y = 2x $ in the first quadrant. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2016-final",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT1008-differential-equations/papers/2016-final/paper.md",
+    "snippet": "## Q5. a. Find the area of the region $ R $ enclosed by the parabola $ y = x^2 $ and the line $ y = x + 2 $. (Sketch the region and use suitable order for the double integral)."
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2016-spring-final-dr-m-tariq-ral",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1008-differential-equations/papers/2016-spring-final-dr-m-tariq-ral/paper.md",
+    "snippet": "## Q1. a. Apply integral test to determine the convergence or divergence of the series $$ \\sum_{n=1}^{\\infty} \\frac{1}{n^2} $$ b. Determine if the series $$ \\sum_{n=1}^{\\infty} (-1)^{n+1} \\frac{n!}{2^n} $$ converges absolutely/conditionally or diverges. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2016-spring-final-dr-m-tariq-ral",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1008-differential-equations/papers/2016-spring-final-dr-m-tariq-ral/paper.md",
+    "snippet": "## Q2. a. Determine the interval of convergence of the power series $$ \\sum_{n=0}^{\\infty} \\frac{n(x+2)^n}{5^n} $$ b. Find the length of the cardioid $ r = 1 - \\cos\\theta $. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2016-spring-final-dr-m-tariq-ral",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1008-differential-equations/papers/2016-spring-final-dr-m-tariq-ral/paper.md",
+    "snippet": "## Q3. a. Find the parametric equations for the line passing through the point $ (3, -2, 1) $ and parallel to the line $ x = 1 + 2t, y = 2 - t, z = 3t $. b. Find a vector that is parallel to the line of intersection of the planes $ 3x - 6y - 2z = 15 $ and $ 2x + y - 2z = 5 $. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2016-spring-final-dr-m-tariq-ral",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1008-differential-equations/papers/2016-spring-final-dr-m-tariq-ral/paper.md",
+    "snippet": "## Q4. a. Use different paths of approach to show that the function $$ f(x, y) = \\frac{x^4 - y^2}{x^4 + y^2} $$ has no limit as $ (x, y) \\to (0, 0) $. b. Find the absolute maximum and minimum of the function $$ f(x, y) = 2x^2 - 4x + y^2 - 4y + 1 $$ on the closed triangular plate bounded by the lines $ x = 0 $, $ y = 2 $, and $ y = 2x $ in the first quadrant. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2016-spring-final-dr-m-tariq-ral",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT1008-differential-equations/papers/2016-spring-final-dr-m-tariq-ral/paper.md",
+    "snippet": "## Q5. a. Find the area of the region $ R $ enclosed by the parabola $ y = x^2 $ and the line $ y = x + 2 $. (Sketch the region and use suitable order for the double integral)."
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2017-final",
+    "year": 2017,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1008-differential-equations/papers/2017-final/paper.md",
+    "snippet": "## Q1. a. Write the general term of the following sequences: i). $1, -1, 1, -2, 2, -2, 3, -3, 3, -4, 4, -4, \\cdots$ ii). $1, \\frac{1}{2^2}, \\frac{1}{3^3}, \\frac{1}{4^4}, \\frac{1}{5^5}, \\cdots$ b. Test the series $\\sum_{n=1}^{\\infty} (-1)^{n+1} \\frac{n^3}{3^n}$ for absolute/conditional convergence. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2017-final",
+    "year": 2017,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1008-differential-equations/papers/2017-final/paper.md",
+    "snippet": "## Q2. A sinusoidal voltage $E \\sin \\omega t$, where $t$ is time, is passed through a half-wave rectifier that clips the negative portion of the wave. Compute the Fourier coefficients $a_n$ ($n \\ne 0$) for the resulting periodic function given by: $$ f(t) = \\begin{cases} 0, & -L < t < 0 \\\\ E \\sin \\omega t, & 0 < t < L \\end{cases} $$ with $P = 2L = \\frac{2\\pi}{\\omega}$. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2017-final",
+    "year": 2017,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1008-differential-equations/papers/2017-final/paper.md",
+    "snippet": "## Q3. a. A load with mass 100kg hangs from two wires as shown in Fig. 1 (page 2). Find the tensions (forces) $T_1$ and $T_2$ in both wires and their magnitudes. b. Find the volume of the parallelepiped determined by the vectors $\\mathbf{a} = \\langle 6, 3, -1 \\rangle$, $\\mathbf{b} = \\langle 0, 1, 2 \\rangle$, $\\mathbf{c} = \\langle 4, -2, 5 \\rangle$. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2017-final",
+    "year": 2017,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1008-differential-equations/papers/2017-final/paper.md",
+    "snippet": "## Q4. a. Find the length of the arc of a circular helix with vector equation $\\mathbf{r}(t) = \\cos t \\, \\mathbf{i} + \\sin t \\, \\mathbf{j} + t \\, \\mathbf{k}$ from the point $(1, 0, 0)$ to the point $(1, 0, 2\\pi)$. b. Find the curvature of the curve $\\mathbf{r}(t) = \\langle 3t, 4 \\sin t, 4 \\cos t \\rangle$. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2017-final",
+    "year": 2017,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. M. Tariq Rahim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT1008-differential-equations/papers/2017-final/paper.md",
+    "snippet": "## Q5. a. Find the linearization of the function $f(x, y) = x e^{xy}$ at the point $(1, 0)$ and use it to approximate $f(1.1, -0.1)$. b. A rectangular box without a lid is to be made from a $12 \\, \\text{m}^2$ of cardboard. Find the maximum volume of such a box. (Hints: i. Argue from the physical nature of the problem that there must be an absolute maximum volume, which has to"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2023-spring-sessional-1-osama-sohrab",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. Osama Sohrab"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1008-differential-equations/papers/2023-spring-sessional-1-osama-sohrab/paper.md",
+    "snippet": "## Q1. (a) Suppose that an object is falling in the atmosphere near sea level. Formulate a differential equation that describes the motion. (b) If the falling object has mass 10 kg, the drag coefficient 2 kg/s and the object is dropped from a height of 300 m, Calculate its velocity at any time $ t $. [10] [CLO 2] ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2023-spring-sessional-1-osama-sohrab",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. Osama Sohrab"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1008-differential-equations/papers/2023-spring-sessional-1-osama-sohrab/paper.md",
+    "snippet": "## Q2. Solve the following differential equation $$ \\frac{dP}{dt} + 2tP = P + 4t - 2 $$ [7] [CLO 1] ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2023-spring-sessional-1-osama-sohrab",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. Osama Sohrab"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1008-differential-equations/papers/2023-spring-sessional-1-osama-sohrab/paper.md",
+    "snippet": "## Q3. Determine the value of $ k $ so that the given differential equation is exact. $$ (y^3 + kxy^4 - 2x)dx + (3xy^2 + 20x^2y^3)dy = 0 $$ [6] [CLO 1] ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2023-spring-sessional-1-osama-sohrab",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. Osama Sohrab"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1008-differential-equations/papers/2023-spring-sessional-1-osama-sohrab/paper.md",
+    "snippet": "## Q4. Solve the following first-order differential equation given in differential form $$ (x^2 + y^2)dx + (x^2 - xy)dy = 0 $$ [7] [CLO 1] --- The End"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2026-fall-final",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1008-differential-equations/papers/2026-fall-final/paper.md",
+    "snippet": "Q1: Show that the limit does not exist: $$ \\lim_{(x,y) \\to (0,0)} \\frac{(x+y)^2}{x^2 + y^2} $$"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2026-fall-final",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1008-differential-equations/papers/2026-fall-final/paper.md",
+    "snippet": "Q2: Find an equation of the tangent plane to the surface $ z = x \\sin(x + y) $ at $(-1, 1, 0)$."
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2026-fall-final",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1008-differential-equations/papers/2026-fall-final/paper.md",
+    "snippet": "Q3: Use Chain rule to find $ \\partial z / \\partial t $ and $ \\partial^2 z / \\partial t^2 $. $$ z = \\ln(3x + 2y), \\quad x = s \\sin t, \\quad y = t \\cos s $$"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2026-fall-final",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1008-differential-equations/papers/2026-fall-final/paper.md",
+    "snippet": "Q4: Find the directional derivative of the function $ f(x, y, z) = x^2 y + y^2 z $ at the point $ (1, 2, 3) $ in the direction of the vector $ \\vec{v} = \\langle 2, -1, 2 \\rangle $. Also, find the maximum rate of change of $ f $ at the given point. CLO #2: Evaluate multiple integrals and discuss their applications."
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "2026-fall-final",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT1008-differential-equations/papers/2026-fall-final/paper.md",
+    "snippet": "Q5: Calculate the double integral: $$ \\iint_R y e^{-xy} \\, dA, \\quad R = [0, 2] \\times [0, 3] $$ Good Luck <!-- page 2 --> National University of Computer & Emerging Sciences Peshawar Campus MT1008 - Multivariable Calculus Exam: Final Date: May 22, 2026 Course Instructor(s): Ansar Rehman, Askar Ali Total Time (Hrs): 3 Total Marks: 70 Total Questions: 7 Do not write below this line. Attempt all the questions. Each question carries ten marks. **CLO # 1: Comprehend partial derivatives, extrema's and chain rule for multivariable functions.** **Q1(a):** Suppose $ f(x, y, z) = x^2 y z + \\sin(xy) + e"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "quiz",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Quiz",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1008-differential-equations/papers/quiz/paper.md",
+    "snippet": "Q1. Determine whether the sequence $\\{a_n\\} = \\left\\{ \\dfrac{(-1)^n}{n} \\right\\}$ is convergent or divergent."
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "quiz",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Quiz",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1008-differential-equations/papers/quiz/paper.md",
+    "snippet": "Q2. Determine the convergence or divergence of the sequence $\\{a_n\\} = \\left\\{ \\dfrac{3^{n+2}}{5^n} \\right\\}$."
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "rescued-fb",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/MT1008-differential-equations/papers/rescued-fb/paper.md",
+    "snippet": "Q6: A network router keeps queued packets in a min-heap keyed on priority class (a smaller value is forwarded first). The heap is stored in array heap with the root at index 1, and size holds the number of packets. A junior developer wrote deleteMin() as follows: [15] ```text int deleteMin() { int minItem = heap[1]; int last = heap[size]; size--; int hole = 1; while (2 * hole <= size) { int child = 2 * hole; if (heap[child] >= last) break; heap[hole] = heap[child]; hole = child; } heap[hole] = last; return minItem; } ``` Current heap: | Index | 1 | 2 | 3 | 4 | 5 | 6 | |-------|----|----|----|-"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "rescued-fb",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT1008-differential-equations/papers/rescued-fb/paper.md",
+    "snippet": "Q4: In computer graphics, colors are specified in Red-Green-Blue (RGB) format for displaying images on monitors. The values of $R$, $G$ and $B$ are expressed as integers from 0 to 255. However, color printers print images in Cyan-Magenta-Yellow-Black (CMYK) format. The values of $C$, $M$, $Y$ and $K$ are expressed as real (floating-point) numbers in the range 0 to 1. Write a C program that asks the user to input a color in RGB format (three different integer values). The program then calculates the corresponding $C$, $M$, $Y$ and $K$ values for the input color by using the following relationsh"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1008-differential-equations/papers/sessional-1/paper.md",
+    "snippet": "## Q1. a. Find a formula for the general term of the sequence: $$ \\{0, 0, 1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, \\cdots\\} $$ b. Determine the convergence or divergence of the sequence $\\{a_n\\} = \\left\\{ \\frac{(\\ln n)^2}{n} \\right\\}$. If it is convergent, find its limit. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1008-differential-equations/papers/sessional-1/paper.md",
+    "snippet": "## Q2. a. Show that the series $\\sum_{n=1}^{\\infty} \\frac{n^2}{5n^2 + 4}$ diverges. b. Test the series $\\sum_{n=1}^{\\infty} \\frac{(-1)^n n^3}{3^n}$ for absolute/conditional convergence. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1008-differential-equations/papers/sessional-1/paper.md",
+    "snippet": "## Q3. a. Find the interval of convergence for the power series $\\sum_{n=0}^{\\infty} \\frac{(-3)^n x^n}{\\sqrt{n+1}}$. b. The Bessel function of order 0 is defined as $J_0(x) = \\sum_{n=0}^{\\infty} \\frac{(-1)^n x^{2n}}{2^{2n} (n!)^2}$. Find the interval of convergence for this function. --- Good Luck <!-- page 2 --> # National University of Computer & Emerging Sciences Peshawar Campus --- **Program:** CS14(AB) **Semester:** SPRING – 2015 **Time Allowed:** 1:00 hour **Course:** Calculus-II **Examination:** Sessional - I **Total Marks:** 40 **Weightage:** 15 **Date:** 11/3/2015 **Instructor:** Adna"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "sessional-2",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT1008-differential-equations/papers/sessional-2/paper.md",
+    "snippet": "## Q1. a. Find the Maclaurin series for $ f(x) = \\sin x $ b. Write a program (in either C or Python language) with two input parameters: i. the value of $ x $ and ii. bound of the power series; that will generate (explicitly) the values for $ f(x) = \\sin x $ using its power series representation. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "sessional-2",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT1008-differential-equations/papers/sessional-2/paper.md",
+    "snippet": "## Q2. A sinusoidal voltage $ E \\sin \\omega t $, where $ t $ is time, is passed through a half-wave rectifier that clips the negative portion of the wave. Compute the Fourier coefficients $ a_n $ for the resulting periodic function given by: $$ f(t) = \\begin{cases} 0, & -L < t < 0 \\\\ E \\sin \\omega t, & 0 < t < L \\end{cases} $$ with $ P = 2L = \\frac{2\\pi}{\\omega} $. ---"
+  },
+  {
+    "course": "MT1008",
+    "paper_slug": "sessional-2",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT1008-differential-equations/papers/sessional-2/paper.md",
+    "snippet": "## Q3. a. Find the parametric equations of the line of intersection of the planes $ 3x - 2y + z = 1 $ and $ 2x + y - 3z = 3 $. b. Find the equation of the plane that passes through the point $ (4, -2, 3) $ and is parallel to the plane $ 3x - 7z = 12 $. --- Good Luck"
   }
 ]

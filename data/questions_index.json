@@ -12568,5 +12568,751 @@
     "label": "Q3",
     "path": "courses/CS3001-computer-networks/papers/sessional-1/paper.md",
     "snippet": "## Q3 **(A)** Make a class Sorter containing a function named “Bubble_Sort”, which will sort an array of structure named “Customer”. “Customer” object will contain Name of a customer, Customer Id and Business value of the customer. This array will be passed as an argument to the object and object will return the sorted array in ascending order on the basis of business value of the customer. [10] --- Paper Name <!-- page 3 --> **National University** of Computer & Emerging Sciences Peshawar Campus --- **Program:** BSCS (Section A & B) **Semester:** Fall 2019 **Time Allowed:** 1:00 hour **Course"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "2022-fall-sessional-2-taimoor-khan",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Name: Dr. M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS3004-software-design-and-analysis/papers/2022-fall-sessional-2-taimoor-khan/paper.md",
+    "snippet": "## Question 1: What type of activities are emphasized in the elaboration phase of Rational Unified Process. [10 Marks] ---"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "2022-fall-sessional-2-taimoor-khan",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Name: Dr. M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS3004-software-design-and-analysis/papers/2022-fall-sessional-2-taimoor-khan/paper.md",
+    "snippet": "## Question 2: Draw partitioned activity diagram for the following scenario. The classes are Member, Book, Librarian, Issue and Receipt. [10 Marks] ### Check Out Books 1. The library member enters the identity of his membership. 2. The System confirms that the membership and allows to check out books. 3. The member tells the system the identity of a book this member is checking out. 4. The System confirms that the book can be issued, calculates the due date based on whether the member’s type that is a faculty member or a student. 5. The System maintains the record of the member issuing the boo"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "2022-fall-sessional-2-taimoor-khan",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Name: Dr. M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS3004-software-design-and-analysis/papers/2022-fall-sessional-2-taimoor-khan/paper.md",
+    "snippet": "## Question 3: Draw partial domain model for the following scenario. [10 Marks] K-Mart shopping center The K-Mart shopping center is getting more popular in the locality and the influx of people is increasing at the time. In such a situation it is hard for the management to keep track of the stock, purchases and accounts using manual system. They are in desperate need of a computerized system to handle their day to day work load. The products at K-Mart are divided into four categories which are house-hold, fresh food, frozen food and drinks. Each product entail a barcode, name, price, weight, "
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "2022-spring-final-taimoor-khan",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS3004-software-design-and-analysis/papers/2022-spring-final-taimoor-khan/paper.md",
+    "snippet": "## Question 1: Explain the following in no more than three sentences. [30 Marks] a. Agile manifesto. b. Role of UML in OOAD. c. Differentiate between integration testing and acceptance testing. d. Differentiate between milestone and artifact. e. What information is captured by operation contracts. f. Differentiate between strict and relaxed layered architecture. ---"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "2022-spring-final-taimoor-khan",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS3004-software-design-and-analysis/papers/2022-spring-final-taimoor-khan/paper.md",
+    "snippet": "## Question 2: Answer the following about software process models. [20 Marks] a. Between an iterative and an incremental process model, which one is better and why. b. What specific type of applications suit the build and fix model better. c. What is different in Rational Unified Process model as compared to other agile process models. d. Mention at least two advantages of maintaining a traceability matrix during software development process. ---"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "2022-spring-final-taimoor-khan",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS3004-software-design-and-analysis/papers/2022-spring-final-taimoor-khan/paper.md",
+    "snippet": "## Question 3: Answer the following about GRASP patterns. [20 Marks] a. What would be the impact of creator patterns on cohesion and coupling. b. What is information expert in assigning responsibilities. c. Differentiate between centralized and decentralized controller. d. What is the role of Utility or technical layer classes. ---"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "2022-spring-final-taimoor-khan",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS3004-software-design-and-analysis/papers/2022-spring-final-taimoor-khan/paper.md",
+    "snippet": "## Question 4: Identify sections of the detailed use case to which each of the following statement belongs. [10 Marks] a. The price cannot be calculated in rupees b. Users from Pakistan are considered c. If price not mentioned email operator → [UNCLEAR] d. Total price e. Operator ---"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "2022-spring-final-taimoor-khan",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/CS3004-software-design-and-analysis/papers/2022-spring-final-taimoor-khan/paper.md",
+    "snippet": "## Question 5: Read the following description carefully and draw the following diagrams. [30 Marks] a. Use case diagrams (one or more as required) b. System sequence diagrams (one or more as required) c. domain model The ATM will service one customer at a time. A customer will be required to insert an ATM card and enter a personal identification number (PIN) - both of which will be sent to the bank for validation as part of each transaction. The customer will then be able to perform one or more transactions. The card will be retained in the machine until the customer indicates that he/she desi"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "2022-spring-sessional-1-taimoor-khan",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS3004-software-design-and-analysis/papers/2022-spring-sessional-1-taimoor-khan/paper.md",
+    "snippet": "## Question 1: Software as a product are different to other physical products. Elaborate it in terms of change, expansion and maintenance. [5 Marks]"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "2022-spring-sessional-1-taimoor-khan",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS3004-software-design-and-analysis/papers/2022-spring-sessional-1-taimoor-khan/paper.md",
+    "snippet": "## Question 2: What type of activities are emphasized in the elaboration phase of Rational Unified Process. [5 Marks]"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "2022-spring-sessional-1-taimoor-khan",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS3004-software-design-and-analysis/papers/2022-spring-sessional-1-taimoor-khan/paper.md",
+    "snippet": "## Question 3: Identify Primary actor, Preconditions and success guarantee from the main success scenario of the use case given below. [10 Marks] ### Check Out Books 1. The library member provides the System the identity of his membership. 2. The System confirms that the membership and allows to check out books 3. The member tells the system the identity of a book this member is checking out. 4. The System confirms that the book can be issued, calculates the due date based on whether the member type that is a faculty member or a student. 5. The System maintains the record of the member issuing"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "2022-spring-sessional-1-taimoor-khan",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS3004-software-design-and-analysis/papers/2022-spring-sessional-1-taimoor-khan/paper.md",
+    "snippet": "## Question 4: How maintaining a traceability matrix facilitate in the software development process. [5 Marks] --- --- END ---"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "2025-fall-final-usama-musharaf",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS3004-software-design-and-analysis/papers/2025-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q1: Differentiate between waterfall and incremental process model in the context of different aspects as given below in the table. [Marks 05] | Key Differences | Waterfall | Incremental | |-----------------|-----------|-------------| | Aspect | | | | Flexibility | | | | Risk | | | | Customer Involvement | | | | Time to Market | | | | Cost | | |"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "2025-fall-final-usama-musharaf",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS3004-software-design-and-analysis/papers/2025-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q2: A software company is developing an e-commerce platform that supports thousands of concurrent users. The system includes services for user authentication, product catalog, order processing, inventory management, and reporting. Initially, the development team focused mainly on delivering functional features quickly. After deployment, the system started facing several issues: - Security vulnerabilities leading to unauthorized access attempts - Difficulty in modifying the system to introduce new discount strategies Fall 2025 Department of Computer Science <!-- page 2 --> National University o"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "2025-fall-final-usama-musharaf",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q8",
+    "path": "courses/CS3004-software-design-and-analysis/papers/2025-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q8: An e-commerce system is responsible for processing customer orders by performing several operations. These operations include calculating the total price of an order, applying applicable discounts, processing payments, and sending notifications to customers after successful order placement and save order in database. However, a developer has implemented all of these responsibilities within a single codebase as shown in the code snippet. [Marks 15] ```java class OrderService { public void processOrder(String paymentType, double amount) { // Calculate discount if (amount > 1000) { amount = a"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS3004-software-design-and-analysis/papers/final/paper.md",
+    "snippet": "## Question 1: Explain the following in no more than three sentences: [25 Marks] - Agile manifesto - Design phase artifacts - Specification perspective of UML - What information is captured by operation contracts - Differentiate between strict and relaxed layered architecture ---"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS3004-software-design-and-analysis/papers/final/paper.md",
+    "snippet": "## Question 2: Briefly describe the two main reasons that the waterfall model did not provide a way of structuring software projects so that they would be controllable. [6 Marks] ---"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS3004-software-design-and-analysis/papers/final/paper.md",
+    "snippet": "## Question 3: What type of activities are focused in the elaboration phase of the Unified Process. [6 Marks] ---"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS3004-software-design-and-analysis/papers/final/paper.md",
+    "snippet": "## Question 4: Differentiate between iterative, incremental and evolutionary process models. [6 Marks] ---"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/CS3004-software-design-and-analysis/papers/final/paper.md",
+    "snippet": "## Question 5: In the context of GRASP design patterns, what would be the impact of creator patterns on cohesion and coupling. [6 Marks] ---"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 6",
+    "path": "courses/CS3004-software-design-and-analysis/papers/final/paper.md",
+    "snippet": "## Question 6: Draw activity diagram and usecase diagram for the given scenario. [10 + 10 Marks] > 1. The worker tells the system the identity of a member who wishes to check out books. > 2. The system confirms that the member is allowed to check out books, and remembers the member's identity. > 3. The worker tells the system the identity of a book this member is checking out. > 4. The system confirms that the book is available, calculates the due date based on whether the member is a faculty or a student, and records that the member has checked out this book, which is due on the calculated du"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 7",
+    "path": "courses/CS3004-software-design-and-analysis/papers/final/paper.md",
+    "snippet": "## Question 7: Name the possible classes. Draw sequence diagram and class diagram for it. [5 + 10 + 10 Marks] > Promotion is being offered on items that are relatively steady in sale. The items on promotion have their prices cut down by a given percentage when purchased in bulk. The system should check whether the items purchased are on promotion and are more than the quantity required for promotion. The amount is deducted by the given percentage to lower the price. Other items are sold normally. --- *[Figure: END stamp]* *[Figure: small box with \"P-1\" and \"P-2\" inside]* <!-- page 3 --> **Nati"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS3004-software-design-and-analysis/papers/sessional-1/paper.md",
+    "snippet": "## Question 1: Explain the following in no more than three sentences: [25 Marks] a) Agile manifesto b) Design phase artifacts c) Specification perspective of UML d) What information is captured by operation contracts e) Differentiate between strict and relaxed layered architecture ---"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS3004-software-design-and-analysis/papers/sessional-1/paper.md",
+    "snippet": "## Question 2: Briefly describe the two main reasons that the waterfall model did not provide a way of structuring software projects so that they would be controllable. [6 Marks] ---"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS3004-software-design-and-analysis/papers/sessional-1/paper.md",
+    "snippet": "## Question 3: What type of activities are focused in the elaboration phase of the Unified Process. [6 Marks] ---"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS3004-software-design-and-analysis/papers/sessional-1/paper.md",
+    "snippet": "## Question 4: Differentiate between iterative, incremental and evolutionary process models. [6 Marks] ---"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/CS3004-software-design-and-analysis/papers/sessional-1/paper.md",
+    "snippet": "## Question 5: In the context of GRASP design patterns, what would be the impact of creator patterns on cohesion and coupling. [6 Marks] ---"
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 6",
+    "path": "courses/CS3004-software-design-and-analysis/papers/sessional-1/paper.md",
+    "snippet": "## Question 6: Draw activity diagram and usecase diagram for the given scenario. [10 + 10 Marks] 1. The worker tells the system the identity of a member who wishes to check out books. 2. The system confirms that the member is allowed to check out books, and remembers the member's identity. 3. The worker tells the system the identity of a book this member is checking out. 4. The system confirms that the book is available, calculates the due date based on whether the member is a faculty or a student, and records that the member has checked out this book, which is due on the calculated due date, "
+  },
+  {
+    "course": "CS3004",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 7",
+    "path": "courses/CS3004-software-design-and-analysis/papers/sessional-1/paper.md",
+    "snippet": "## Question 7: Name the possible classes. Draw sequence diagram and class diagram for it. [5 + 10 + 10 Marks] Promotion is being offered on items that are relatively steady in sale. The items on promotion have their prices cut down by a given percentage when purchased in bulk. The system should check whether the items purchased are on promotion and are more than the quantity required for promotion. The amount is deducted by the given percentage to lower the price. Other items are sold normally. --- *[Figure: END]* <!-- page 2 --> **National University** of Computer & Emerging Sciences Peshawar"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2021-spring-final-muhammad-amin",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2021-spring-final-muhammad-amin/paper.md",
+    "snippet": "## Question 1. Lamport Logical clock: Consider the following event diagram where messages are exchanged among a set of three processes. ![Event diagram with three horizontal timelines labeled a, c, e; events labeled b, c, d, e, f, g, h, i, k with timestamps and max calculations shown](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD a[1] --> b[2] b --> c[3] c --> d[4] d --> f[5] d --> g[3] g --> f f --> h[4] f --> k[5] e[1] --> i[2] i --> g i --> k h --> k ``` - Events are labeled with letters (a, b, c, ..., k) and assigned Lamport timestamps ("
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2021-spring-final-muhammad-amin",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2021-spring-final-muhammad-amin/paper.md",
+    "snippet": "## Question 2. Contention occurs when both the Instruction Prefetcher and the Execution Unit simultaneously require access to the cache. In that case, the Prefetcher is stalled while the Execution Unit’s data access takes place. Suggest a logical solution to avoid this problem. ---"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2021-spring-final-muhammad-amin",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2021-spring-final-muhammad-amin/paper.md",
+    "snippet": "## Question 3. Define and explain the following concepts with appropriate examples: a) Instruction Level Parallelism and Machine Parallelism b) Register Renaming Technique ---"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2021-spring-final-muhammad-amin",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2021-spring-final-muhammad-amin/paper.md",
+    "snippet": "## Question 4. Given the diagram of Instruction execution below. Elaborate what steps are taken in execute and interrupt steps. ![Flowchart showing START → Fetch Next Instruction → Execute Instruction → HALT, with branches to Interrupt Cycle: Check for Interrupt; Process Interrupt, and feedback loops with Interrupts Disabled/Enabled](assets/fig_p01_02.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD A[START] --> B[Fetch Next Instruction] B --> C[Execute Instruction] C --> D[HALT] C --> E[Check for Interrupt; Process Interrupt] E --> B C -->|Interrupts Enabled| E"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2022-final/paper.md",
+    "snippet": "## Question 1. Lamport Logical clock: Consider the following event diagram where messages are exchanged among a set of three processes. [CLO1] ![Event diagram with three horizontal timelines labeled with events a, b, c, d, e, f, g, h, k and associated Lamport clock values](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph LR a[1] --> b[2] b --> c[3] c --> d[4] d --> f[5] e[1] --> i[2] i --> g[3] g --> f g --> k[5] k --> h[6] h --> h f --> k style a fill:#fff,stroke:#333,stroke-width:2px style b fill:#fff,stroke:#333,stroke-width:2px style c fill:#f"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2022-final/paper.md",
+    "snippet": "## Question 2. Contention occurs when both the Instruction Prefetcher and the Execution Unit simultaneously require access to the cache. In that case, the Prefetcher is stalled while the Execution Unit’s data access takes place. Suggest a logical solution to avoid this problem. [CLO1] ---"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2022-final/paper.md",
+    "snippet": "## Question 3. Define and explain the following concepts with appropriate examples: Instruction Level Parallelism and Machine Parallelism and Register Renaming Technique [CLO2] ---"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2022-final/paper.md",
+    "snippet": "## Question 4. Given the diagram of Instruction execution below. Elaborate what steps are taken in execute and interrupt steps. [CLO3] ![Flowchart showing Fetch Cycle, Execute Cycle, and Interrupt Cycle with boxes: START → Fetch Next Instruction → Execute Instruction → HALT, and a branch to Check for Interrupt; Process Interrupt with Interrupts Disabled and Interrupts Enabled labels](assets/fig_p01_02.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD A[Fetch Next Instruction] --> B[Execute Instruction] B --> C[Check for Interrupt; Process Interrupt] C --> A B -->"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2024-final",
+    "year": 2024,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ali Sayyed"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2024-final/paper.md",
+    "snippet": "## Question 1 - CLO 1: [20 Marks] a) What is the essential difference between caching and replication? [12 minutes – 8 Marks] b) Lamport timestamps do not capture causality. Explain with the help of an example. [12 minutes – 8 Marks] c) Consider a client that attempts to synchronize its clock with that of a time server. The client sends a request, with the results shown below. How will the client adjust its clock after receiving the response? Time is given in [hr:min:sec:msec]. Processing time at the server is 4ms. [6 minutes – 4 Marks] | Sent at (local time) | Round-trip delay | Response | |-"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2024-final",
+    "year": 2024,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ali Sayyed"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2024-final/paper.md",
+    "snippet": "## Question 2 - CLO 1: [20 Marks] a) Explain how totally ordered multicasting can be implemented with Lamport’s logical clocks. [15 minutes – 10 Marks] b) Consider a group of three communicating processes using vector timestamps. If process P1 receives a message m with timestamp [3 2 4] from process P3, when will P1 deliver (accept) m if it is required to maintain causality? [15 minutes – 10 Marks] ---"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2024-final",
+    "year": 2024,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ali Sayyed"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2024-final/paper.md",
+    "snippet": "## Question 3 - CLO 2: [20 Marks] a) Rewrite the following program to be parallelized using OpenMP. [15 minutes – 10 Marks] ```cpp int fibonacci(int n) { if (n <= 1) return n; return fibonacci(n - 1) + fibonacci(n - 2); } int main() { int n, i; printf(\"Enter the number of terms in the Fibonacci series: \"); scanf(\"%d\", &n); } ``` --- Spring 2024 Department of Computer Science <!-- page 2 --> National University of Computer and Emerging Sciences Peshawar Campus ```cpp printf(\"Fibonacci Series:\\n\"); for (i = 0; i < n; ++i) { printf(\"%d \", fibonacci(i)); } return 0; ``` b) Suppose you're designing"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2025-final",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ali Sayyed"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2025-final/paper.md",
+    "snippet": "## Question 1 - CLO 1: [20 Marks] a) Describe the importance of clock synchronization in distributed systems. Provide five specific reasons why it is necessary. [10 Marks] b) Explain the concept of task decomposition in parallel and distributed computing. Briefly describe the four task decomposition techniques with an example for each. [10 Marks] ---"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2025-final",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ali Sayyed"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2025-final/paper.md",
+    "snippet": "## Question 2 - CLO 1 [20 Marks] a) In a distributed system, two events E1 and E2 have Lamport timestamps L(E1) = 10 and L(E2) = 12. Can we conclude that E1 happened before E2? Why or why not? [4 Marks] b) Explain how vector clocks solve the limitation of Lamport clocks in detecting causality. Then, construct an example where two events have different Lamport timestamps but vector clocks correctly identify them as concurrent. [6 Marks] c) Suppose a distributed system is sequentially consistent. Create a scenario involving at least two processes where an operation that happened later in real ti"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2025-final",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ali Sayyed"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2025-final/paper.md",
+    "snippet": "## Question 3 - CLO 2 [20 Marks] a) Consider the following loop ```text a[0] = 0; for ( i = 1; i < n; i ++ ) a[ i ] = a[ i -1 ] + i ; ``` There is clearly a loop-carried dependence, as the value of a[i] can’t be computed without the value of a[i -1]. Can you see a way to eliminate this dependence and parallelize the loop? [10 Marks] b) Synchronization is a crucial aspect of parallel programming to ensure correct execution and protected access to shared data. Explain the difference between high-level synchronization mechanisms and low-level synchronization mechanisms. Explain the difference bet"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2026-final",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ali Sayyed",
+      "M. Zulqarnain"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2026-final/paper.md",
+    "snippet": "Q3. Samina is a 30-year-old woman living in a rural district of Punjab. In her village, residents often complain that local development funds go to “visible projects” (inauguration events, short road patches) while basic needs like clean drinking water, a working dispensary, and safe transport for girls to college remain ignored. Samina discusses these issues at home and on WhatsApp, but she has never voted, has never attended a village or union council meeting, and has avoided joining a community group collecting residents’ complaints to present to local officials. When her friend encourages "
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2026-final",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ali Sayyed",
+      "M. Zulqarnain"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2026-final/paper.md",
+    "snippet": "### Question 1 **12+8 = 20 Marks** **Estimated time 40 Min** --- **a.** A state irrigation department runs a distributed control system to manage water flow across its canal network. Three field stations, S1, S2 and S3, control pumps, sluice gates, and water level sensors along the canals, and each one needs accurate, consistent timestamps so that gate openings, pump schedules, and flow readings can be coordinated. Each station runs on its own local clock, and because of clock drift these clocks can gradually fall out of step. To keep them aligned, the department uses a central Network Time Pr"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "final",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/final/paper.md",
+    "snippet": "## Question 1. Lamport Logical clock: Consider the following event diagram where messages are exchanged among a set of three processes. ![Event diagram with three horizontal timelines labeled a, c, e; events labeled a, b, c, d, e, f, g, h, i, k with timestamps and max calculations shown](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD a1[\"a\\n1\"] --> b2[\"b\\n2\"] b2 --> c3[\"c\\nmax(0,2)+1=3\"] c3 --> d4[\"d\\n4\"] d4 --> f5[\"f\\nmax(3,4)+1=5\"] d4 --> g3[\"g\\n3\"] g3 --> f5 e1[\"e\\n1\"] --> i2[\"i\\n2\"] i2 --> g3 i2 --> k5[\"k\\nmax(2,4)+1=5\"] k5 --> h4[\"h\\nmax"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "final",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/final/paper.md",
+    "snippet": "## Question 2. Contention occurs when both the Instruction Prefetcher and the Execution Unit simultaneously require access to the cache. In that case, the Prefetcher is stalled while the Execution Unit’s data access takes place. Suggest a logical solution to avoid this problem. ---"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "final",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/final/paper.md",
+    "snippet": "## Question 3. Define and explain the following concepts with appropriate examples: a) Instruction Level Parallelism and Machine Parallelism b) Register Renaming Technique ---"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "final",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/final/paper.md",
+    "snippet": "## Question 4. Given the diagram of Instruction execution below. Elaborate what steps are taken in execute and interrupt steps. ![Flowchart showing START → Fetch Next Instruction → Execute Instruction → HALT, with branches to Interrupt Cycle (Check for Interrupt; Process Interrupt) and back to Fetch Cycle, with Interrupts Disabled during Execute and Enabled after Execute](assets/fig_p01_02.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD A[START] --> B[Fetch Next Instruction] B --> C[Execute Instruction] C --> D[HALT] C -->|Interrupts Enabled| E[Check for Interr"
+  },
+  {
+    "course": "CS4055",
+    "paper_slug": "2026-fall-final-usama-musharaf",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS4055-cloud-computing/papers/2026-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q3: Suppose you are designing a VPC for a multi-tiered web application in AWS. The application consists of a public-facing web tier, an application tier, and a database tier. [Marks 20] a. Can you describe the subnets you would create for each tier within the VPC, and explain your reasoning behind the subnet configurations? b. Your organization has several EC2 instances in a private subnet of a VPC that need to access the internet for software updates. How would you allow these instances to access the internet securely. c. Briefly explain the concept of route tables in AWS VPCs and provide an "
+  },
+  {
+    "course": "CS4055",
+    "paper_slug": "2026-fall-final-usama-musharaf",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CS4055-cloud-computing/papers/2026-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q4: A cloud engineer accidentally removes an EC2 instance manually from the AWS Management Console, even though it is still defined in the Terraform configuration. [Marks 20] a) What happens when the engineer runs terraform plan? b) How can Terraform identify the missing resource? c) Which command can be used to restore the infrastructure to match the configuration? d) Write Terraform code to create a security group that allows: SSH access on port 22, and HTTP access on port 80 from anywhere (0.0.0.0/0). Fall 2026 Department of Computer Science <!-- page 3 --> National University of Computer a"
+  },
+  {
+    "course": "CS4055",
+    "paper_slug": "rescued-fb",
+    "year": 2026,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Ali Sayyed",
+      "M. Zulqarnain"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS4055-cloud-computing/papers/rescued-fb/paper.md",
+    "snippet": "Q3: Suppose you are designing a VPC for a multi-tiered web application in AWS. The application consists of a public-facing web tier, an application tier, and a database tier. [Marks 20] a. Can you describe the subnets you would create for each tier within the VPC, and explain your reasoning behind the subnet configurations? b. Your organization has several EC2 instances in a private subnet of a VPC that need to access the internet for software updates. How would you allow these instances to access the internet securely. c. Briefly explain the concept of route tables in AWS VPCs and provide an "
+  },
+  {
+    "course": "CS4055",
+    "paper_slug": "rescued-fb",
+    "year": 2026,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Ali Sayyed",
+      "M. Zulqarnain"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CS4055-cloud-computing/papers/rescued-fb/paper.md",
+    "snippet": "Q4: A cloud engineer accidentally removes an EC2 instance manually from the AWS Management Console, even though it is still defined in the Terraform configuration. [Marks 20] a) What happens when the engineer runs terraform plan? b) How can Terraform identify the missing resource? c) Which command can be used to restore the infrastructure to match the configuration? d) Write Terraform code to create a security group that allows: SSH access on port 22, and HTTP access on port 80 from anywhere (0.0.0.0/0). Fall 2026 Department of Computer Science"
   }
 ]

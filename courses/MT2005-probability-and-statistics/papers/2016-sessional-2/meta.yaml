@@ -1,0 +1,16 @@
+course: MT2005
+title: Probability And Statistics
+campus: Peshawar
+slug: 2016-sessional-2
+year: 2016
+semester: Fall
+exam: Sessional_2
+instructors: ["Musharir Qayyum"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/2016-sessional-2"
+notes: ""
+sha256:
+  - aa860c890afc57c053b983adf568bc6d4be24d326e1948fb6fd89933695bb34d

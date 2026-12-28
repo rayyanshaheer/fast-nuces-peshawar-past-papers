@@ -1,7 +1,7 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 45,
-  "total_papers": 510,
+  "course_count": 46,
+  "total_papers": 513,
   "total_indexed_questions": 1468,
   "courses": [
     {
@@ -6565,6 +6565,83 @@
           "page_hashes_count": 1,
           "paper_md": "courses/CS4048-computer-graphics/papers/2022-sessional-1/paper.md",
           "paper_pdf": "courses/CS4048-computer-graphics/papers/2022-sessional-1/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "CS4051-information-retrieval",
+      "paper_count": 3,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "CS4051",
+          "title": "Information Retrieval",
+          "campus": "Peshawar",
+          "slug": "2022-final",
+          "year": 2022,
+          "semester": "Unknown",
+          "exam": "Final",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4051-information-retrieval/2022-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/CS4051-information-retrieval/papers/2022-final/paper.md",
+          "paper_pdf": "courses/CS4051-information-retrieval/papers/2022-final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4051",
+          "title": "Information Retrieval",
+          "campus": "Peshawar",
+          "slug": "2022-sessional-2",
+          "year": 2022,
+          "semester": "Spring",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Waqas Ali"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4051-information-retrieval/2022-sessional-2",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/CS4051-information-retrieval/papers/2022-sessional-2/paper.md",
+          "paper_pdf": "courses/CS4051-information-retrieval/papers/2022-sessional-2/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4051",
+          "title": "Information Retrieval",
+          "campus": "Peshawar",
+          "slug": "2022-spring-final-waqas-ali",
+          "source_scan_slug": "2022-spring-final",
+          "year": 2022,
+          "semester": "Spring",
+          "exam": "Final",
+          "instructors": [
+            "Waqas Ali"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4051-information-retrieval/2022-spring-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS4051-information-retrieval/papers/2022-spring-final-waqas-ali/paper.md",
+          "paper_pdf": "courses/CS4051-information-retrieval/papers/2022-spring-final-waqas-ali/paper.pdf",
           "paper_tex": null
         }
       ]

@@ -1610,6 +1610,48 @@
     "snippet": "Q4. Write HLOOKUP function for April column of screenshot 1.1, sheet1, to fill data from screenshot 1.2, sheet2. (10 marks, expected time 10 min) ![Table in screenshot 1.1 showing Product, January, February, March, April with values for Widget, Gadget, Doohickey](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```markdown | Product | January | February | March | April | |-------------|---------|----------|-------|-------| | Widget | 29.99 | 34.99 | 39.99 | | | Gadget | 19.99 | 24.99 | 29.99 | | | Doohickey | 9.99 | 14.99 | 19.99 | | ``` Note: The table is present"
   },
   {
+    "course": "CL2005",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CL2005-database-systems-lab/papers/legacy-unsorted/paper.md",
+    "snippet": "## Question 1: **(48 Marks)** Consider the following Tables: ### property table | propertyno | street | country | type | rooms | rent | yearincome | ownerno | |------------|--------------|-----------|------------|-------|------|------------|---------| | PA14 | 16 Holhead | Barbados | Villa | 6 | 500 | 12000 | CO46 | | PG16 | 5 Novar Dr | Antigua | Apartment | 2 | 400 | 8000 | CO87 | | PG21 | 18 Dale Rd | St Kitts | Apartment | 3 | 450 | 9500 | CO40 | | PG36 | 2 Manor Rd | Barbados | Studio | 1 | 475 | 11075 | CO93 | | PG4 | 6 Lawrence St| Barbados | Villa | 4 | 525 | 14050 | CO87 | | PI94 | 6 "
+  },
+  {
+    "course": "CL2005",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CL2005-database-systems-lab/papers/legacy-unsorted/paper.md",
+    "snippet": "## Question 3: (12 Marks) Run the script 'emp.sql' (provided), you will get a table named employee: ```sql MariaDB [nn]> desc employees; ``` | Field | Type | Null | Key | Default | Extra | |-----------------|-----------------------|------|-----|---------|-------| | employee_id | int(11) unsigned | NO | PRI | NULL | | | first_name | varchar(20) | YES | | NULL | | | last_name | varchar(25) | NO | | NULL | | | email | varchar(25) | NO | | NULL | | | phone_number | varchar(25) | YES | | NULL | | | hire_date | date | NO | | NULL | | | job_id | varchar(10) | NO | MUL | NULL | | | salary | decimal(8,"
+  },
+  {
+    "course": "CL2005",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CL2005-database-systems-lab/papers/legacy-unsorted/paper.md",
+    "snippet": "## Question 2: (20 Marks) Run the script 'football.sql' (provided), you will get the following tables and data: | Id | Mdate | Stadium | Team1 | Team2 | |-----|-------------|-------------------------|-------|-------| | 1001| 8-Jun-12 | National Stadium, Warsaw| POL | GRE | | 1002| 8-Jun-12 | Stadion Miejski (Wroclaw)| RUS | CZE | | 1003| 12-Jun-12 | Stadion Miejski (Wroclaw)| GRE | CZE | | 1004| 12-Jun-12 | National Stadium, Warsaw| POL | RUS | **Table-1: game** [Id (p.k.), Team1 (f.k.) -> eteam (Id), Team2 (f.k.) -> eteam (Id)] --- | Matchid | Teamid | Player | Gtime | |---------|--------|---"
+  },
+  {
     "course": "CS1001",
     "paper_slug": "2016-spring-final-shakir-ullah-shah",
     "year": 2016,
@@ -2434,104 +2476,6 @@
     "label": "Q2",
     "path": "courses/CS1005-discrete-structures/papers/quiz/paper.md",
     "snippet": "Q2: A circular graph (also called circle graph) has 199 chords which are parallel to each other. How many vertices and edges will be there in the corresponding graph?"
-  },
-  {
-    "course": "CS1005",
-    "paper_slug": "sessional-1",
-    "year": null,
-    "semester": "Fall",
-    "exam": "Sessional_1",
-    "instructors": [
-      "Unknown"
-    ],
-    "printed_header_verified": false,
-    "label": "Q1",
-    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
-    "snippet": "### Q1: (4 Marks) Are these system specifications consistent? - The user has paid the subscription fee and has not entered a valid password. - IF the user has entered a valid password and has paid the subscription fee then access is granted. - If the user has not paid the subscription fee then access is not granted. - If the user has not entered a valid password and has paid the subscription fee then access is granted. --- **Notes on solving this** Assume the following propositions. - $ p $ = The user has paid the subscription fee - $ q $ = The user has entered a valid password - $ r $ = User "
-  },
-  {
-    "course": "CS1005",
-    "paper_slug": "sessional-1",
-    "year": null,
-    "semester": "Fall",
-    "exam": "Sessional_1",
-    "instructors": [
-      "Unknown"
-    ],
-    "printed_header_verified": false,
-    "label": "Q2",
-    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
-    "snippet": "### Q2: (Marks 10) The following question relates to the inhabitants of the island of knights and knaves created by Smullyan. You are about to solve a variant of the original problem where **Knights always speak lies** and **Knaves always speak the truth** (Read this twice. If you skip this then you will receive 0 credit). You encounter three people A, B and C. Determine if possible what A, B and C are if they address you in the ways. If you cannot determine what these two people are, can you draw any conclusions? a. A says “I am a knave or B is a knight” and B says “I am a knight if and only "
-  },
-  {
-    "course": "CS1005",
-    "paper_slug": "sessional-1",
-    "year": null,
-    "semester": "Fall",
-    "exam": "Sessional_1",
-    "instructors": [
-      "Unknown"
-    ],
-    "printed_header_verified": false,
-    "label": "Q3",
-    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
-    "snippet": "### Q3: (Marks 6) Suppose the domain of the $ Q(x,y,z) $ consists of the triplets $ x,y,z $ where $ x = \\{a_1, a_2, a_3\\} $, $ y = z = \\{b_1, b_2\\} $. Write out these propositions using conjunction, disjunction, negation and the predicate $ Q $. a. $ \\forall y \\, Q(a_1, y, b_1) $ b. $ \\exists x \\, Q(x, b_1, b_1) $ c. $ \\exists z \\, \\neg Q(a_1, a_2, z) $ --- Discrete Structures <!-- page 4 -->"
-  },
-  {
-    "course": "CS1005",
-    "paper_slug": "sessional-1",
-    "year": null,
-    "semester": "Fall",
-    "exam": "Sessional_1",
-    "instructors": [
-      "Unknown"
-    ],
-    "printed_header_verified": false,
-    "label": "Q.4",
-    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
-    "snippet": "Q.4: (Marks 6) Consider the statement, “if I am a student then I should study hard”. Suppose this statement is in contrapositive form. Construct an English statement that will correspond to a) Implication b) Inverse c) Converse Good luck <!-- page 5 --> No Answer Sheet: **National University** of Computer & Emerging Sciences FAST Peshawar Campus --- **Program:** BS (CS) **Semester:** Fall – 2021 **Time Allowed:** 1 hour **Course:** Discrete Structures **Examination:** Sessional 1 **Total Marks:** 30 **Weight:** 20 **Date:** Oct 2021 **Instructor:** Dr. Nouman Azam --- **NOTE:** Attempt all que"
-  },
-  {
-    "course": "CS1005",
-    "paper_slug": "sessional-1",
-    "year": null,
-    "semester": "Fall",
-    "exam": "Sessional_1",
-    "instructors": [
-      "Unknown"
-    ],
-    "printed_header_verified": false,
-    "label": "Question 3",
-    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
-    "snippet": "Question 3: (Marks 4) Suppose the domain of the $Q(x,y,z)$ consists of the triplets $x,y,z$ where $x = \\{0, 1, 2\\}$, $y = z = \\{0, 1\\}$. Write out these propositions using conjunction, disjunction and negation only. $\\forall y \\, Q(0,y,0) = Q(0,0,0) \\land Q(0,1,0)$ $\\exists x \\, Q(x,1,1) = Q(0,1,1) \\lor Q(1,1,1) \\lor Q(2,1,1)$ ---"
-  },
-  {
-    "course": "CS1005",
-    "paper_slug": "sessional-1",
-    "year": null,
-    "semester": "Fall",
-    "exam": "Sessional_1",
-    "instructors": [
-      "Unknown"
-    ],
-    "printed_header_verified": false,
-    "label": "Question 4",
-    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
-    "snippet": "Question 4: (6 marks) Assume that the statement “if Ahmad is a knight and Kamran is a knave then Kamran is a knave” is in contrapositive form. Make the following forms of this statement Solution: First define the propositions Let P = Ahmad is a knight Q = Kamran is a knave Then the expression corresponding to the given statement is $P \\land Q \\rightarrow Q$ Converse: Expression: $\\neg P \\lor \\neg Q \\rightarrow \\neg Q$ English Statement: If Ahmad is not a knight or Kamran is not a knave then Kamran is not a knave. <!-- page 7 --> Contrapositive: Expression: $p \\land q \\rightarrow q$ English Sta"
-  },
-  {
-    "course": "CS1005",
-    "paper_slug": "sessional-1",
-    "year": null,
-    "semester": "Fall",
-    "exam": "Sessional_1",
-    "instructors": [
-      "Unknown"
-    ],
-    "printed_header_verified": false,
-    "label": "Question 5",
-    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
-    "snippet": "Question 5: (Marks 10) The following question relates to the inhabitants of the island of knights and knaves created by Smullyan. The knights only speak the truth when it is Friday. On all other days they will speak lies. The knaves only speak truth in April. In all other months they will lie. You encounter two people A and B. Determine if possible what A and B are if they address you in the way mentioned below. If you cannot determine what these two people are, can you draw any conclusions? (Marks 10) A says “I am a knight or B is a knight” and B says “A is a knave” Assume it is Thursday in t"
   },
   {
     "course": "CS1005",
@@ -15247,6 +15191,90 @@
     "snippet": "## Question 4. Given the diagram of Instruction execution below. Elaborate what steps are taken in execute and interrupt steps. ![Flowchart showing START → Fetch Next Instruction → Execute Instruction → HALT, with branches to Interrupt Cycle (Check for Interrupt; Process Interrupt) and back to Fetch Cycle, with Interrupts Disabled during Execute and Enabled after Execute](assets/fig_p01_02.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD A[START] --> B[Fetch Next Instruction] B --> C[Execute Instruction] C --> D[HALT] C -->|Interrupts Enabled| E[Check for Interr"
   },
   {
+    "course": "CS4032",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS4032-web-programming/papers/sessional-1/paper.md",
+    "snippet": "## Question 1: Briefly explain the following [15 Marks] a) Define the working of three-tier web architecture. b) Differentiate between GET versus POST requests. c) Differentiate between ports and protocols in web communication. ---"
+  },
+  {
+    "course": "CS4032",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS4032-web-programming/papers/sessional-1/paper.md",
+    "snippet": "## Question 2: Write HTML code for the following [9 Marks] a) Add an image and change its size to 100 pixels wide and 150 pixels tall. b) Transform the text “FAST Peshawar” into a link that goes to “www.pwr.nu.edu.pk”. Set a title attribute for it as well. c) Order these words (“HTML, CSS, JS”) in list with a list style ‘square’. (Using inline styling) ---"
+  },
+  {
+    "course": "CS4032",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS4032-web-programming/papers/sessional-1/paper.md",
+    "snippet": "## Question 3: Write CSS code for the following [9 Marks] a) Define different font colors for anchor pseudo classes active, link, hover and visited. b) Define a style for all the direct child nodes of a `<p>` that are of type `<span>` and have class “into” applied to them. c) Define the border property for `<p>` to “15px”, “solid” and “red”. --- END <!-- page 2 --> # National University of Computer & Emerging Sciences Peshawar Campus --- **Program:** BS(CS) **Semester:** Fall-2019 **Time Allowed:** 1 hour **Course:** Web Programming **Examination:** Sessional-I **Total Marks:** 30 Weightage: 1"
+  },
+  {
+    "course": "CS4032",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS4032-web-programming/papers/sessional-1/paper.md",
+    "snippet": "## Question 1: Write HTML code to represent the following. Use table with border=2 for layout. Provide title and relevant meta information as well. Utilize white spaces and indentation for code readability. [10 Marks] ![Pizza Shop 2.0 form layout with Name, Pizza Topping (radio buttons: Supreme, Vegetarian, Hawaiian), Pizza Sauce (dropdown: Tomato), Optional Extras (checkboxes: Extra Cheese, Gluten Free Base), Delivery Instructions (textarea), and Send my Order button](assets/fig_p02_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD A[Pizza Shop 2.0] --> B[Nam"
+  },
+  {
+    "course": "CS4032",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS4032-web-programming/papers/sessional-1/paper.md",
+    "snippet": "## Question 2: Write the Javascript code for the function convert() that is called when the button 'Equals' is clicked. It takes the value from the first textfield with id='cmVal' and convert it to millimeters and present it in the second textfield with id='mmVal'. [10 Marks] ---"
+  },
+  {
+    "course": "CS4032",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS4032-web-programming/papers/sessional-1/paper.md",
+    "snippet": "## Question 3: Write CSS code for the following. [10 Marks] a) Anchor's hover pseudo class to have #aa2244 color. b) The images nested in paragraphs to float to right. c) The `<ul>` elements that has type='square' to have gray background color d) Paragraph that has title attribute defined, to have 1px black color dashed border, 10px margin to left and right, and 3px padding. --- __________ END __________ HTML, CSS, Javascript cheat sheets attached. <!-- page 3 --> # HTML Reference Sheet ## Document Outline | Tag | Description | |-----|-------------| | `<DOCTYPE>` | Version of (X)HTML | | `<htm"
+  },
+  {
     "course": "CS4041",
     "paper_slug": "2021-spring-final-sam-rehmat",
     "year": 2021,
@@ -16171,6 +16199,34 @@
     "label": "Q4",
     "path": "courses/CS4063-digital-image-processing/papers/2025-fall-final-hafeez-anwar/paper.md",
     "snippet": "### Q4: Prove the following for the given image $I$ [Total marks=20] $$ (G_1 * I) - (G_2 * I) = (G_1 - G_2) * I \\quad \\text{Eq. 1} $$ For $G_1; \\sigma_1 = 1$ and for $G_2; \\sigma_2 = 2$ where both the Gaussians must have 5 values. $$ I = [0, 0, 0, 50, 50, 50, 0, 0, 0] $$ Plot the resultant images of both the left and right hand sides of equation 1. --- Fall 2025 Department of Computer Science"
+  },
+  {
+    "course": "CS4104",
+    "paper_slug": "2026-sessional-1",
+    "year": 2026,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. shoaib khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS4104-applied-machine-learning/papers/2026-sessional-1/paper.md",
+    "snippet": "Q1: An e-commerce retailer wants to optimize product recommendations on its checkout page using Association Rule Mining. The store tracks 8 customer transactions involving five key items: Laptop (L), Mouse (M), Keyboard (K), Headphones (H), and Webcam (W). | Transaction ID | Items Purchased | |----------------|-----------------| | T1 | {L,M,K} | | T2 | {L,M,H} | | T3 | {L,M,K,W} | | T4 | {M,K,H} | | T5 | {L,M,K,H} | | T6 | {L,H,W} | | T7 | {M,K,W} | | T8 | {L,M,K,H} | a. Assuming a minimum support threshold of minsup = 50% (i.e., minimum count of 4 transactions), identify the set of frequent i"
+  },
+  {
+    "course": "CS4104",
+    "paper_slug": "2026-sessional-1",
+    "year": 2026,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. shoaib khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS4104-applied-machine-learning/papers/2026-sessional-1/paper.md",
+    "snippet": "Q2: A cloud infrastructure team tracks 10 server maintenance logs to train a Decision Tree model predicting whether a server will experience an outage (Target: Outage? ∈ {Yes,No}). Fall 2026 Department of Computer Science <!-- page 2 --> National University of Computer and Emerging Sciences Peshawar Campus # Applied Machine Learning (CS4104) **Sessional-I Exam** Date: September 20, 2026 Course Instructor: Mr. shoaib khan Total Time (Hrs): 1 Total Marks: 35 Total Questions: 3 --- Attempt all the questions. **CLO #2**: Implement and fine-tune appropriate supervised (classification, regression) a"
   },
   {
     "course": "CY3001",
@@ -21083,104 +21139,6 @@
   },
   {
     "course": "SS1012",
-    "paper_slug": "final",
-    "year": null,
-    "semester": "Fall",
-    "exam": "Final",
-    "instructors": [
-      "Unknown"
-    ],
-    "printed_header_verified": false,
-    "label": "Q 2",
-    "path": "courses/SS1012-functional-english/papers/final/paper.md",
-    "snippet": "Q 2: Think of at least three adjectives to describe each of these characters: Andy, Joan, Mary, Sara. Choose adjectives from the list provided. Fair-minded imaginative rash empathic Gossipy sensible sensitive objective Speculative fanciful thoughtful over hasty Well-balanced inventive clear-headed creative"
-  },
-  {
-    "course": "SS1012",
-    "paper_slug": "final",
-    "year": null,
-    "semester": "Fall",
-    "exam": "Final",
-    "instructors": [
-      "Unknown"
-    ],
-    "printed_header_verified": false,
-    "label": "Q 3",
-    "path": "courses/SS1012-functional-english/papers/final/paper.md",
-    "snippet": "Q 3: Error identification. Decide which underlined part of the sentence is grammatically incorrect. Write only that correct part in the answer sheet. 1. I enjoyed study geography at school and now I’ve enrolled at the Economics Faculty. 2. I used to be keen of all scientific subjects but now I would prefer to study art. 3. I want meet your sister when she comes to see you – she sounds very nice. 4. My friends tell that the English exam is quite difficult but be worried. 5. The tickets, which are extremely good value, can be buy from large supermarkets. 6. The number of people which asked for t"
-  },
-  {
-    "course": "SS1012",
-    "paper_slug": "final",
-    "year": null,
-    "semester": "Fall",
-    "exam": "Final",
-    "instructors": [
-      "Unknown"
-    ],
-    "printed_header_verified": false,
-    "label": "Q 4",
-    "path": "courses/SS1012-functional-english/papers/final/paper.md",
-    "snippet": "Q 4: Write questions for the underlined words in your answer sheet. 1. George often has a bath. 2. Mike eats corn-flakes for breakfast every morning. 3. The teacher is writing some examples on the board. 4. Tom is watching a film now. 5. My parents never smoke cigarettes. 6. Peter and Rob go to school by service bus. 7. Sam is doing his homework in his room. 8. I read two books every month. 9. I can’t understand Hans because I don’t know German. 10. No, Sally isn’t writing a letter now."
-  },
-  {
-    "course": "SS1012",
-    "paper_slug": "final",
-    "year": null,
-    "semester": "Fall",
-    "exam": "Final",
-    "instructors": [
-      "Unknown"
-    ],
-    "printed_header_verified": false,
-    "label": "Q 5",
-    "path": "courses/SS1012-functional-english/papers/final/paper.md",
-    "snippet": "Q 5: Complete the story. Use the verbs in the brackets: Last year I (1) ________ (go) on holiday. I (2) ________ (drive) to the sea with my friend. On the first day we (3) ________ (look) at the beautiful buildings and (4) ________ (eat) in lots of restaurants. The next day (5) ________ (be) very hot so we (6) ________ (drive) to the sea. We (7) ________ (leave) our clothes in the car and (8) ________ (sunbathe) and (9) ________ (swim) all day. At six o’clock we (10) ________ (walk) to our car, but the car (11) ________ (be) there. We (12) ________ (buy) some clothes and (13) ________ (go) to "
-  },
-  {
-    "course": "SS1012",
-    "paper_slug": "final",
-    "year": null,
-    "semester": "Fall",
-    "exam": "Final",
-    "instructors": [
-      "Unknown"
-    ],
-    "printed_header_verified": false,
-    "label": "Q 7",
-    "path": "courses/SS1012-functional-english/papers/final/paper.md",
-    "snippet": "Q 7: Punctuate the following sentences. [10] 1. girls who have red hair are very lucky 2. he asked where his hat was 3. kashaf arrived in Denver Colorado, hoping to find a good job. 4. on July 20 1969 astronauts landed on the moon for the first time 5. for our garden rob pulled weeds sarah planted vegetables and i added the mulch. 6. the main agenda items which are listed on the chalkboard will be covered first. 7. She had been a correspondent for the wire service in london paris rome and madrid. 8. There were books on the desk posters on the wall and clothing on the floor. 9. we talked we wal"
-  },
-  {
-    "course": "SS1012",
-    "paper_slug": "final",
-    "year": null,
-    "semester": "Fall",
-    "exam": "Final",
-    "instructors": [
-      "Unknown"
-    ],
-    "printed_header_verified": false,
-    "label": "Q 8",
-    "path": "courses/SS1012-functional-english/papers/final/paper.md",
-    "snippet": "Q 8: Choose the most appropriate type of figurative language used in the sentences below. [05] 1. The sunflowers nodded their yellow heads. 2. Charming children chat in the corner. 3. We had to wait forever! 4. My life is a dream of wonders. 5. It really burned me up when you yelled at me."
-  },
-  {
-    "course": "SS1012",
-    "paper_slug": "final",
-    "year": null,
-    "semester": "Fall",
-    "exam": "Final",
-    "instructors": [
-      "Unknown"
-    ],
-    "printed_header_verified": false,
-    "label": "Q 9",
-    "path": "courses/SS1012-functional-english/papers/final/paper.md",
-    "snippet": "Q 9: Complete the sentences: [10] | | DAVID | TOM | GEORGE | |---------|-----------|-----------|------------| | Age | 25 | 30 | 35 | | Weight | 70 kgs | 72 kgs | 75 kgs | | Height | 1.68 | 1.72 | 1.80 | | Salary | $800/month| $1000/month| $1500/month| | House | 3 rooms | 4 rooms | 5 rooms | 1. (Age) David is ___________ Tom and George. 2. (Age) George and Tom are ___________ David. 3. (Weight) George is the ___________ all. 4. (Weight) Tom is ___________ George. 5. (Height) Tom is ___________ David. Paper Name Page 3 of <!-- page 4 --> National University of Computer and Emerging Sciences Pesh"
-  },
-  {
-    "course": "SS1012",
     "paper_slug": "rescued-fb",
     "year": null,
     "semester": "Unknown",
@@ -21486,6 +21444,48 @@
     "label": "Q2",
     "path": "courses/SS1013-ideology-and-constitution-of-pakistan/papers/2025-fall-sessional-1-muhammad-iqbal/paper.md",
     "snippet": "Q2. Define ideology. Explain the significance of the ideology of Pakistan and two nation’s theory with reference to Sir Sayed Ahmad Khan and Aligarh Movement. [10 Marks] Fall 2025 Department of Computer Science page 1 <!-- page 2 --> National University of Computer and Emerging Sciences Peshawar Pakistan Studies (SS 1003) Date: September, 23rd 2025 Course Instructor(s) Gohar Ali shah Sessional-I Exam Total Time (Hrs): 1 Total Marks: 30 Total Questions: 3 Weightage: 15 Roll No Section Student Signature Attempt all the questions. --- **CLO 1. Identify and explain the historical events and ideolo"
+  },
+  {
+    "course": "SS1015",
+    "paper_slug": "2023-spring",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Name: Dr Ihsan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/SS1015-micro-economics/papers/2023-spring/paper.md",
+    "snippet": "## Q1. a. There are different ways through which prices are determined and resources (suppose apartments) are allocated among consumers. Two of these ways are discriminatory monopoly and (ordinary) monopoly. Make two graphs, one for discriminatory monopoly and the other for ordinary monopoly, and shade the area representing combined price (rent) paid by consumers. Also, show the determination of price (rent) and allocation of apartments. Assume that there are 100 apartments available in the market and their supply is fixed in short-run. Show apartments on x-axis and price (rent) on y-axis. Pro"
+  },
+  {
+    "course": "SS1015",
+    "paper_slug": "2023-spring",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Name: Dr Ihsan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/SS1015-micro-economics/papers/2023-spring/paper.md",
+    "snippet": "## Q2. Edmund Stentch consumes two commodities, namely garbage and video cassettes. He does not actually eat garbage but keeps it in his backyard where it is eaten by billy goats vermin. The reason that he accepts the garbage is that people pay him $2 per sack for taking it. Edmund can accept as much garbage as he wishes at that price. He has no other source of income. Video cassettes cost him $6 each. a) Write down an equation for his budget line. [Note that he receives money by accepting garbage. Thus it has a negative price of $2 for him. Also set his income equal to zero in the equation]. "
+  },
+  {
+    "course": "SS1015",
+    "paper_slug": "2023-spring",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Name: Dr Ihsan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/SS1015-micro-economics/papers/2023-spring/paper.md",
+    "snippet": "## Q3. a) Professor Goodheart always gives two midterms in his communications class. He only uses the higher of the two scores that a student gets on the midterms when he calculates the course grade. The student, Nancy Lerner, wants to maximize her grade in the course. Let $x_1$ be her score on the first midterm, and $x_2$ be her score on the second midterm. i) Which combination of scores would Nancy prefer, $x_1 = 30$, and $x_2 = 60$ or $x_1 = 50$, and $x_2 = 50$? ii) Draw Nancy’s indifference curve for the bundle $x_1 = 30$, and $x_2 = 60$. [05 Marks] b) Nancy is also taking a course in econ"
   },
   {
     "course": "SS2003",

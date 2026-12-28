@@ -1,7 +1,7 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 66,
-  "total_papers": 622,
+  "course_count": 76,
+  "total_papers": 631,
   "total_indexed_questions": 1571,
   "courses": [
     {
@@ -1432,6 +1432,37 @@
       ]
     },
     {
+      "course_slug": "AI4005-computer-vision",
+      "paper_count": 1,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "AI4005",
+          "title": "Computer Vision",
+          "campus": "Peshawar",
+          "slug": "2025-fall-sessional-2-muhammad-tahir",
+          "source_scan_slug": "2025-fall",
+          "year": 2025,
+          "semester": "Fall",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Dr. Muhammad Tahir"
+          ],
+          "total_marks": 25,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4005-computer-vision/2025-fall",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/AI4005-computer-vision/papers/2025-fall-sessional-2-muhammad-tahir/paper.md",
+          "paper_pdf": "courses/AI4005-computer-vision/papers/2025-fall-sessional-2-muhammad-tahir/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
       "course_slug": "AI4009-embedded-ai",
       "paper_count": 3,
       "verified_count": 0,
@@ -1691,33 +1722,64 @@
       ]
     },
     {
-      "course_slug": "CL2006-operating-systems-lab",
-      "paper_count": 5,
+      "course_slug": "CL2005-database-systems-lab",
+      "paper_count": 2,
       "verified_count": 0,
       "papers": [
         {
-          "course": "CL2006",
-          "title": "Operating Systems Lab",
+          "course": "CL2005",
+          "title": "Database Systems Lab",
           "campus": "Peshawar",
-          "slug": "2019-final",
-          "year": 2019,
-          "semester": "Unknown",
+          "slug": "2022-spring-final-muhammad-usman",
+          "source_scan_slug": 2022,
+          "year": 2022,
+          "semester": "Spring",
           "exam": "Final",
+          "instructors": [
+            "Muhammad Usman"
+          ],
+          "total_marks": null,
+          "pages": 4,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL2005-database-systems-lab/2022",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 4,
+          "paper_md": "courses/CL2005-database-systems-lab/papers/2022-spring-final-muhammad-usman/paper.md",
+          "paper_pdf": "courses/CL2005-database-systems-lab/papers/2022-spring-final-muhammad-usman/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CL2005",
+          "title": "Database Systems Lab",
+          "campus": "Peshawar",
+          "slug": "legacy-unsorted",
+          "year": null,
+          "semester": "Unknown",
+          "exam": "Unknown",
           "instructors": [
             "Unknown"
           ],
-          "total_marks": null,
-          "pages": 1,
+          "total_marks": 80,
+          "pages": 4,
           "printed_header_verified": false,
           "transcribed_by": "qwen3-vl:32b-instruct",
-          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL2006-operating-systems-lab/2019-final",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL2005-database-systems-lab/legacy-unsorted",
           "notes": "",
           "status": "vlm",
-          "page_hashes_count": 1,
-          "paper_md": "courses/CL2006-operating-systems-lab/papers/2019-final/paper.md",
-          "paper_pdf": "courses/CL2006-operating-systems-lab/papers/2019-final/paper.pdf",
+          "page_hashes_count": 4,
+          "paper_md": "courses/CL2005-database-systems-lab/papers/legacy-unsorted/paper.md",
+          "paper_pdf": "courses/CL2005-database-systems-lab/papers/legacy-unsorted/paper.pdf",
           "paper_tex": null
-        },
+        }
+      ]
+    },
+    {
+      "course_slug": "CL2006-operating-systems-lab",
+      "paper_count": 4,
+      "verified_count": 0,
+      "papers": [
         {
           "course": "CL2006",
           "title": "Operating Systems Lab",
@@ -2559,7 +2621,7 @@
     },
     {
       "course_slug": "CS1005-discrete-structures",
-      "paper_count": 15,
+      "paper_count": 14,
       "verified_count": 0,
       "papers": [
         {
@@ -2865,29 +2927,6 @@
           "page_hashes_count": 1,
           "paper_md": "courses/CS1005-discrete-structures/papers/quiz/paper.md",
           "paper_pdf": "courses/CS1005-discrete-structures/papers/quiz/paper.pdf",
-          "paper_tex": null
-        },
-        {
-          "course": "CS1005",
-          "title": "Discrete Structures",
-          "campus": "Peshawar",
-          "slug": "sessional-1",
-          "year": null,
-          "semester": "Fall",
-          "exam": "Sessional_1",
-          "instructors": [
-            "Unknown"
-          ],
-          "total_marks": null,
-          "pages": 8,
-          "printed_header_verified": false,
-          "transcribed_by": "qwen3-vl:32b-instruct",
-          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1005-discrete-structures/sessional-1",
-          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
-          "status": "vlm",
-          "page_hashes_count": 8,
-          "paper_md": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
-          "paper_pdf": "courses/CS1005-discrete-structures/papers/sessional-1/paper.pdf",
           "paper_tex": null
         },
         {
@@ -5894,7 +5933,7 @@
     },
     {
       "course_slug": "CS3005-theory-of-automata",
-      "paper_count": 24,
+      "paper_count": 23,
       "verified_count": 0,
       "papers": [
         {
@@ -6366,30 +6405,6 @@
           "page_hashes_count": 5,
           "paper_md": "courses/CS3005-theory-of-automata/papers/2025-fall-final-najmul-hassan/paper.md",
           "paper_pdf": "courses/CS3005-theory-of-automata/papers/2025-fall-final-najmul-hassan/paper.pdf",
-          "paper_tex": null
-        },
-        {
-          "course": "CS3005",
-          "title": "Theory Of Automata",
-          "campus": "Peshawar",
-          "slug": "2025-fall-sessional-1-najmul-hassan",
-          "source_scan_slug": "2025-fall",
-          "year": 2025,
-          "semester": "Fall",
-          "exam": "Sessional_1",
-          "instructors": [
-            "Dr. Najmul Hassan"
-          ],
-          "total_marks": 50,
-          "pages": 3,
-          "printed_header_verified": false,
-          "transcribed_by": "qwen3-vl:32b-instruct",
-          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3005-theory-of-automata/2025-fall",
-          "notes": "",
-          "status": "vlm",
-          "page_hashes_count": 3,
-          "paper_md": "courses/CS3005-theory-of-automata/papers/2025-fall-sessional-1-najmul-hassan/paper.md",
-          "paper_pdf": "courses/CS3005-theory-of-automata/papers/2025-fall-sessional-1-najmul-hassan/paper.pdf",
           "paper_tex": null
         },
         {
@@ -6872,6 +6887,84 @@
           "page_hashes_count": 2,
           "paper_md": "courses/CS4031-advanced-programming/papers/2022-spring-sessional-1-omar-khan/paper.md",
           "paper_pdf": "courses/CS4031-advanced-programming/papers/2022-spring-sessional-1-omar-khan/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "CS4032-web-programming",
+      "paper_count": 3,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "CS4032",
+          "title": "Web Programming",
+          "campus": "Peshawar",
+          "slug": "2016-spring-sessional-2-taimoor-khan",
+          "source_scan_slug": 2016,
+          "year": 2016,
+          "semester": "Spring",
+          "exam": "Sessional_2",
+          "instructors": [
+            "M. Taimoor khan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4032-web-programming/2016",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS4032-web-programming/papers/2016-spring-sessional-2-taimoor-khan/paper.md",
+          "paper_pdf": "courses/CS4032-web-programming/papers/2016-spring-sessional-2-taimoor-khan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4032",
+          "title": "Web Programming",
+          "campus": "Peshawar",
+          "slug": "2023-spring-sessional-1-zeeshan-khan",
+          "source_scan_slug": "2023-spring",
+          "year": 2023,
+          "semester": "Spring",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Name: Zeeshan Khan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4032-web-programming/2023-spring",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS4032-web-programming/papers/2023-spring-sessional-1-zeeshan-khan/paper.md",
+          "paper_pdf": "courses/CS4032-web-programming/papers/2023-spring-sessional-1-zeeshan-khan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4032",
+          "title": "Web Programming",
+          "campus": "Peshawar",
+          "slug": "sessional-1",
+          "year": null,
+          "semester": "Unknown",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 5,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4032-web-programming/sessional-1",
+          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
+          "status": "vlm",
+          "page_hashes_count": 5,
+          "paper_md": "courses/CS4032-web-programming/papers/sessional-1/paper.md",
+          "paper_pdf": "courses/CS4032-web-programming/papers/sessional-1/paper.pdf",
           "paper_tex": null
         }
       ]
@@ -8618,6 +8711,59 @@
       ]
     },
     {
+      "course_slug": "CS4104-applied-machine-learning",
+      "paper_count": 2,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "CS4104",
+          "title": "Applied Machine Learning",
+          "campus": "Peshawar",
+          "slug": "2026-sessional-1",
+          "year": 2026,
+          "semester": "Unknown",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Mr. shoaib khan"
+          ],
+          "total_marks": 35,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4104-applied-machine-learning/2026-sessional-1",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/CS4104-applied-machine-learning/papers/2026-sessional-1/paper.md",
+          "paper_pdf": "courses/CS4104-applied-machine-learning/papers/2026-sessional-1/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4104",
+          "title": "Applied Machine Learning",
+          "campus": "Peshawar",
+          "slug": "2026-sessional-2",
+          "year": 2026,
+          "semester": "Fall",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Mr. shoaib khan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4104-applied-machine-learning/2026-sessional-2",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS4104-applied-machine-learning/papers/2026-sessional-2/paper.md",
+          "paper_pdf": "courses/CS4104-applied-machine-learning/papers/2026-sessional-2/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
       "course_slug": "CY3001-network-security",
       "paper_count": 3,
       "verified_count": 0,
@@ -10000,6 +10146,36 @@
           "page_hashes_count": 2,
           "paper_md": "courses/EE3009-computer-architecture/papers/rescued-fb/paper.md",
           "paper_pdf": "courses/EE3009-computer-architecture/papers/rescued-fb/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "EL2003-coal-lab",
+      "paper_count": 1,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "EL2003",
+          "title": "Coal Lab",
+          "campus": "Peshawar",
+          "slug": 2018,
+          "year": 2018,
+          "semester": "Fall",
+          "exam": "Unknown",
+          "instructors": [
+            "Muhammad Yousaf"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EL2003-coal-lab/2018",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/EL2003-coal-lab/papers/2018/paper.md",
+          "paper_pdf": "courses/EL2003-coal-lab/papers/2018/paper.pdf",
           "paper_tex": null
         }
       ]
@@ -12849,6 +13025,37 @@
       ]
     },
     {
+      "course_slug": "MT3005-operations-research",
+      "paper_count": 1,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "MT3005",
+          "title": "Operations Research",
+          "campus": "Peshawar",
+          "slug": "2023-spring-sessional-1-omar-usman-khan",
+          "source_scan_slug": "2023-spring",
+          "year": 2023,
+          "semester": "Spring",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Dr. Omar Usman Khan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT3005-operations-research/2023-spring",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/MT3005-operations-research/papers/2023-spring-sessional-1-omar-usman-khan/paper.md",
+          "paper_pdf": "courses/MT3005-operations-research/papers/2023-spring-sessional-1-omar-usman-khan/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
       "course_slug": "NS1001-applied-physics",
       "paper_count": 8,
       "verified_count": 0,
@@ -13582,6 +13789,37 @@
       ]
     },
     {
+      "course_slug": "SL1014-expository-writing",
+      "paper_count": 1,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "SL1014",
+          "title": "Expository Writing",
+          "campus": "Peshawar",
+          "slug": "2026-spring-sessional-2-abdul-basit-and-hajra",
+          "source_scan_slug": "2026-spring-sessional-2",
+          "year": 2026,
+          "semester": "Spring",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Abdul Basit and Miss Hajra"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SL1014-expository-writing/2026-spring-sessional-2",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/SL1014-expository-writing/papers/2026-spring-sessional-2-abdul-basit-and-hajra/paper.md",
+          "paper_pdf": "courses/SL1014-expository-writing/papers/2026-spring-sessional-2-abdul-basit-and-hajra/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
       "course_slug": "SS1007-islamic-studies",
       "paper_count": 7,
       "verified_count": 0,
@@ -13756,7 +13994,7 @@
     },
     {
       "course_slug": "SS1012-functional-english",
-      "paper_count": 10,
+      "paper_count": 9,
       "verified_count": 0,
       "papers": [
         {
@@ -13928,29 +14166,6 @@
           "course": "SS1012",
           "title": "Functional English",
           "campus": "Peshawar",
-          "slug": "final",
-          "year": null,
-          "semester": "Fall",
-          "exam": "Final",
-          "instructors": [
-            "Unknown"
-          ],
-          "total_marks": 60,
-          "pages": 5,
-          "printed_header_verified": false,
-          "transcribed_by": "qwen3-vl:32b-instruct",
-          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/final",
-          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
-          "status": "vlm",
-          "page_hashes_count": 5,
-          "paper_md": "courses/SS1012-functional-english/papers/final/paper.md",
-          "paper_pdf": "courses/SS1012-functional-english/papers/final/paper.pdf",
-          "paper_tex": null
-        },
-        {
-          "course": "SS1012",
-          "title": "Functional English",
-          "campus": "Peshawar",
           "slug": "rescued-fb",
           "year": null,
           "semester": "Unknown",
@@ -13997,7 +14212,7 @@
     },
     {
       "course_slug": "SS1013-ideology-and-constitution-of-pakistan",
-      "paper_count": 13,
+      "paper_count": 12,
       "verified_count": 0,
       "papers": [
         {
@@ -14046,30 +14261,6 @@
           "page_hashes_count": 1,
           "paper_md": "courses/SS1013-ideology-and-constitution-of-pakistan/papers/2016-spring-sessional-2-abdul-rauf/paper.md",
           "paper_pdf": "courses/SS1013-ideology-and-constitution-of-pakistan/papers/2016-spring-sessional-2-abdul-rauf/paper.pdf",
-          "paper_tex": null
-        },
-        {
-          "course": "SS1013",
-          "title": "Ideology And Constitution Of Pakistan",
-          "campus": "Peshawar",
-          "slug": "2018-fall-sessional-2-muhammad-iqbal",
-          "source_scan_slug": "sessional-2",
-          "year": 2018,
-          "semester": "Fall",
-          "exam": "Sessional_2",
-          "instructors": [
-            "Mr. Muhammad Iqbal"
-          ],
-          "total_marks": 30,
-          "pages": 3,
-          "printed_header_verified": false,
-          "transcribed_by": "qwen3-vl:32b-instruct",
-          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1013-ideology-and-constitution-of-pakistan/sessional-2",
-          "notes": "",
-          "status": "vlm",
-          "page_hashes_count": 3,
-          "paper_md": "courses/SS1013-ideology-and-constitution-of-pakistan/papers/2018-fall-sessional-2-muhammad-iqbal/paper.md",
-          "paper_pdf": "courses/SS1013-ideology-and-constitution-of-pakistan/papers/2018-fall-sessional-2-muhammad-iqbal/paper.pdf",
           "paper_tex": null
         },
         {
@@ -14477,6 +14668,67 @@
           "page_hashes_count": 4,
           "paper_md": "courses/SS1014-english-composition/papers/sessional-1/paper.md",
           "paper_pdf": "courses/SS1014-english-composition/papers/sessional-1/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "SS1015-micro-economics",
+      "paper_count": 1,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "SS1015",
+          "title": "Micro Economics",
+          "campus": "Peshawar",
+          "slug": "2023-spring",
+          "year": 2023,
+          "semester": "Spring",
+          "exam": "Unknown",
+          "instructors": [
+            "Name: Dr Ihsan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1015-micro-economics/2023-spring",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/SS1015-micro-economics/papers/2023-spring/paper.md",
+          "paper_pdf": "courses/SS1015-micro-economics/papers/2023-spring/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "SS1022-understanding-of-quran",
+      "paper_count": 1,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "SS1022",
+          "title": "Understanding Of Quran",
+          "campus": "Peshawar",
+          "slug": "2026-fall-sessional-1-muhammad-anwar",
+          "source_scan_slug": "2026-fall-sessional-1",
+          "year": 2026,
+          "semester": "Fall",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Mr. Muhammad Anwar"
+          ],
+          "total_marks": 30,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1022-understanding-of-quran/2026-fall-sessional-1",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/SS1022-understanding-of-quran/papers/2026-fall-sessional-1-muhammad-anwar/paper.md",
+          "paper_pdf": "courses/SS1022-understanding-of-quran/papers/2026-fall-sessional-1-muhammad-anwar/paper.pdf",
           "paper_tex": null
         }
       ]
@@ -15084,6 +15336,37 @@
           "page_hashes_count": 1,
           "paper_md": "courses/SS2007-technical-and-business-writing/papers/2026-fall-sessional-1/paper.md",
           "paper_pdf": "courses/SS2007-technical-and-business-writing/papers/2026-fall-sessional-1/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "SS2043-civics-and-community-engagement",
+      "paper_count": 1,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "SS2043",
+          "title": "Civics And Community Engagement",
+          "campus": "Peshawar",
+          "slug": "2026-spring-sessional-2-rabia-zia",
+          "source_scan_slug": "2026-spring-sessional-2",
+          "year": 2026,
+          "semester": "Spring",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Ms. Rabia Zia"
+          ],
+          "total_marks": 10,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2043-civics-and-community-engagement/2026-spring-sessional-2",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/SS2043-civics-and-community-engagement/papers/2026-spring-sessional-2-rabia-zia/paper.md",
+          "paper_pdf": "courses/SS2043-civics-and-community-engagement/papers/2026-spring-sessional-2-rabia-zia/paper.pdf",
           "paper_tex": null
         }
       ]

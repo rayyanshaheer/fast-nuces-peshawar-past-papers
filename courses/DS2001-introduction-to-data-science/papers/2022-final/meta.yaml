@@ -1,0 +1,17 @@
+course: DS2001
+title: Introduction To Data Science
+campus: Peshawar
+slug: 2022-final
+year: 2022
+semester: Fall
+exam: Final
+instructors: ["Name: Dr. Musadaq"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/DS2001-introduction-to-data-science/2022-final"
+notes: ""
+sha256:
+  - 0dff83e1820ab0a3045549088e4e39add8bf5ce0cbb9ee1e8f095f36347ded80
+  - ec5c850d571c671f26576eb94bbd9d06909f5f965b6de7ea8ad0c903d6a23f35

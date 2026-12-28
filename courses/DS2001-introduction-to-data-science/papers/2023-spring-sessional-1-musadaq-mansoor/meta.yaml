@@ -1,0 +1,18 @@
+course: DS2001
+title: Introduction To Data Science
+campus: Peshawar
+slug: 2023-spring-sessional-1-musadaq-mansoor
+source_scan_slug: 2023-spring
+year: 2023
+semester: Spring
+exam: Sessional_1
+instructors: ["Name: Musadaq Mansoor"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/DS2001-introduction-to-data-science/2023-spring"
+notes: ""
+sha256:
+  - c5fcda1c705e00b57cda838561556d3b0d725d8d1a38c28a88441e5122330ca9
+  - bd9746edd3ab2000ed99d2ca0f00d5d3feb08328ed99bfc01c6e0eb4d60d6ed6

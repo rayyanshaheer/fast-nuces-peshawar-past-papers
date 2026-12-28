@@ -1,5 +1,131 @@
 [
   {
+    "course": "AF1001",
+    "paper_slug": "2022-fall-final-ihsan",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ihsan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/AF1001-fundamentals-of-accounting/papers/2022-fall-final-ihsan/paper.md",
+    "snippet": "Q5. Two mutually exclusive projects have projected cash flows as follows: | End of Year | Project A Cash Flows ($) | Project B Cash Flows ($) | |-------------|--------------------------|--------------------------| | 0 | -4,000 | -4,000 | | 1 | 2,000 | 0 | | 2 | 2,000 | 0 | | 3 | 2,000 | 0 | | 4 | 2,000 | 12,000 | i) Compute IRR for both projects. ii) Compute NPV for both projects at a discount rate of 20%. iii) Given the calculated IRRs in the part (i) and NPVs at a 20% discount rate in part (ii), which project you would prefer of the two, and why?"
+  },
+  {
+    "course": "AF1001",
+    "paper_slug": "2022-fall-final-ihsan",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ihsan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/AF1001-fundamentals-of-accounting/papers/2022-fall-final-ihsan/paper.md",
+    "snippet": "Q6. The following cash-flow stream needs to be analyzed: | Cash-Flow Stream | End of Year | 1 | 2 | 3 | 4 | 5 | |------------------|-------------|---|---|---|---|---| | A | | $1,000 | $2,000 | $2,000 | $3,000 | $3,000 | Compute the future value of the entire stream at the end of year 5 with a compound annual interest rate of 12%. Paper Name: Fundamentals of Accounting"
+  },
+  {
+    "course": "AF1001",
+    "paper_slug": "2024-fall-sessional-1-sami-ullah",
+    "year": 2024,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. Sami Ullah"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/AF1001-fundamentals-of-accounting/papers/2024-fall-sessional-1-sami-ullah/paper.md",
+    "snippet": "## Q3: HERE COME THE CLOWNS! Is the name of a traveling circus. The ledger accounts of the business at June 30, 2023, are listed here in alphabetical order: | Account Name | Amount | |--------------------------|--------------| | Accounts Payable | $ 26,100 | | Notes Payable | $180,000 | | Accounts Receivable | 7,450 | | Notes Receivable | 9,500 | | Animals | 189,060 | | Props and Equipment | 89,580 | | Cages | 24,630 | | Retained Earnings | 27,230 | | Capital Stock | 310,000 | | Salaries Payable | 9,750 | | Cash | -? | | Tents | 63,000 | | Costumes | 31,500 | | Trucks & Wagons | 105,840 | --- "
+  },
+  {
+    "course": "AF1001",
+    "paper_slug": "2025-fall-sessional-2-sami-ullah",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Mr. Sami Ullah"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/AF1001-fundamentals-of-accounting/papers/2025-fall-sessional-2-sami-ullah/paper.md",
+    "snippet": "Q3: Sweeney & Associates, a large marketing firm, adjusts its accounts at the end of each month. The following information is available for the year ending December 31, 2011: 1. A bank loan was obtained on December 1. Accrued interest on the loan at December 31 amounts to $1,200. No interest expense has yet been recorded. 2. Accrued, but unbilled, revenue during December amounts to $64,000. 3. On March 1, the firm paid $1,800 to renew a 12-month insurance policy. The entire amount was recorded as Prepaid Insurance. 4. The firm received $14,000 from King Biscuit Company in advance of developing"
+  },
+  {
+    "course": "AF1001",
+    "paper_slug": "2025-fall-sessional-2-sami-ullah",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Mr. Sami Ullah"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/AF1001-fundamentals-of-accounting/papers/2025-fall-sessional-2-sami-ullah/paper.md",
+    "snippet": "Q4: Compute trend percentages for the following items taken from the financial statements of Lopez Plumbing over a five-year period. Treat 2007 as the base year. State whether the trends are favorable or unfavorable. (Dollar amounts are stated in thousands.) | | 2011 | 2010 | 2009 | 2008 | 2007 | |----------|--------|--------|--------|--------|--------| | Sales | $81,400| $74,000| $61,500| $59,000| $50,000| | Cost of goods sold | 58,500 | 48,000 | 40,500 | 37,000 | 30,000 | [8 marks] Best of Luck*** FALL 2025 Department of Science and Humanities"
+  },
+  {
+    "course": "AF1001",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/AF1001-fundamentals-of-accounting/papers/sessional-1/paper.md",
+    "snippet": "## Q1: Record the following transactions in to “General Journal”; for Aziz &Co for the month of July, 2017. - Ali started business with cash 30,000. - Purchased goods from Akmal 5,000. - Sold goods to Ahmed 6,000. - Paid wages 100. - Received commission 300. - Purchased office equipment on cash 2,500. - Goods returned to Akmal 250. - Goods returned by Ahmed 350. - Purchased furniture from Mahmood 5,000. (10) ---"
+  },
+  {
+    "course": "AF1001",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/AF1001-fundamentals-of-accounting/papers/sessional-1/paper.md",
+    "snippet": "## Q2: Record the following transactions in “General Journal”; for Mitha &Sons for the month of January, 2018 - Jan 2: purchased merchandise from Aslam for Rs 10,000; terms 2/10 n/30 - Jan 3: purchased merchandise from Akram, list price is Rs 5,000 and T.D is 2% - Jan 5: sold merchandise to Jamil for Rs 8,000; terms 2/10 n/30 - Jan 8: paid cash to Aslam for the merchandise purchased on January 2<sup>nd</sup>. - Jan 10: sold merchandise to Shoukat, list price is Rs 8,000 and trade discount is 3%. - Jan 15: paid cash to Akram for the merchandise purchased on January 3<sup>rd</sup>; after deducti"
+  },
+  {
+    "course": "AF1001",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/AF1001-fundamentals-of-accounting/papers/sessional-1/paper.md",
+    "snippet": "## Q3: Classify the above transactions recording of Question No:2 (T/accounts OR Ledger). (05) ---"
+  },
+  {
+    "course": "AF1001",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/AF1001-fundamentals-of-accounting/papers/sessional-1/paper.md",
+    "snippet": "## Q4: After classification, summarize all the T/Accounts of Question No: 3. (Trial Balance). (05) <!-- page 3 --> NOTE: Attempt all questions. Use back of the sheets to answer the questions. --- **NO ANSWER SHEET REQUIRED** --- **Q No 1: Note the following transactions recorded by a business, Crop Dusting Services.** **i) Record the entries for the given transactions in General Journal in a chronological order in the space provided below each transaction.** **(20 Marks)** **a) January 1. The owner deposited $100,000 cash in a business bank account.** **b) January 3. Purchased a crop-dusting a"
+  },
+  {
     "course": "AF3004",
     "paper_slug": "2022-sessional-2",
     "year": 2022,

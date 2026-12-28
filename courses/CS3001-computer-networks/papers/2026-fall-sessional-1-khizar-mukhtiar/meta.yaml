@@ -1,0 +1,17 @@
+course: CS3001
+title: Computer Networks
+campus: Peshawar
+slug: 2026-fall-sessional-1-khizar-mukhtiar
+source_scan_slug: 2026-fall-sessional-1
+year: 2026
+semester: Fall
+exam: Sessional_1
+instructors: ["Mr. Khizar Mukhtiar"]
+total_marks: 30
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3001-computer-networks/2026-fall-sessional-1"
+notes: ""
+sha256:
+  - f7ca4ada06db208fe8f1ab7fed907d3550552d50f74adce464df1e8ecd7562f2

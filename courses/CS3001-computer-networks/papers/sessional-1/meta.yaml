@@ -1,0 +1,18 @@
+course: CS3001
+title: Computer Networks
+campus: Peshawar
+slug: sessional-1
+year: null
+semester: Unknown
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3001-computer-networks/sessional-1"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - dff6449a298363f0ab710958894cf677779177468a2d380507c60a7256bf0017
+  - 6201623426e0fc17ff93a990044fc9fb169ef899e1d4b0e415b91b9dd4b92c7f
+  - a420f90ca238041bb90002d732bf1f1b98fac8347bf2c1e93264ce6ef4073207

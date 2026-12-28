@@ -1,0 +1,16 @@
+course: CS3001
+title: Computer Networks
+campus: Peshawar
+slug: 2023-final
+year: 2023
+semester: Fall
+exam: Final
+instructors: ["Dr Ali Sayyed"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3001-computer-networks/2023-final"
+notes: ""
+sha256:
+  - caa40c6c1f8b498774d6537d93dc0b161ac9dbde192a0ad686fa02ec7cb65465

@@ -1,0 +1,19 @@
+course: CS3001
+title: Computer Networks
+campus: Peshawar
+slug: legacy-unsorted
+year: null
+semester: Unknown
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3001-computer-networks/legacy-unsorted"
+notes: ""
+sha256:
+  - 4b50e4e32b2d73fe17693c9f13ed048f45201fb2660882c783ca9a9b96733c5a
+  - ea3d04791641fde20801b6e5e31c3875597108072930cbe6209746b95e7cbc16
+  - 6bf9794cbeaca2f286c22be81b4e6b9b1b16cc2b39866fbe48aba2ed69af9dc3
+  - 654fa258d051e3eed39e2000a2b8bdcb54a398ea5a0cb87ddfc0663ae6269ad3

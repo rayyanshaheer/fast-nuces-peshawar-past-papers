@@ -1,0 +1,16 @@
+course: CS3001
+title: Computer Networks
+campus: Peshawar
+slug: 2016-fall-final-dr-usman-habib
+year: 2016
+semester: Fall
+exam: Final
+instructors: ["Dr. Usman Habib"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3001-computer-networks/2016-fall-final-dr-usman-habib"
+notes: ""
+sha256:
+  - 99e4134ad8f4fbeb9925d7de22db5525bd9918e63018b42c20d1c41c338735e4

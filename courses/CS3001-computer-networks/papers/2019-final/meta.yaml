@@ -1,0 +1,17 @@
+course: CS3001
+title: Computer Networks
+campus: Peshawar
+slug: 2019-final
+year: 2019
+semester: Fall
+exam: Final
+instructors: ["Dr. Usman Habib"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3001-computer-networks/2019-final"
+notes: ""
+sha256:
+  - 9412f9502f645cdcf306bffd772bd90ade09bebb6234f252db5341b94f938210
+  - a56a6f74abc99b707ffb18e9f3cf06e76e6e8428d8c3798e5688846eeb23a4ee

@@ -1,0 +1,17 @@
+course: MT2005
+title: Probability And Statistics
+campus: Peshawar
+slug: 2022-sessional-2
+year: 2022
+semester: Spring
+exam: Sessional_2
+instructors: ["Osama Sohrab & Askar Ali"]
+total_marks: 40
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/2022-sessional-2"
+notes: ""
+sha256:
+  - c86905aa606b601d9eff0f46cf647a3164ea6e4069dfb1be3f05ad3e9875fce9
+  - 237d4b58d2cfdcecd8f0ae22149cbf0cc1e1709d6bf5b01f4b65cb325181768c

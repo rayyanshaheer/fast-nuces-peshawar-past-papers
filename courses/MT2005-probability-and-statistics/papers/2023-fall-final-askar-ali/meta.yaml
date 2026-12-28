@@ -1,0 +1,18 @@
+course: MT2005
+title: Probability And Statistics
+campus: Peshawar
+slug: 2023-fall-final-askar-ali
+source_scan_slug: 2023
+year: 2023
+semester: Fall
+exam: Final
+instructors: ["Dr. Askar Ali"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/2023"
+notes: ""
+sha256:
+  - 6d9a3794412096555b745c5b16ee2af09daa403eb766fc811d5128f4e3bf2d6f
+  - 31e2bce597ef4ff6bdd1bc2092c0748cc5546e70555dbe35f512cec3b96c61f4

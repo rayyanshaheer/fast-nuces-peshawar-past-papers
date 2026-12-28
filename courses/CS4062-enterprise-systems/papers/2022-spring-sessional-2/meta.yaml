@@ -1,0 +1,16 @@
+course: CS4062
+title: Enterprise Systems
+campus: Peshawar
+slug: 2022-spring-sessional-2
+year: 2022
+semester: Spring
+exam: Sessional_2
+instructors: ["Unknown"]
+total_marks: 30
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4062-enterprise-systems/2022-spring-sessional-2"
+notes: ""
+sha256:
+  - 918c0c550d9768a4a30a3181b7d4a32efa0760df8d4d9db59a13696623626891

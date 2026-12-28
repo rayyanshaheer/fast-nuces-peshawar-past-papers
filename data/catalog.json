@@ -1,7 +1,7 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 3,
-  "total_papers": 41,
+  "course_count": 4,
+  "total_papers": 42,
   "total_indexed_questions": 746,
   "courses": [
     {
@@ -624,6 +624,37 @@
           "page_hashes_count": 1,
           "paper_md": "courses/CL1001-iict-lab/papers/rescued-fb/paper.md",
           "paper_pdf": "courses/CL1001-iict-lab/papers/rescued-fb/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "CL1004-object-oriented-programming-lab",
+      "paper_count": 1,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "CL1004",
+          "title": "Object Oriented Programming Lab",
+          "campus": "Peshawar",
+          "slug": "2026-spring-final-zakiia-bacha",
+          "source_scan_slug": "2026-spring-final",
+          "year": 2026,
+          "semester": "Spring",
+          "exam": "Final",
+          "instructors": [
+            "Mr. Zakiia Bacha"
+          ],
+          "total_marks": 50,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL1004-object-oriented-programming-lab/2026-spring-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CL1004-object-oriented-programming-lab/papers/2026-spring-final-zakiia-bacha/paper.md",
+          "paper_pdf": "courses/CL1004-object-oriented-programming-lab/papers/2026-spring-final-zakiia-bacha/paper.pdf",
           "paper_tex": null
         }
       ]

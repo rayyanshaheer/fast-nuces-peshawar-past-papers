@@ -1,8 +1,8 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 48,
-  "total_papers": 522,
-  "total_indexed_questions": 1487,
+  "course_count": 49,
+  "total_papers": 524,
+  "total_indexed_questions": 1490,
   "courses": [
     {
       "course_slug": "AF3004-financial-derivatives",
@@ -7735,6 +7735,60 @@
           "page_hashes_count": 1,
           "paper_md": "courses/CS4063-digital-image-processing/papers/sessional-2/paper.md",
           "paper_pdf": "courses/CS4063-digital-image-processing/papers/sessional-2/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "DS2001-introduction-to-data-science",
+      "paper_count": 2,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "DS2001",
+          "title": "Introduction To Data Science",
+          "campus": "Peshawar",
+          "slug": "2022-final",
+          "year": 2022,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Name: Dr. Musadaq"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/DS2001-introduction-to-data-science/2022-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/DS2001-introduction-to-data-science/papers/2022-final/paper.md",
+          "paper_pdf": "courses/DS2001-introduction-to-data-science/papers/2022-final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "DS2001",
+          "title": "Introduction To Data Science",
+          "campus": "Peshawar",
+          "slug": "2023-spring-sessional-1-musadaq-mansoor",
+          "source_scan_slug": "2023-spring",
+          "year": 2023,
+          "semester": "Spring",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Name: Musadaq Mansoor"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/DS2001-introduction-to-data-science/2023-spring",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/DS2001-introduction-to-data-science/papers/2023-spring-sessional-1-musadaq-mansoor/paper.md",
+          "paper_pdf": "courses/DS2001-introduction-to-data-science/papers/2023-spring-sessional-1-musadaq-mansoor/paper.pdf",
           "paper_tex": null
         }
       ]

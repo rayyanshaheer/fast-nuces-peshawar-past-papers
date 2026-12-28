@@ -15977,6 +15977,48 @@
     "snippet": "### Q4: Prove the following for the given image $I$ [Total marks=20] $$ (G_1 * I) - (G_2 * I) = (G_1 - G_2) * I \\quad \\text{Eq. 1} $$ For $G_1; \\sigma_1 = 1$ and for $G_2; \\sigma_2 = 2$ where both the Gaussians must have 5 values. $$ I = [0, 0, 0, 50, 50, 50, 0, 0, 0] $$ Plot the resultant images of both the left and right hand sides of equation 1. --- Fall 2025 Department of Computer Science"
   },
   {
+    "course": "DS2001",
+    "paper_slug": "2023-spring-sessional-1-musadaq-mansoor",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Name: Musadaq Mansoor"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/DS2001-introduction-to-data-science/papers/2023-spring-sessional-1-musadaq-mansoor/paper.md",
+    "snippet": "## Q1. Differentiate between interval and ratio with a proper example. (CLO-III, Marks 6)"
+  },
+  {
+    "course": "DS2001",
+    "paper_slug": "2023-spring-sessional-1-musadaq-mansoor",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Name: Musadaq Mansoor"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/DS2001-introduction-to-data-science/papers/2023-spring-sessional-1-musadaq-mansoor/paper.md",
+    "snippet": "## Q2. Write output for the following with explanation (how you reach the answer): (CLO-I, Marks 10) | 1- `nums = [1, 2, 3, 4, 5, 6, 7]`<br>`print(nums[::5])` | 2- `i = 1`<br>`while i < 3:`<br>` print(i)`<br>` i = i + 1`<br>`else:`<br>` print(\"hi\")` | | :--- | :--- | | 3- `print(5 % 4 ** 2 // 2)` | 4- `print(10/5)` | | 5- `print(-11//3)` | |"
+  },
+  {
+    "course": "DS2001",
+    "paper_slug": "2023-spring-sessional-1-musadaq-mansoor",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Name: Musadaq Mansoor"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/DS2001-introduction-to-data-science/papers/2023-spring-sessional-1-musadaq-mansoor/paper.md",
+    "snippet": "## Q3. Consider the following html and answer the questions at the end. (CLO-IV, Marks 11) ```html html_doc = \"\"\"\"<html><head><title>The Dormouse's story</title></head> <body> <p class=\"title\"><b>The Dormouse's story</b></p> <p class=\"story\">Once upon a time there were three little sisters; and their names were <a href=\"http://example.com/elsie\" class=\"link\" id=\"link1\">Elsie</a>, <a href=\"http://example.com/lacie\" class=\"link\" id=\"link1\">Lacie</a> and <a href=\"http://example.com/tillie\" class=\"oldlink\" id=\"oldlink\">Tillie</a>; and they lived at the bottom of a well.</p> <img src=\"first.jpg\" al"
+  },
+  {
     "course": "EE1005",
     "paper_slug": "2023-spring-sessional-1-suleman-mir",
     "year": 2023,

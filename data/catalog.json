@@ -1,7 +1,7 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 54,
-  "total_papers": 546,
+  "course_count": 56,
+  "total_papers": 559,
   "total_indexed_questions": 1508,
   "courses": [
     {
@@ -1442,6 +1442,130 @@
           "page_hashes_count": 1,
           "paper_md": "courses/CL1004-object-oriented-programming-lab/papers/2026-spring-final-zakiia-bacha/paper.md",
           "paper_pdf": "courses/CL1004-object-oriented-programming-lab/papers/2026-spring-final-zakiia-bacha/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "CL2006-operating-systems-lab",
+      "paper_count": 5,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "CL2006",
+          "title": "Operating Systems Lab",
+          "campus": "Peshawar",
+          "slug": "2019-final",
+          "year": 2019,
+          "semester": "Unknown",
+          "exam": "Final",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL2006-operating-systems-lab/2019-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CL2006-operating-systems-lab/papers/2019-final/paper.md",
+          "paper_pdf": "courses/CL2006-operating-systems-lab/papers/2019-final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CL2006",
+          "title": "Operating Systems Lab",
+          "campus": "Peshawar",
+          "slug": 2020,
+          "year": null,
+          "semester": "Unknown",
+          "exam": "Unknown",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL2006-operating-systems-lab/2020",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/CL2006-operating-systems-lab/papers/2020/paper.md",
+          "paper_pdf": "courses/CL2006-operating-systems-lab/papers/2020/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CL2006",
+          "title": "Operating Systems Lab",
+          "campus": "Peshawar",
+          "slug": "2022-spring-final-muhammad-usman",
+          "source_scan_slug": 2022,
+          "year": 2022,
+          "semester": "Spring",
+          "exam": "Final",
+          "instructors": [
+            "Muhammad Usman"
+          ],
+          "total_marks": null,
+          "pages": 4,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL2006-operating-systems-lab/2022",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 4,
+          "paper_md": "courses/CL2006-operating-systems-lab/papers/2022-spring-final-muhammad-usman/paper.md",
+          "paper_pdf": "courses/CL2006-operating-systems-lab/papers/2022-spring-final-muhammad-usman/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CL2006",
+          "title": "Operating Systems Lab",
+          "campus": "Peshawar",
+          "slug": "2023-fall-final-muhammad-ahsan",
+          "source_scan_slug": "fall",
+          "year": 2023,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Muhammad Ahsan"
+          ],
+          "total_marks": null,
+          "pages": 4,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL2006-operating-systems-lab/fall",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 4,
+          "paper_md": "courses/CL2006-operating-systems-lab/papers/2023-fall-final-muhammad-ahsan/paper.md",
+          "paper_pdf": "courses/CL2006-operating-systems-lab/papers/2023-fall-final-muhammad-ahsan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CL2006",
+          "title": "Operating Systems Lab",
+          "campus": "Peshawar",
+          "slug": "legacy-unsorted",
+          "year": null,
+          "semester": "Unknown",
+          "exam": "Unknown",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL2006-operating-systems-lab/legacy-unsorted",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CL2006-operating-systems-lab/papers/legacy-unsorted/paper.md",
+          "paper_pdf": "courses/CL2006-operating-systems-lab/papers/legacy-unsorted/paper.pdf",
           "paper_tex": null
         }
       ]
@@ -6565,6 +6689,202 @@
           "page_hashes_count": 1,
           "paper_md": "courses/CS4048-computer-graphics/papers/2022-sessional-1/paper.md",
           "paper_pdf": "courses/CS4048-computer-graphics/papers/2022-sessional-1/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "CS4049-human-computer-interaction",
+      "paper_count": 8,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "CS4049",
+          "title": "Human Computer Interaction",
+          "campus": "Peshawar",
+          "slug": "2015-fall-final-shakir",
+          "source_scan_slug": "fall-final",
+          "year": 2015,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Shakir"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4049-human-computer-interaction/fall-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS4049-human-computer-interaction/papers/2015-fall-final-shakir/paper.md",
+          "paper_pdf": "courses/CS4049-human-computer-interaction/papers/2015-fall-final-shakir/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4049",
+          "title": "Human Computer Interaction",
+          "campus": "Peshawar",
+          "slug": "2016-fall-final-shakir",
+          "year": 2016,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Shakir"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4049-human-computer-interaction/2016-fall-final-shakir",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS4049-human-computer-interaction/papers/2016-fall-final-shakir/paper.md",
+          "paper_pdf": "courses/CS4049-human-computer-interaction/papers/2016-fall-final-shakir/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4049",
+          "title": "Human Computer Interaction",
+          "campus": "Peshawar",
+          "slug": "2019-fall-final-asad-khan",
+          "source_scan_slug": "2019-fall-final",
+          "year": 2019,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Asad Khan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4049-human-computer-interaction/2019-fall-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS4049-human-computer-interaction/papers/2019-fall-final-asad-khan/paper.md",
+          "paper_pdf": "courses/CS4049-human-computer-interaction/papers/2019-fall-final-asad-khan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4049",
+          "title": "Human Computer Interaction",
+          "campus": "Peshawar",
+          "slug": "2021-fall-sessional-1-shoaib-khan",
+          "source_scan_slug": "2021-fall-sessional-1",
+          "year": 2021,
+          "semester": "Fall",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Shoaib M. Khan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4049-human-computer-interaction/2021-fall-sessional-1",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS4049-human-computer-interaction/papers/2021-fall-sessional-1-shoaib-khan/paper.md",
+          "paper_pdf": "courses/CS4049-human-computer-interaction/papers/2021-fall-sessional-1-shoaib-khan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4049",
+          "title": "Human Computer Interaction",
+          "campus": "Peshawar",
+          "slug": "2023-fall-final-zeshan-khan",
+          "source_scan_slug": "2023-fall",
+          "year": 2023,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Name: Zeshan Khan"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4049-human-computer-interaction/2023-fall",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/CS4049-human-computer-interaction/papers/2023-fall-final-zeshan-khan/paper.md",
+          "paper_pdf": "courses/CS4049-human-computer-interaction/papers/2023-fall-final-zeshan-khan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4049",
+          "title": "Human Computer Interaction",
+          "campus": "Peshawar",
+          "slug": "fall",
+          "source_scan_slug": "fall",
+          "year": 2015,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Shakir"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4049-human-computer-interaction/fall",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS4049-human-computer-interaction/papers/fall/paper.md",
+          "paper_pdf": "courses/CS4049-human-computer-interaction/papers/fall/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4049",
+          "title": "Human Computer Interaction",
+          "campus": "Peshawar",
+          "slug": "final",
+          "year": null,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 3,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4049-human-computer-interaction/final",
+          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
+          "status": "vlm",
+          "page_hashes_count": 3,
+          "paper_md": "courses/CS4049-human-computer-interaction/papers/final/paper.md",
+          "paper_pdf": "courses/CS4049-human-computer-interaction/papers/final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4049",
+          "title": "Human Computer Interaction",
+          "campus": "Peshawar",
+          "slug": "legacy-unsorted",
+          "year": null,
+          "semester": "Unknown",
+          "exam": "Unknown",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4049-human-computer-interaction/legacy-unsorted",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS4049-human-computer-interaction/papers/legacy-unsorted/paper.md",
+          "paper_pdf": "courses/CS4049-human-computer-interaction/papers/legacy-unsorted/paper.pdf",
           "paper_tex": null
         }
       ]

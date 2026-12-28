@@ -18882,5 +18882,47 @@
     "label": "Q5",
     "path": "courses/SE1001-introduction-to-software-engineering/papers/2026-fall/paper.md",
     "snippet": "## Q5: As XP team is starting a project similar to inDrive. Consider the following user stories as given below. [Marks 05] 1. As a passenger I want to offer my own fare so that I can travel at a price I accept. 2. As a driver I want to accept/reject a fare offer so that I can choose profitable rides. 3. As a passenger I want to track my driver so that I know arrival time. Draw a CRC card based on the user stories given above. <!-- page 3 --> National University of Computer and Emerging Sciences Peshawar Campus --- **CLO 3: Apply fundamental software design, architecture, and coding principles "
+  },
+  {
+    "course": "SE3002",
+    "paper_slug": "2025-fall",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/SE3002-software-quality-engineering/papers/2025-fall/paper.md",
+    "snippet": "Q4: What is the difference between inspection and walkthrough in static testing? [5 marks] CLO 2 Prepare test case and test suites for completely testing all aspects of a system under test (SUT)"
+  },
+  {
+    "course": "SE3002",
+    "paper_slug": "2025-fall",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/SE3002-software-quality-engineering/papers/2025-fall/paper.md",
+    "snippet": "Q5: A login page requires: - Username (cannot be empty). - Password (min 8 characters, at least 1 number, 1 uppercase letter). Design three test cases to check valid and invalid inputs. [8 marks] <!-- page 3 --> **National University of Computer and Emerging Sciences** **Peshawar Campus** --- **Software Quality Engineering (SE3002)** **Date:** November 06, 2025 **Course Instructor(s):** Dr. Muhammad Tahir **Sessional-II Exam** **Total Time (Hrs):** 1 **Total Marks:** 30 **Total Questions:** 6 --- **Roll No** **Section** **Student Signature** --- **Do not write below this line.** **Attempt all "
+  },
+  {
+    "course": "SE3002",
+    "paper_slug": "quiz",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Quiz",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/SE3002-software-quality-engineering/papers/quiz/paper.md",
+    "snippet": "Q3: Implement the Activity Network model to find the total duration of the project, scenario given below: You are the Project Manager for a critical software migration. The project consists of the following 7 activities mentioned in a table 1. a) Activity E (API Integration) is currently estimated at 5 weeks. However, the vendor has warned that if the Security Audit (D) finds a \"Critical Vulnerability,\" Activity E will be delayed by 3 additional weeks because the API must be rewritten. b) If Activity E is delayed, the team must use \"Crash Logic\" on Activity F, reducing its duration to 2 weeks "
   }
 ]

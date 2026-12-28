@@ -1,0 +1,16 @@
+course: CS2006
+title: Operating Systems
+campus: Peshawar
+slug: 2026
+year: 2026
+semester: Unknown
+exam: Final
+instructors: ["Dr. Usman Ali Shah"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2006-operating-systems/2026"
+notes: ""
+sha256:
+  - 9730f559318f2c4544e720f2abbf8bb7e051a74620a7ca4d64bcd0710fb6cf31

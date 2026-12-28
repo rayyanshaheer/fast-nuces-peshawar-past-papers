@@ -1,0 +1,18 @@
+course: CS2006
+title: Operating Systems
+campus: Peshawar
+slug: 2020-final
+year: 2020
+semester: Spring
+exam: Final
+instructors: ["Dr. Nauman"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2006-operating-systems/2020-final"
+notes: ""
+sha256:
+  - 3a1e8c93c8c576c8ecb40f7e4da151e9c61db0c863acbc06e7ba4dc08453e85b
+  - bef387cfb8c16d4fdca1288b6fc90e402922e4040ac7eb9fe815c1468a97d413
+  - 9601458a4347d5e96d9751286afc908564290b90501491d215f1e098ba487c16

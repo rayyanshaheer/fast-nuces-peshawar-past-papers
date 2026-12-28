@@ -1,0 +1,19 @@
+course: CS2006
+title: Operating Systems
+campus: Peshawar
+slug: 2022-final
+year: 2022
+semester: Fall
+exam: Final
+instructors: ["Name: Salma Kulsoom"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2006-operating-systems/2022-final"
+notes: ""
+sha256:
+  - 233c6e3cbb96cb5e3e87e60f39e19ca5fb74cb5408bfaa1f401134358344079e
+  - b31290fbe7d36471245933b473648f26525d4baa6fe01e993d5e43aacda1ca22
+  - 43af22ceed2aed3a1a9bb138455e2dd88685ebb0c4c511e67563d20854c19f6c
+  - da8984350b4cc2ab71545b2f096aa36c70009ca19792bf2c09f1b04c70f186c3

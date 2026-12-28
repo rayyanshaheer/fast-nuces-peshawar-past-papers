@@ -1,0 +1,17 @@
+course: CS2006
+title: Operating Systems
+campus: Peshawar
+slug: 2022-sessional-2
+year: 2022
+semester: Spring
+exam: Sessional_2
+instructors: ["Dr. Nauman"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2006-operating-systems/2022-sessional-2"
+notes: ""
+sha256:
+  - 0afff1cd185b735ab7daf5439e9aefcdb830493d097b5c0aca23083a7086ff7e
+  - 5524ee8fb6524de7bcde72ab22f84d5670237eef07c6d8448f400c99ef55e6a1

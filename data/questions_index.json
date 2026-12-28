@@ -13776,5 +13776,621 @@
     "label": "Q4",
     "path": "courses/EE1005-digital-logic-design/papers/2023-spring-sessional-1-suleman-mir/paper.md",
     "snippet": "## Q4. (Targeted CLO-1, PLO-1) i. Determine the frequency of the waveform in Figure 1? ii. Determine the pulse waveform in Figure 1 periodic or non-periodic? iii. Determine the duty cycle of the waveform in Figure 1? ![A digital waveform with voltage V on y-axis and time t (ms) on x-axis. The waveform is HIGH from 1 to 3 ms, then LOW from 3 to 5 ms, then HIGH from 5 to 7 ms, then LOW from 7 to 9 ms, and so on, repeating every 4 ms. The HIGH pulses are 2 ms wide and LOW pulses are 2 ms wide. The waveform is labeled \"Figure 1\".](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2015-fall-sessional-2-tehseen",
+    "year": 2015,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Tehseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2015-fall-sessional-2-tehseen/paper.md",
+    "snippet": "## Q1. a. Write a program that generates a random integer and sort out whether it is prime or not by using user defined procedure. [10] ---"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2015-fall-sessional-2-tehseen",
+    "year": 2015,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Tehseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2015-fall-sessional-2-tehseen/paper.md",
+    "snippet": "## Q2. a. Implement the following C++ code without using .if and .while directive. [6] ```cpp a = 1; sum = 0; while(a <= 20) { if(a%2 == 0) sum = sum + 2; a++; } ``` b. What will the output of the following code. [4] ```asm .code mov esi, OFFSET array mov ecx, LENGTHOF array next: test WORD PTR [esi], 8000h pushfd add esi, TYPE array popfd loopnz next jnz quit sub esi, TYPE array quit: ``` ---"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2015-fall-sessional-2-tehseen",
+    "year": 2015,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Tehseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2015-fall-sessional-2-tehseen/paper.md",
+    "snippet": "## Q3. a. Write a program that takes a string at runtime and convert all the characters to upper case using indexed operand with index scaling technique. [7] b. What will be the value in the register against the instructions. [3] ```asm myDouble DWORD 87654321h mov al, BYTE PTR myDouble ; AL = mov al, BYTE PTR [myDouble+1] ; AL = mov al, BYTE PTR [myDouble+2] ; AL = mov ax, WORD PTR myDouble ; AX = mov ax, WORD PTR [myDouble+2] ; AX = mov al, BYTE PTR [myDouble+3] ; AL = ``` --- Page 1 of <!-- page 2 -->"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2015-fall-sessional-2-tehseen",
+    "year": 2015,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Tehseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2015-fall-sessional-2-tehseen/paper.md",
+    "snippet": "Q4. (a) Considering the array given below make memory structure to elaborate how it will stored in memory. Start memory offsets from 0210h: temp SDWORD 10h, 20h, 30h, 123456h, 12345678h, 8765h [5] (b) Write a program to demonstrate the use of Symbolic Constants using Equal Sign, EQU and TEXTEQU directives. [5]"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2015-fall-sessional-2-tehseen",
+    "year": 2015,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Tehseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2015-fall-sessional-2-tehseen/paper.md",
+    "snippet": "Q5. (a) Write a complete code to make an array of type word containing 5 elements and initialize them to 10h, 20h, 30h, 40h, 50h. Finally change the values to 50h, 30h, 40h, 10h, 20h inside an array. The code should be executed in real address mode. [5] (b) Write a complete program to calculate the sum of given array. Array1 WORD 34h, 5678h, 8756h, 4321h [5]"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2016-fall-sessional-1-yousaf",
+    "year": 2016,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "M. Yousaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2016-fall-sessional-1-yousaf/paper.md",
+    "snippet": "Q4. (a) Implement the following C++ code in assembly language without using any directives. ```cpp void selectSort(int arr[], int n) { int pos_min, temp; for (int i = 0; i < n - 1; i++) { pos_min = i; for (int j = i + 1; j < n; j++) { if (arr[j] < arr[pos_min]) pos_min = j; } if (pos_min != i) { temp = arr[i]; arr[i] = arr[pos_min]; arr[pos_min] = temp; } } } ``` (b) What will be the output of the following code. ```asm Func1 PROC USES eax esi, pString: PTR BYTE mov esi, pString L1: mov al, [esi] cmp al, 0 je L3 cmp al, 01100001b jb L2 cmp al, 01111010b ja L2 and BYTE PTR [esi], 11011111b L2: "
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2016-fall-sessional-1-yousaf",
+    "year": 2016,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "M. Yousaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2016-fall-sessional-1-yousaf/paper.md",
+    "snippet": "Q5. (a) Write a program to take 10 numbers randomly and out of it calculate the sum of odd numbers without using the DIV instruction and MOD operator. (b) Write down the effect of each instruction on the flags mentioned against them. ```asm mov ax, 00FFh SF= ZF= CF= OF= add al, 2 SF= ZF= CF= OF= neg al SF= ZF= CF= OF= sub al, 1 SF= ZF= CF= OF= add al, 2 SF= ZF= CF= OF= ``` <!-- page 6 -->"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2016-fall-sessional-1-yousaf",
+    "year": 2016,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "M. Yousaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2016-fall-sessional-1-yousaf/paper.md",
+    "snippet": "Q4. (A) What will be the value in the register against the instructions? [5] myDouble DWORD 123400h, 00340012h, 56789123h, 78563040h ```text XOR eax, eax MOV eax, WORD PTR myDouble ; EAX = MOV al, BYTE PTR [myDouble+6] ; AL = MOV ax, WORD PTR [myDouble+7] ; AL = MOV eax, DWORD PTR [myDouble+3] ; EAX = MOV ax, WORD PTR [myDouble+12] ; AX = ``` (B) Consider the following function call, write complete code of the AddSub procedure to add argument 1 to 2 and subtract argument 3 from it. Any directives and leave statement should not be used. [5] ```text PUSH 10h ; argument 1 PUSH 20h ; argument 2 PU"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2016-fall-sessional-1-yousaf",
+    "year": 2016,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "M. Yousaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2016-fall-sessional-1-yousaf/paper.md",
+    "snippet": "Q5. (A) Write a code to evaluate the following expression using signed 32-bit integers. Do not modify any variables other than RES. [4] $$ \\text{RES} = \\frac{X \\times 8}{Y - 2} + \\frac{Z}{7 \\bmod 3} $$ (B) Considering the given code what will be the status of the stack frame when CalcSum procedure is invoked. [6] ```text CalcSum PROC USES eax ebx, var1: BYTE, var2: WORD LOCAL num1: WORD, num2: DWORD mov al, var1 mov bx, var2 add ebx, eax mov num1, bx sub ebx, eax mov num2, ebx ret CalcSum ENDP ``` | Stack Frame (Address) | Value | |-----------------------|-------| | 1000 | | | | | | | | | | | "
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2019-fall",
+    "year": 2019,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2019-fall/paper.md",
+    "snippet": "## Q1. (a) Considering the given code what will be the status of the stack frame when CalcSum procedure is invoked and highlighted statement is executing. ```asm CalcSum PROC USES eax ebx, var1: BYTE, var2: WORD LOCAL num1: WORD, num2: DWORD mov al, var1 mov bx, var2 add ebx, eax mov num1, bx ; highlighted statement sub ebx, eax mov num2, ebx ret CalcSum ENDP ``` ![Stack frame diagram with labels: 1000, bx, al, Yel, EBP](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD A[1000] --> B[ ] B --> C[ ] C --> D[ ] D --> E[ ] E --> F[ ] F --> G[ ] G --"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2019-fall",
+    "year": 2019,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2019-fall/paper.md",
+    "snippet": "## Q1. (b) Consider the following function call, write complete code of the AddSub procedure to add argument 1 to 2 and subtract argument 3 from it. Leave statement should not be used. ```asm PUSH 10 ; argument 3 PUSH 20 ; argument 2 PUSH 5 ; argument 1 CALL AddSub ``` ---"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2019-fall",
+    "year": 2019,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2019-fall/paper.md",
+    "snippet": "## Q2. (a) Write a code to evaluate the following expression using signed 32-bit integers. Do not modify any variables other than RES. Consider X = 5, Y = 2 and Z = 9. $$ RES = (X * 5) / (Y - 4) + Z / (7 \\bmod 3) $$ ---"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2019-fall",
+    "year": 2019,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2019-fall/paper.md",
+    "snippet": "## Q2. (b) What will be the value in the register against the instructions? ```asm myDouble DWORD 81234567h, 123412h, 432156h, 756304h XOR eax, eax MOV eax, WORD PTR myDouble ; EAX = 00004567h MOV al, BYTE PTR [myDouble+6] ; AL = 12h MOV ax, WORD PTR [myDouble+7] ; AL = 12h MOV eax, DWORD PTR [myDouble+3] ; EAX = 432156h MOV ax, WORD PTR [myDouble+12] ; AX = 6715 ``` ---"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2019-fall",
+    "year": 2019,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2019-fall/paper.md",
+    "snippet": "## Q3. (a) Write a procedure Sum_Rec that will take a number (N) as an argument and will calculate the sum of numbers from (N) to (0) using recursion. ---"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2019-fall",
+    "year": 2019,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2019-fall/paper.md",
+    "snippet": "## Q3. (b) Make a procedure that will take a number (N) as an argument and then display whether it is a prime number or not, use stack frame method and only directives allowed are PROC and ENDP. --- Paper Name <!-- page 2 --> # National University of Computer & Emerging Sciences Peshawar Campus --- **Program:** BS-CS **Semester:** Fall – 2019 **Time Allowed:** 1:00 hour **Course:** Computer Organization and Assembly Language **Examination:** Sessional - I **Total Marks:** 30 **Weightage:** 15 **Date:** 24-09-2019 **Instructor:** M. Tehseen --- **NOTE:** Attempt all questions. ---"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2019-fall",
+    "year": 2019,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2019-fall/paper.md",
+    "snippet": "## Q1. (a) Do as directed. 1. Comment why assembly language is more suitable to code real time systems. [1] 2. Differentiate between CISC and RISC architectures. [2] 3. In an instruction which part is always required and why. [1] 4. Calculate linear address in real address mode from segment offset pair 0F23:0189. [2] 5. What should be the size of an address bus if a memory of 16 GB has to be handled. [1] 6. How many segments of size 32 KB will be made out of 4 GB memory. [1] 7. Comments why assembly language is more suitable for complex applications like OS. [2] ---"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2019-fall",
+    "year": 2019,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2019-fall/paper.md",
+    "snippet": "## Q2. (a) Explain instruction execution cycle in detail. [5] (b) Differentiate between: 1. Address and Data bus [5] 2. Segment, Pages and Offset. ---"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2019-fall",
+    "year": 2019,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2019-fall/paper.md",
+    "snippet": "## Q3. (a) Write a complete program in protected mode to evaluate given expression, $$ 2 + 3 * 4 - (6 \\bmod 4 - 3) $$ (5) (b) Write a complete program to evaluate the following expression using SAP I Architecture and hand assemble it in 16 byte memory. $$ A - (F + 3) - (2 + 5) + C $$ (5) --- Paper Name Page 1 of"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Ms Safia Fatima"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2022-final/paper.md",
+    "snippet": "Q6. Show the values of AX, BX and Stack for all executable instructions. (CLO: 5) (Marks: 5) [org 0x100] mov ax, 2 ;100 mov bx, 1 ;103 call function1 ;106 mov ax, bx ;109 add ax, 1 ;10B sub bx, 1 ;10E shl ax, 1 ;112 pop ax ;114 mov ax, 0x4C00 ;115 int 0x21 ;118 function1: add ax, bx ;11A push 0x112 ;11C ret ;11F"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Ms Safia Fatima"
+    ],
+    "printed_header_verified": false,
+    "label": "Q7",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2022-final/paper.md",
+    "snippet": "Q7. Using the given flow chart, solve the following: (CLO: 4) (Marks: 5) ![Flowchart showing START, A=0, Q=0, Count=0, then A=A+30, then decision A<10?, then Q=Q+1 and A=A+31 if Yes, or Count=Count-1 if No, then decision Count=0?, then END if Yes, or loop back if No](assets/fig_p10_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD A[START] --> B[A ← 0] B --> C[Q ← 0] C --> D[Count ← 0] D --> E[A ← A + 30] E --> F{A < 10?} F -->|Yes| G[Q ← Q + 1] G --> H[A ← A + 31] H --> I[Count ← Count - 1] F -->|No| I I --> J{Count = 0?} J -->|Yes| K[END] J -->|No| E ``` - T"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2025-fall",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2025-fall/paper.md",
+    "snippet": "Q4: What is the value of the following after the execution of the code? a) AX register (before the interrupt value 0x4C00 is inserted in AX). b) Value at address location num3 (1-byte) and num3+1 (1-byte). Instructions: The answer must be in Hex and neatly written in a square box. ```text ORG 0x0100 MOV AX, [NUM1] MOV BL, [NUM1+1] MOV BH, [NUM2] ADD BX, AX MOV CL, [NUM2+1] MOV AX, CX ADD AX, BX MOV [NUM3], AX MOV AX, 0x4C00 INT 0x21 NUM1: DB 0x64, 0xC8, 0x96 NUM2: DW 0x0BB8, 0x0FA0 NUM3: DB 0, 0, 0, 0 ``` Important Instructions: You have to strictly organize your answer sheet as given below. M"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2025-fall",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2025-fall/paper.md",
+    "snippet": "Question 1: Page 1 of your answer sheet <!-- page 3 --> Peshawar Campus **Course:** Comp. Org. and Assembly Language (EE2003) **Date:** November 08, 2025 **Course Instructor(s):** Dr. Maqsood M. Khan | Ms. Arshi Parvez | Dr. M. Usman Abbasi **Sessional-II Exam** **Total Time (Hrs):** 1 **Total Marks:** 40 **Total Questions:** 3 --- Do not write below this line. Attempt all the questions. Please read the instructions given at the end of Page-2 carefully. **CLO 2:** Describe the working of important x86/88 assembly primitives, including arithmetic, branching, bit manipulation, addressing modes a"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2025-fall",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2025-fall/paper.md",
+    "snippet": "Question 3: Write an assembly program to find the second largest number in the array given below. array: 70, 13, 19, 89, 15, 45, 77, 60, 2, 96 [Marks:10] Important Instructions: You have to strictly organize your answer sheet as given below. Marks will be deducted if these instructions are not followed. The remaining pages maybe used for the rough work."
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2025-fall",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2025-fall/paper.md",
+    "snippet": "Question 1: Pages 2-3 of your answer sheet"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2025-fall",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2025-fall/paper.md",
+    "snippet": "Question 2: Pages 4-5 of your answer sheet"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2025-fall",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2025-fall/paper.md",
+    "snippet": "Question 3: Page 6 of your answer sheet Fall 2025 Department of CS/SE/AI"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2026-fall/paper.md",
+    "snippet": "Question 1: Page 2 & 3 of your answer sheet"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2026-fall/paper.md",
+    "snippet": "Question 2: Page 4 & 5 of your answer sheet"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2026-fall/paper.md",
+    "snippet": "Question 3: Page 6 of your answer sheet"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2026-fall/paper.md",
+    "snippet": "Question 4: Page 7 of your answer sheet Fall 2026 Department of CS/SE/AI <!-- page 4 --> National University of Computer and Information Technology Peshawar Campus **Comp. Org. and Assembly Language (EE2003)** **Sessional-II Exam** Date: 31st Oct 2026 Course Instructor(s) Dr. Maqsood M. Khan | Engr. M Usman Malik | Dr. M. Usman Abbasi Total Time (Hrs): 1 Total Marks: 30 Total Questions: 4 Do not write below this line. Attempt all the questions. Please read the instructions given at the end of Page-2 carefully. --- **CLO 3: Apply the knowledge of Intel x86/88 architecture to develop moderately "
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/2026-fall/paper.md",
+    "snippet": "Q3: [10 Marks] An examination system stores the marks of 12 students in memory. The system must analyze the results and determine: - The highest mark. - The number of students who passed. - The number of students who failed. Requirements: A student passes when the mark is 50 or higher. Marks of students: 14,53,82,27,10,65,51,73,92,20. Use AL to store highest marks. Use BL to store the total number of passing students. Use DL to store the total number of failed students. Fall 2026 Department of Computer Science"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/final/paper.md",
+    "snippet": "Q3. Write a C++ program to implement a payment system. Create an abstract class PaymentMethod with a pure virtual function processPayment(float amount). Then create three derived classes CreditCardPayment, PayPalPayment and BankTransferPayment. Each class should override the processPayment() function. 1. CreditCardPayment deducts 2% service fee from the amount 2. PayPalPayment deducts 5% service fee from the amount 3. BankTransferPayment deducts 1% service fee from the amount. In the main function, allow the user to select a payment method and enter an amount. Ensure that the withdrawal amount"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/final/paper.md",
+    "snippet": "## Q1. (A) Write a program that will take 20 numbers in an array at run time and calculate the sum of odd numbers. Use indexed operand with index scaling method to access the elements of array. [6] (B) Considering the following sequence of statements write down the status of zero, carry, sign and overflow flags. [4] ```text MOV ax, 00FFh ADD al, 1 ADD ah, 1 MOV al, -127 SUB al, 2 NEG al ``` ---"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/final/paper.md",
+    "snippet": "## Q2. (A) What will be the output of the following code? [4] ```text .data buffer BYTE 32 DUP(0), 0 .code MOV ecx, 0 MOV esi, OFFSET buffer L1: SHL eax, 1 MOV BYTE PTR [esi], '0' JNC L2 L2: MOV BYTE PTR [esi], '1' INC esi INC ecx CMP ecx, 32 JBE L1 ``` (B) Translate the following C++ code in assembly without using any directive. [6] ```cpp void main(void){ int array[4][5]; int r, c; for(r=0; r<4; r++) for(c=0; c<5; c++){ cout<<\"Enter Number: \"; cin>>array[r][c]; } } ``` ---"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/final/paper.md",
+    "snippet": "## Q3. (A) Calculate the sum of first ten integers, with the help of recursion. Using stack frame method. [5] (B) Make a structure student to store the age, gender name (up to 10 characters) and address (up to 10 characters) of a student. Write a function that will take input in passed object at run time, object should be passed by reference. [5]"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/sessional-1/paper.md",
+    "snippet": "## Q1. **(a)** Describe the different stages of instruction execution cycle in detail. [5] **(b)** Write a complete program to evaluate the following expression using SAP 1 Architecture and hand assemble it in binary form in 16 byte memory. Considering data segment is starting at offset 0Ah. $$ 10 - (2 + 3) - (4 + 5) + 11 $$ [5] ---"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/sessional-1/paper.md",
+    "snippet": "## Q2. **(a)** Do as directed. 1. Comment how assembly language is more suitable for real time systems. [1] 2. Differentiate between Debugger and Assembler. [2] 3. Comment why IP register is a specific purpose register. [1] 4. In an instruction which part is always required and why. [1] 5. Calculate linear address from the given segment offset pair 0F10: 0189. [1] 6. What should be the size of an address bus if a memory of 12 GB is to be handle. [1] 7. How many segments of size 128 KB will be made out of 4 GB memory. [1] 8. Comments why assembly language is more suitable for complex applicatio"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/sessional-1/paper.md",
+    "snippet": "## Q3. **(a)** Write down the effect of each instruction on the flags mentioned against them. | Instruction | SF= | ZF= | CF= | OF= | |--------------------|-----|-----|-----|-----| | mov ax, 00FFh | | | | | | add al, 1 | | | | | | sub al, 1 | | | | | | add al, 1 | | | | | | mov bh, 6Ch | | | | | | add bh, 95h | | | | | | mov al, -128 | | | | | | neg al | | | | | [5] **(b)** Identify the errors in the given code and write reason of the error. ```text .data source BYTE \"This is the source string\", 0 target WORD 10 DUP(0) .code mov al, [source + 1] add al, [target + 0] mov cs, [target + 1] sub ax"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/sessional-1/paper.md",
+    "snippet": "## Q1. (a) Do as directed. 1. Comment why assembly language is more suitable to code real time systems. [1] 2. Differentiate between CISC and RISC architectures. [2] 3. In an instruction which part is always required and why. [1] 4. Calculate linear address in real address mode from segment offset pair 0F23:0189. [2] 5. What should be the size of an address bus if a memory of 16 GB has to be handled. [1] 6. How many segments of size 32 KB will be made out of 4 GB memory. [1] 7. Comment why assembly language is more suitable for complex applications like OS. [2] ---"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/sessional-1/paper.md",
+    "snippet": "## Q2. (a) Explain instruction execution cycle in detail. [5] (b) Differentiate between: 1. Address and Data bus. [5] 2. Segment, Pages and Offset. ---"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/sessional-1/paper.md",
+    "snippet": "## Q3. (a) Write a complete program in protected mode to evaluate given expression, $$ 2 + 3 * 4 - (6 \\bmod 4 - 3) $$ (5) (b) Write a complete program to evaluate the following expression using SAP I Architecture and hand assemble it in 16 byte memory. $$ A - (F + 3) - (2 + 5) + C $$ (5) --- Paper Name Page 1 of <!-- page 3 --> # National University of Computer & Emerging Sciences Peshawar Campus Program: Semester: Fall-2021 Time Allowed: 1 hour Course: EE2003 Computer Organization & Assembly Language Roll No Examination: Sessional-I Total Marks: 50 Weightage: 15 Date: October 23rd, 2021 Instr"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/sessional-1/paper.md",
+    "snippet": "Question 3: a. Consider the following data 5, 10, 8, 6, 11, 20. Use a loop to iterate over all the data and if the values are less than 12 then add the values in the variable named “less” else add the values in the variable named “greater”. You are required to write assembly language code for this. [Marks: 10] ```text jmp start data: dw 5, 10, 8, 6, 11, 20 greater: dw 0 less: dw 0 [org 0x100] start: mov ax, [data] mov dx, 12 cmp ax, dx jbe greater add cx, ax greater: add bx, ax mov ax, 0x4C00 int 0x21 ``` <!-- page 7 --> b. Convert the following code in assembly language ```text a=0 b=200 c=30"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "sessional-1-total-questi",
+    "year": 2026,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. Hamad Ahmad"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/sessional-1-total-questi/paper.md",
+    "snippet": "### Q1: [10 Marks] A university is developing a program to store and process students' marks. The programmer declares variables of different sizes to store marks, student counts, and total records. Write a complete assembly language program that performs the following operations. 1. Declare a variable `marks` of type BYTE and initialize it to 85. 2. Declare a variable `totalMarks` of type WORD and initialize it to 450. 3. Declare a variable `studentCount` of type DWORD and initialize it to 1200. 4. Load `marks` into any register. 5. Load `totalMarks` into another register. 6. Load `studentCoun"
+  },
+  {
+    "course": "EE2003",
+    "paper_slug": "sessional-1-total-questi",
+    "year": 2026,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. Hamad Ahmad"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/EE2003-computer-organization-and-assembly-language/papers/sessional-1-total-questi/paper.md",
+    "snippet": "### Q2: [10 Marks] A security device stores 8 data values in consecutive memory locations. Due to a transmission requirement, the device must rearrange the data so that the last value becomes the first, the second-last becomes the second, and so on. The values: 12, 45, 7, 23, 81, 9, 34, 60 should become: 60, 34, 9, 81, 23, 7, 45, 12 --- Fall 2026 Department of Computer Science"
   }
 ]

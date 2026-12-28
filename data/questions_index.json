@@ -20551,6 +20551,20 @@
   },
   {
     "course": "MT2005",
+    "paper_slug": "2013-fall-sessional-2-mubashir-qayyum",
+    "year": 2013,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Mubashir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT2005-probability-and-statistics/papers/2013-fall-sessional-2-mubashir-qayyum/paper.md",
+    "snippet": "## Q1. **(a)** The number of persons online per day to NUCES site are given below: 193 240 217 283 268 212 251 263 275 208 230 288 259 225 252 236 243 247 280 234 250 236 277 218 245 268 231 269 224 259 258 251 255 228 202 245 246 271 249 255 265 235 243 219 255 245 258 257 254 284 Convert the data given above into a frequency table with 8 classes, beginning with 190. **(b)** Draw a histogram for the distribution of earnings ($) given below: | Earnings | 180-184 | 185-190 | 190-196 | 196-200 | 200-209 | 209-215 | 215-220 | |--------------|---------|---------|---------|---------|---------|-----"
+  },
+  {
+    "course": "MT2005",
     "paper_slug": "2016-final",
     "year": 2016,
     "semester": "Spring",
@@ -20618,6 +20632,76 @@
     "label": "Q.6",
     "path": "courses/MT2005-probability-and-statistics/papers/2016-final/paper.md",
     "snippet": "## Q.6 (Marks 6) Let we Monitor three phone calls and observe whether each one is a voice call or data call. The random variable N is the number of voice calls. Assume N has PMF --- **Probability and Random Processes**"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2016-sessional-2",
+    "year": 2016,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Musharir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT2005-probability-and-statistics/papers/2016-sessional-2/paper.md",
+    "snippet": "## Q1. In an experiment, $A$, $B$, $C$ and $D$ are events with probabilities $P(A) = \\frac{1}{4}$, $P(B) = \\frac{1}{6}$, $P(C) = \\frac{5}{8}$ and $P(D) = \\frac{3}{8}$. Furthermore, $A$ and $B$ are disjoint while $C$ and $D$ are independent. Answer the following questions with mathematical reasons: (i) What is $P(A \\cap B)$ (ii) What is $P(A \\cup B)$ (iii) What is $P(A \\cap B^c)$ (iv) What is $P(A \\cup B^c)$ (v) Are $A$ and $B$ independent (vi) What is $P(C \\cup D)$ (vii) What is $P(C|D)$ (viii) What is $P(C^c \\cap D^c)$ **Hint:** Use (i) Definitions of disjoint events and independent events (i"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2016-sessional-2",
+    "year": 2016,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Musharir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT2005-probability-and-statistics/papers/2016-sessional-2/paper.md",
+    "snippet": "## Q2. A company has a model of telephone usage. It classifies all calls as either long ($L$), if they last more than three minutes, or brief ($B$). It also observes whether calls carry voice ($V$), data ($D$) or fax ($F$). This model implies an experiment in which the procedure is to monitor a call. The observations consist of the nature of the call, $V, D$, or $F$, and the length, $L$ or $B$. The sample space has six outcomes $S = \\{LV, BV, LD, BD, LF, BF\\}$. The probabilities can be represented in the table in which the rows and columns are labeled by events and a table entry represents the"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2016-sessional-2",
+    "year": 2016,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Musharir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT2005-probability-and-statistics/papers/2016-sessional-2/paper.md",
+    "snippet": "## Q3. The discharges of a capacitor through a resistance give the following results: | $t$ (Seconds) | 0.5 | 0.8 | 1.4 | 2.0 | |---------------|-------|-------|-------|-------| | $v$ (volts) | 9.1 | 8.5 | 7.5 | 6.7 | Fit the curve $v = ae^{bt}$ by method of least square. Also estimate $v$ when $t = 3$. --- **Probability and Statistics MT 206**"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2016-spring-sessional-2-mubashir-qayyum",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Mushabir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT2005-probability-and-statistics/papers/2016-spring-sessional-2-mubashir-qayyum/paper.md",
+    "snippet": "## Q1. **(a)** If $P(E) = 0.9$ and $P(F) = 0.8$, show that $P(EF) \\geq 0.7$. In general, show that $P(EF) \\geq P(E) + P(F) - 1$. This is known as Bonferroni’s inequality. **Points (5)** **(b)** Monitor three consecutive phone calls going through a telephone switching office. Classify each one as a voice call ($v$), if someone is speaking; or a data call ($d$) if the call is carrying a modem or fax signal. Your observation is a sequence of three letters (each one is either $v$ or $d$). For example, three voice calls corresponds to $vvv$. The outcomes $vvv$ and $ddd$ have probability 0.2 while t"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2016-spring-sessional-2-mubashir-qayyum",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Mushabir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT2005-probability-and-statistics/papers/2016-spring-sessional-2-mubashir-qayyum/paper.md",
+    "snippet": "## Q2. **(a)** Computer programs are classified by the length of the source code and by the execution time. Programs with more than 150 lines in the source code are big ($B$), programs with $\\leq 150$ lines are little ($L$). Fast programs ($F$) run in less than 0.1 seconds. Slow programs ($S$) require at least 0.1 seconds. Monitor a program executed by a computer. Observe the length of the source code and the run time. The probability model for this experiment contains the following information: $P[LF] = 0.5$, $P[BF] = 0.2$ and $P[BS] = 0.2$ Calculate the following probabilities: (i) $P[S]$ (i"
   },
   {
     "course": "MT2005",
@@ -20719,6 +20803,132 @@
   },
   {
     "course": "MT2005",
+    "paper_slug": "2019-fall-sessional-1-mushabir-qayyum",
+    "year": 2019,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mushabir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT2005-probability-and-statistics/papers/2019-fall-sessional-1-mushabir-qayyum/paper.md",
+    "snippet": "## Q1 **(a)** Use definitions of Arithmetic Mean (AM) and Geometric Mean (GM) to show that there are no real numbers $a$ and $b$ such that their geometric mean is 10 and arithmetic mean is 8. **Points (5)** **(b)** An instructor in a large class gave an exam to 1,386 students. The lowest grade was a 41. The mean was 78 and the median was 80. The standard deviation was 11.93. The interquartile range (IQR) was 16.5. The max was 100. How many students scored above the 92nd percentile? **Points (5)** **(c)** You have been analyzing a dataset of the salaries of 367 municipal employees for the town "
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2019-fall-sessional-1-mushabir-qayyum",
+    "year": 2019,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mushabir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT2005-probability-and-statistics/papers/2019-fall-sessional-1-mushabir-qayyum/paper.md",
+    "snippet": "## Q2 **(a)** A manufacturer of television tubes has two types of tubes A and B. The tubes have respective mean life-time $\\bar{x}_A = 1495$ hours and $\\bar{x}_B = 1895$ hours, and standard deviations $S_A = 280$ hours and $S_B = 310$ hours. Which tube has the greater (i) absolute dispersion, (ii) relative dispersion? Justify your answer. **Points (5)** **(b)** What can you say of the skewness in each of the following cases? Justify your answer. (i) The median is 48.21 while the two quartiles are 37.15 and 61.27. (ii) Mean = 1403 and Mode = 1487 (iii) Mean = 1208, Median = 1208 and Mode = 1208"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2019-fall-sessional-1-mushabir-qayyum",
+    "year": 2019,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mushabir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT2005-probability-and-statistics/papers/2019-fall-sessional-1-mushabir-qayyum/paper.md",
+    "snippet": "## Q3 Given that $n = 8$, $\\sum X = 16$, $\\sum X^2 = 204$, $\\sum X^3 = 582$, $\\sum \\log Y = 23$, $\\sum X \\log Y = 104$. Fit a suitable curve by method of least square. **Points (10)** --- *Good Luck* 😊 --- Probability and Statistics MT 206"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2025-fall",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT2005-probability-and-statistics/papers/2025-fall/paper.md",
+    "snippet": "Q1. FAST-NUCES, Peshawar campus has 10 classrooms, 6 time slots per day, and a 5-day week. Each classroom holds 40 students, and the total number of students is 800. (a) How many teaching slots are available: (i) in one day? (ii) in a 5-day week? (b) How many student-seats are available: (i) during one slot (all classrooms simultaneously)? (ii) in one day (all slots)? (c) We must schedule 10 distinct courses in one day (no clashes, one course per slot). How many ways can we assign the 10 courses to the available slots? (d) A course must be taught twice per week (two different weekly slots, no "
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2025-fall",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT2005-probability-and-statistics/papers/2025-fall/paper.md",
+    "snippet": "Q2. A sample space consists of three sample points with associated probabilities given by $2p$, $p^2$ and $4p - 1$. Find the value of $p$?"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2025-fall",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT2005-probability-and-statistics/papers/2025-fall/paper.md",
+    "snippet": "Q3. In a graduating class of 100 software engineering students, 42 studied Artificial Intelligence (AI), 68 studied Cybersecurity, 54 studied Web Development, 22 studied both AI and Web Development, 25 studied both AI and Cybersecurity, 7 studied Web Development only (neither AI nor Cybersecurity), 10 studied all three fields, and 8 did not study any of the three. Random select a student from the class and find the probabilities of the following events (a) A person enrolled in Cybersecurity studied all three fields. (b) A person not taking Cybersecurity studied both AI and Web Development. CLO"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2025-fall",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT2005-probability-and-statistics/papers/2025-fall/paper.md",
+    "snippet": "Q4. The marks (out of 100) of seven students in a software engineering exam are: 50, 72, 75, 74, 80, 81, 99 (a) Find the mean, median and standard deviation. How do extreme values affect them? (b) Compute IQR and Identify outliers using the IQR method. (c) Identify outliers using the z-score method ($|z| > 2$). (d) Compare the IQR and z-score methods. Which method is more reliable for this dataset and why? Discuss in terms of sensitivity to extreme values and robustness to skewed data. <!-- page 3 --> National University of Computer & Emerging Sciences Peshawar Campus Probability and Statistic"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2025-fall",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT2005-probability-and-statistics/papers/2025-fall/paper.md",
+    "snippet": "Q1. A student dormitory in a college consists of the following groups: (a) 30% are freshmen of whom 10% own a car. (b) 40% are sophomores of whom 20% own a car. (c) 20% are juniors of whom 40% own a car. (d) 10% are seniors of whom 60% own a car. A student is selected at random from the dormitory. Find the probability that the selected student owns a car. If the student owns a car, find the probability that the student is a junior. CLO #3: Transform given information to PMFs, PDFs and CDFs and express probability of events from statistical data."
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2025-fall",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT2005-probability-and-statistics/papers/2025-fall/paper.md",
+    "snippet": "Q2. An investment firm offers its customers municipal bonds that mature after varying numbers of years. Given that the cumulative distribution function of $T$, the number of years to maturity for a randomly selected bond is <!-- page 4 --> $$ F(t) = \\begin{cases} 0, & t < 1, \\\\ \\frac{1}{4}, & 1 \\leq t < 3, \\\\ \\frac{1}{2}, & 3 \\leq t < 5, \\\\ \\frac{3}{4}, & 5 \\leq t < 7, \\\\ 1, & t \\geq 7. \\end{cases} $$ Compute (a) $P(T = 5)$ (b) $P(T > 3)$ (c) $P(T \\leq 5 \\mid T \\geq 2)$. --- **Q3.** A privately owned business operates both a drive-in facility and a walk-in facility. On a randomly selected day,"
+  },
+  {
+    "course": "MT2005",
     "paper_slug": "2025-fall-final-shams-ul-arifeen",
     "year": 2025,
     "semester": "Fall",
@@ -20800,6 +21010,230 @@
     "label": "Q2",
     "path": "courses/MT2005-probability-and-statistics/papers/fall-final-mubashir-qayyum/paper.md",
     "snippet": "## Q2. ### (a) In the circuit, given below, the switches open and close independently and randomly. The probability that the particular switch is closed is \"p\" which is same for all switches. Find the probability of finding closed path from 1 to 2. **Points (10)** ![Circuit diagram with switches A1 to A7, labeled points 1 and 2, and connections showing parallel and series arrangements](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph LR A1 --> B B --> C C --> D D --> E E --> F F --> G G --> H H --> I I --> J J --> K K --> L L --> M M --> N N --> O"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT2005-probability-and-statistics/papers/legacy-unsorted/paper.md",
+    "snippet": "Q3. (a) The number of data base queries processed by a computer in any 10 second interval is Poisson random variable $X$ with $\\mu = 3$ queries. What is the probability that at least two queries will be processed in a 2 second interval? Hint: Use $\\mu = \\lambda t$ in Poisson random variable. Points (5) (b) A continuous r.v $X$ has the CDF as follows: $$ F_X(x) = \\begin{cases} 0, & x < 0 \\\\ \\frac{2x^2}{3}, & 0 \\le x \\le 1 \\\\ -\\frac{2}{3} + \\frac{2}{3}\\left(3x - \\frac{x^2}{2}\\right), & 1 < x \\le 2 \\\\ 1, & x > 2 \\end{cases} $$ Find (i) $f_X(x)$ (ii) $P(X < 1.5)$ Points (5) (c) Find the characteri"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT2005-probability-and-statistics/papers/legacy-unsorted/paper.md",
+    "snippet": "Q4. (a) The duration of long distance telephone calls is found to be exponentially distributed with mean of 3 minutes. What is the probability that a call will last in more than 5 minutes? Hint: Use $E(X) = \\frac{1}{\\lambda}$, also use the pdf of exponential r.v $X$ Points (5) (b) What is the expectation of the number of failures preceding the first success in an infinite series of independent trials with constant probability of success? Hint: Use definition of expectation for discrete random variable. Points (5) (c) A random variable $X$ is of continuous type with pdf $$ f(x) = \\begin{cases} "
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT2005-probability-and-statistics/papers/legacy-unsorted/paper.md",
+    "snippet": "Q5. Test two integrated circuits one after another. On each test, the possible outcomes are \"a\" (acceptable) and \"r\" (reject). Assume that all circuits are acceptable with probability 0.6 and that the outcomes of successive tests are independent. Count the number of acceptable circuits $X$, and count the number of tests before observing first reject $Y$. Draw tree diagram for the experiment and find the following: (i) Joint PMF of $X$ and $Y$ (ii) $Cov(X,Y)$ (iii) Coefficient of correlation $\\rho_{X,Y}$ Points (20) Probability and Statistics MT 206 <!-- page 2 -->"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT2005-probability-and-statistics/papers/legacy-unsorted/paper.md",
+    "snippet": "Q4. (a) Let $ Y = a \\cos(\\omega t + X) $ where $ a, \\omega, t $ are constants, and $ X $ is a uniform random variable in the interval $ (0, 2\\pi) $. The random variable $ Y $ results from sampling the amplitude of a sinusoid with random phase $ X $. Find $ E\\left[Y^2\\right] $. Points (5) (b) Find the characteristic function $ \\phi_X(t) $ of exponential random variable having following PDF $$ f_X(x) = \\begin{cases} \\lambda e^{-\\lambda x} & x \\ge 0 \\\\ 0 & \\text{Elsewhere} \\end{cases} $$ Also find Mean and Variance using characteristic function. Points (10) (c) Test two integrated circuits one af"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT2005-probability-and-statistics/papers/legacy-unsorted/paper.md",
+    "snippet": "Q5. (a) The number of persons online per day to NUCES site are given below: Points (10) 193 240 217 283 268 212 251 263 275 208 230 288 259 225 252 236 243 247 280 234 250 236 277 218 245 268 231 269 224 259 258 231 255 228 202 245 246 271 249 255 265 235 243 219 255 245 238 257 254 284 Calculate the following: (i) Trimmed and Winsorized Mean of the above data. (ii) Bowley’s coefficient of skewness. Note: Standard trimming and winsorization is needed to obtain required results. (b) The weights (in KGs) of the 120 male students at a university are given in the following frequency table: | Weigh"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT2005-probability-and-statistics/papers/legacy-unsorted/paper.md",
+    "snippet": "Q3. (a) An internet router can send packets via route 1 or route 2. The packet delays on each route are independent $\\exp(\\lambda)$ random variables, and so the difference in delay between route 1 and route 2, denoted by $X$, has a laplacian ($\\lambda$) density. Find $P(-3 \\le X \\le -2 \\text{ or } 0 \\le X \\le 3)$. Note: The PDF of Laplacian random variable is $f_X(x) = \\frac{\\lambda}{2} e^{-\\lambda |x|}, \\quad -\\infty < x < \\infty$ Points (10) (b) Let $N$ be the number of times a computer polls a terminal until the terminal has a message ready for transmission. If we suppose that the terminal "
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT2005-probability-and-statistics/papers/legacy-unsorted/paper.md",
+    "snippet": "Q4. (a) Let $X$ have zero mean and unit variance, and put $Y = 3X$. Find the following: (i) Correlation between $X$ and $Y$, i.e. $E(XY)$ (ii) Covariance $\\text{Cov}(X,Y) = \\sigma_{XY}$ (iii) Coefficient of correlation $\\rho_{XY}$ Points (15) (b) Test two integrated circuits one after another. On each test, the possible outcomes are “a” (acceptable) and “r” (reject). Assume that all circuits are acceptable with probability 0.75 and that the outcomes of successive tests are independent. Count the number of acceptable circuits $X$, and count the number of tests before observing first reject $Y$."
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "quiz",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Quiz",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 7",
+    "path": "courses/MT2005-probability-and-statistics/papers/quiz/paper.md",
+    "snippet": "Q 7. (Marks 6) a. A frog hops about on 7 lily pads (Fig. 2a). The number next to arrows show the probabilities with which, at the next jump, it jumps to a neighboring lily pad (and when out-going probabilities sum to less than 1 he stays where he is with the remaining probability). Write the transition Matrix. ![Diagram of 7 lily pads with transition probabilities](assets/fig_p02_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD A[1] -->|1| B[2] A -->|1/2| C[3] B -->|1/2| B B -->|1/2| C C -->|1/2| C C -->|1/4| D[4] D -->|1/2| D D -->|1/4| E[5] D -->|1| F[6] E "
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "quiz",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Quiz",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT2005-probability-and-statistics/papers/quiz/paper.md",
+    "snippet": "Q3. (a) The number of data base queries processed by a computer in any 10 second interval is Poisson random variable $X$ with $\\mu = 5$ queries. What is the probability that at least two queries will be processed in a 2 second interval? Hint: Use $\\mu = \\lambda t$ in Poisson random variable. Points (5) (b) A continuous r.v $X$ has the CDF as follows: $$ F_X(x) = \\begin{cases} 0; & x < 0 \\\\ \\frac{2x^2}{5}; & 0 < x \\le 1 \\\\ -\\frac{3}{5} + \\frac{2}{5}\\left(3x - \\frac{x^2}{2}\\right); & 1 < x \\le 2 \\\\ 1; & x > 2 \\end{cases} $$ Find (i) $f_X(x)$ (ii) $P(|X| < 1.5)$ Points (5) (c) Find the characteri"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "quiz",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Quiz",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT2005-probability-and-statistics/papers/quiz/paper.md",
+    "snippet": "Q4. (a) The duration of long distance telephone calls is found to be exponentially distributed with mean of 3 minutes. What is the probability that a call will last in more than 5 minutes? Hint: Use $E(X) = \\frac{1}{\\lambda}$, also use the pdf of exponential r.v $X$ Points (5) (b) What is the expectation of the number of failures preceding the first success in an infinite series of independent trials with constant probability of success? Hint: Use definition of expectation for discrete random variable. Points (5) (c) A random variable $X$ is of continuous type with pdf $$ f(x) = \\begin{cases} "
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "quiz",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Quiz",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT2005-probability-and-statistics/papers/quiz/paper.md",
+    "snippet": "Q5. Test two integrated circuits one after another. On each test, the possible outcomes are \"a\" (acceptable) and \"r\" (reject). Assume that all circuits are acceptable with probability 0.6 and that the outcomes of successive tests are independent. Count the number of acceptable circuits $X$, and count the number of tests before observing first reject $Y$. Draw tree diagram for the experiment and find the following: (i) Joint PMF of $X$ and $Y$. (ii) $Cov(X,Y)$. (iii) Coefficient of correlation $\\rho_{X,Y}$. Points (20) Probability and Statistics MT 206"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "sessional-2",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT2005-probability-and-statistics/papers/sessional-2/paper.md",
+    "snippet": "## Q2. **(a)** 50 machines are connected to a server holding a piece of data. Each machine is independent and on any given day each machine has probability 0.015 of requesting the piece of data. Also suppose that a machine will request the piece of data no more than once per day. Let $X$ be the number of machines requesting the piece of data on a given day. Find $P[X > 3]$. **Points (5)** **(b)** In an experiment, $A$, $B$, $C$ and $D$ are events with probabilities $P(A) = \\frac{1}{4}$, $P(B) = \\frac{1}{8}$, $P(C) = \\frac{5}{8}$ and $P(D) = \\frac{3}{8}$. Furthermore, $A$ and $B$ are disjoint w"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "sessional-2",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT2005-probability-and-statistics/papers/sessional-2/paper.md",
+    "snippet": "## Q1. **(a)** Monitor three consecutive phone calls going through a telephone switching office. Classify each one as a voice call ($v$), if someone is speaking; or a data call ($d$) if the call is carrying a modem or fax signal. Your observation is a sequence of three letters (each one is either $v$ or $d$). The outcomes $vvv$ and $ddd$ have probability 0.05 while the other outcomes $vvd$, $vdv$, $vdd$, $dvv$, $dvd$ and $ddv$ each have probability 0.15. Count the number of voice calls $N_v$ in the three calls you have observed. Consider the four events $N_v = 0$, $N_v = 1$, $N_v = 2$, $N_v = "
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "sessional-2",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT2005-probability-and-statistics/papers/sessional-2/paper.md",
+    "snippet": "## Q1. Computer programs are classified by the length of the source code and by the execution time. Programs with more than 300 lines in the source code are big ($B$), programs with $\\leq 300$ lines are little ($L$). Fast programs ($F$) run in less than 0.5 seconds. Slow programs ($S$) require at least 0.5 seconds. Monitor a program executed by a computer. Observe the length of the source code and the run time. The probability model for this experiment contains the following information: $$ P[LF] = 0.5, \\quad P[BF] = 0.2, \\quad P[BS] = 0.2 $$ Calculate the following probabilities: (i) $P[L]$ ("
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "sessional-2",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT2005-probability-and-statistics/papers/sessional-2/paper.md",
+    "snippet": "## Q2. **(a)** Out of the students in a class, 60% are geniuses, 70% love chocolate, and 40% fall into both categories. Determine the probability that a randomly selected student is neither a genius nor a chocolate lover. **Points (5)** **(b)** If an aircraft is present in a certain area, a radar detects it and generates an alarm signal with probability 0.99. If an aircraft is not present, the radar generates a (false) alarm with probability 0.10. We assume that an aircraft is present with probability 0.05. What is the probability of no aircraft presence and a false alarm? What is the probabil"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "sessional-2",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT2005-probability-and-statistics/papers/sessional-2/paper.md",
+    "snippet": "## Q3. **(a)** Is it possible for $A$ and $B$ to be independent events yet satisfy $A = B$? Show your argument mathematically using definition of independent events. **Points (5)** **(b)** 50 machines are connected to a server holding a piece of data. Each machine is independent and on any given day each machine has probability 0.015 of requesting the piece of data. Also suppose that a machine will request the piece of data no more than once per day. Let $X$ be the number of machines requesting the piece of data on a given day. Find $P[X > 2]$. **Hint:** Think over the situation and use one of"
   },
   {
     "course": "MT3001",

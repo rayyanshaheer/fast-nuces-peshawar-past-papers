@@ -1,8 +1,8 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
   "course_count": 76,
-  "total_papers": 655,
-  "total_indexed_questions": 1624,
+  "total_papers": 666,
+  "total_indexed_questions": 1655,
   "courses": [
     {
       "course_slug": "AF1001-fundamentals-of-accounting",
@@ -12813,9 +12813,32 @@
     },
     {
       "course_slug": "MT2005-probability-and-statistics",
-      "paper_count": 10,
+      "paper_count": 21,
       "verified_count": 0,
       "papers": [
+        {
+          "course": "MT2005",
+          "title": "Probability And Statistics",
+          "campus": "Peshawar",
+          "slug": "2013-fall-sessional-2-mubashir-qayyum",
+          "year": 2013,
+          "semester": "Fall",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Mubashir Qayyum"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/2013-fall-sessional-2-mubashir-qayyum",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/MT2005-probability-and-statistics/papers/2013-fall-sessional-2-mubashir-qayyum/paper.md",
+          "paper_pdf": "courses/MT2005-probability-and-statistics/papers/2013-fall-sessional-2-mubashir-qayyum/paper.pdf",
+          "paper_tex": null
+        },
         {
           "course": "MT2005",
           "title": "Probability And Statistics",
@@ -12867,6 +12890,52 @@
           "course": "MT2005",
           "title": "Probability And Statistics",
           "campus": "Peshawar",
+          "slug": "2016-sessional-2",
+          "year": 2016,
+          "semester": "Fall",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Musharir Qayyum"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/2016-sessional-2",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/MT2005-probability-and-statistics/papers/2016-sessional-2/paper.md",
+          "paper_pdf": "courses/MT2005-probability-and-statistics/papers/2016-sessional-2/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "MT2005",
+          "title": "Probability And Statistics",
+          "campus": "Peshawar",
+          "slug": "2016-spring-sessional-2-mubashir-qayyum",
+          "year": 2016,
+          "semester": "Spring",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Mushabir Qayyum"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/2016-spring-sessional-2-mubashir-qayyum",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/MT2005-probability-and-statistics/papers/2016-spring-sessional-2-mubashir-qayyum/paper.md",
+          "paper_pdf": "courses/MT2005-probability-and-statistics/papers/2016-spring-sessional-2-mubashir-qayyum/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "MT2005",
+          "title": "Probability And Statistics",
+          "campus": "Peshawar",
           "slug": "2017-fall-final-mubashir-qayyum",
           "source_scan_slug": "final",
           "year": 2017,
@@ -12909,6 +12978,30 @@
           "page_hashes_count": 1,
           "paper_md": "courses/MT2005-probability-and-statistics/papers/2019-fall-final-mubashir-qayyum/paper.md",
           "paper_pdf": "courses/MT2005-probability-and-statistics/papers/2019-fall-final-mubashir-qayyum/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "MT2005",
+          "title": "Probability And Statistics",
+          "campus": "Peshawar",
+          "slug": "2019-fall-sessional-1-mushabir-qayyum",
+          "source_scan_slug": "sessional-1",
+          "year": 2019,
+          "semester": "Fall",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Mushabir Qayyum"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/sessional-1",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/MT2005-probability-and-statistics/papers/2019-fall-sessional-1-mushabir-qayyum/paper.md",
+          "paper_pdf": "courses/MT2005-probability-and-statistics/papers/2019-fall-sessional-1-mushabir-qayyum/paper.pdf",
           "paper_tex": null
         },
         {
@@ -12984,6 +13077,29 @@
           "course": "MT2005",
           "title": "Probability And Statistics",
           "campus": "Peshawar",
+          "slug": "2022-sessional-2",
+          "year": 2022,
+          "semester": "Spring",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Osama Sohrab & Askar Ali"
+          ],
+          "total_marks": 40,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/2022-sessional-2",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/MT2005-probability-and-statistics/papers/2022-sessional-2/paper.md",
+          "paper_pdf": "courses/MT2005-probability-and-statistics/papers/2022-sessional-2/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "MT2005",
+          "title": "Probability And Statistics",
+          "campus": "Peshawar",
           "slug": "2022-spring-final-osama-sohrab-askar-ali",
           "source_scan_slug": "2022-spring-final",
           "year": 2022,
@@ -13002,6 +13118,53 @@
           "page_hashes_count": 1,
           "paper_md": "courses/MT2005-probability-and-statistics/papers/2022-spring-final-osama-sohrab-askar-ali/paper.md",
           "paper_pdf": "courses/MT2005-probability-and-statistics/papers/2022-spring-final-osama-sohrab-askar-ali/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "MT2005",
+          "title": "Probability And Statistics",
+          "campus": "Peshawar",
+          "slug": "2023-fall-final-askar-ali",
+          "source_scan_slug": 2023,
+          "year": 2023,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Dr. Askar Ali"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/2023",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/MT2005-probability-and-statistics/papers/2023-fall-final-askar-ali/paper.md",
+          "paper_pdf": "courses/MT2005-probability-and-statistics/papers/2023-fall-final-askar-ali/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "MT2005",
+          "title": "Probability And Statistics",
+          "campus": "Peshawar",
+          "slug": "2025-fall",
+          "year": 2025,
+          "semester": "Fall",
+          "exam": "Unknown",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 4,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/2025-fall",
+          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
+          "status": "vlm",
+          "page_hashes_count": 4,
+          "paper_md": "courses/MT2005-probability-and-statistics/papers/2025-fall/paper.md",
+          "paper_pdf": "courses/MT2005-probability-and-statistics/papers/2025-fall/paper.pdf",
           "paper_tex": null
         },
         {
@@ -13049,6 +13212,98 @@
           "page_hashes_count": 1,
           "paper_md": "courses/MT2005-probability-and-statistics/papers/fall-final-mubashir-qayyum/paper.md",
           "paper_pdf": "courses/MT2005-probability-and-statistics/papers/fall-final-mubashir-qayyum/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "MT2005",
+          "title": "Probability And Statistics",
+          "campus": "Peshawar",
+          "slug": "fall-sessional-2-mabashir-qeyywan",
+          "year": null,
+          "semester": "Fall",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Mubashir Qayyum"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/fall-sessional-2-mabashir-qeyywan",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/MT2005-probability-and-statistics/papers/fall-sessional-2-mabashir-qeyywan/paper.md",
+          "paper_pdf": "courses/MT2005-probability-and-statistics/papers/fall-sessional-2-mabashir-qeyywan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "MT2005",
+          "title": "Probability And Statistics",
+          "campus": "Peshawar",
+          "slug": "legacy-unsorted",
+          "year": null,
+          "semester": "Unknown",
+          "exam": "Unknown",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 3,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/legacy-unsorted",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 3,
+          "paper_md": "courses/MT2005-probability-and-statistics/papers/legacy-unsorted/paper.md",
+          "paper_pdf": "courses/MT2005-probability-and-statistics/papers/legacy-unsorted/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "MT2005",
+          "title": "Probability And Statistics",
+          "campus": "Peshawar",
+          "slug": "quiz",
+          "year": null,
+          "semester": "Unknown",
+          "exam": "Quiz",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 3,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/quiz",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 3,
+          "paper_md": "courses/MT2005-probability-and-statistics/papers/quiz/paper.md",
+          "paper_pdf": "courses/MT2005-probability-and-statistics/papers/quiz/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "MT2005",
+          "title": "Probability And Statistics",
+          "campus": "Peshawar",
+          "slug": "sessional-2",
+          "year": null,
+          "semester": "Fall",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": 40,
+          "pages": 5,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/sessional-2",
+          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
+          "status": "vlm",
+          "page_hashes_count": 5,
+          "paper_md": "courses/MT2005-probability-and-statistics/papers/sessional-2/paper.md",
+          "paper_pdf": "courses/MT2005-probability-and-statistics/papers/sessional-2/paper.pdf",
           "paper_tex": null
         }
       ]

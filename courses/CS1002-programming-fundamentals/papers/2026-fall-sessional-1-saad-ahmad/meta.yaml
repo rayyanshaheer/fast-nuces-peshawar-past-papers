@@ -1,0 +1,17 @@
+course: CS1002
+title: Programming Fundamentals
+campus: Peshawar
+slug: 2026-fall-sessional-1-saad-ahmad
+source_scan_slug: 2026-fall-sessional-1
+year: 2026
+semester: Fall
+exam: Sessional_1
+instructors: ["Mr. Saad Ahmad"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2026-fall-sessional-1"
+notes: ""
+sha256:
+  - c3398c11681c0aafb3e285fbfc61fadf11b601db4cff362d024c5f693113108a

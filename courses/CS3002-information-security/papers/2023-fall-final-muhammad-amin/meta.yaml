@@ -2,7 +2,6 @@ course: CS3002
 title: Information Security
 campus: Peshawar
 slug: 2023-fall-final-muhammad-amin
-source_scan_slug: 2023-fall
 year: 2023
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3002-information-security/2023-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3002-information-security/2023-fall-final-muhammad-amin"
 notes: ""
 sha256:
   - 1b15aa469bb3f1de48ee24ca435ecc726064c9d871b52b9d19bbc77996d95091

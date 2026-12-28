@@ -2,7 +2,6 @@ course: CS3005
 title: Theory Of Automata
 campus: Peshawar
 slug: 2017-fall-sessional-2-shakir
-source_scan_slug: sessional-2
 year: 2017
 semester: Fall
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: null
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3005-theory-of-automata/sessional-2"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3005-theory-of-automata/2017-fall-sessional-2-shakir"
 notes: ""
 sha256:
   - 65616e96371cd37edce9dc506056ed49542d269074c7fbdd8ae0d24214b1fc74

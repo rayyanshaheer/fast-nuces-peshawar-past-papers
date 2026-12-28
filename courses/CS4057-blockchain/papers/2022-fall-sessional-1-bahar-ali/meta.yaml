@@ -2,7 +2,6 @@ course: CS4057
 title: Blockchain
 campus: Peshawar
 slug: 2022-fall-sessional-1-bahar-ali
-source_scan_slug: 2022-fall-sessional-1
 year: 2022
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4057-blockchain/2022-fall-sessional-1"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4057-blockchain/2022-fall-sessional-1-bahar-ali"
 notes: ""
 sha256:
   - d3a15627f0813a7af6fba4789b0f6a96f725ad6146d5ba52a4efd7eff251816f

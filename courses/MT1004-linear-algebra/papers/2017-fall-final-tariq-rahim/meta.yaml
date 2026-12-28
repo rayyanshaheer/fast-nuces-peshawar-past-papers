@@ -2,7 +2,6 @@ course: MT1004
 title: Linear Algebra
 campus: Peshawar
 slug: 2017-fall-final-tariq-rahim
-source_scan_slug: final
 year: 2017
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1004-linear-algebra/final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1004-linear-algebra/2017-fall-final-tariq-rahim"
 notes: ""
 sha256:
   - e0af5bbf5c263805dc1c0a6abb0078a80cdf5c7dcf19083c177f76797f863faf

@@ -2,7 +2,6 @@ course: SS2007
 title: Technical And Business Writing
 campus: Peshawar
 slug: 2018-spring-sessional-1-gul-rukh-raees
-source_scan_slug: sessional-1
 year: 2018
 semester: Spring
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2007-technical-and-business-writing/sessional-1"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2007-technical-and-business-writing/2018-spring-sessional-1-gul-rukh-raees"
 notes: ""
 sha256:
   - 3e976a98a833289ea55d014fcfe66d14a655658354f40248b1a15fb873410f67

@@ -2,7 +2,6 @@ course: SS2003
 title: Professional Practices
 campus: Peshawar
 slug: 2026-fall-sessional-1-shahzeb-khan
-source_scan_slug: 2026-fall-sessional-1
 year: 2026
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: 15
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2003-professional-practices/2026-fall-sessional-1"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2003-professional-practices/2026-fall-sessional-1-shahzeb-khan"
 notes: ""
 sha256:
   - 5a72fc3fbb04724d69f9e9cbaf02f42757870974cf91eec35c7d7c74fc6c392f

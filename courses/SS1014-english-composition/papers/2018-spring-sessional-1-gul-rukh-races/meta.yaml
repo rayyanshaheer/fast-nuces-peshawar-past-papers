@@ -2,7 +2,6 @@ course: SS1014
 title: English Composition
 campus: Peshawar
 slug: 2018-spring-sessional-1-gul-rukh-races
-source_scan_slug: spring-sessional-1
 year: 2018
 semester: Spring
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1014-english-composition/spring-sessional-1"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1014-english-composition/2018-spring-sessional-1-gul-rukh-races"
 notes: ""
 sha256:
   - 1e9e1e3d3c29165964a33cdf8426f7b3696327823b90edee06ada2caa385f13a

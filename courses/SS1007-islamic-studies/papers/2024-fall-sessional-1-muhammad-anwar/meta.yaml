@@ -2,7 +2,6 @@ course: SS1007
 title: Islamic Studies
 campus: Peshawar
 slug: 2024-fall-sessional-1-muhammad-anwar
-source_scan_slug: 2024-fall
 year: 2024
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1007-islamic-studies/2024-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1007-islamic-studies/2024-fall-sessional-1-muhammad-anwar"
 notes: ""
 sha256:
   - 78a7925b91fb0260da9eff1e76bdd61496f5fb5c1500f2e3725da92f188df7d8

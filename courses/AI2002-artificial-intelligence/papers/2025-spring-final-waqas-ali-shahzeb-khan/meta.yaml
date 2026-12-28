@@ -2,7 +2,6 @@ course: AI2002
 title: Artificial Intelligence
 campus: Peshawar
 slug: 2025-spring-final-waqas-ali-shahzeb-khan
-source_scan_slug: 2025-spring-final
 year: 2025
 semester: Spring
 exam: Final
@@ -11,7 +10,7 @@ total_marks: 70
 pages: 4
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI2002-artificial-intelligence/2025-spring-final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI2002-artificial-intelligence/2025-spring-final-waqas-ali-shahzeb-khan"
 notes: ""
 sha256:
   - 080c462ea3806aea3fef84cb38598a74ad72fbe7ed05a34c816926ebcaeb5959

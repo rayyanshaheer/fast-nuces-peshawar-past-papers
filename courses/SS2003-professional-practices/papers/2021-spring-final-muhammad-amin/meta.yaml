@@ -2,7 +2,6 @@ course: SS2003
 title: Professional Practices
 campus: Peshawar
 slug: 2021-spring-final-muhammad-amin
-source_scan_slug: final
 year: 2021
 semester: Spring
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2003-professional-practices/final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2003-professional-practices/2021-spring-final-muhammad-amin"
 notes: ""
 sha256:
   - 008a6bb1ba03b165f974d65720128e2535c3ea470009027b78a1d9e79a6ae962

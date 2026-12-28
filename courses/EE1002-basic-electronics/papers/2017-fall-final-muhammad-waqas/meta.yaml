@@ -2,7 +2,6 @@ course: EE1002
 title: Basic Electronics
 campus: Peshawar
 slug: 2017-fall-final-muhammad-waqas
-source_scan_slug: legacy-unsorted
 year: 2017
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 5
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE1002-basic-electronics/legacy-unsorted"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE1002-basic-electronics/2017-fall-final-muhammad-waqas"
 notes: ""
 sha256:
   - 586c1f7a8e454ac86811206eea2679687f5817e0c41d42096437ad6db1b005da

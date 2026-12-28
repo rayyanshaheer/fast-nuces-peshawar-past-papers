@@ -2,7 +2,6 @@ course: MT1008
 title: Differential Equations
 campus: Peshawar
 slug: 2015-fall-sessional-2-muhammad-amin
-source_scan_slug: 2015-fall
 year: 2015
 semester: Fall
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1008-differential-equations/2015-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1008-differential-equations/2015-fall-sessional-2-muhammad-amin"
 notes: ""
 sha256:
   - a4d5f4a75ee6db49ad51b76d88a259600c473a9163385908c5c5a06396e642e5

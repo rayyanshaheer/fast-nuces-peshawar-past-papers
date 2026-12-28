@@ -2,7 +2,6 @@ course: CS2005
 title: Database Systems
 campus: Peshawar
 slug: 2023-spring-sessional-1-shoaib-khan
-source_scan_slug: 2023-spring
 year: 2023
 semester: Spring
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2005-database-systems/2023-spring"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2005-database-systems/2023-spring-sessional-1-shoaib-khan"
 notes: ""
 sha256:
   - a8369994be2be831b69bc9f3b6e04ffb3dfe547d4a21d750ec4887b1fd797d40

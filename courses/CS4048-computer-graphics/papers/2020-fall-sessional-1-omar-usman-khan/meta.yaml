@@ -2,7 +2,6 @@ course: CS4048
 title: Computer Graphics
 campus: Peshawar
 slug: 2020-fall-sessional-1-omar-usman-khan
-source_scan_slug: 2020-fall-sessional-1
 year: 2020
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4048-computer-graphics/2020-fall-sessional-1"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4048-computer-graphics/2020-fall-sessional-1-omar-usman-khan"
 notes: ""
 sha256:
   - d144aaf60da10194507cc5672f5336c7679a19c2e9e5c998de1915a3ab560d07

@@ -2,7 +2,6 @@ course: CS3001
 title: Computer Networks
 campus: Peshawar
 slug: 2022-fall-sessional-1-zeshan-salma
-source_scan_slug: 2022-fall-sessional-1
 year: 2022
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: 45
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3001-computer-networks/2022-fall-sessional-1"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3001-computer-networks/2022-fall-sessional-1-zeshan-salma"
 notes: ""
 sha256:
   - 8263c3a72b445ac3244bd6b856d5f7cd88622dece3ae0ff5939213b0c0b6b299

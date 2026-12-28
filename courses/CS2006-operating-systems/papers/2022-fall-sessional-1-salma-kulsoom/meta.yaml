@@ -2,7 +2,6 @@ course: CS2006
 title: Operating Systems
 campus: Peshawar
 slug: 2022-fall-sessional-1-salma-kulsoom
-source_scan_slug: fall
 year: 2022
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2006-operating-systems/fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2006-operating-systems/2022-fall-sessional-1-salma-kulsoom"
 notes: ""
 sha256:
   - e3b30fa6d97e85412d6316462069aaa000fa6b2d5183a8876e11b49d98964fc4

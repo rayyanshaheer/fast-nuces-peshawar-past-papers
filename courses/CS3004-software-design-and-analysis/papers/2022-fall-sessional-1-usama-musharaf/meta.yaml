@@ -2,7 +2,6 @@ course: CS3004
 title: Software Design And Analysis
 campus: Peshawar
 slug: 2022-fall-sessional-1-usama-musharaf
-source_scan_slug: fall
 year: 2022
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3004-software-design-and-analysis/fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3004-software-design-and-analysis/2022-fall-sessional-1-usama-musharaf"
 notes: ""
 sha256:
   - e5c9d2da776bf28444eca83c25729fb64cf8324e24c82d49b47911e02542a442

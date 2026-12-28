@@ -2,7 +2,6 @@ course: CS1002
 title: Programming Fundamentals
 campus: Peshawar
 slug: 2025-fall-final-muhammad-mehdi
-source_scan_slug: 2025-fall
 year: 2025
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 4
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2025-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2025-fall-final-muhammad-mehdi"
 notes: ""
 sha256:
   - 482508e67c5fd0e4fb79e38f2e973af715c2eba1de19ef21e25cdfb71608cd64

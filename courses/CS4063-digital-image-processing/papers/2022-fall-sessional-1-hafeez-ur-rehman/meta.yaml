@@ -2,7 +2,6 @@ course: CS4063
 title: Digital Image Processing
 campus: Peshawar
 slug: 2022-fall-sessional-1-hafeez-ur-rehman
-source_scan_slug: 2022-fall-sessional-1
 year: 2022
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4063-digital-image-processing/2022-fall-sessional-1"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4063-digital-image-processing/2022-fall-sessional-1-hafeez-ur-rehman"
 notes: ""
 sha256:
   - 62f9e85ff1f2fc8ed2ce887b97db72f9eb991bcb2f42e0b0d0dfcf7a6a060abb

@@ -2,7 +2,6 @@ course: MG1001
 title: Fundamentals Of Management
 campus: Peshawar
 slug: 2018-fall-final-obaid-ullah-khan
-source_scan_slug: 2018-fall-final
 year: 2018
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MG1001-fundamentals-of-management/2018-fall-final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MG1001-fundamentals-of-management/2018-fall-final-obaid-ullah-khan"
 notes: ""
 sha256:
   - cc8a01cfe8c13ec93162c81a85a161a2de5d6f4200416437c3f0f311b6e38431

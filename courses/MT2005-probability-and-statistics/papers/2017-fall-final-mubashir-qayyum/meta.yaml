@@ -2,7 +2,6 @@ course: MT2005
 title: Probability And Statistics
 campus: Peshawar
 slug: 2017-fall-final-mubashir-qayyum
-source_scan_slug: final
 year: 2017
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/2017-fall-final-mubashir-qayyum"
 notes: ""
 sha256:
   - 3d47d6e3e60526b7a4ad5fcd514019267bb9e3a967423e8c9c64cb7264af9b39

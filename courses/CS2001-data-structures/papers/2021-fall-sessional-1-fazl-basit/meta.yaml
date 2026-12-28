@@ -2,7 +2,6 @@ course: CS2001
 title: Data Structures
 campus: Peshawar
 slug: 2021-fall-sessional-1-fazl-basit
-source_scan_slug: sessional-1
 year: 2021
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 4
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2001-data-structures/sessional-1"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2001-data-structures/2021-fall-sessional-1-fazl-basit"
 notes: ""
 sha256:
   - 0b95a95f505fe6815a36845e82f6b3474a8c49246a460d23c78b339653911b08

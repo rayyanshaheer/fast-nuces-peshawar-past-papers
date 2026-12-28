@@ -2,7 +2,6 @@ course: SS1013
 title: Ideology And Constitution Of Pakistan
 campus: Peshawar
 slug: 2025-fall-final-mubasher-basharat
-source_scan_slug: 2025-fall
 year: 2025
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: 50
 pages: 3
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1013-ideology-and-constitution-of-pakistan/2025-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1013-ideology-and-constitution-of-pakistan/2025-fall-final-mubasher-basharat"
 notes: ""
 sha256:
   - 7df6b391766c3bd14bd339ff120ff90d5d73b55a6030b620de098fdd784e3b9b

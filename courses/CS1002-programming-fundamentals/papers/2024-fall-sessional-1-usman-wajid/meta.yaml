@@ -2,7 +2,6 @@ course: CS1002
 title: Programming Fundamentals
 campus: Peshawar
 slug: 2024-fall-sessional-1-usman-wajid
-source_scan_slug: 2024-fall
 year: 2024
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2024-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2024-fall-sessional-1-usman-wajid"
 notes: ""
 sha256:
   - c282652e5d7184c1e3992588d1acb060269a19d5a24fe75dd30a57da17f99620

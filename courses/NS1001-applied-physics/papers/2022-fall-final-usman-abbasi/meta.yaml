@@ -2,7 +2,6 @@ course: NS1001
 title: Applied Physics
 campus: Peshawar
 slug: 2022-fall-final-usman-abbasi
-source_scan_slug: 2022-fall-final
 year: 2022
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/NS1001-applied-physics/2022-fall-final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/NS1001-applied-physics/2022-fall-final-usman-abbasi"
 notes: ""
 sha256:
   - 6f9b4a8630947a46b1615a229deba9b7d3cbd63224135f4bbc7aa6cb53dd14df

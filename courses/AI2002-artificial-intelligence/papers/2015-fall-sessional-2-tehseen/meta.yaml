@@ -2,7 +2,6 @@ course: AI2002
 title: Artificial Intelligence
 campus: Peshawar
 slug: 2015-fall-sessional-2-tehseen
-source_scan_slug: fall
 year: 2015
 semester: Fall
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI2002-artificial-intelligence/fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI2002-artificial-intelligence/2015-fall-sessional-2-tehseen"
 notes: ""
 sha256:
   - 1824dc9d10e319dde84ded0fc0a1f6f458fb31031c594944666c22cdd54b5c83

@@ -2,7 +2,6 @@ course: CS3004
 title: Software Design And Analysis
 campus: Peshawar
 slug: 2014-fall-sessional-2-hafeez
-source_scan_slug: legacy-unsorted
 year: 2014
 semester: Fall
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: null
 pages: 3
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3004-software-design-and-analysis/legacy-unsorted"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3004-software-design-and-analysis/2014-fall-sessional-2-hafeez"
 notes: ""
 sha256:
   - a603657677155390331e8049c411e1f5de9c158068a0784b39b9bdfeafe25b6a

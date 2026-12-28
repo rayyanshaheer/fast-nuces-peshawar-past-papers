@@ -2,7 +2,6 @@ course: MT2005
 title: Probability And Statistics
 campus: Peshawar
 slug: 2016-fall-sessional-1-mubashir-qayyum
-source_scan_slug: 2016-fall-sessional-1
 year: 2016
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: 35
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/2016-fall-sessional-1"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/2016-fall-sessional-1-mubashir-qayyum"
 notes: ""
 sha256:
   - c778771f7b0f9f070a02b52859267d1bcead539d9b99f189fdd147733569aba6

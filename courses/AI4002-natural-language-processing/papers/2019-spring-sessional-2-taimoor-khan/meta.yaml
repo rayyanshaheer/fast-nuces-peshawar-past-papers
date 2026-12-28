@@ -2,7 +2,6 @@ course: AI4002
 title: Natural Language Processing
 campus: Peshawar
 slug: 2019-spring-sessional-2-taimoor-khan
-source_scan_slug: sessional-2
 year: 2019
 semester: Spring
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/sessional-2"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/2019-spring-sessional-2-taimoor-khan"
 notes: ""
 sha256:
   - c84b766a123ac79cfcb3a7d585ad7e8fb8dc4e1f9e349ef638b8152ead6dabba

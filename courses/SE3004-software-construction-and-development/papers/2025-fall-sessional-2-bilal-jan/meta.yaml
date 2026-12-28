@@ -2,7 +2,6 @@ course: SE3004
 title: Software Construction And Development
 campus: Peshawar
 slug: 2025-fall-sessional-2-bilal-jan
-source_scan_slug: 2025-fall
 year: 2025
 semester: Fall
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: 60
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE3004-software-construction-and-development/2025-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE3004-software-construction-and-development/2025-fall-sessional-2-bilal-jan"
 notes: ""
 sha256:
   - 711c779b9e4c8dd56cc2eb137467ef30b872d9b11811e535bc381129baecfd8c

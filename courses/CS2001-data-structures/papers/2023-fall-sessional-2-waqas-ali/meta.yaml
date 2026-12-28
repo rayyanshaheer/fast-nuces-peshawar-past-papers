@@ -2,7 +2,6 @@ course: CS2001
 title: Data Structures
 campus: Peshawar
 slug: 2023-fall-sessional-2-waqas-ali
-source_scan_slug: 2023-fall-sessional-2
 year: 2023
 semester: Fall
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2001-data-structures/2023-fall-sessional-2"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2001-data-structures/2023-fall-sessional-2-waqas-ali"
 notes: ""
 sha256:
   - e6437b46a0e25c68222baf5cc4c4912f85f6b89e0ab92dce0c2df2e99044ed74

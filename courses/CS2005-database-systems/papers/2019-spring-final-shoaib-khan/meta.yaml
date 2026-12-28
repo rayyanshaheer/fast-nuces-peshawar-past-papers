@@ -2,7 +2,6 @@ course: CS2005
 title: Database Systems
 campus: Peshawar
 slug: 2019-spring-final-shoaib-khan
-source_scan_slug: final
 year: 2019
 semester: Spring
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 3
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2005-database-systems/final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2005-database-systems/2019-spring-final-shoaib-khan"
 notes: ""
 sha256:
   - 54c436074994ff02f3b856a8d928e492e03c2769a5499182d4ee17717ff71d2c

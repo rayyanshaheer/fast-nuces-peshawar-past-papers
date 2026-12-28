@@ -2,7 +2,6 @@ course: AF3004
 title: Financial Derivatives
 campus: Peshawar
 slug: 2022-spring-final-ihsan
-source_scan_slug: 2022-spring-final
 year: 2022
 semester: Spring
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AF3004-financial-derivatives/2022-spring-final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AF3004-financial-derivatives/2022-spring-final-ihsan"
 notes: ""
 sha256:
   - 8e30de14c87828d522f53b283487e2bfc81d548e718515e489560004bdd48573

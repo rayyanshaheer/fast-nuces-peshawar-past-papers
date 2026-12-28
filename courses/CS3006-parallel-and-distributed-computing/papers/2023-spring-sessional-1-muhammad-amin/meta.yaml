@@ -2,7 +2,6 @@ course: CS3006
 title: Parallel And Distributed Computing
 campus: Peshawar
 slug: 2023-spring-sessional-1-muhammad-amin
-source_scan_slug: 2023-spring
 year: 2023
 semester: Spring
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3006-parallel-and-distributed-computing/2023-spring"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3006-parallel-and-distributed-computing/2023-spring-sessional-1-muhammad-amin"
 notes: ""
 sha256:
   - 2ef2b997bb9e13ef1bfb4e14c2a1663e0a68fc17cde57e5dc264020eb8a4d5dc

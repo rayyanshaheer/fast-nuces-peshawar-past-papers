@@ -2,7 +2,6 @@ course: MT2005
 title: Probability And Statistics
 campus: Peshawar
 slug: 2019-fall-sessional-1-mushabir-qayyum
-source_scan_slug: sessional-1
 year: 2019
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/sessional-1"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/2019-fall-sessional-1-mushabir-qayyum"
 notes: ""
 sha256:
   - e7a20ea939d0fe0f12958221a30ae62783231b31cc1407e9bc201584a7e10810

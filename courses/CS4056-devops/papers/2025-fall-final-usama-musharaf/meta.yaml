@@ -2,7 +2,6 @@ course: CS4056
 title: Devops
 campus: Peshawar
 slug: 2025-fall-final-usama-musharaf
-source_scan_slug: 2025-fall-final
 year: 2025
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: 75
 pages: 3
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4056-devops/2025-fall-final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4056-devops/2025-fall-final-usama-musharaf"
 notes: ""
 sha256:
   - fe09596be21e67d2ec1e43551c633b6866372d01a848ee4b1273e586c4246695

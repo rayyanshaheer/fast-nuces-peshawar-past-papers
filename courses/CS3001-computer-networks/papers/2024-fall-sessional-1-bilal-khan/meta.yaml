@@ -2,7 +2,6 @@ course: CS3001
 title: Computer Networks
 campus: Peshawar
 slug: 2024-fall-sessional-1-bilal-khan
-source_scan_slug: 2024-fall
 year: 2024
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: 25
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3001-computer-networks/2024-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3001-computer-networks/2024-fall-sessional-1-bilal-khan"
 notes: ""
 sha256:
   - 475d51ad8dbca247759b627562e0b1ed20ab8b9d8b62c739ee40342f23b42b55

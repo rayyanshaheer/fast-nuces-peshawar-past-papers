@@ -2,7 +2,6 @@ course: SS2043
 title: Civics And Community Engagement
 campus: Peshawar
 slug: 2026-spring-sessional-2-rabia-zia
-source_scan_slug: 2026-spring-sessional-2
 year: 2026
 semester: Spring
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: 10
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2043-civics-and-community-engagement/2026-spring-sessional-2"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2043-civics-and-community-engagement/2026-spring-sessional-2-rabia-zia"
 notes: ""
 sha256:
   - 01ccf34c4ba7f890493ca081685d9098f13cc566ee03c4522fe9c36ec6819023

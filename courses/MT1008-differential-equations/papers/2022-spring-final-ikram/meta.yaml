@@ -2,7 +2,6 @@ course: MT1008
 title: Differential Equations
 campus: Peshawar
 slug: 2022-spring-final-ikram
-source_scan_slug: 2022
 year: 2022
 semester: Spring
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1008-differential-equations/2022"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1008-differential-equations/2022-spring-final-ikram"
 notes: ""
 sha256:
   - 2c27b444c8b0aa4a9d35182d0f5d7fe914af3bb77918725119993f00bd90e6e4

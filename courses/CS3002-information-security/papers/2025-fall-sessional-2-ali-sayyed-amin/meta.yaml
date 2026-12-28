@@ -2,7 +2,6 @@ course: CS3002
 title: Information Security
 campus: Peshawar
 slug: 2025-fall-sessional-2-ali-sayyed-amin
-source_scan_slug: 2025-fall
 year: 2025
 semester: Fall
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: 40
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3002-information-security/2025-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3002-information-security/2025-fall-sessional-2-ali-sayyed-amin"
 notes: ""
 sha256:
   - ea840d7f3171b8859fa71054fccb1b069122c24770a274890cc5483adecfdcd1

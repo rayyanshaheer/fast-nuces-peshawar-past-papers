@@ -2,7 +2,6 @@ course: CS4051
 title: Information Retrieval
 campus: Peshawar
 slug: 2022-spring-final-waqas-ali
-source_scan_slug: 2022-spring-final
 year: 2022
 semester: Spring
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4051-information-retrieval/2022-spring-final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4051-information-retrieval/2022-spring-final-waqas-ali"
 notes: ""
 sha256:
   - 9807ea5eae56f845d96c73377710198b09c997dcfd509fd67bc90240450db5b8

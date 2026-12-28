@@ -2,7 +2,6 @@ course: AI4009
 title: Embedded Ai
 campus: Peshawar
 slug: 2025-fall-sessional-2-usman-abbasi
-source_scan_slug: 2025-fall
 year: 2025
 semester: Fall
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: 40
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4009-embedded-ai/2025-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4009-embedded-ai/2025-fall-sessional-2-usman-abbasi"
 notes: ""
 sha256:
   - ed6eeb58d9cf59b0e90d4e7c0a83b9c87675fa2a6105c9cb656d2da01973841c

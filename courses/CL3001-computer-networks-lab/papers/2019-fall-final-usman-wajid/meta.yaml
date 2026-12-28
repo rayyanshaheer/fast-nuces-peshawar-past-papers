@@ -2,7 +2,6 @@ course: CL3001
 title: Computer Networks Lab
 campus: Peshawar
 slug: 2019-fall-final-usman-wajid
-source_scan_slug: final
 year: 2019
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL3001-computer-networks-lab/final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL3001-computer-networks-lab/2019-fall-final-usman-wajid"
 notes: ""
 sha256:
   - d49424d78f37a63ef0a5c6996638e795b4a66744c0e1ca36fe5b7d793333278c

@@ -2,7 +2,6 @@ course: SS1007
 title: Islamic Studies
 campus: Peshawar
 slug: 2015-fall-final-qaisar-bilal
-source_scan_slug: final
 year: 2015
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1007-islamic-studies/final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1007-islamic-studies/2015-fall-final-qaisar-bilal"
 notes: ""
 sha256:
   - 5d4153af5f95c8c4b806ae28e1f9ca072c1e666032bd261bfec7391d8c8eac29

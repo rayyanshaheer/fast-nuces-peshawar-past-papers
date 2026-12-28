@@ -2,7 +2,6 @@ course: CS1004
 title: Object Oriented Programming
 campus: Peshawar
 slug: 2026-fall-final-zulqarnain
-source_scan_slug: 2026-fall-final
 year: 2026
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: 100
 pages: 4
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1004-object-oriented-programming/2026-fall-final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1004-object-oriented-programming/2026-fall-final-zulqarnain"
 notes: ""
 sha256:
   - d4ba05253fd7f77782d0f7a41b46907d91e0509e62ddafa4e214b3a1f3ee8e1f

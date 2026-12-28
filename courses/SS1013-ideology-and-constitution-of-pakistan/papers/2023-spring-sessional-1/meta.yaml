@@ -2,7 +2,6 @@ course: SS1013
 title: Ideology And Constitution Of Pakistan
 campus: Peshawar
 slug: 2023-spring-sessional-1
-source_scan_slug: 2023-spring
 year: 2023
 semester: Spring
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1013-ideology-and-constitution-of-pakistan/2023-spring"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1013-ideology-and-constitution-of-pakistan/2023-spring-sessional-1"
 notes: ""
 sha256:
   - e7c5af87b33df946c6d24b7815eba731f67b184bf3d7f3e50acffe98ea1d6cc9

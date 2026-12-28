@@ -2,7 +2,6 @@ course: MT1008
 title: Differential Equations
 campus: Peshawar
 slug: 2022-fall-sessional-1-osama-sohrab
-source_scan_slug: 2022-fall-sessional-1
 year: 2022
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1008-differential-equations/2022-fall-sessional-1"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1008-differential-equations/2022-fall-sessional-1-osama-sohrab"
 notes: ""
 sha256:
   - 631a48193000d1dfc699ac38ee1fcbe6dfdbdf37f3ba074be858ccfc82df189e

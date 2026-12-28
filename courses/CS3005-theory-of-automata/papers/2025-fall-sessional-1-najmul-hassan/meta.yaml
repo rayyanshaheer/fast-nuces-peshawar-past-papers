@@ -2,7 +2,6 @@ course: CS3005
 title: Theory Of Automata
 campus: Peshawar
 slug: 2025-fall-sessional-1-najmul-hassan
-source_scan_slug: 2025-fall
 year: 2025
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: 50
 pages: 3
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3005-theory-of-automata/2025-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3005-theory-of-automata/2025-fall-sessional-1-najmul-hassan"
 notes: ""
 sha256:
   - 3c9234d8a9eef2a0a551ae713bb85fd2655c0ced3af09ead402c391d2c9e6a28

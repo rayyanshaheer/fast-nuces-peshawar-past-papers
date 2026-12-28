@@ -2,7 +2,6 @@ course: CS2006
 title: Operating Systems
 campus: Peshawar
 slug: 2016-spring-sessional-1-muhammad-amin
-source_scan_slug: legacy-unsorted
 year: 2016
 semester: Spring
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 3
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2006-operating-systems/legacy-unsorted"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2006-operating-systems/2016-spring-sessional-1-muhammad-amin"
 notes: ""
 sha256:
   - 58f17feb7e2a54737e03cc1a9d3f5fd1b3463c9f34ac54f10dcc6d93d095c383

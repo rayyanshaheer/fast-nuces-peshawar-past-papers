@@ -2,7 +2,6 @@ course: MT1003
 title: Calculus And Analytical Geometry
 campus: Peshawar
 slug: 2023-fall-final-osama-sohrab
-source_scan_slug: 2023-fall
 year: 2023
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1003-calculus-and-analytical-geometry/2023-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1003-calculus-and-analytical-geometry/2023-fall-final-osama-sohrab"
 notes: ""
 sha256:
   - 8bdfa41477308da96dae2f1ba85a231560c4354b577274801cf275c7a8079403

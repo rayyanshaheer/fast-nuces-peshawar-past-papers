@@ -2,7 +2,6 @@ course: CL3004
 title: Sda Lab
 campus: Peshawar
 slug: 2019-fall-final-waqas-ali
-source_scan_slug: final
 year: 2019
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL3004-sda-lab/final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL3004-sda-lab/2019-fall-final-waqas-ali"
 notes: ""
 sha256:
   - 061fd01a91fb3d00675ee1b37dedc58aa9b47bc0661b9b5ddcba4d41fc6c1008

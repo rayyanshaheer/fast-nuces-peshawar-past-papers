@@ -2,7 +2,6 @@ course: CL2005
 title: Database Systems Lab
 campus: Peshawar
 slug: 2022-spring-final-muhammad-usman
-source_scan_slug: 2022
 year: 2022
 semester: Spring
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 4
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL2005-database-systems-lab/2022"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL2005-database-systems-lab/2022-spring-final-muhammad-usman"
 notes: ""
 sha256:
   - 286dcae5d6e120a5b605a47117d4f3bae079f5edaf5e0b3504ebe3685a3d55dd

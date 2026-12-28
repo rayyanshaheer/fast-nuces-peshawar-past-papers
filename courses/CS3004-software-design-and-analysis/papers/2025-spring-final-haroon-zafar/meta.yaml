@@ -2,7 +2,6 @@ course: CS3004
 title: Software Design And Analysis
 campus: Peshawar
 slug: 2025-spring-final-haroon-zafar
-source_scan_slug: 2025-spring-final
 year: 2025
 semester: Spring
 exam: Final
@@ -11,7 +10,7 @@ total_marks: 65
 pages: 3
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3004-software-design-and-analysis/2025-spring-final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3004-software-design-and-analysis/2025-spring-final-haroon-zafar"
 notes: ""
 sha256:
   - 149259c03590ce4fb3042485ba451d18778da57b8da70779907dbee27045c020

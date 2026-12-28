@@ -2,7 +2,6 @@ course: SE1001
 title: Introduction To Software Engineering
 campus: Peshawar
 slug: 2016-fall-sessional-1-taimoor-khan
-source_scan_slug: sessional-1
 year: 2016
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE1001-introduction-to-software-engineering/sessional-1"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE1001-introduction-to-software-engineering/2016-fall-sessional-1-taimoor-khan"
 notes: ""
 sha256:
   - 999f6563d66cf2de3653213e499d052f8409a147d53b2c3df50ea7646a394fd5

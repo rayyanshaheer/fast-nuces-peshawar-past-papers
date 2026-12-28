@@ -2,7 +2,6 @@ course: SE1001
 title: Introduction To Software Engineering
 campus: Peshawar
 slug: 2025-spring-final-nouman-azam-usama-musharaf
-source_scan_slug: 2025-spring-final
 year: 2025
 semester: Spring
 exam: Final
@@ -11,7 +10,7 @@ total_marks: 100
 pages: 4
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE1001-introduction-to-software-engineering/2025-spring-final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE1001-introduction-to-software-engineering/2025-spring-final-nouman-azam-usama-musharaf"
 notes: ""
 sha256:
   - c53b7f5c72b4fecaa79adf85eb48378c1f26a1f976a795b2c3e65b391ba72dd7

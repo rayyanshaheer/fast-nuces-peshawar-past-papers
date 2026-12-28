@@ -2,7 +2,6 @@ course: SS1012
 title: Functional English
 campus: Peshawar
 slug: 2014-fall-sessional-2-nasir-ullah-khan
-source_scan_slug: sessional-2
 year: 2014
 semester: Fall
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: null
 pages: 3
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/sessional-2"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/2014-fall-sessional-2-nasir-ullah-khan"
 notes: ""
 sha256:
   - 4a8732e31367621ec16a6eb16a65faed3bdf60b7475765f6c5fa03e8f411a1ee

@@ -2,7 +2,6 @@ course: EE2003
 title: Computer Organization And Assembly Language
 campus: Peshawar
 slug: 2016-fall-sessional-1-yousaf
-source_scan_slug: legacy-unsorted
 year: 2016
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 6
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE2003-computer-organization-and-assembly-language/legacy-unsorted"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE2003-computer-organization-and-assembly-language/2016-fall-sessional-1-yousaf"
 notes: ""
 sha256:
   - eae0e23626d6f739542b462d5ec54915f2ee92541da326893536d2ab3f9c8983

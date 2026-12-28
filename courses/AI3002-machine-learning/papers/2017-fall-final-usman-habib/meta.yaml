@@ -2,7 +2,6 @@ course: AI3002
 title: Machine Learning
 campus: Peshawar
 slug: 2017-fall-final-usman-habib
-source_scan_slug: final
 year: 2017
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: 100
 pages: 3
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI3002-machine-learning/final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI3002-machine-learning/2017-fall-final-usman-habib"
 notes: ""
 sha256:
   - fb216c6ca0e1db316287bcdb3b485b5e22cd30b9a5e4ab337e4d4a58c4c8e087

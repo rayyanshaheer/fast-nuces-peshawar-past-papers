@@ -2,7 +2,6 @@ course: AI3002
 title: Machine Learning
 campus: Peshawar
 slug: 2016-fall-sessional-1-nauman
-source_scan_slug: legacy-unsorted
 year: 2016
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 3
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI3002-machine-learning/legacy-unsorted"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI3002-machine-learning/2016-fall-sessional-1-nauman"
 notes: ""
 sha256:
   - 06dcaafab023b4139a8f19413a984eac62167c8fd924cf4a56afb104e5783181

@@ -2,7 +2,6 @@ course: CS3004
 title: Software Design And Analysis
 campus: Peshawar
 slug: 2023-spring-sessional-1-usama-musharaf
-source_scan_slug: 2023-spring
 year: 2023
 semester: Spring
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3004-software-design-and-analysis/2023-spring"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3004-software-design-and-analysis/2023-spring-sessional-1-usama-musharaf"
 notes: ""
 sha256:
   - 8bf57717c282933bc8fb6b8299fb57911897ce35b032d6bd92b59054407f4054

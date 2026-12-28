@@ -2,7 +2,6 @@ course: CS3006
 title: Parallel And Distributed Computing
 campus: Peshawar
 slug: 2026-fall-sessional-1-ali-sayyed-zulqarnain
-source_scan_slug: 2026-fall
 year: 2026
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: 40
 pages: 4
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3006-parallel-and-distributed-computing/2026-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3006-parallel-and-distributed-computing/2026-fall-sessional-1-ali-sayyed-zulqarnain"
 notes: ""
 sha256:
   - 15fc1000402b1b62b1d47dbbd4204faa6a2c130eb2dc3c08e48e26ea7f783220

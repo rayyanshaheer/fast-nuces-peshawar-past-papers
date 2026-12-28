@@ -2,7 +2,6 @@ course: CS1004
 title: Object Oriented Programming
 campus: Peshawar
 slug: 2018-spring-sessional-1-tehseen
-source_scan_slug: sessional-1
 year: 2018
 semester: Spring
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1004-object-oriented-programming/sessional-1"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1004-object-oriented-programming/2018-spring-sessional-1-tehseen"
 notes: ""
 sha256:
   - 075553d07e84eb4940dfe9f4f9c7845adc5ef4b4f6dca13fb5fc3ac2807f7319

@@ -2,7 +2,6 @@ course: CS4061
 title: Bioinformatics
 campus: Peshawar
 slug: 2019-fall-final-hafeez-ur-rehman
-source_scan_slug: final
 year: 2019
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4061-bioinformatics/final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4061-bioinformatics/2019-fall-final-hafeez-ur-rehman"
 notes: ""
 sha256:
   - 6f1b3c95a4a968ef72c495aff2682439a1102295656a0394bbe6e38c9239ed50

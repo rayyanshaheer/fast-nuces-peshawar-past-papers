@@ -2,7 +2,6 @@ course: EE2003
 title: Computer Organization And Assembly Language
 campus: Peshawar
 slug: 2015-fall-sessional-2-tehseen
-source_scan_slug: sessional-2
 year: 2015
 semester: Fall
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: null
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE2003-computer-organization-and-assembly-language/sessional-2"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE2003-computer-organization-and-assembly-language/2015-fall-sessional-2-tehseen"
 notes: ""
 sha256:
   - 51578be6d0a2166223e2254f639cc544e077811abf7d1aad588d0ad1ad7750d2

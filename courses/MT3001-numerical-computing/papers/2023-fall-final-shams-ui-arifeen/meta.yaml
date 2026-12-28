@@ -2,7 +2,6 @@ course: MT3001
 title: Numerical Computing
 campus: Peshawar
 slug: 2023-fall-final-shams-ui-arifeen
-source_scan_slug: 2023
 year: 2023
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT3001-numerical-computing/2023"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT3001-numerical-computing/2023-fall-final-shams-ui-arifeen"
 notes: ""
 sha256:
   - 38aa84d22dbdacc02927708048072df044c09bbfed3e1b68e70bc4a944408374

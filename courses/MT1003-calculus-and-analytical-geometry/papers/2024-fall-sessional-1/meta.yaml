@@ -2,7 +2,6 @@ course: MT1003
 title: Calculus And Analytical Geometry
 campus: Peshawar
 slug: 2024-fall-sessional-1
-source_scan_slug: 2024-fall
 year: 2024
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1003-calculus-and-analytical-geometry/2024-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1003-calculus-and-analytical-geometry/2024-fall-sessional-1"
 notes: ""
 sha256:
   - d33401f2e71df0d6d945ce0419ea9d41c909d7adb6ea2b5bad066f1de771f411

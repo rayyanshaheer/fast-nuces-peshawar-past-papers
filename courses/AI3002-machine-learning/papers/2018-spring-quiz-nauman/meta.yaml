@@ -2,7 +2,6 @@ course: AI3002
 title: Machine Learning
 campus: Peshawar
 slug: 2018-spring-quiz-nauman
-source_scan_slug: quiz
 year: 2018
 semester: Spring
 exam: Quiz
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI3002-machine-learning/quiz"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI3002-machine-learning/2018-spring-quiz-nauman"
 notes: ""
 sha256:
   - 754777b656f4ac2bf89d1fdfcbac34b56297d7c2947a0e1a71a50591cad12306

@@ -2,7 +2,6 @@ course: AI3002
 title: Machine Learning
 campus: Peshawar
 slug: 2025-fall-sessional-1-hafeez-anwar
-source_scan_slug: 2025-fall
 year: 2025
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: 50
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI3002-machine-learning/2025-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI3002-machine-learning/2025-fall-sessional-1-hafeez-anwar"
 notes: ""
 sha256:
   - 93224a2cf917d53ec4b816f30c7919c35afe76540c5754096664468f011aa814

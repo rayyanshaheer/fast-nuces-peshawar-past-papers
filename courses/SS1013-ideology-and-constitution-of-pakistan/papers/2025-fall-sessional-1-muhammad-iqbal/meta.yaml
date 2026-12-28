@@ -2,7 +2,6 @@ course: SS1013
 title: Ideology And Constitution Of Pakistan
 campus: Peshawar
 slug: 2025-fall-sessional-1-muhammad-iqbal
-source_scan_slug: 2025
 year: 2025
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: 30
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1013-ideology-and-constitution-of-pakistan/2025"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1013-ideology-and-constitution-of-pakistan/2025-fall-sessional-1-muhammad-iqbal"
 notes: ""
 sha256:
   - 02f3ca17ea02c119d44bbacfbf43b0de82e98fb58e8fb86caab2ae6c8788c5b5

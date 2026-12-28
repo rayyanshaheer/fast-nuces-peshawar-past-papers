@@ -2,7 +2,6 @@ course: CL2006
 title: Operating Systems Lab
 campus: Peshawar
 slug: 2022-spring-final-muhammad-usman
-source_scan_slug: 2022
 year: 2022
 semester: Spring
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 4
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL2006-operating-systems-lab/2022"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL2006-operating-systems-lab/2022-spring-final-muhammad-usman"
 notes: ""
 sha256:
   - e2a675f6e201c685d89a3acf53331ad56c5ea02db9cb09ebe19d8c6ad337f212

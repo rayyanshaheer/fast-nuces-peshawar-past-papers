@@ -2,7 +2,6 @@ course: MT1008
 title: Differential Equations
 campus: Peshawar
 slug: 2015-spring-sessional-1-tariq-rahim
-source_scan_slug: 2015
 year: 2015
 semester: Spring
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1008-differential-equations/2015"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1008-differential-equations/2015-spring-sessional-1-tariq-rahim"
 notes: ""
 sha256:
   - 8ead7c5f6023e22b180a3ef82bd1f435594dac3feec37cbc5dc900bc1fbaa6cf

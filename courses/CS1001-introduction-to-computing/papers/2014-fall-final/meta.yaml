@@ -2,7 +2,6 @@ course: CS1001
 title: Introduction To Computing
 campus: Peshawar
 slug: 2014-fall-final
-source_scan_slug: final
 year: 2014
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: 170
 pages: 3
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1001-introduction-to-computing/final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1001-introduction-to-computing/2014-fall-final"
 notes: ""
 sha256:
   - 63a8dd18b6850a819d633b707d58f2587736d869a0313c8d3c4a6876d3c08a4c

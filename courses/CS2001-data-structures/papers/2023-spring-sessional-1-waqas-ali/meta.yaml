@@ -2,7 +2,6 @@ course: CS2001
 title: Data Structures
 campus: Peshawar
 slug: 2023-spring-sessional-1-waqas-ali
-source_scan_slug: 2023-spring
 year: 2023
 semester: Spring
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2001-data-structures/2023-spring"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2001-data-structures/2023-spring-sessional-1-waqas-ali"
 notes: ""
 sha256:
   - ebb4882ffc4280999d1ae707d97b2a7458a1f3038042d47d2fe7c99171f2877a

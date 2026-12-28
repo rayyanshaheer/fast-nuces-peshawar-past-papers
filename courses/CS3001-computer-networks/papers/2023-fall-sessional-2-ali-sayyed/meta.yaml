@@ -2,7 +2,6 @@ course: CS3001
 title: Computer Networks
 campus: Peshawar
 slug: 2023-fall-sessional-2-ali-sayyed
-source_scan_slug: 2023-fall-sessional-2
 year: 2023
 semester: Fall
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3001-computer-networks/2023-fall-sessional-2"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3001-computer-networks/2023-fall-sessional-2-ali-sayyed"
 notes: ""
 sha256:
   - ede613e4b934d36d4ac383953ccb64b8cbd2b1aeb8e8e1220314db7ce720507c

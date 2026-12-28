@@ -2,7 +2,6 @@ course: CS1001
 title: Introduction To Computing
 campus: Peshawar
 slug: 2017-fall-sessional-1-kaleem-nawaz-khan
-source_scan_slug: 2017-fall-sessional-1
 year: 2017
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: 45
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1001-introduction-to-computing/2017-fall-sessional-1"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1001-introduction-to-computing/2017-fall-sessional-1-kaleem-nawaz-khan"
 notes: ""
 sha256:
   - 25b07dd02b4e57061cc01550fff67f1e57224eee81cfc07fffdee6a688c1100b

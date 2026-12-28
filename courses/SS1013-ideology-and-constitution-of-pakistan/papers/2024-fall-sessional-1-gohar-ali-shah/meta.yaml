@@ -2,7 +2,6 @@ course: SS1013
 title: Ideology And Constitution Of Pakistan
 campus: Peshawar
 slug: 2024-fall-sessional-1-gohar-ali-shah
-source_scan_slug: 2024-fall
 year: 2024
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: 30
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1013-ideology-and-constitution-of-pakistan/2024-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1013-ideology-and-constitution-of-pakistan/2024-fall-sessional-1-gohar-ali-shah"
 notes: ""
 sha256:
   - 23586bb9bf3fd5a992ce403ed0e034a93c83cb09c5fbf3f14696d625f5214581

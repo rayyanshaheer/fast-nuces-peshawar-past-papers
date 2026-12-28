@@ -2,7 +2,6 @@ course: CS1004
 title: Object Oriented Programming
 campus: Peshawar
 slug: 2023-spring-sessional-1-sara-rehmat
-source_scan_slug: 2023-spring
 year: 2023
 semester: Spring
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1004-object-oriented-programming/2023-spring"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1004-object-oriented-programming/2023-spring-sessional-1-sara-rehmat"
 notes: ""
 sha256:
   - 8099437d89b6f1d9d16e25f333148163ffbdd4402f205f93cfa45812f3464f5b

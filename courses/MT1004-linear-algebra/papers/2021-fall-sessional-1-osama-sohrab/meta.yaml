@@ -2,7 +2,6 @@ course: MT1004
 title: Linear Algebra
 campus: Peshawar
 slug: 2021-fall-sessional-1-osama-sohrab
-source_scan_slug: 2021-fall-sessional-1
 year: 2021
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: 50
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1004-linear-algebra/2021-fall-sessional-1"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1004-linear-algebra/2021-fall-sessional-1-osama-sohrab"
 notes: ""
 sha256:
   - ea9215499dbbd52711432a092a29c3671afc56e513995492a731d39628efa7fd

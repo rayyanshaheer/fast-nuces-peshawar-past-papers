@@ -2,7 +2,6 @@ course: CS1002
 title: Programming Fundamentals
 campus: Peshawar
 slug: 2023-fall-final-fariba-laiq
-source_scan_slug: 2023-fall-final
 year: 2023
 semester: Fall
 exam: Final
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2023-fall-final"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2023-fall-final-fariba-laiq"
 notes: ""
 sha256:
   - b462ce076bfbc77bd0f0d34a46af59197ba6876bb5939a6bc3a5df740479537c

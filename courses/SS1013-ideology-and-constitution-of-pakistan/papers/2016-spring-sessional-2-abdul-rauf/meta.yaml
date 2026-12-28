@@ -2,7 +2,6 @@ course: SS1013
 title: Ideology And Constitution Of Pakistan
 campus: Peshawar
 slug: 2016-spring-sessional-2-abdul-rauf
-source_scan_slug: 2016-spring
 year: 2016
 semester: Spring
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1013-ideology-and-constitution-of-pakistan/2016-spring"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1013-ideology-and-constitution-of-pakistan/2016-spring-sessional-2-abdul-rauf"
 notes: ""
 sha256:
   - 23d43f6f4a6ac878104c9330152c81f0edf4fef03fa47395195f333eab3d9165

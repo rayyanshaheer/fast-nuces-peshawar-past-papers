@@ -2,7 +2,6 @@ course: CS2001
 title: Data Structures
 campus: Peshawar
 slug: 2024-fall-sessional-1-waqas-ali-qasim-jan
-source_scan_slug: 2024-fall
 year: 2024
 semester: Fall
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2001-data-structures/2024-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2001-data-structures/2024-fall-sessional-1-waqas-ali-qasim-jan"
 notes: ""
 sha256:
   - 59b96e5cec08cf66336de9671e5969088d27e373efd2e81153fa04471b5a90a0

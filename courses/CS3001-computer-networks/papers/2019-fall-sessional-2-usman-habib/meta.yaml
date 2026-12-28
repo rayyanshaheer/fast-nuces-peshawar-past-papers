@@ -2,7 +2,6 @@ course: CS3001
 title: Computer Networks
 campus: Peshawar
 slug: 2019-fall-sessional-2-usman-habib
-source_scan_slug: sessional-2
 year: 2019
 semester: Fall
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3001-computer-networks/sessional-2"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3001-computer-networks/2019-fall-sessional-2-usman-habib"
 notes: ""
 sha256:
   - b42efd6a1c0a8268bbeed61f13b6553754896a6692aa4cebca5d73bf45925466

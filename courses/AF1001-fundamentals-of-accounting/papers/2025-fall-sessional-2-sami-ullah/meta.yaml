@@ -2,7 +2,6 @@ course: AF1001
 title: Fundamentals Of Accounting
 campus: Peshawar
 slug: 2025-fall-sessional-2-sami-ullah
-source_scan_slug: 2025-fall
 year: 2025
 semester: Fall
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: null
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AF1001-fundamentals-of-accounting/2025-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AF1001-fundamentals-of-accounting/2025-fall-sessional-2-sami-ullah"
 notes: ""
 sha256:
   - 9f12d9c8493d815f806f7162acf947f2c36197ee4ed35d5470191da5a553017d

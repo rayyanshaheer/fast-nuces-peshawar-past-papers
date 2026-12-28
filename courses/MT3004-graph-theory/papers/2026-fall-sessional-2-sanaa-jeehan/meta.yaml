@@ -2,7 +2,6 @@ course: MT3004
 title: Graph Theory
 campus: Peshawar
 slug: 2026-fall-sessional-2-sanaa-jeehan
-source_scan_slug: 2026-fall
 year: 2026
 semester: Fall
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: 45
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT3004-graph-theory/2026-fall"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT3004-graph-theory/2026-fall-sessional-2-sanaa-jeehan"
 notes: ""
 sha256:
   - c00fc1a3c87b8da2572af8416e0a5b26b1c5fbe450be9952a1feb47de503f5fc

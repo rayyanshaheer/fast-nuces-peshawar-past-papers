@@ -2,7 +2,6 @@ course: EE3009
 title: Computer Architecture
 campus: Peshawar
 slug: 2015-spring-sessional-1-muhammad-amin
-source_scan_slug: 2015-spring
 year: 2015
 semester: Spring
 exam: Sessional_1
@@ -11,7 +10,7 @@ total_marks: null
 pages: 2
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE3009-computer-architecture/2015-spring"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE3009-computer-architecture/2015-spring-sessional-1-muhammad-amin"
 notes: ""
 sha256:
   - 4d36ee79897b37d317f30e961708b00efc5c52e46a9fa93dbf62d5b174c07fc0

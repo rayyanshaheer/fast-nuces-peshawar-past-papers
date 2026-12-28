@@ -2,7 +2,6 @@ course: CS1004
 title: Object Oriented Programming
 campus: Peshawar
 slug: 2023-fall-sessional-2-bahar-ali-usman-wajid
-source_scan_slug: 2023-fall-sessional-2
 year: 2023
 semester: Fall
 exam: Sessional_2
@@ -11,7 +10,7 @@ total_marks: null
 pages: 1
 printed_header_verified: false
 transcribed_by: qwen3-vl:32b-instruct
-raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1004-object-oriented-programming/2023-fall-sessional-2"
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1004-object-oriented-programming/2023-fall-sessional-2-bahar-ali-usman-wajid"
 notes: ""
 sha256:
   - 29e28b142dd9c8efbd9140148c51dc7189f7d1fd9c98ca78200876ba270e6479

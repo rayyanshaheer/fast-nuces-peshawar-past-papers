@@ -1,8 +1,8 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
   "course_count": 76,
-  "total_papers": 654,
-  "total_indexed_questions": 1617,
+  "total_papers": 655,
+  "total_indexed_questions": 1624,
   "courses": [
     {
       "course_slug": "AF1001-fundamentals-of-accounting",
@@ -3112,7 +3112,7 @@
     },
     {
       "course_slug": "CS1005-discrete-structures",
-      "paper_count": 14,
+      "paper_count": 15,
       "verified_count": 0,
       "papers": [
         {
@@ -3418,6 +3418,29 @@
           "page_hashes_count": 1,
           "paper_md": "courses/CS1005-discrete-structures/papers/quiz/paper.md",
           "paper_pdf": "courses/CS1005-discrete-structures/papers/quiz/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS1005",
+          "title": "Discrete Structures",
+          "campus": "Peshawar",
+          "slug": "sessional-1",
+          "year": null,
+          "semester": "Fall",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 8,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1005-discrete-structures/sessional-1",
+          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
+          "status": "vlm",
+          "page_hashes_count": 8,
+          "paper_md": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
+          "paper_pdf": "courses/CS1005-discrete-structures/papers/sessional-1/paper.pdf",
           "paper_tex": null
         },
         {

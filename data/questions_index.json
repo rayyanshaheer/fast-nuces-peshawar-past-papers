@@ -3025,6 +3025,104 @@
   },
   {
     "course": "CS1005",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
+    "snippet": "### Q1: (4 Marks) Are these system specifications consistent? - The user has paid the subscription fee and has not entered a valid password. - IF the user has entered a valid password and has paid the subscription fee then access is granted. - If the user has not paid the subscription fee then access is not granted. - If the user has not entered a valid password and has paid the subscription fee then access is granted. --- **Notes on solving this** Assume the following propositions. - $ p $ = The user has paid the subscription fee - $ q $ = The user has entered a valid password - $ r $ = User "
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
+    "snippet": "### Q2: (Marks 10) The following question relates to the inhabitants of the island of knights and knaves created by Smullyan. You are about to solve a variant of the original problem where **Knights always speak lies** and **Knaves always speak the truth** (Read this twice. If you skip this then you will receive 0 credit). You encounter three people A, B and C. Determine if possible what A, B and C are if they address you in the ways. If you cannot determine what these two people are, can you draw any conclusions? a. A says “I am a knave or B is a knight” and B says “I am a knight if and only "
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
+    "snippet": "### Q3: (Marks 6) Suppose the domain of the $ Q(x,y,z) $ consists of the triplets $ x,y,z $ where $ x = \\{a_1, a_2, a_3\\} $, $ y = z = \\{b_1, b_2\\} $. Write out these propositions using conjunction, disjunction, negation and the predicate $ Q $. a. $ \\forall y \\, Q(a_1, y, b_1) $ b. $ \\exists x \\, Q(x, b_1, b_1) $ c. $ \\exists z \\, \\neg Q(a_1, a_2, z) $ --- Discrete Structures <!-- page 4 -->"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.4",
+    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
+    "snippet": "Q.4: (Marks 6) Consider the statement, “if I am a student then I should study hard”. Suppose this statement is in contrapositive form. Construct an English statement that will correspond to a) Implication b) Inverse c) Converse Good luck <!-- page 5 --> No Answer Sheet: **National University** of Computer & Emerging Sciences FAST Peshawar Campus --- **Program:** BS (CS) **Semester:** Fall – 2021 **Time Allowed:** 1 hour **Course:** Discrete Structures **Examination:** Sessional 1 **Total Marks:** 30 **Weight:** 20 **Date:** Oct 2021 **Instructor:** Dr. Nouman Azam --- **NOTE:** Attempt all que"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
+    "snippet": "Question 3: (Marks 4) Suppose the domain of the $Q(x,y,z)$ consists of the triplets $x,y,z$ where $x = \\{0, 1, 2\\}$, $y = z = \\{0, 1\\}$. Write out these propositions using conjunction, disjunction and negation only. $\\forall y \\, Q(0,y,0) = Q(0,0,0) \\land Q(0,1,0)$ $\\exists x \\, Q(x,1,1) = Q(0,1,1) \\lor Q(1,1,1) \\lor Q(2,1,1)$ ---"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
+    "snippet": "Question 4: (6 marks) Assume that the statement “if Ahmad is a knight and Kamran is a knave then Kamran is a knave” is in contrapositive form. Make the following forms of this statement Solution: First define the propositions Let P = Ahmad is a knight Q = Kamran is a knave Then the expression corresponding to the given statement is $P \\land Q \\rightarrow Q$ Converse: Expression: $\\neg P \\lor \\neg Q \\rightarrow \\neg Q$ English Statement: If Ahmad is not a knight or Kamran is not a knave then Kamran is not a knave. <!-- page 7 --> Contrapositive: Expression: $p \\land q \\rightarrow q$ English Sta"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
+    "snippet": "Question 5: (Marks 10) The following question relates to the inhabitants of the island of knights and knaves created by Smullyan. The knights only speak the truth when it is Friday. On all other days they will speak lies. The knaves only speak truth in April. In all other months they will lie. You encounter two people A and B. Determine if possible what A and B are if they address you in the way mentioned below. If you cannot determine what these two people are, can you draw any conclusions? (Marks 10) A says “I am a knight or B is a knight” and B says “A is a knave” Assume it is Thursday in t"
+  },
+  {
+    "course": "CS1005",
     "paper_slug": "sessional-1-solution",
     "year": 2020,
     "semester": "Spring",

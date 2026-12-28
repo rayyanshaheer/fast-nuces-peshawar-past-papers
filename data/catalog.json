@@ -1,9 +1,39 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 37,
-  "total_papers": 450,
-  "total_indexed_questions": 1392,
+  "course_count": 38,
+  "total_papers": 451,
+  "total_indexed_questions": 1397,
   "courses": [
+    {
+      "course_slug": "AI2001-programming-for-ai",
+      "paper_count": 1,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "AI2001",
+          "title": "Programming For Ai",
+          "campus": "Peshawar",
+          "slug": "2023-final",
+          "year": 2023,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Dr. Waqar Aziz"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI2001-programming-for-ai/2023-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/AI2001-programming-for-ai/papers/2023-final/paper.md",
+          "paper_pdf": "courses/AI2001-programming-for-ai/papers/2023-final/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
     {
       "course_slug": "AI2002-artificial-intelligence",
       "paper_count": 20,

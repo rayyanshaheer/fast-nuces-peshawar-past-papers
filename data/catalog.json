@@ -1,7 +1,7 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 49,
-  "total_papers": 524,
+  "course_count": 50,
+  "total_papers": 526,
   "total_indexed_questions": 1490,
   "courses": [
     {
@@ -10495,6 +10495,60 @@
           "page_hashes_count": 3,
           "paper_md": "courses/MT1008-differential-equations/papers/sessional-2/paper.md",
           "paper_pdf": "courses/MT1008-differential-equations/papers/sessional-2/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "MT2001-multivariable-calculus",
+      "paper_count": 2,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "MT2001",
+          "title": "Multivariable Calculus",
+          "campus": "Peshawar",
+          "slug": "2022-final",
+          "year": 2022,
+          "semester": "Unknown",
+          "exam": "Final",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2001-multivariable-calculus/2022-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/MT2001-multivariable-calculus/papers/2022-final/paper.md",
+          "paper_pdf": "courses/MT2001-multivariable-calculus/papers/2022-final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "MT2001",
+          "title": "Multivariable Calculus",
+          "campus": "Peshawar",
+          "slug": "2022-spring-final-osama-sohrab",
+          "source_scan_slug": "2022-spring-final",
+          "year": 2022,
+          "semester": "Spring",
+          "exam": "Final",
+          "instructors": [
+            "Osama Sohrab"
+          ],
+          "total_marks": 105,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2001-multivariable-calculus/2022-spring-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/MT2001-multivariable-calculus/papers/2022-spring-final-osama-sohrab/paper.md",
+          "paper_pdf": "courses/MT2001-multivariable-calculus/papers/2022-spring-final-osama-sohrab/paper.pdf",
           "paper_tex": null
         }
       ]

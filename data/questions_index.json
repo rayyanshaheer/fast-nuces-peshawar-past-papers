@@ -16733,6 +16733,300 @@
     "snippet": "### Q2: [10 Marks] A security device stores 8 data values in consecutive memory locations. Due to a transmission requirement, the device must rearrange the data so that the last value becomes the first, the second-last becomes the second, and so on. The values: 12, 45, 7, 23, 81, 9, 34, 60 should become: 60, 34, 9, 81, 23, 7, 45, 12 --- Fall 2026 Department of Computer Science"
   },
   {
+    "course": "EE3009",
+    "paper_slug": 2018,
+    "year": 2018,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/EE3009-computer-architecture/papers/2018/paper.md",
+    "snippet": "## Question 1. Design a Pentium 4 processor Block Diagram? ---"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": 2018,
+    "year": 2018,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/EE3009-computer-architecture/papers/2018/paper.md",
+    "snippet": "## Question 2. Consider an instruction pipeline with five stages without any branch prediction: Fetch Instruction (FI), Decode Instruction (DI), Fetch Operand (FO), Execute Instruction (EI) and Write Operand (WO). The stage delays for FI, DI, FO, EI and WO are 5 ns, 7 ns, 10 ns, 8 ns and 6 ns, respectively. There are intermediate storage buffers after each stage and the delay of each buffer is 1 ns. A program consisting of 12 instruction and its branch target is 19. If the pipelined processor, Instruction 14 is the only branch instruction and its branch is taken during the execution of this pr"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": 2018,
+    "year": 2018,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/EE3009-computer-architecture/papers/2018/paper.md",
+    "snippet": "## Question 3. Register renaming is done in pipelined processors (A) as an alternative to register allocation at compile time (B) for efficient access to function parameters and local variables (C) to handle certain kinds of hazards (D) as part of address translation Support your answer with thorough argument. ---"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": 2018,
+    "year": 2018,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/EE3009-computer-architecture/papers/2018/paper.md",
+    "snippet": "## Question 4. A computer has a 256 KByte, 4-way set associative, write back data cache with block size of 32 Bytes. The processor sends 32 bit addresses to the cache controller. Each cache tag directory entry contains, in addition to address tag, 2 valid bits, 1 modified bit and 1 replacement bit. The number of bits in the tag field of an address is? ---"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": 2018,
+    "year": 2018,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/EE3009-computer-architecture/papers/2018/paper.md",
+    "snippet": "## Question 5. Assume the use of a four-stage pipeline: fetch, decode/issue, execute, write back. Assume that all pipeline stages take one clock cycle except for the execute stage. For simple integer arithmetic and logical instructions, the execute stage takes one cycle, but for a LOAD from memory, five cycles are consumed in the execute stage. If we have a simple scalar pipeline but allow out-of-order execution, we can construct the following table for the execution of the first seven instructions: | Instruction | Fetch | Decode | Execute | Writeback | |---------------------|-------|--------|"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": "2018-fall-sessional-1-muhammad-amin",
+    "year": 2018,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/EE3009-computer-architecture/papers/2018-fall-sessional-1-muhammad-amin/paper.md",
+    "snippet": "## Question 1. Design a Pentium 4 processor Block Diagram? ---"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": "2018-fall-sessional-1-muhammad-amin",
+    "year": 2018,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/EE3009-computer-architecture/papers/2018-fall-sessional-1-muhammad-amin/paper.md",
+    "snippet": "## Question 2. Consider an instruction pipeline with five stages without any branch prediction: Fetch Instruction (FI), Decode Instruction (DI), Fetch Operand (FO), Execute Instruction (EI) and Write Operand (WO). The stage delays for FI, DI, FO, EI and WO are 5 ns, 7 ns, 10 ns, 8 ns and 6 ns, respectively. There are intermediate storage buffers after each stage and the delay of each buffer is 1 ns. A program consisting of 12 instructions I1, I2, I3 ... I12 is executed in this pipelined processor. Instruction I4 is the only branch instruction and its branch target is I9. If the branch is taken"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": "2018-fall-sessional-1-muhammad-amin",
+    "year": 2018,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/EE3009-computer-architecture/papers/2018-fall-sessional-1-muhammad-amin/paper.md",
+    "snippet": "## Question 3. Register renaming is done in pipelined processors (A) as an alternative to register allocation at compile time (B) for efficient access to function parameters and local variables (C) to handle certain kinds of hazards (D) as part of address translation Support your answer with thorough argument. ---"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": "2018-fall-sessional-1-muhammad-amin",
+    "year": 2018,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/EE3009-computer-architecture/papers/2018-fall-sessional-1-muhammad-amin/paper.md",
+    "snippet": "## Question 4. A computer has a 256 KByte, 4-way set associative, write back data cache with block size of 32 Bytes. The processor sends 32 bit addresses to the cache controller. Each cache tag directory entry contains, in addition to address tag, 2 valid bits, 1 modified bit and 1 replacement bit. The number of bits in the tag field of an address is? ---"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": "2018-fall-sessional-1-muhammad-amin",
+    "year": 2018,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/EE3009-computer-architecture/papers/2018-fall-sessional-1-muhammad-amin/paper.md",
+    "snippet": "## Question 5. Assume the use of a four-stage pipeline: fetch, decode/issue, execute, write back. Assume that all pipeline stages take one clock cycle except for the execute stage. For simple integer arithmetic and logical instructions, the execute stage takes one cycle, but for a LOAD from memory, five cycles are consumed in the execute stage. If we have a simple scalar pipeline but allow out-of-order execution, we can construct the following table for the execution of the first seven instructions: | Instruction | Fetch | Decode | Execute | Writeback | |---------------------|-------|--------|"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": "2025-spring",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 4",
+    "path": "courses/EE3009-computer-architecture/papers/2025-spring/paper.md",
+    "snippet": "Q 4. A **regular graph** is a graph in which every vertex has the same degree. A **k-regular graph** is a graph in which every vertex has the same degree of k. [Marks 6] a. For which values of m and n, the graph $k_{m,n}$ will be a regular graph. b. For what values of n, the graph $W_n$ will be a regular graph. ---"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": "2025-spring",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 5",
+    "path": "courses/EE3009-computer-architecture/papers/2025-spring/paper.md",
+    "snippet": "Q 5. The **degree sequence** of a graph is the sequence of the degrees of the vertices of the graph in a decreasing order. For instance, the degree sequence of $W_5$ is 5,3,3,3,3,3. [Marks 6] a. Can a graph with the degree sequence 3,3,3,2,2,2 exist according to handshaking theorem. Give reasons. If the graph exists, draw it. b. Can a graph with the degree sequence 5,5,4,3,2,1 exist according to handshaking theorem. Give reasons. If the graph exists, draw it. Finally, how many edges will there be in the graph. Note: The graphs in the above questions may not be necessarily simple and may be mul"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": "2025-spring",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 6",
+    "path": "courses/EE3009-computer-architecture/papers/2025-spring/paper.md",
+    "snippet": "Q 6: Consider the weighted directed graph G with the following details. [Marks 5] | Edge | Weight | |----------|--------| | (A, B) | 6 | | (A, C) | 3 | | (B, C) | 4 | | (B, D) | 8 | | (C, D) | 7 | | (C, E) | 5 | | (D, E) | 6 | | (E, F) | 4 | | (F, A) | 9 | Apply Dijkstra algorithm on the graph and determine the shortest distance from E to every other vertex. Show the complete Table depicting different iterations of the algorithm and how the weights are being updated at each step. ---"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": "2025-spring",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 7",
+    "path": "courses/EE3009-computer-architecture/papers/2025-spring/paper.md",
+    "snippet": "Q 7: Definition (Complementary Graph): The complementary graph $CG$ of a simple graph $G$ has the same vertices as $G$. Two vertices are adjacent in $CG$ if and only if they are not adjacent in $G$. [Marks 6] a. Draw the complementary graph corresponding to $K_4$. b. Draw the complementary graph corresponding to $W_4$. Note: Loops are not allowed in complementary graph. The complementary $CG$ is also a simple graph. ---"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": "2025-spring",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 8",
+    "path": "courses/EE3009-computer-architecture/papers/2025-spring/paper.md",
+    "snippet": "Q 8: Consider the following undirected weighted graph. [Marks 6] --- Spring 2025 Department of Computer Science"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 3",
+    "path": "courses/EE3009-computer-architecture/papers/legacy-unsorted/paper.md",
+    "snippet": "Q 3. Consider two microprocessors having 8- and 16-bit-wide external data buses, respectively. The two processors are identical otherwise and their bus cycles take just as long. a. Suppose all instructions and operands are two bytes long. By what factor do the maximum data transfer rates differ? b. Repeat assuming that half of the operands and instructions are one byte long."
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 4",
+    "path": "courses/EE3009-computer-architecture/papers/legacy-unsorted/paper.md",
+    "snippet": "Q 4. Consider a hypothetical microprocessor generating a 16-bit address (for example, assume that the program counter and the address registers are 16 bits wide) and having a 16-bit data bus. a. What is the maximum memory address space that the processor can access directly if it is connected to a \"16-bit memory\"? b. What is the maximum memory address space that the processor can access directly if it is connected to an \"8-bit memory\"? c. What architectural features will allow this microprocessor to access a separate \"I/O space\"? d. If an input and an output instruction can specify an 8-bit I/"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 6",
+    "path": "courses/EE3009-computer-architecture/papers/legacy-unsorted/paper.md",
+    "snippet": "Q 6. What is the interplay between the performance and the multiple bus hierarchies? Computer Architecture Scanned by CamScanner <!-- page 3 --> Figure 3.5 Example of Program Execution (contents of memory and registers in hexadecimal) ![Diagram showing memory and CPU registers at Steps 1 through 6 of program execution, with hexadecimal values for memory locations 300-302, 940-941 and CPU registers PC, AC, IR, and their changes across steps](assets/fig_p03_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD subgraph Step 1 A1[Memory: 300=1940, 301=5941, 302=2941,"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 3",
+    "path": "courses/EE3009-computer-architecture/papers/legacy-unsorted/paper.md",
+    "snippet": "Q 3. Consider two microprocessors having 8- and 16-bit-wide external data buses, respectively. The two processors are identical otherwise and their bus cycles take just as long. a. Suppose all instructions and operands are two bytes long. By what factor do the maximum data transfer rates differ? b. Repeat assuming that half of the operands and instructions are one byte long."
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 4",
+    "path": "courses/EE3009-computer-architecture/papers/legacy-unsorted/paper.md",
+    "snippet": "Q 4. Consider a hypothetical microprocessor generating a 16-bit address (for example, assume that the program counter and the address registers are 16 bits wide) and having a 16-bit data bus. a. What is the maximum memory address space that the processor can access directly if it is connected to a \"16-bit memory\"? b. What is the maximum memory address space that the processor can access directly if it is connected to an \"8-bit memory\"? c. What architectural features will allow this microprocessor to access a separate \"I/O space\"? d. If an input and an output instruction can specify an 8-bit I/"
+  },
+  {
+    "course": "EE3009",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 6",
+    "path": "courses/EE3009-computer-architecture/papers/legacy-unsorted/paper.md",
+    "snippet": "Q 6. What is the interplay between the performance and the multiple bus hierarchies? Computer Architecture Scanned by CamScanner"
+  },
+  {
     "course": "MG1001",
     "paper_slug": "2015-fall-final-qaisar-bilal",
     "year": 2015,

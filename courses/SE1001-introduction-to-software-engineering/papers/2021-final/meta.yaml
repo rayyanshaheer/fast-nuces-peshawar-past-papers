@@ -1,0 +1,18 @@
+course: SE1001
+title: Introduction To Software Engineering
+campus: Peshawar
+slug: 2021-final
+year: 2021
+semester: Unknown
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE1001-introduction-to-software-engineering/2021-final"
+notes: ""
+sha256:
+  - 2275a03258ba9dc52c3c49b1e8444971db56ba0c701fae5c7698c3c15a89c724
+  - cf8c1b399a4e5afb994c8aa8350de25f98830f1dd52a4e3355dd1e04c5bc9d53
+  - 81f38b532436820ac96b6e101ba3207aebb1f7e74d181e90600b428ee011989a

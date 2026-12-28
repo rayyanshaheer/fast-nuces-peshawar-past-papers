@@ -1,0 +1,16 @@
+course: SE1001
+title: Introduction To Software Engineering
+campus: Peshawar
+slug: 2020-sessional-1
+year: 2020
+semester: Spring
+exam: Sessional_1
+instructors: ["Name: Sara Rehmat"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE1001-introduction-to-software-engineering/2020-sessional-1"
+notes: ""
+sha256:
+  - 186c2f6981e487a2120a986d9c0f59d862b97013217c564da09e2abf489968c0

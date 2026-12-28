@@ -1,0 +1,19 @@
+course: SE1001
+title: Introduction To Software Engineering
+campus: Peshawar
+slug: 2026-fall
+year: 2026
+semester: Fall
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE1001-introduction-to-software-engineering/2026-fall"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 967cf5d9169e92e4e8105111f5b51d931d8715c0fba489d1729d2249447612ec
+  - 451e75ce0f31a05ba7717225a4a07ae479c554c5df7d1558eae334e8f0051e6f
+  - 732a20f10686225f509d47b44703dde4c3d0d5d51e662006434a19578efa2159
+  - bf73dfb4aea6013dc5480a3732d188925d4207c0bb5f11bad7e0231781909c2b

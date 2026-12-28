@@ -1,0 +1,17 @@
+course: EE1005
+title: Digital Logic Design
+campus: Peshawar
+slug: 2018-spring-final-nouman-azam
+source_scan_slug: 2018-spring-final
+year: 2018
+semester: Spring
+exam: Final
+instructors: ["Nouman Azam"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE1005-digital-logic-design/2018-spring-final"
+notes: ""
+sha256:
+  - ea4a9ff6f6a465b56af1051c95da75b921201e2c6f265c29948a9666b2c7c1dd

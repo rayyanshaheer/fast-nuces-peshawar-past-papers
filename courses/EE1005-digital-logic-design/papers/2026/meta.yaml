@@ -1,0 +1,17 @@
+course: EE1005
+title: Digital Logic Design
+campus: Peshawar
+slug: 2026
+year: null
+semester: Unknown
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE1005-digital-logic-design/2026"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 4be1c39ccdaba6f0100e40d7d694aa29c358b157b9550adfa144178125b92876
+  - 1654acd6e43debaa92a880e42b6410d240eb0cd51aadb54d2d0654acb5e47f2a

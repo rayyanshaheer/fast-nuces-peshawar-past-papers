@@ -15753,6 +15753,174 @@
     "snippet": "Q 7. Give short answers to the questions given below. [CLO1] (3 + 3 + 3 + 2 = 11 Marks) i. How data is recovered using Distributed P2P network in Blockchain. ii. How are new blocks added to the blockchain in Bitcoin protocol, and what are the criteria for a block to be considered valid? iii. What are the key differences between an IPO and an ICO in the world of blockchain and cryptocurrency iv. How the Ethereum Gas and the Ethereum Gas Price are calculated in Ethereum protocol. 2"
   },
   {
+    "course": "CS4062",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CS4062-enterprise-systems/papers/2022-final/paper.md",
+    "snippet": "Q4. Considering the views below, answer the following questions. [7 + 8 = 15 Marks] i. Create an ERD diagram from the views. Make sure to include all the tables and the relationships between them. If a form view is missing for a table, then consider the table has only one field i.e. \"name\". ii. Write Odoo class (Python) for Department, and Student tables. ![Department Form showing Department Name, Students (Student Name with \"add a line\" circled as 1), Employees (Teacher Name with \"add a line\" circled as 2)](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```merm"
+  },
+  {
+    "course": "CS4062",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/CS4062-enterprise-systems/papers/2022-final/paper.md",
+    "snippet": "Q5. Discuss the three types of inheritance in Odoo, and give one example code for each type. [10 Marks]"
+  },
+  {
+    "course": "CS4062",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/CS4062-enterprise-systems/papers/2022-final/paper.md",
+    "snippet": "Q6. Briefly answer the following question, all questions carry equal marks. [20 Marks] iii. Explain the purpose of the form, tree, search, and kanban views used in Odoo. iv. Discuss the importance of workflow in Odoo v. Relations between Odoo models are represented by relational fields. Discuss the three types of relational fields in Odoo. vi. The ORM adds five fields by default in every Odoo model. Mention the name of those five fields, and also explain the purpose of those fields. 2"
+  },
+  {
+    "course": "CS4062",
+    "paper_slug": "2022-sessional-1",
+    "year": 2022,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 3",
+    "path": "courses/CS4062-enterprise-systems/papers/2022-sessional-1/paper.md",
+    "snippet": "Q 3. Odoo Manifest file contains a single python dictionary, where each key specifies module metadata. Given a `__manifest__.py` file below, explain the purpose of all the components/ elements of the dictionary. (Marks) ```python __manifest__.py { 'name': 'Campus', 'version': '15.0.1.0.0', 'author': 'Ali', 'website': 'http://www.nuces.edu.pk', 'category': 'Campus Management System', 'license': \"AGPL-3\", 'Summary': 'A Module for Campus Management System', 'depends': ['base'], 'data': ['security/campus_security.xml', 'security/ir.model.access.csv', 'views/cms_student_view.xml'], 'demo': [], 'ins"
+  },
+  {
+    "course": "CS4062",
+    "paper_slug": "2022-sessional-1",
+    "year": 2022,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 4",
+    "path": "courses/CS4062-enterprise-systems/papers/2022-sessional-1/paper.md",
+    "snippet": "Q 4. Given a structure of a simple Odoo project. Explain the purpose of all the directories of this project. (05 Marks) ``` custom_addons └── cms_student ├── data ├── demo ├── models ├── security ├── static ├── views ├── wizard ├── __init__.py └── __manifest__.py ``` <!-- page 2 -->"
+  },
+  {
+    "course": "CS4062",
+    "paper_slug": "2022-sessional-1",
+    "year": 2022,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 5",
+    "path": "courses/CS4062-enterprise-systems/papers/2022-sessional-1/paper.md",
+    "snippet": "Q 5. Given Odoo Python class and the XML view of the class, explain every line along with the attributes used. (10 Marks) ```python class CMSStudent(models.Model): _name = 'cms.student' _description = 'Student Information' name = fields.Char('Student Name', required=True) father_name = fields.Char('Father Name', required=True) contact_phone = fields.Char('Phone no.', default=\"+92\") admission_date = fields.Date('Admission Date', default=date.today(), readonly=True) gender = fields.Selection([('male', 'Male'), ('female', 'Female')], 'Gender', states={'done': [('readonly', True)]}, required=True)"
+  },
+  {
+    "course": "CS4062",
+    "paper_slug": "2022-sessional-1",
+    "year": 2022,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 6",
+    "path": "courses/CS4062-enterprise-systems/papers/2022-sessional-1/paper.md",
+    "snippet": "Q 6. Briefly answer the following questions, all carry equal marks (3 + 3 + 3 + 3 + 3 = 15 Marks) 1) What are the differences between tuple and list in Python? 2) Mention all those points, which distinguish a dictionary from the frozen set in Python. 3) Explain the lambda function? 4) What is the purpose of __init__() function inside Python class. 5) Explain function overloading and function overriding"
+  },
+  {
+    "course": "CS4062",
+    "paper_slug": "2022-spring-final",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS4062-enterprise-systems/papers/2022-spring-final/paper.md",
+    "snippet": "## Q1. An Entity Relationship Diagram (ERD) is given below that depicts relationships among the entities within a Campus Management System. Considering the entity-relation diagram, create the Odoo models (models.Model). Make sure to create all the relational fields as per ERD diagram. Entry examples are given with each field. For example, the “name” and “years” fields of “ProgramType” is entered by the user. The “title” field of the “Program” table is entered by the user. The “name” for the “Program” table is computed by concatenating its “title” with the name of “ProgramType”. The “name” for "
+  },
+  {
+    "course": "CS4062",
+    "paper_slug": "2022-spring-final",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS4062-enterprise-systems/papers/2022-spring-final/paper.md",
+    "snippet": "## Q2. Odoo provides two main data-driven mechanisms to manage or restrict access to data namely, Access Control List, and Record Rules. Explain these mechanisms with the help of examples. **[10 Marks]** ---"
+  },
+  {
+    "course": "CS4062",
+    "paper_slug": "2022-spring-final",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS4062-enterprise-systems/papers/2022-spring-final/paper.md",
+    "snippet": "## Q3. Discuss the MVC and how it works in the Odoo. **[10 Marks]**"
+  },
+  {
+    "course": "CS4062",
+    "paper_slug": "2022-spring-sessional-1",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 1",
+    "path": "courses/CS4062-enterprise-systems/papers/2022-spring-sessional-1/paper.md",
+    "snippet": "## Q 1. Write a function `def solution(A, B, K)` that, given three integers A, B, and K, returns the number of integers within the range [A..B] that are divisible by K, i.e. { A ≤ i ≤ B, i mod K = 0 }. For example, for A = 6, B = 11, and K = 2, your function should return 3, because there are three numbers divisible by 2 within the range [6 -- 11], namely 6, 8, and 10. Write an efficient algorithm for the following assumptions: - A and B are integers within the range [0 -- 1,000,000], - K is an integer within the range [1 -- 1,000,000], - A ≤ B. (10 Marks) ---"
+  },
+  {
+    "course": "CS4062",
+    "paper_slug": "2022-spring-sessional-1",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 2",
+    "path": "courses/CS4062-enterprise-systems/papers/2022-spring-sessional-1/paper.md",
+    "snippet": "## Q 2. Given two classes i.e. “Person” and “Student”. “Person” is a parent class, while “Student” is a child class, which inherits the “Person” class. Override the constructor and print method of superclass “Person” to get the expected output given at the end. ```python class Person: def __init__(self, fname, lname): self.firstname = fname self.lastname = lname def print(self): print(self.firstname, self.lastname) class Student(Person): ... ... ... x = Student(\"Ahmad\", \"Ali\", 1221) x.print() ``` **Expected Output:** ``` Registration No: 1221 Name: Ahmad Ali ``` (05 Marks)"
+  },
+  {
     "course": "CS4063",
     "paper_slug": "2025-fall-final-hafeez-anwar",
     "year": 2025,

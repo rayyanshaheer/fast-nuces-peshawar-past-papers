@@ -14083,6 +14083,90 @@
     "snippet": "## Question 7: Name the possible classes. Draw sequence diagram and class diagram for it. [5 + 10 + 10 Marks] Promotion is being offered on items that are relatively steady in sale. The items on promotion have their prices cut down by a given percentage when purchased in bulk. The system should check whether the items purchased are on promotion and are more than the quantity required for promotion. The amount is deducted by the given percentage to lower the price. Other items are sold normally. --- *[Figure: END]* <!-- page 2 --> **National University** of Computer & Emerging Sciences Peshawar"
   },
   {
+    "course": "CS3005",
+    "paper_slug": "2016-spring-quiz",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Quiz",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/CS3005-theory-of-automata/papers/2016-spring-quiz/paper.md",
+    "snippet": "Q6. [10pts] Minimize the following DFA. Show the resultant state diagram and transition table. ![State diagram of a DFA with states q0, q1, q2, q3, q4, q5, transitions labeled 0 or 1, q1 and q2 are accepting states (double circles), q5 is also accepting, q0 is start state (arrow pointing to it)](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid stateDiagram-v2 [*] --> q0 q0 --> q1: 0 q0 --> q2: 1 q1 --> q1: 0 q1 --> q3: 1 q2 --> q2: 1 q2 --> q4: 0 q3 --> q5: 0,1 q4 --> q5: 0,1 q5 --> q5: 0,1 note right of q1 q1 and q2 are accepting states (double circles"
+  },
+  {
+    "course": "CS3005",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q7",
+    "path": "courses/CS3005-theory-of-automata/papers/2022-final/paper.md",
+    "snippet": "Q7: Design a PDA for the language L = {a^n b^{2n}; n > 0} Points (5) [CLO 4]"
+  },
+  {
+    "course": "CS3005",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q8",
+    "path": "courses/CS3005-theory-of-automata/papers/2022-final/paper.md",
+    "snippet": "Q8: Derive the PDA corresponding to the CFG given below. Points (5) [CLO 4] S => Sa | aaS | $aa | Pa P => aP | λ"
+  },
+  {
+    "course": "CS3005",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q9",
+    "path": "courses/CS3005-theory-of-automata/papers/2022-final/paper.md",
+    "snippet": "Q9: Design a Turing machine for the language L = {a^n b^{2n}; n > 0} Points (5) [CLO 4]"
+  },
+  {
+    "course": "CS3005",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q10",
+    "path": "courses/CS3005-theory-of-automata/papers/2022-final/paper.md",
+    "snippet": "Q10: Remove all the useless productions from the CFG below and write the new CFG with no useless productions. Points (5) [CLO 4] S => abS | abA | abB A => cd B => aB C => dc Good Luck"
+  },
+  {
+    "course": "CS3005",
+    "paper_slug": "legacy-unsorted",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/CS3005-theory-of-automata/papers/legacy-unsorted/paper.md",
+    "snippet": "Q6. [10pts] Minimize the following DFA. Show the quotient state diagram and transition table. ![DFA state diagram with states q0, q1, q2, q3, q4, q5 and transitions labeled 0,1](assets/fig_p03_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid stateDiagram-v2 [*] --> q0 q0 --> q1: 1 q0 --> q2: 0 q1 --> q3: 0 q1 --> q4: 1 q2 --> q4: 0 q2 --> q3: 1 q3 --> q5: 0,1 q4 --> q5: 0,1 q5 --> q5: 0,1 q5 : [accept] ``` - Start state: `q0` (indicated by incoming arrow from `[*]`) - Accept state: `q5` (double circle, labeled `[accept]`) - All transitions are labeled with input symbo"
+  },
+  {
     "course": "CS3006",
     "paper_slug": "2021-spring-final-muhammad-amin",
     "year": 2021,
@@ -14827,6 +14911,62 @@
     "label": "Q2",
     "path": "courses/CS4056-devops/papers/2026-final/paper.md",
     "snippet": "Q2: A developer has made five commits: [Marks 10] Commit A → Created the login page. Commit B → Added user authentication. Commit C → Added password recovery. Commit D → Added user profile. Commit E → Fixed UI bugs. The developer is currently at Commit E and executes: git reset – hard C. Meanwhile, the developer creates another branch from Commit B. This branch contains two additional commits, X and Y. The developer wants to bring only Commit X into the main branch without merging the entire branch. Fall 2026 Department of Computer Science"
+  },
+  {
+    "course": "CS4063",
+    "paper_slug": "2025-fall-final-hafeez-anwar",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Hafeez Anwar"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS4063-digital-image-processing/papers/2025-fall-final-hafeez-anwar/paper.md",
+    "snippet": "### Q1: List and explain the steps to perform SIFT features extraction and description. [5 marks]"
+  },
+  {
+    "course": "CS4063",
+    "paper_slug": "2025-fall-final-hafeez-anwar",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Hafeez Anwar"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS4063-digital-image-processing/papers/2025-fall-final-hafeez-anwar/paper.md",
+    "snippet": "### Q2: There are two main parts of a CNN namely features extractor and classifier. You should elaborate on the main and commonly used parts of the features extractor. [10 marks] --- ## CLO 2: Given a real world problem, be able to analyze the problem and design an image analysis pipeline to address the problem. (3)(4)"
+  },
+  {
+    "course": "CS4063",
+    "paper_slug": "2025-fall-final-hafeez-anwar",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Hafeez Anwar"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS4063-digital-image-processing/papers/2025-fall-final-hafeez-anwar/paper.md",
+    "snippet": "### Q3: Compute the Harris Corner Responses for the following images. [Total marks=15] a. $$ \\begin{bmatrix} 0 & 15 & 15 \\\\ 0 & 15 & 15 \\\\ 0 & 15 & 15 \\end{bmatrix} $$ b. $$ \\begin{bmatrix} 15 & 15 & 15 \\\\ 14 & 14 & 14 \\\\ 13 & 13 & 13 \\end{bmatrix} $$ c. $$ \\begin{bmatrix} 15 & 15 & 0 \\\\ 15 & 15 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix} $$ --- ## CLO 3: Implement simple image processing algorithms using Matlab/Python. (3)(5)"
+  },
+  {
+    "course": "CS4063",
+    "paper_slug": "2025-fall-final-hafeez-anwar",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Hafeez Anwar"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CS4063-digital-image-processing/papers/2025-fall-final-hafeez-anwar/paper.md",
+    "snippet": "### Q4: Prove the following for the given image $I$ [Total marks=20] $$ (G_1 * I) - (G_2 * I) = (G_1 - G_2) * I \\quad \\text{Eq. 1} $$ For $G_1; \\sigma_1 = 1$ and for $G_2; \\sigma_2 = 2$ where both the Gaussians must have 5 values. $$ I = [0, 0, 0, 50, 50, 50, 0, 0, 0] $$ Plot the resultant images of both the left and right hand sides of equation 1. --- Fall 2025 Department of Computer Science"
   },
   {
     "course": "EE1005",
@@ -17832,6 +17972,258 @@
     "label": "Q3",
     "path": "courses/MT1008-differential-equations/papers/sessional-2/paper.md",
     "snippet": "## Q3. a. Find the parametric equations of the line of intersection of the planes $ 3x - 2y + z = 1 $ and $ 2x + y - 3z = 3 $. b. Find the equation of the plane that passes through the point $ (4, -2, 3) $ and is parallel to the plane $ 3x - 7z = 12 $. --- Good Luck"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2016-final",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Khalil Ullah"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.1",
+    "path": "courses/MT2005-probability-and-statistics/papers/2016-final/paper.md",
+    "snippet": "## Q.1 (Marks 10) a. Let A, B are two events with probabilities $P(A) = 0.9$, $P(B) = 0.8$ and $P(A \\cap B) = 0.75$. Find $P(A \\cap \\bar{B})$, $P(\\bar{B} \\cap A)$, $P(\\bar{A} \\cap \\bar{B})$. (6) b. Let three types of emails are received in inbox. 30% of the emails are “Spam”, 10% are “Very Important” and the remaining are “Normal”. Let there are 10 emails currently in the inbox then i. Find the probability that 3 out of 10 emails are not “Very Important” (2) ii. Find the probability that all the 10 emails are Spams. (2) ---"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2016-final",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Khalil Ullah"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.3",
+    "path": "courses/MT2005-probability-and-statistics/papers/2016-final/paper.md",
+    "snippet": "## Q.3 (Marks 4) Binary data are transmitted over a noisy communication channel in block of 20 binary digits. The probability that the received digit is in error is 0.01. Assume that the errors occurring in various digit positions within a block are independent of each other. c. Find the probability that the number of errors per block is greater or equal to 4. (2) d. Let X is a random variable that represents the number of bit errors in the block then find mean X. (2) ---"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2016-final",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Khalil Ullah"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.4",
+    "path": "courses/MT2005-probability-and-statistics/papers/2016-final/paper.md",
+    "snippet": "## Q.4 (Marks 8) Let X is a Gaussian random variable i.e. $X \\sim N(2, 3)$. a. Describe and derive analytically the $Pr(X < x)$ in terms of Q and $\\Phi$ functions? (2) b. Find the following probabilities i. $Pr(X - 1.23 > 1)$ (2) ii. $Pr(X - 0.75 < 1.05)$ (2) iii. Let the random variable is transformed by a device whose input/output relationship is shown by the following figure. Then find and sketch the PDF of Y ($f_Y(y)$) (2) ![Figure 1: A piecewise linear graph of Y = g(X) with X-axis from -2 to 2 and Y-axis from 0 to 2. The graph is a V-shape: from (-2,2) to (0,0) to (2,2).](assets/fig_p01_"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2016-final",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Khalil Ullah"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.5",
+    "path": "courses/MT2005-probability-and-statistics/papers/2016-final/paper.md",
+    "snippet": "## Q.5 (Marks 10) Two random variables X and Y have mean $\\mu_X = 2$, $\\mu_Y = -2$, standard deviation $\\sigma_X = 0.75$, $\\sigma_Y = 3.75$, and correlation coefficient $\\rho_{XY} = 2/5$. Let (U, V) is another pair of random variables such that $U = X + 2Y$ and $V = 2X - Y$, then find the following. Note R = Correlation, Cov = Covariance, Var = Variance, $\\rho$ = correlation coefficient = $cov(X,Y)/(\\sigma_X \\sigma_Y)$. (a) $E(X^2)$, $E(Y^2)$, $R_{XY}$, $Cov(X,Y)$ (2) (b) $E(U)$, $E(V)$, $E(U^2)$, $E(V^2)$ (2) (c) $Var(U)$, $Var(V)$ (1) (d) $R_{UV}$, $Cov(U,V)$, $\\rho_{UV}$ (3) (e) What inform"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2016-final",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Khalil Ullah"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.6",
+    "path": "courses/MT2005-probability-and-statistics/papers/2016-final/paper.md",
+    "snippet": "## Q.6 (Marks 6) Let we Monitor three phone calls and observe whether each one is a voice call or data call. The random variable N is the number of voice calls. Assume N has PMF --- **Probability and Random Processes**"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2017-fall-final-mubashir-qayyum",
+    "year": 2017,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mubashir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT2005-probability-and-statistics/papers/2017-fall-final-mubashir-qayyum/paper.md",
+    "snippet": "## Q1. **(a)** Draw neat and clean histogram for the following data: **Points (10)** | Age nearest birth day | 20-24 | 25-29 | 30-39 | 40-44 | 45-49 | 50-54 | 55-64 | |-----------------------|-------|-------|-------|-------|-------|-------|-------| | Number of men | 1 | 2 | 26 | 22 | 20 | 15 | 14 | **(b)** Prove that for any two arbitrary positive numbers $a$ and $b$, $$ A.M \\ge G.M \\ge H.M $$ **Points (10)** ---"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2017-fall-final-mubashir-qayyum",
+    "year": 2017,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mubashir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT2005-probability-and-statistics/papers/2017-fall-final-mubashir-qayyum/paper.md",
+    "snippet": "## Q2. **(a)** Check the consistency of the following data by finding coefficient of mean deviation for two groups and decide which group is more consistent. **Points (10)** | Group A | 63 | 79 | 64 | 83 | 87 | 81 | 89 | 75 | 91 | 78 | |---------|----|----|----|----|----|----|----|----|----|----| | Group B | 98 | 89 | 26 | 65 | 100| 93 | 59 | 60 | 100| 100| **(b)** Prove the following property of variance: If $X$ and $Y$ are independent variables, then $$ \\text{Var}(X - Y) = \\text{Var}(X) + \\text{Var}(Y) $$ **Points (10)** ---"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2017-fall-final-mubashir-qayyum",
+    "year": 2017,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mubashir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MT2005-probability-and-statistics/papers/2017-fall-final-mubashir-qayyum/paper.md",
+    "snippet": "## Q3. **(a)** Let $A$ and $B$ be two events associated with an experiment. Suppose that $P(A) = 0.4$ and $P(A \\cup B) = 0.7$. Let $P(B) = p$. **Points (10)** (i) For what choice of $p$ are $A$ and $B$ mutually exclusive? (ii) For what choice of $p$ are $A$ and $B$ independent? **(b)** A company has three machines $C_1, C_2$ and $C_3$ for making 32GB USBs. It has been observed that 70% of USBs produced by $C_1$ are within 1.2GB of nominal value. Machine $C_2$ produces 80% of USBs within 1.2GB of the nominal value. The percentage of machine $C_3$ is 75%. Each hour machine $C_1$ produces 600 USB"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2017-fall-final-mubashir-qayyum",
+    "year": 2017,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mubashir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MT2005-probability-and-statistics/papers/2017-fall-final-mubashir-qayyum/paper.md",
+    "snippet": "## Q4. **(a)** Find the characteristic function $\\phi_X(t)$ of Uniform random variable having following PDF $$ f(x) = \\lambda e^{-\\lambda x}, \\quad x \\ge 0, \\quad \\lambda > 0. $$ Also find Mean and Variance of $X$ using characteristic function. **Points (10)** --- Probability and Statistics MT 206 <!-- page 2 --> (b) What is the expectation of the number of failures preceding the first success in an infinite series of independent trials with constant probability of success? Hint: Use definition of expectation for discrete random variable Points (10) ---"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2017-fall-final-mubashir-qayyum",
+    "year": 2017,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mubashir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT2005-probability-and-statistics/papers/2017-fall-final-mubashir-qayyum/paper.md",
+    "snippet": "Q5. Random variable $X$ and $Y$ have joint PMF $$ P_{X,Y}(x,y) = \\begin{cases} c|x + y|, & x = -2, 0, 2, \\quad y = -1, 0, 1 \\\\ 0, & \\text{otherwise} \\end{cases} $$ (a) What is the value of the constant $c$? (b) What is $P[Y < X]$ (c) What is $P[X < Y]$ (d) What is $P[X < 1]$ (e) Find coefficient of correlation $\\rho_{X,Y}$ Points (30) --- Probability and Statistics MT 206"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2019-fall-final-mubashir-qayyum",
+    "year": 2019,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Mubashir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT2005-probability-and-statistics/papers/2019-fall-final-mubashir-qayyum/paper.md",
+    "snippet": "## Q1. **(a)** Draw a neat and clean histogram for the distribution of earning in thousands given below: Points (10) | Earnings | 18-25 | 25-40 | 40-46 | 46-50 | 50-60 | 60-70 | 70-75 | |----------|-------|-------|-------|-------|-------|-------|-------| | Workers | 35 | 25 | 28 | 30 | 20 | 18 | 5 | **(b)** By multiplying each of the numbers 3, 6, 2, 1, 7, 5 by 2 and then adding 5, we obtained 11, 17, 9, 7, 19, 15. What is the relation between the variances and the means for the two sets of data? Verify those relations. Points (10) **(c)** The discharges of a capacitor through a resistance giv"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2019-fall-final-mubashir-qayyum",
+    "year": 2019,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Mubashir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT2005-probability-and-statistics/papers/2019-fall-final-mubashir-qayyum/paper.md",
+    "snippet": "## Q2. **(a)** A machine produces photo detectors in pairs. Test show that the first photo detector is acceptable with probability $ \\frac{3}{5} $. When the first photo detector is acceptable, the second photo detector is acceptable with probability $ \\frac{4}{5} $. Otherwise, if the first photo detector is defective, the second photo detector is acceptable with probability $ \\frac{2}{5} $. Points (10) (i) What is the probability that both photo detectors in a pair are defective? (ii) What is the probability that at least one photo detector of a pair is acceptable? **Hint:** Draw tree diagram "
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2025-fall-final-shams-ul-arifeen",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Shams Ul Arifeen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/MT2005-probability-and-statistics/papers/2025-fall-final-shams-ul-arifeen/paper.md",
+    "snippet": "Q5. A soft-drink machine is regulated so that it discharges an average of 200 milliliters per cup. If the amount of drink is normally distributed with a standard deviation of 15 milliliters: (a) What fraction of the cups will contain more than 224 milliliters? (b) What is the probability that a cup contains between 191 and 209 milliliters? (c) How many cups will probably overflow if 230-milliliter cups are used for the next 1000 drinks? (d) Below what value do we get the smallest 25% of the drinks? CLO #1: Use concepts of Statistical methods for data analysis, frequency distribution, data pres"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2025-fall-final-shams-ul-arifeen",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Shams Ul Arifeen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/MT2005-probability-and-statistics/papers/2025-fall-final-shams-ul-arifeen/paper.md",
+    "snippet": "Q6. It is known that a sample consisting of the values 12, 11.2, 13.5, 12.3, 13.8, 11.9 comes from a population with the density function $$ f(x; \\theta) = \\begin{cases} \\displaystyle \\frac{\\theta}{x^{\\theta+1}}, & x > 1, \\\\ 0, & \\text{elsewhere}, \\end{cases} $$ where $\\theta > 0$. Find the maximum likelihood estimate of $\\theta$."
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2025-fall-final-shams-ul-arifeen",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Shams Ul Arifeen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q7",
+    "path": "courses/MT2005-probability-and-statistics/papers/2025-fall-final-shams-ul-arifeen/paper.md",
+    "snippet": "Q7. A random variable $X$ has a mean $\\mu = 8$, a variance $\\sigma^2 = 9$, and an unknown probability distribution. Find: (a) $P(-4 < X < 20)$ (b) $P(|X - 8| \\geq 6)$"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "2025-fall-final-shams-ul-arifeen",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Shams Ul Arifeen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q8",
+    "path": "courses/MT2005-probability-and-statistics/papers/2025-fall-final-shams-ul-arifeen/paper.md",
+    "snippet": "Q8. A random variable $X$ has the Poisson distribution $$ p(x; \\mu) = \\frac{e^{-\\mu} \\mu^x}{x!}, \\quad x = 0, 1, 2, \\ldots $$ Compute the moment-generating function, mean and variance of the Poisson distribution."
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "fall-final-mubashir-qayyum",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mubashir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MT2005-probability-and-statistics/papers/fall-final-mubashir-qayyum/paper.md",
+    "snippet": "## Q1. ### (a) Two candidates Jason and Tom at the BSCS (Hons) Examination obtained the following marks in eight papers. Which of the candidate showed a more consistent performance? **Points (10)** | Paper | I | II | III | IV | V | VI | VII | VIII | |-------|----|----|-----|----|----|----|-----|------| | Jason | 58 | 49 | 76 | 80 | 47 | 72 | 61 | 59 | | Tom | 39 | 38 | 86 | 72 | 75 | 69 | 57 | 49 | **Hint:** Use relative measure of variability to check the consistency of the data. Note that you need to try one of the stronger measures. --- ### (b) Calculate skewness in the data given in Q1 (a)"
+  },
+  {
+    "course": "MT2005",
+    "paper_slug": "fall-final-mubashir-qayyum",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mubashir Qayyum"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MT2005-probability-and-statistics/papers/fall-final-mubashir-qayyum/paper.md",
+    "snippet": "## Q2. ### (a) In the circuit, given below, the switches open and close independently and randomly. The probability that the particular switch is closed is \"p\" which is same for all switches. Find the probability of finding closed path from 1 to 2. **Points (10)** ![Circuit diagram with switches A1 to A7, labeled points 1 and 2, and connections showing parallel and series arrangements](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph LR A1 --> B B --> C C --> D D --> E E --> F F --> G G --> H H --> I I --> J J --> K K --> L L --> M M --> N N --> O"
   },
   {
     "course": "SE1001",

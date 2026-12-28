@@ -1,0 +1,16 @@
+course: MT3004
+title: Graph Theory
+campus: Peshawar
+slug: 2026
+year: 2026
+semester: Unknown
+exam: Sessional_2
+instructors: ["Sanaa Jeehan"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT3004-graph-theory/2026"
+notes: ""
+sha256:
+  - 654492e6d6ef52bb2446a48a36e3d9484d73b4fe3fc725c391f449b4ba47830a

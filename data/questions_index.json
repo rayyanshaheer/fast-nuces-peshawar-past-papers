@@ -18994,5 +18994,523 @@
     "label": "Q4",
     "path": "courses/SE3004-software-construction-and-development/papers/2025-fall-sessional-2-bilal-jan/paper.md",
     "snippet": "Q4: (Marks 15, CLO-1, CLO-2): Imagine you are designing the software for a Car Rental Company's vehicle management system. You have a Car class that is responsible for assembling a car. The Car class depends on several key components: an Engine, Wheels, and a Steering system. In the initial design, the Car class's constructor directly creates the specific instances of the components it needs. For example, to create a sports car, the constructor might look like this: ```python class SportsCar: def __init__(self): # The car creates its own specific dependencies self.engine = V8Engine() self.whee"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "2014-fall-sessional-2-nasir-ullah-khan",
+    "year": 2014,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Mr. Nasir ullah Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 2",
+    "path": "courses/SS1012-functional-english/papers/2014-fall-sessional-2-nasir-ullah-khan/paper.md",
+    "snippet": "Q 2: Put the correct form of the verb. [10] Where ________ (you / buy) your car from? Well, as you know, I ________ (look) for a car for two months. Then, one day, as I ________ (talk) to my cousin, he ________ (mention) that one of his friends ________ (want) to sell his car because he ________ (need) the money. He ________ (have) the car for three years and it ________ (be) in excellent condition. The best thing about it was that it only ________ (cost) me £2000."
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "2014-fall-sessional-2-nasir-ullah-khan",
+    "year": 2014,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Mr. Nasir ullah Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 3",
+    "path": "courses/SS1012-functional-english/papers/2014-fall-sessional-2-nasir-ullah-khan/paper.md",
+    "snippet": "Q 3: Punctuate the following sentences. [10] 1. go West three blocks and turn right 2. Yes; sir, I will do it immediately 3. how I asked Can you always be so forgetful 4. the woman who is standing there is his exwife 5. although we have a competent staff, bottlenecks do occur. 6. i did not receive the order; therefore, I will not pay my bill 7. We offer a variety of drinks for instance beer 8. Is that book yours 9. we have much to do for example the carpets need vacuuming 10. estimates for the work have been forwarded and a breakdown of costs has been included."
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "2014-fall-sessional-2-nasir-ullah-khan",
+    "year": 2014,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Mr. Nasir ullah Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 4",
+    "path": "courses/SS1012-functional-english/papers/2014-fall-sessional-2-nasir-ullah-khan/paper.md",
+    "snippet": "Q 4: Choose an appropriate word from the following and mark it. [05] 1. The affect/effect of the antibiotic on her infection was surprising. 2. If you want to go on the senior trip, I would strongly advice/advise you to start saving your money. 3. According to an old legend, their/there/they’re is treasure buried on that island. 4. Many people don’t stop to consider how current events affect their every day/everyday lives. 5. I hope the solar flair/flare doesn’t affect our computer equipment."
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "2014-fall-sessional-2-nasir-ullah-khan",
+    "year": 2014,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Mr. Nasir ullah Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 5",
+    "path": "courses/SS1012-functional-english/papers/2014-fall-sessional-2-nasir-ullah-khan/paper.md",
+    "snippet": "Q 5: Multiple-Choice Questions [05] Identify the part of speech for the underlined word in each sentence. 1. The outside of the boat needs scraping. (a) Noun (b) Adjective (c) Adverb (d) Preposition 2. You should scrape the boat without outside help. (a) Noun (b) Adjective (c) Adverb (d) Preposition 3. Let’s sit outside and laugh at you as you work in the blazing sun. (a) Noun (b) Adjective (c) Adverb (d) Preposition 4. The ambulance is parked right outside the yard, next to the beehive. (a) Noun (b) Adjective (c) Adverb (d) Preposition 5. The politician repented of his past mistakes. (a) Noun"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "2014-fall-sessional-2-nasir-ullah-khan",
+    "year": 2014,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Mr. Nasir ullah Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 6",
+    "path": "courses/SS1012-functional-english/papers/2014-fall-sessional-2-nasir-ullah-khan/paper.md",
+    "snippet": "Q 6: Elucidate two distinguishing points between listening and hearing? [05]"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "2014-fall-sessional-2-nasir-ullah-khan",
+    "year": 2014,
+    "semester": "Fall",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Mr. Nasir ullah Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 7",
+    "path": "courses/SS1012-functional-english/papers/2014-fall-sessional-2-nasir-ullah-khan/paper.md",
+    "snippet": "Q 7: Write down the process of listening? [05]"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "2020-final",
+    "year": 2020,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/SS1012-functional-english/papers/2020-final/paper.md",
+    "snippet": "Q2. Read the following passage by Martin K. from *Media and its Effects, 2020: pages 30-34*. Also, read the instructions following the passage very carefully. CLO: 4 30 Marks How do television and other visual media affect the lives of individuals and families around the globe? The media can be very helpful to people (and their children) who carefully choose what they watch. With high-quality programming in various fields of study—science, medicine, nature, history, the arts, and so on—TV, videotapes, and DVDs increase the knowledge of the average and the well-educated person; they can also im"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/SS1012-functional-english/papers/2026-fall/paper.md",
+    "snippet": "### Q1. Rewrite the following sentences to make them grammatically correct, clear, and effective. (05 Marks) a. Artificial intelligence are changing the way students learns. b. The student submitted his assignment late because he was not complete it. c. AI tools can helps students to improve their writing skills. d. The teacher explained the topic clearly but the students was still confused. e. Using technology in classroom improve students learning and communication skills. ---"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/SS1012-functional-english/papers/2026-fall/paper.md",
+    "snippet": "### Q2. Read the following passage carefully. Write a précis in approximately one-third of the original length and suggest a suitable title. Original Passage: 147 words – (3+7=10 Marks) A drop of water fell out of the cloud into the sea, and finding itself lost in such an immensity of fluid matter, broke out into the following reflection: ‘Alas! What an inconsiderable creature am I in this gigantic ocean of water. My existence is of no concern in the universe; I am reduced to a kind of nothing, and am the least of the works of God’. It so happened that an oyster which lay in the neighborhood o"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.1",
+    "path": "courses/SS1012-functional-english/papers/2026-fall/paper.md",
+    "snippet": "### Q.1 Arrange the following sentences in a logical order to form a well-organized paragraph. Write the correct sequence by indicating which sentence comes first, second, third, and so on. (05 Marks) **Topic:** Developing an AI-Based Software Application a. The development team tests the completed application to identify errors and performance problems. b. The team identifies a specific problem that the AI-based application is expected to solve. c. The team collects and prepares the relevant data required for developing the AI system. d. The developers use the prepared data to train the AI mo"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/SS1012-functional-english/papers/2026-fall/paper.md",
+    "snippet": "### Q2. Write a well-organized expository paragraph of approximately 150 words explaining the effects of excessive dependence on technology on individuals’ problem-solving skills. Before writing, brainstorm your ideas and develop a mind map to organize your thoughts. (10 Marks) **‘How Excessive Dependence on Technology Can Affect Problem-Solving Skills’** Your paragraph must include: a) Brainstorming & Mind Mapping: 2 Marks b) Clear and Appropriate Topic Sentence: 1 Mark c) Relevant Supporting Details, Explanations & Examples: 3 Marks d) Effective Use of Cohesive & Transitional Devices: 2 Mark"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/SS1012-functional-english/papers/2026-fall/paper.md",
+    "snippet": "### Q1. You are working as a Customer Relations Officer at a software company. A business client has requested an immediate replacement of its outdated software system with a new version. However, the company cannot provide the replacement immediately because the new version is still undergoing final testing. The replacement is expected to be available within two weeks. The client has also reported several problems with the current system, including slow performance, occasional login failures, and delayed report generation. The company has decided to provide technical support during the two-we"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/SS1012-functional-english/papers/2026-fall/paper.md",
+    "snippet": "### Q2. During the Planning (Prewriting) stage, a writer organizes ideas before drafting. Arrange the following sentences in the correct order for the topic ‘How to Protect Personal Information Online.’ **(05 Marks)** --- **Instructions:** Arrange the sentences in a logical sequence. Do not change, rewrite, shorten, or modify the wording of any sentence. In each numbered space, write the label (A, B, C, D, or E) followed by the complete sentence that belongs in that position. A. After identifying these main areas, the writer should arrange them in a logical sequence and decide which informatio"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "2026-fall-sessional-1",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/SS1012-functional-english/papers/2026-fall-sessional-1/paper.md",
+    "snippet": "### Q1. Rewrite the following sentences to make them grammatically correct, clear, and effective. (05 Marks) a. Artificial intelligence are changing the way students learns. b. The student submitted his assignment late because he was not complete it. c. AI tools can helps students to improve their writing skills. d. The teacher explained the topic clearly but the students was still confused. e. Using technology in classroom improve students learning and communication skills. ---"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "2026-fall-sessional-1",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/SS1012-functional-english/papers/2026-fall-sessional-1/paper.md",
+    "snippet": "### Q2. Read the following passage carefully. Write a précis in approximately one-third of the original length and suggest a suitable title. Original Passage: 147 words – (3+7=10 Marks) A drop of water fell out of the cloud into the sea, and finding itself lost in such an immensity of fluid matter, broke out into the following reflection: ‘Alas! What an inconsiderable creature am I in this gigantic ocean of water. My existence is of no concern in the universe; I am reduced to a kind of nothing, and am the least of the works of God’. It so happened that an oyster which lay in the neighborhood o"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 2",
+    "path": "courses/SS1012-functional-english/papers/final/paper.md",
+    "snippet": "Q 2: Think of at least three adjectives to describe each of these characters: Andy, Joan, Mary, Sara. Choose adjectives from the list provided. Fair-minded imaginative rash empathic Gossipy sensible sensitive objective Speculative fanciful thoughtful over hasty Well-balanced inventive clear-headed creative"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 3",
+    "path": "courses/SS1012-functional-english/papers/final/paper.md",
+    "snippet": "Q 3: Error identification. Decide which underlined part of the sentence is grammatically incorrect. Write only that correct part in the answer sheet. 1. I enjoyed study geography at school and now I’ve enrolled at the Economics Faculty. 2. I used to be keen of all scientific subjects but now I would prefer to study art. 3. I want meet your sister when she comes to see you – she sounds very nice. 4. My friends tell that the English exam is quite difficult but be worried. 5. The tickets, which are extremely good value, can be buy from large supermarkets. 6. The number of people which asked for t"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 4",
+    "path": "courses/SS1012-functional-english/papers/final/paper.md",
+    "snippet": "Q 4: Write questions for the underlined words in your answer sheet. 1. George often has a bath. 2. Mike eats corn-flakes for breakfast every morning. 3. The teacher is writing some examples on the board. 4. Tom is watching a film now. 5. My parents never smoke cigarettes. 6. Peter and Rob go to school by service bus. 7. Sam is doing his homework in his room. 8. I read two books every month. 9. I can’t understand Hans because I don’t know German. 10. No, Sally isn’t writing a letter now."
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 5",
+    "path": "courses/SS1012-functional-english/papers/final/paper.md",
+    "snippet": "Q 5: Complete the story. Use the verbs in the brackets: Last year I (1) ________ (go) on holiday. I (2) ________ (drive) to the sea with my friend. On the first day we (3) ________ (look) at the beautiful buildings and (4) ________ (eat) in lots of restaurants. The next day (5) ________ (be) very hot so we (6) ________ (drive) to the sea. We (7) ________ (leave) our clothes in the car and (8) ________ (sunbathe) and (9) ________ (swim) all day. At six o’clock we (10) ________ (walk) to our car, but the car (11) ________ (be) there. We (12) ________ (buy) some clothes and (13) ________ (go) to "
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 7",
+    "path": "courses/SS1012-functional-english/papers/final/paper.md",
+    "snippet": "Q 7: Punctuate the following sentences. [10] 1. girls who have red hair are very lucky 2. he asked where his hat was 3. kashaf arrived in Denver Colorado, hoping to find a good job. 4. on July 20 1969 astronauts landed on the moon for the first time 5. for our garden rob pulled weeds sarah planted vegetables and i added the mulch. 6. the main agenda items which are listed on the chalkboard will be covered first. 7. She had been a correspondent for the wire service in london paris rome and madrid. 8. There were books on the desk posters on the wall and clothing on the floor. 9. we talked we wal"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 8",
+    "path": "courses/SS1012-functional-english/papers/final/paper.md",
+    "snippet": "Q 8: Choose the most appropriate type of figurative language used in the sentences below. [05] 1. The sunflowers nodded their yellow heads. 2. Charming children chat in the corner. 3. We had to wait forever! 4. My life is a dream of wonders. 5. It really burned me up when you yelled at me."
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 9",
+    "path": "courses/SS1012-functional-english/papers/final/paper.md",
+    "snippet": "Q 9: Complete the sentences: [10] | | DAVID | TOM | GEORGE | |---------|-----------|-----------|------------| | Age | 25 | 30 | 35 | | Weight | 70 kgs | 72 kgs | 75 kgs | | Height | 1.68 | 1.72 | 1.80 | | Salary | $800/month| $1000/month| $1500/month| | House | 3 rooms | 4 rooms | 5 rooms | 1. (Age) David is ___________ Tom and George. 2. (Age) George and Tom are ___________ David. 3. (Weight) George is the ___________ all. 4. (Weight) Tom is ___________ George. 5. (Height) Tom is ___________ David. Paper Name Page 3 of <!-- page 4 --> National University of Computer and Emerging Sciences Pesh"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "rescued-fb",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.1",
+    "path": "courses/SS1012-functional-english/papers/rescued-fb/paper.md",
+    "snippet": "### Q.1 Arrange the following sentences in a logical order to form a well-organized paragraph. Write the correct sequence by indicating which sentence comes first, second, third, and so on. (05 Marks) **Topic:** Developing an AI-Based Software Application a. The development team tests the completed application to identify errors and performance problems. b. The team identifies a specific problem that the AI-based application is expected to solve. c. The team collects and prepares the relevant data required for developing the AI system. d. The developers use the prepared data to train the AI mo"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "rescued-fb",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/SS1012-functional-english/papers/rescued-fb/paper.md",
+    "snippet": "### Q2. Write a well-organized expository paragraph of approximately 150 words explaining the effects of excessive dependence on technology on individuals’ problem-solving skills. Before writing, brainstorm your ideas and develop a mind map to organize your thoughts. (10 Marks) **'How Excessive Dependence on Technology Can Affect Problem-Solving Skills'** Your paragraph must include: a) Brainstorming & Mind Mapping: 2 Marks b) Clear and Appropriate Topic Sentence: 1 Mark c) Relevant Supporting Details, Explanations & Examples: 3 Marks d) Effective Use of Cohesive & Transitional Devices: 2 Mark"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/SS1012-functional-english/papers/sessional-1/paper.md",
+    "snippet": "Q2. Write down a brief summary of the above passage. (7)"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/SS1012-functional-english/papers/sessional-1/paper.md",
+    "snippet": "Q3. Write a paragraph of 200 words on the “Importance of English Language for undergraduate students”. (10)"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/SS1012-functional-english/papers/sessional-1/paper.md",
+    "snippet": "Q4. Differentiate between hearing and listening. What are the different types of Listening? (10)"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/SS1012-functional-english/papers/sessional-1/paper.md",
+    "snippet": "Q5. Read the following sentences and underline the word or words that belong to the part of speech specified in the bracket. (13) 1. She went to the market and bought some eggs. (verb) 2. I want to go now. (adverb) 3. What are you doing there? (adverb) 4. There is a mouse underneath the piano. (preposition) 5. Masons build houses. (noun) 6. John is my best friend. (proper noun) 7. She looked up but didn't see anything. (adverb) 8. My family live in different parts of India. (collective noun) 9. That was a difficult question. (adjective) 10. She was very impressed with her results. (adverb) 11."
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/SS1012-functional-english/papers/sessional-1/paper.md",
+    "snippet": "Q6. What is small talk? Write down 10 ways of effective communication. (10) <!-- page 3 --> # National University of Computer & Emerging Sciences Peshawar Campus Program: CS (ABCD) Semester: Fall-2017 Time Allowed: 1 hour Course: English Language Examination: Sessional-I Total Marks: 45 Weightage: 15 Instructor Name: Ms. Gul Rukh Raees --- **NOTE:** Attempt all questions. Do not attempt any question on the question paper. ---"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/SS1012-functional-english/papers/sessional-1/paper.md",
+    "snippet": "## Q1. Decide which parts of speech are the underlined words. (10) I. You have to believe in **yourself** if you ever expect to be successful at something. II. We **left** for the mountain just before six in the morning. III. We first went to the store to buy a few things. IV. We had a **breakfast** at a café near the rail station. V. My friend wasn’t strong enough to lift his **heavy** rucksack. VI. I helped him carry **it**. VII. The weather was **very** cold. VIII. My friend said, \"**Oh!** What a cold weather!\" IX. We didn’t spend the night **there**. X. We got back home late at night **but"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/SS1012-functional-english/papers/sessional-1/paper.md",
+    "snippet": "## Q2. Complete the exercise with the correct prepositions. (8) 1. The first McDonald's restaurant was opened ______ Dick and Mac McDonald ______ the 15th ______ May 1940. 2. The best selling products ______ their restaurant were hamburgers. 3. So the McDonald brothers thought ______ a way to produce hamburgers more quickly. 4. This was introduced ______ 1948 and became known ______ the Speedee Service System. 5. The first franchised McDonald's restaurant was opened ______ 1953, and today you can find McDonald's restaurants ______ more than 100 countries. 6. The meats ______ the burgers vary _"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/SS1012-functional-english/papers/sessional-1/paper.md",
+    "snippet": "## Q3. The London Dungeon (17) Fill the gaps with the correct tenses. <!-- page 4 --> 2. The museum (take) ________ its visitors on a journey through England's bloody history. 3. It (demonstrate) ________ the brutal killings and tortures of the past. 4. You (experience / can) ________ for example how people (die) ________ on the Gallow or during the Plague of 1665. 5. The Dungeon also (show) ________ scenes of Jack the Ripper or the beheading of Anne Boleyn, who (be) ________ one of Henry VIII's six wives. 6. The atmosphere at the Dungeon (be) ________ really scary - nothing for the faint-hear"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 01",
+    "path": "courses/SS1012-functional-english/papers/sessional-1/paper.md",
+    "snippet": "Question 01: Use the words, in the box, to fill in the gaps. Don't add any other words. | Does she | have to | has | she has | must | |----------|---------|-----|---------|------| | mustn't | have | does she | | | Mark: We __________ to get up early tomorrow. Bob: Why? Mark: Have you forgotten? Angela __________ to move to a new flat tomorrow, and I promised we would help her. Bob: __________ have to move out by a particular time? Mark: No, there's no rush. She doesn't __________ leave her old flat before the afternoon, but there are lots of things that __________ to pack, so we __________ get"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/SS1012-functional-english/papers/sessional-1/paper.md",
+    "snippet": "## Q1. Decide which parts of speech are the underlined words. (10) I. You have to believe in **yourself** if you ever expect to be successful at something. II. We **left** for the mountain just before six in the morning. III. We first went to the store to buy a few things. IV. We had a **breakfast** at a café near the rail station. V. My friend wasn’t strong enough to lift his **heavy** rucksack. VI. I helped him carry **it**. VII. The weather was **very** cold. VIII. My friend said, “Oh! What a cold weather!” IX. We didn’t spend the night there. X. We got back home late at night **but** we di"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/SS1012-functional-english/papers/sessional-1/paper.md",
+    "snippet": "## Q2. Complete the exercise with the correct prepositions. (8) 1. The first McDonald’s restaurant was opened ______ Dick and Mac McDonald ______ the 15th ______ May 1940. 2. The best selling products ______ their restaurant were hamburgers. 3. So the McDonald brothers thought ______ a way to produce hamburgers more quickly. 4. This was introduced ______ 1948 and became known ______ the Speedee Service System. 5. The first franchised McDonald’s restaurant was opened ______ 1953, and today you can find McDonald’s restaurants ______ more than 100 countries. 6. The meats ______ the burgers vary _"
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/SS1012-functional-english/papers/sessional-1/paper.md",
+    "snippet": "## Q3. The London Dungeon (17) Fill the gaps with the correct tenses. <!-- page 7 --> 2. The museum (take) ______ its visitors on a journey through England's bloody history. 3. It (demonstrate) ______ the brutal killings and tortures of the past. 4. You (experience / can) ______ for example how people (die) ______ on the Gallow or during the Plague of 1665. 5. The Dungeon also (show) ______ scenes of Jack the Ripper or the beheading of Anne Boleyn, who (be) ______ one of Henry VIII's six wives. 6. The atmosphere at the Dungeon (be) ______ really scary - nothing for the faint-hearted. 7. While "
+  },
+  {
+    "course": "SS1012",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.1",
+    "path": "courses/SS1012-functional-english/papers/sessional-1/paper.md",
+    "snippet": "## Q.1 Read the following passage and answer the questions given at the end of the passage. [10] 1. We were heading towards the Gobi Desert. On over route to liberty. Soon flat land delineated the beginnings of that sun-baked desert. We stopped for the night by a tiny river where we enjoyed our last drink of fresh water for a long, long time. We started out next morning, and the monotony of the parched landscape quickly took hold. Every so often Zaro hurried impatiently to the summit of a sand hill, only to see the same bleak panorama beyond. Two days elapsed. By now the heat was enveloping us"
   }
 ]

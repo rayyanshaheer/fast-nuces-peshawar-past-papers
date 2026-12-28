@@ -1,8 +1,8 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 36,
-  "total_papers": 440,
-  "total_indexed_questions": 1355,
+  "course_count": 37,
+  "total_papers": 450,
+  "total_indexed_questions": 1392,
   "courses": [
     {
       "course_slug": "AI2002-artificial-intelligence",
@@ -10597,6 +10597,247 @@
           "page_hashes_count": 2,
           "paper_md": "courses/SS1007-islamic-studies/papers/sessional-1/paper.md",
           "paper_pdf": "courses/SS1007-islamic-studies/papers/sessional-1/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "SS1012-functional-english",
+      "paper_count": 10,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "SS1012",
+          "title": "Functional English",
+          "campus": "Peshawar",
+          "slug": "2014-fall-sessional-2-nasir-ullah-khan",
+          "source_scan_slug": "sessional-2",
+          "year": 2014,
+          "semester": "Fall",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Mr. Nasir ullah Khan"
+          ],
+          "total_marks": null,
+          "pages": 3,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/sessional-2",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 3,
+          "paper_md": "courses/SS1012-functional-english/papers/2014-fall-sessional-2-nasir-ullah-khan/paper.md",
+          "paper_pdf": "courses/SS1012-functional-english/papers/2014-fall-sessional-2-nasir-ullah-khan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS1012",
+          "title": "Functional English",
+          "campus": "Peshawar",
+          "slug": "2020-final",
+          "year": 2020,
+          "semester": "Unknown",
+          "exam": "Final",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/2020-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/SS1012-functional-english/papers/2020-final/paper.md",
+          "paper_pdf": "courses/SS1012-functional-english/papers/2020-final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS1012",
+          "title": "Functional English",
+          "campus": "Peshawar",
+          "slug": "2022-final",
+          "year": 2022,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Name: Noreen Shun & Sana Gul"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/2022-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/SS1012-functional-english/papers/2022-final/paper.md",
+          "paper_pdf": "courses/SS1012-functional-english/papers/2022-final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS1012",
+          "title": "Functional English",
+          "campus": "Peshawar",
+          "slug": 2025,
+          "year": 2025,
+          "semester": "Unknown",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Ms. Maryam Ali Khan"
+          ],
+          "total_marks": 50,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/2025",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/SS1012-functional-english/papers/2025/paper.md",
+          "paper_pdf": "courses/SS1012-functional-english/papers/2025/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS1012",
+          "title": "Functional English",
+          "campus": "Peshawar",
+          "slug": "2025-fall-final-maryam-ali-khan",
+          "source_scan_slug": "2025-fall-final",
+          "year": 2025,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Ms. Maryam Ali Khan"
+          ],
+          "total_marks": 60,
+          "pages": 3,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/2025-fall-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 3,
+          "paper_md": "courses/SS1012-functional-english/papers/2025-fall-final-maryam-ali-khan/paper.md",
+          "paper_pdf": "courses/SS1012-functional-english/papers/2025-fall-final-maryam-ali-khan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS1012",
+          "title": "Functional English",
+          "campus": "Peshawar",
+          "slug": "2026-fall",
+          "source_scan_slug": "2026-fall",
+          "year": 2026,
+          "semester": "Fall",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": 30,
+          "pages": 3,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/2026-fall",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 3,
+          "paper_md": "courses/SS1012-functional-english/papers/2026-fall/paper.md",
+          "paper_pdf": "courses/SS1012-functional-english/papers/2026-fall/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS1012",
+          "title": "Functional English",
+          "campus": "Peshawar",
+          "slug": "2026-fall-sessional-1",
+          "source_scan_slug": "quiz",
+          "year": 2026,
+          "semester": "Fall",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/quiz",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/SS1012-functional-english/papers/2026-fall-sessional-1/paper.md",
+          "paper_pdf": "courses/SS1012-functional-english/papers/2026-fall-sessional-1/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS1012",
+          "title": "Functional English",
+          "campus": "Peshawar",
+          "slug": "final",
+          "year": null,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": 60,
+          "pages": 5,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/final",
+          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
+          "status": "vlm",
+          "page_hashes_count": 5,
+          "paper_md": "courses/SS1012-functional-english/papers/final/paper.md",
+          "paper_pdf": "courses/SS1012-functional-english/papers/final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS1012",
+          "title": "Functional English",
+          "campus": "Peshawar",
+          "slug": "rescued-fb",
+          "year": null,
+          "semester": "Unknown",
+          "exam": "Unknown",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 3,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/rescued-fb",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 3,
+          "paper_md": "courses/SS1012-functional-english/papers/rescued-fb/paper.md",
+          "paper_pdf": "courses/SS1012-functional-english/papers/rescued-fb/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS1012",
+          "title": "Functional English",
+          "campus": "Peshawar",
+          "slug": "sessional-1",
+          "year": null,
+          "semester": "Unknown",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 11,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/sessional-1",
+          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
+          "status": "vlm",
+          "page_hashes_count": 11,
+          "paper_md": "courses/SS1012-functional-english/papers/sessional-1/paper.md",
+          "paper_pdf": "courses/SS1012-functional-english/papers/sessional-1/paper.pdf",
           "paper_tex": null
         }
       ]

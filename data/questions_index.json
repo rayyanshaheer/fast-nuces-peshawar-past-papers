@@ -15655,6 +15655,104 @@
     "snippet": "Q2: A developer has made five commits: [Marks 10] Commit A → Created the login page. Commit B → Added user authentication. Commit C → Added password recovery. Commit D → Added user profile. Commit E → Fixed UI bugs. The developer is currently at Commit E and executes: git reset – hard C. Meanwhile, the developer creates another branch from Commit B. This branch contains two additional commits, X and Y. The developer wants to bring only Commit X into the main branch without merging the entire branch. Fall 2026 Department of Computer Science"
   },
   {
+    "course": "CS4057",
+    "paper_slug": "2022-fall-final-bahar-ali",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Name: Dr. Bahar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 1",
+    "path": "courses/CS4057-blockchain/papers/2022-fall-final-bahar-ali/paper.md",
+    "snippet": "## Q 1. Explain, how the consensus protocol used in a blockchain network helps to resolve the **Competing Chain Problem** and ensures that only one valid version of the blockchain is accepted by all participants. [CLO1] (06 Marks)"
+  },
+  {
+    "course": "CS4057",
+    "paper_slug": "2022-fall-final-bahar-ali",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Name: Dr. Bahar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 2",
+    "path": "courses/CS4057-blockchain/papers/2022-fall-final-bahar-ali/paper.md",
+    "snippet": "## Q 2. Discuss UTXOs, how do UTXOs enable the transfer of cryptocurrency from one wallet to another in a blockchain network, and why UTXOs are an important component of the transaction process. [CLO1] (06 Marks)"
+  },
+  {
+    "course": "CS4057",
+    "paper_slug": "2022-fall-final-bahar-ali",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Name: Dr. Bahar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 3",
+    "path": "courses/CS4057-blockchain/papers/2022-fall-final-bahar-ali/paper.md",
+    "snippet": "## Q 3. Write a Solidity contract that includes **four variables**: one private, one internal, one public, and one external. Then, demonstrate the visibility of all four attributes in Solidity using code to declare an attribute as private, internal, external, or public. For example, to declare the visibility of a public variable, use solidity code and access the variable within the contract, from a derived contract, and from another contract. [CLO2] (12 Marks)"
+  },
+  {
+    "course": "CS4057",
+    "paper_slug": "2022-fall-final-bahar-ali",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Name: Dr. Bahar Ali"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 4",
+    "path": "courses/CS4057-blockchain/papers/2022-fall-final-bahar-ali/paper.md",
+    "snippet": "## Q 4. Write a contract in Solidity that stores a mapping of teachers to their subjects, and each subject are further mapped to students registered in it. The contract has one setter function with the name `setValues()` used to store the records in the form given below. Further, the contact has two getter functions `getRegisteredStudents()` and `getRegisteredStudentAtIndex()`. The method `getRegisteredStudents()` returns a list of students registered in a particular subject of a given teacher. The `getRegisteredStudentAtIndex()` method returns a student at a given index registered in a partic"
+  },
+  {
+    "course": "CS4057",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 5",
+    "path": "courses/CS4057-blockchain/papers/2022-final/paper.md",
+    "snippet": "Q 5. Create an ItemExchange contract in solidity, item has four attributes i.e., item id, item name, item price, and item owner. The owner of the item can add a new item. The buyers can buy the item from its owner while paying the price. Further, specify conditions (\"Insufficient Balance\", \"Already Owner\", and \"Item not found\") that must be met before an item is purchased. To improve the readability, use modifier functions to enforce the mentioned conditions. [CLO4] (20 Marks)"
+  },
+  {
+    "course": "CS4057",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 6",
+    "path": "courses/CS4057-blockchain/papers/2022-final/paper.md",
+    "snippet": "Q 6. Explain the two important aspects of the monetary policy of the bitcoin protocol and how it influences the supply and demand of bitcoins in the market. [CLO1] (10 Marks)"
+  },
+  {
+    "course": "CS4057",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 7",
+    "path": "courses/CS4057-blockchain/papers/2022-final/paper.md",
+    "snippet": "Q 7. Give short answers to the questions given below. [CLO1] (3 + 3 + 3 + 2 = 11 Marks) i. How data is recovered using Distributed P2P network in Blockchain. ii. How are new blocks added to the blockchain in Bitcoin protocol, and what are the criteria for a block to be considered valid? iii. What are the key differences between an IPO and an ICO in the world of blockchain and cryptocurrency iv. How the Ethereum Gas and the Ethereum Gas Price are calculated in Ethereum protocol. 2"
+  },
+  {
     "course": "CS4063",
     "paper_slug": "2025-fall-final-hafeez-anwar",
     "year": 2025,

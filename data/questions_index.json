@@ -896,6 +896,426 @@
     "snippet": "Q 5. Create a class `matrix` with following members, a double pointer (`**ptr`) of integer type, `row` & `col` as integer variables. Create default constructor to declare 2D dynamic array, constructor with parameters and destructor to destroy the dynamic array. Implement the following functions; - Initialize function to input values from file. - Print function using recursion. Zero credit for using any loop! - Multiply function to calculate matrix multiplication of two objects of `matrix` type. - Symmetric function to tell whether a matrix is symmetric or not. - Rotate function to copy each ro"
   },
   {
+    "course": "CS1005",
+    "paper_slug": "2024-fall-sessional-1-nouman-azam-shoaib-muhammad",
+    "year": 2024,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Nouman Azam / Mr. Shoaib Muhammad"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS1005-discrete-structures/papers/2024-fall-sessional-1-nouman-azam-shoaib-muhammad/paper.md",
+    "snippet": "Q1: Consider the following expression: $\\exists x \\forall y \\left( P(x,y) \\vee Q(x,y) \\right)$ where $P(x,y) = x + y > 1$ and $Q(x,y) = x * y = 0$. The domain of $x,y = \\{0, 1, 2\\}$ [Marks 6] a) Determine the expanded form of $\\exists x \\forall y \\left( P(x,y) \\vee Q(x,y) \\right)$ for the domain of $x,y = \\{0,1,2\\}$ based on conjunction, disjunction, predicates with values and parenthesis only (for instance in the form of $P(0,0)$ and not in the form of $0 + 0 > 1$). b) From the expression obtained in part a) find the final truth value in terms of the values of the predicates (for instance, in"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "2024-fall-sessional-1-nouman-azam-shoaib-muhammad",
+    "year": 2024,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Nouman Azam / Mr. Shoaib Muhammad"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS1005-discrete-structures/papers/2024-fall-sessional-1-nouman-azam-shoaib-muhammad/paper.md",
+    "snippet": "Q2: Assume that the statement “if today is not Friday or the weather is bad, then I will not teach discrete” is in inverse form. Make the following forms of this statement using logic expressions (not English sentences). [Marks 6] a) Converse b) Contrapositive c) Implication"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "2024-fall-sessional-1-nouman-azam-shoaib-muhammad",
+    "year": 2024,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Nouman Azam / Mr. Shoaib Muhammad"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS1005-discrete-structures/papers/2024-fall-sessional-1-nouman-azam-shoaib-muhammad/paper.md",
+    "snippet": "Q3: In a mystical forest, you encounter two beings: Sages, who always speak in wisdom (which is always reliable suggesting a truth), and Tricksters, who only speak in riddles (which are never reliable suggesting falsehood). You meet two creatures, X and Y. X says, \"At least one of us is a Trickster.\" Can you determine whether X and Y are Sages or Tricksters? Explain your reasoning, using the nature of their statements. [Marks 10] CLO #2:"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "2024-fall-sessional-1-nouman-azam-shoaib-muhammad",
+    "year": 2024,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Nouman Azam / Mr. Shoaib Muhammad"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CS1005-discrete-structures/papers/2024-fall-sessional-1-nouman-azam-shoaib-muhammad/paper.md",
+    "snippet": "Q4: Note for this question. Sections A, B and C will do part a) and section D and AI will do part b). [Marks 5] a) Use the principle of resolution to show, if the hypotheses “Alice participates in the tournament,” “If Alice participates in the tournament, she will be placed in a challenging group,” “If Alice is placed in a challenging group, she will not win,” and “If Alice does not win, she will receive a consolation prize” imply the conclusion “Alice will receive a consolation prize.” b) Give an example of a logical proposition containing three variables p, q and r which is: a. a contradicti"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "2025-fall-final-nouman-azam-shoaib-khan",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Nouman Azam/Shoaib M. Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 5",
+    "path": "courses/CS1005-discrete-structures/papers/2025-fall-final-nouman-azam-shoaib-khan/paper.md",
+    "snippet": "Q 5: Consider the weighted directed graph G = (V, E) with V = {A, B, C, D, E, F} and the following edges (written in the format of (Initial vertex, Final vertex, Weight)): [Marks 5] (A, B, 4), (A, C, 2), (B, C, 1), (B, D, 5), (C, D, 8), (C, E, 10), (D, E, 2), (D, F, 6), (E, F, 3). Apply Dijkstra algorithm on the graph and determine the shortest distance from D to every other vertex. Show the complete Table depicting different iterations of the algorithm and how the weights are being updated at each step. ---"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "2025-fall-final-nouman-azam-shoaib-khan",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Nouman Azam/Shoaib M. Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 6",
+    "path": "courses/CS1005-discrete-structures/papers/2025-fall-final-nouman-azam-shoaib-khan/paper.md",
+    "snippet": "Q 6: A small town has a road network connecting several neighborhoods. The network can be represented as a graph where Vertices = neighborhoods and Edges = direct roads connecting neighborhoods. The network is as follows: [Marks 6] Vertices: A, B, C, D, E, F, G Edges: (A, B), (A, C), (B, C), (B, D), (C, E), (D, F), (E, F), (F, G) a. Identify any cut vertices in the network. b. Identify any cut edges in the network. c. Suppose neighborhoods D and F are under construction and closed, meaning all roads connected to them are removed. Determine the connected components of the remaining network. ---"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "2025-fall-final-nouman-azam-shoaib-khan",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Nouman Azam/Shoaib M. Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 7",
+    "path": "courses/CS1005-discrete-structures/papers/2025-fall-final-nouman-azam-shoaib-khan/paper.md",
+    "snippet": "Q 7: Definition (Complementary Graph): The complementary graph $\\bar{G}$ of a simple graph $G$ has the same vertices as $G$. Two vertices are adjacent in $\\bar{G}$ if and only if they are not adjacent in $G$. [Marks 6] a. Draw the complementary graph corresponding to $K_{2,3}$. (First draw $K_{2,3}$ and label the vertices and then draw complementary graph $\\bar{K}_{2,3}$ with the same vertex labels) b. Draw the complementary graph corresponding to $C_5$ --- CLO 4:"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "2025-fall-final-nouman-azam-shoaib-khan",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Nouman Azam/Shoaib M. Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 8",
+    "path": "courses/CS1005-discrete-structures/papers/2025-fall-final-nouman-azam-shoaib-khan/paper.md",
+    "snippet": "Q 8: Note Section CS-A, CS-B, CS-C, CS-D) must attempt part a and AI and SE must attempt part b. [Marks 5] a. A small company has 3 workers $W = \\{Alice, Bob, Carol\\}$ and 3 tasks $T = \\{T1, T2, T3\\}$. The following are however some constraints. --- Spring 2025 Department of Computer Science <!-- page 4 --> National University of Computer and Emerging Sciences Peshawar Campus - Alice cannot do Task T2. - Bob must do Task T1 or T3. - Carol cannot do Task T1. Use backtracking to find the first available two solutions. Show your working tree. b. Consider the following undirected weighted graph. P"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "2025-fall-final-nouman-azam-shoaib-khan",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Nouman Azam/Shoaib M. Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 9",
+    "path": "courses/CS1005-discrete-structures/papers/2025-fall-final-nouman-azam-shoaib-khan/paper.md",
+    "snippet": "Q 9: Definition (Graceful Tree): A tree with n vertices is called graceful, if its vertices can be labelled with integers 1,2,3, ..., n such that the absolute difference of the labels of adjacent vertices are all different. The vertices can be assigned the labels in any order. An example graceful tree is given below. [Marks 6] ![Example graceful tree: vertices labeled 5, 4, 2, 3, 1 with edges: 5-4 (weight 1), 5-2 (weight 5), 2-3 (weight 3), 3-1 (weight 2)](assets/fig_p04_02.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph LR 5 -- 1 --> 4 5 -- 5 --> 2 2 -- 3 --> 3 3"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "2026-fall-final-nouman-azam",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Nouman Azam"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 4",
+    "path": "courses/CS1005-discrete-structures/papers/2026-fall-final-nouman-azam/paper.md",
+    "snippet": "Q 4. A **regular graph** is a graph in which every vertex has the same degree. A **k-regular graph** is a graph in which every vertex has the same degree of k. [Marks 6] a. For which values of m and n, the graph $k_{m,n}$ will be a regular graph. b. For what values of n, the graph $W_n$ will be a regular graph."
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "2026-fall-final-nouman-azam",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Nouman Azam"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 5",
+    "path": "courses/CS1005-discrete-structures/papers/2026-fall-final-nouman-azam/paper.md",
+    "snippet": "Q 5. The **degree sequence** of a graph is the sequence of the degrees of the vertices of the graph in a decreasing order. For instance, the degree sequence of $W_5$ is 5,3,3,3,3,3. [Marks 6] a. Can a graph with the degree sequence 3,3,3,2,2,2 exist according to handshaking theorem. Give reasons. If the graph exists, draw it. b. Can a graph with the degree sequence 5,5,4,3,2,1 exist according to handshaking theorem. Give reasons. If the graph exists, draw it. Finally how many edges will there be in the graph. Note: The graphs in the above questions may not be necessarily simple and may be mult"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "2026-fall-final-nouman-azam",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Nouman Azam"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 6",
+    "path": "courses/CS1005-discrete-structures/papers/2026-fall-final-nouman-azam/paper.md",
+    "snippet": "Q 6: Consider the weighted directed graph G with the following details. [Marks 5] | Edge | Weight | |----------|--------| | (A, B) | 6 | | (A, C) | 3 | | (B, C) | 4 | | (B, D) | 8 | | (C, D) | 7 | | (C, E) | 5 | | (D, E) | 6 | | (E, F) | 4 | | (F, A) | 9 | Apply Dijkstra algorithm on the graph and determine the shortest distance from E to every other vertex. Show the complete Table depicting different iterations of the algorithm and how the weights are being updated at each step."
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "2026-fall-final-nouman-azam",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Nouman Azam"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 7",
+    "path": "courses/CS1005-discrete-structures/papers/2026-fall-final-nouman-azam/paper.md",
+    "snippet": "Q 7: Definition (Complementary Graph): The complementary graph $CG$ of a simple graph $G$ has the same vertices as $G$. Two vertices are adjacent in $CG$ if and only if they are not adjacent in $G$. [Marks 6] a. Draw the complementary graph corresponding to $K_4$. b. Draw the complementary graph corresponding to $W_4$. Note: Loops are not allowed in complimentary graph. The complimentary $CG$ is also a simple graph."
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "2026-fall-final-nouman-azam",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Nouman Azam"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 8",
+    "path": "courses/CS1005-discrete-structures/papers/2026-fall-final-nouman-azam/paper.md",
+    "snippet": "Q 8: Consider the following undirected weighted graph. [Marks 6] Spring 2025 Department of Computer Science <!-- page 3 --> National University of Computer and Emerging Sciences Peshawar Campus ![Graph with vertices A, B, C, D, E, F, G and weighted edges: A-B:4, A-C:1, A-D:5, B-E:3, C-D:12, C-F:7, D-E:15, D-F:14, E-G:8, F-G:10](assets/fig_p03_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph LR A ---|4| B A ---|1| C A ---|5| D B ---|3| E C ---|12| D C ---|7| F D ---|15| E D ---|14| F E ---|8| G F ---|10| G ``` - All edges are undirected and weighted as shown. - V"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "2026-fall-final-nouman-azam",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Nouman Azam"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 9",
+    "path": "courses/CS1005-discrete-structures/papers/2026-fall-final-nouman-azam/paper.md",
+    "snippet": "Q 9: Definition (Graceful Tree): A tree with n vertices is called graceful, if its vertices can be labelled with numbers 0,1,2,3, ..., n such that the absolute difference of the labels of adjacent vertices are all different. The vertices can be assigned the labels in any order. An example graceful tree is given below. Note that the vertices must be numbered from 0 onwards with no number being missing. [Marks 6] ![Example graceful tree with vertices labeled 0, 1, 2, 3, 4, 5: root 0 connected to 4 and 3; 4 connected to 2 and 1; 3 connected to 5; 5 connected to 1](assets/fig_p03_02.png) <details>"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "2026-fall-final-nouman-azam",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Nouman Azam"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 10",
+    "path": "courses/CS1005-discrete-structures/papers/2026-fall-final-nouman-azam/paper.md",
+    "snippet": "Q 10. Consider the following adjacency matrix below. [Marks 6] | | a | b | c | d | |-------|---|---|---|---| | a | 0 | 1 | 1 | 0 | | b | 1 | 0 | 0 | 1 | | c | 1 | 0 | 0 | 1 | | d | 0 | 1 | 1 | 0 | Spring 2025 Department of Computer Science <!-- page 4 --> National University of Computer and Emerging Sciences Peshawar Campus Draw the corresponding graph and then answer the questions below. a. How many distinct path of length 3 exists between a and c. b. how many distinct simple paths of length 4 exists between a and d. Bonus Questions: Attempt only if you have missed a quiz."
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "2026-fall-final-nouman-azam",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Nouman Azam"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS1005-discrete-structures/papers/2026-fall-final-nouman-azam/paper.md",
+    "snippet": "Q1: Evaluate the following postfix expression: 6 2 3 - + 2 3 1 * + - 6 2 3 - + 2 3 1 * + - -."
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "2026-fall-final-nouman-azam",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Nouman Azam"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS1005-discrete-structures/papers/2026-fall-final-nouman-azam/paper.md",
+    "snippet": "Q2: A circular graph (also called circle graph) has 199 chords which are parallel to each other. How many vertices and edges will be there in the corresponding graph?"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "quiz",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Quiz",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS1005-discrete-structures/papers/quiz/paper.md",
+    "snippet": "Q1: Evaluate the following postfix expression: 6 2 3 - + 2 3 1 * + - 6 2 3 - + 2 3 1 * + - -."
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "quiz",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Quiz",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS1005-discrete-structures/papers/quiz/paper.md",
+    "snippet": "Q2: A circular graph (also called circle graph) has 199 chords which are parallel to each other. How many vertices and edges will be there in the corresponding graph?"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
+    "snippet": "### Q1: (4 Marks) Are these system specifications consistent? - The user has paid the subscription fee and has not entered a valid password. - IF the user has entered a valid password and has paid the subscription fee then access is granted. - If the user has not paid the subscription fee then access is not granted. - If the user has not entered a valid password and has paid the subscription fee then access is granted. --- **Notes on solving this** Assume the following propositions. - $ p $ = The user has paid the subscription fee - $ q $ = The user has entered a valid password - $ r $ = User "
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
+    "snippet": "### Q2: (Marks 10) The following question relates to the inhabitants of the island of knights and knaves created by Smullyan. You are about to solve a variant of the original problem where **Knights always speak lies** and **Knaves always speak the truth** (Read this twice. If you skip this then you will receive 0 credit). You encounter three people A, B and C. Determine if possible what A, B and C are if they address you in the ways. If you cannot determine what these two people are, can you draw any conclusions? a. A says “I am a knave or B is a knight” and B says “I am a knight if and only "
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
+    "snippet": "### Q3: (Marks 6) Suppose the domain of the $ Q(x,y,z) $ consists of the triplets $ x,y,z $ where $ x = \\{a_1, a_2, a_3\\} $, $ y = z = \\{b_1, b_2\\} $. Write out these propositions using conjunction, disjunction, negation and the predicate $ Q $. a. $ \\forall y \\, Q(a_1, y, b_1) $ b. $ \\exists x \\, Q(x, b_1, b_1) $ c. $ \\exists z \\, \\neg Q(a_1, a_2, z) $ --- Discrete Structures <!-- page 4 -->"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.4",
+    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
+    "snippet": "Q.4: (Marks 6) Consider the statement, “if I am a student then I should study hard”. Suppose this statement is in contrapositive form. Construct an English statement that will correspond to a) Implication b) Inverse c) Converse Good luck <!-- page 5 --> No Answer Sheet: **National University** of Computer & Emerging Sciences FAST Peshawar Campus --- **Program:** BS (CS) **Semester:** Fall – 2021 **Time Allowed:** 1 hour **Course:** Discrete Structures **Examination:** Sessional 1 **Total Marks:** 30 **Weight:** 20 **Date:** Oct 2021 **Instructor:** Dr. Nouman Azam --- **NOTE:** Attempt all que"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
+    "snippet": "Question 3: (Marks 4) Suppose the domain of the $Q(x,y,z)$ consists of the triplets $x,y,z$ where $x = \\{0, 1, 2\\}$, $y = z = \\{0, 1\\}$. Write out these propositions using conjunction, disjunction and negation only. $\\forall y \\, Q(0,y,0) = Q(0,0,0) \\land Q(0,1,0)$ $\\exists x \\, Q(x,1,1) = Q(0,1,1) \\lor Q(1,1,1) \\lor Q(2,1,1)$ ---"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
+    "snippet": "Question 4: (6 marks) Assume that the statement “if Ahmad is a knight and Kamran is a knave then Kamran is a knave” is in contrapositive form. Make the following forms of this statement Solution: First define the propositions Let P = Ahmad is a knight Q = Kamran is a knave Then the expression corresponding to the given statement is $P \\land Q \\rightarrow Q$ Converse: Expression: $\\neg P \\lor \\neg Q \\rightarrow \\neg Q$ English Statement: If Ahmad is not a knight or Kamran is not a knave then Kamran is not a knave. <!-- page 7 --> Contrapositive: Expression: $p \\land q \\rightarrow q$ English Sta"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
+    "snippet": "Question 5: (Marks 10) The following question relates to the inhabitants of the island of knights and knaves created by Smullyan. The knights only speak the truth when it is Friday. On all other days they will speak lies. The knaves only speak truth in April. In all other months they will lie. You encounter two people A and B. Determine if possible what A and B are if they address you in the way mentioned below. If you cannot determine what these two people are, can you draw any conclusions? (Marks 10) A says “I am a knight or B is a knight” and B says “A is a knave” Assume it is Thursday in t"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "sessional-1-solution",
+    "year": 2020,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Nouman Azam"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS1005-discrete-structures/papers/sessional-1-solution/paper.md",
+    "snippet": "## Q1: Use the principle of resolution to show that the hypothesis “Chohan works hard”, “If Chohan works hard then he is a dull boy”, “if Chohan is a dull boy, he will not get a job” imply the conclusion “Chohan will not get the job”. (Marks 3) ---"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "sessional-1-solution",
+    "year": 2020,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Nouman Azam"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS1005-discrete-structures/papers/sessional-1-solution/paper.md",
+    "snippet": "## Q2: Write the negation of the following statements in English using the logical equivalence of $\\neg \\forall x\\, P(x) = \\exists x\\, \\neg P(x)$ and $\\neg \\exists x\\, P(x) = \\forall x\\, \\neg P(x)$. No credit will be given if you didn’t use these logical equivalences. (6 marks) **a.** $\\forall x \\forall y\\, (P(x,y) \\rightarrow \\neg Q(x,y))$ --- **Note:** When you are done with simplification of the quantifiers then also use the equivalences of $P \\rightarrow Q = \\neg P \\vee Q$ and De Morgan’s law to simplify further your answer. I will deduct marks if you ignore this. <!-- page 2 --> $$ \\neg P"
+  },
+  {
+    "course": "CS1005",
+    "paper_slug": "sessional-1-solution",
+    "year": 2020,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Nouman Azam"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/CS1005-discrete-structures/papers/sessional-1-solution/paper.md",
+    "snippet": "Q5: Assume that the statement “if it is sunny day then I will not go to beach” is in contrapositive form. Make the following forms of this statement (3 marks) Converse: $\\neg P \\to Q$ If it is not sunny then I will go to beach Contrapositive: $P \\to \\neg Q$ If it is sunny then I will not go to beach Inverse: $\\neg Q \\to \\neg P$ I will not go to beach if it is sunny"
+  },
+  {
     "course": "CS2009",
     "paper_slug": "2015-spring-sessional-2-batch14",
     "year": 2015,

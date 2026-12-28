@@ -1,5 +1,47 @@
 [
   {
+    "course": "AF3004",
+    "paper_slug": "2022-sessional-2",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. Ihsan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 2",
+    "path": "courses/AF3004-financial-derivatives/papers/2022-sessional-2/paper.md",
+    "snippet": "## Q 2. Microsoft and Amazon stock have the following expected returns, and standard deviations. The investor invests 60 percent of his funds in Amazon and 40 percent of his funds in Microsoft to make his portfolio. The covariance between the two stocks is 180. | Stock | Expected Return | Standard Deviation | Weight | |------------|------------------|--------------------|--------| | Microsoft | 12% | 18% | 0.40 | | Amazon | 13% | 25% | 0.60 | Compute the following: a) The expected return of the investor’s portfolio. [5 Marks] b) The standard deviation of the investor’s portfolio. [10 Marks] **"
+  },
+  {
+    "course": "AF3004",
+    "paper_slug": "2022-sessional-2",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. Ihsan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 3",
+    "path": "courses/AF3004-financial-derivatives/papers/2022-sessional-2/paper.md",
+    "snippet": "## Q 3. A, B, and C are the three financial assets. Their expected returns, variances, and covariances are given in the following. State that which one of the three financial assets is a risk-free asset and why? You must provide the correct reason in no more than 2 lines. [5 Marks] --- Paper Name: Financial Derivatives <!-- page 2 --> E(R) = $$ \\begin{bmatrix} A \\\\ B \\\\ C \\end{bmatrix} \\begin{bmatrix} 10.1 \\\\ 7.8 \\\\ 5 \\end{bmatrix} $$ Variance-Covariance = $$ \\begin{bmatrix} & A & B & C \\\\ A & 210 & 60 & 0 \\\\ B & 60 & 90 & 0 \\\\ C & 0 & 0 & 0 \\end{bmatrix} $$ Paper Name: Financial Derivatives"
+  },
+  {
+    "course": "AF3004",
+    "paper_slug": "2022-spring-final-ihsan",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ihsan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q 5",
+    "path": "courses/AF3004-financial-derivatives/papers/2022-spring-final-ihsan/paper.md",
+    "snippet": "## Q 5. a) One risky asset (suppose shares of a private firm) is combined with risk-free asset (suppose treasury bills) to make a portfolio. This portfolio has expected return of 18.4 percent and standard deviation of 20 percent. The expected return of the risky asset is 25 percent with a standard deviation of 30 percent. The risk-free return is 5 percent. Find the weight of the risky asset and the weight of the risk-free asset in the portfolio. Show the necessary computations, properly labeled as well. (Hint: Both weights add up to 1 and note that one of the two assets is a risk-free asset). "
+  },
+  {
     "course": "AI2001",
     "paper_slug": "2023-final",
     "year": 2023,

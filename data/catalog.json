@@ -1,8 +1,8 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 74,
-  "total_papers": 633,
-  "total_indexed_questions": 1582,
+  "course_count": 75,
+  "total_papers": 635,
+  "total_indexed_questions": 1585,
   "courses": [
     {
       "course_slug": "AF1001-fundamentals-of-accounting",
@@ -1717,6 +1717,60 @@
           "page_hashes_count": 1,
           "paper_md": "courses/CL1004-object-oriented-programming-lab/papers/2026-spring-final-zakiia-bacha/paper.md",
           "paper_pdf": "courses/CL1004-object-oriented-programming-lab/papers/2026-spring-final-zakiia-bacha/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "CL2005-database-systems-lab",
+      "paper_count": 2,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "CL2005",
+          "title": "Database Systems Lab",
+          "campus": "Peshawar",
+          "slug": "2022-spring-final-muhammad-usman",
+          "source_scan_slug": 2022,
+          "year": 2022,
+          "semester": "Spring",
+          "exam": "Final",
+          "instructors": [
+            "Muhammad Usman"
+          ],
+          "total_marks": null,
+          "pages": 4,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL2005-database-systems-lab/2022",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 4,
+          "paper_md": "courses/CL2005-database-systems-lab/papers/2022-spring-final-muhammad-usman/paper.md",
+          "paper_pdf": "courses/CL2005-database-systems-lab/papers/2022-spring-final-muhammad-usman/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CL2005",
+          "title": "Database Systems Lab",
+          "campus": "Peshawar",
+          "slug": "legacy-unsorted",
+          "year": null,
+          "semester": "Unknown",
+          "exam": "Unknown",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": 80,
+          "pages": 4,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL2005-database-systems-lab/legacy-unsorted",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 4,
+          "paper_md": "courses/CL2005-database-systems-lab/papers/legacy-unsorted/paper.md",
+          "paper_pdf": "courses/CL2005-database-systems-lab/papers/legacy-unsorted/paper.pdf",
           "paper_tex": null
         }
       ]

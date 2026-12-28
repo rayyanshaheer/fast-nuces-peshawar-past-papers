@@ -1,0 +1,19 @@
+course: CS2001
+title: Data Structures
+campus: Peshawar
+slug: 2026-fall
+year: 2026
+semester: Fall
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: 30
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2001-data-structures/2026-fall"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 2521e659f5b34b8d53cacd00565b50925cb74a9a885a8e2b34355e0dabefe82b
+  - d83e42fdd240d5f53276aab7c4bfaa1677738d762e617978a9f7c10bb8fdaf04
+  - f31d7bd513dc0edfca9473d44dcef119711f9f5b9f121f917e5124a74fa7b0b6
+  - 51025801b3abf371a1b086b32858e72e5a2bb881931ca37add424acee4543a9d

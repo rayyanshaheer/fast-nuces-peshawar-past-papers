@@ -1,0 +1,16 @@
+course: CS2001
+title: Data Structures
+campus: Peshawar
+slug: 2012-final
+year: 2012
+semester: Fall
+exam: Sessional_1
+instructors: ["Mr. Fazl-e-Basit"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2001-data-structures/2012-final"
+notes: ""
+sha256:
+  - bc8269072a7f7a987990a8732f0abe8af33ed067fc01e5d59eb481999592651a

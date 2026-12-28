@@ -1,0 +1,18 @@
+course: CS2001
+title: Data Structures
+campus: Peshawar
+slug: 2020-final
+year: 2020
+semester: Spring
+exam: Final
+instructors: ["Name: Waqas Ali"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2001-data-structures/2020-final"
+notes: ""
+sha256:
+  - 40984ecc54f6f59e6b4de6f63395d403df5179230bfad224ce12985394f18085
+  - 1a7fd6db6f0f802c6b5e2bd4c6ac6e888d233b256820adc8571bcf25c9556634
+  - ebbd4755c00889605e51f0e618850cd39822aece780890eacf72343a10765fe8

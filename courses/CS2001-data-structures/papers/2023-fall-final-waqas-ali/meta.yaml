@@ -1,0 +1,18 @@
+course: CS2001
+title: Data Structures
+campus: Peshawar
+slug: 2023-fall-final-waqas-ali
+source_scan_slug: 2023-fall-final
+year: 2023
+semester: Fall
+exam: Final
+instructors: ["Waqas Ali"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2001-data-structures/2023-fall-final"
+notes: ""
+sha256:
+  - 69f9d932d7835b92661f631af6f217d7cbd8f16d911f31f57954bfd0e43bbae9
+  - 756b3eaf3855c53e41e0648ab9cfd1b8f34af54901f1d9bccd3d50ab9696dbd0

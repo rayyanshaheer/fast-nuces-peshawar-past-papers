@@ -1,0 +1,25 @@
+course: CS2001
+title: Data Structures
+campus: Peshawar
+slug: 2022-final
+year: 2022
+semester: Fall
+exam: Final
+instructors: ["Mr. Fazl-e-Basit"]
+total_marks: 75
+pages: 10
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2001-data-structures/2022-final"
+notes: ""
+sha256:
+  - 440c0439ec0e53b8fb582c1a775073178db0bfd36cd4c9affe0b22f1bc272434
+  - 2371a58076450bd2d9fe36e42db0ed0c06a14b1da53847b21d3a0f3c5c75f072
+  - 249b53d72ca603d7c49e2c4e1eca674c49d13ca182e1e8d3504e236f170af395
+  - e87485ed84a242ed2e4630dd442d04b56f99d915518a4d58c7682830eade9066
+  - 72495c8f399ce5e75cc3cfac9e84359d3d297d69114b0052315f0230b0b19dd0
+  - 341ea96f6fbc7f1f05f200e85cb6fb51f92a79ec99b87a6bcaca806cff51b486
+  - bc1d52f0e4fbb1e7cd26e24c43f6f74ea650a02c7a8d9bedfaea53761f425507
+  - 60210682bb6d7b66d36c6bdd2de29e90accf69801521441d3e3d6a504a1cb96f
+  - 749e35f8f2394890dedb67f2464636057b2655b89ca45a49ce5f4ba748d9325e
+  - 4f9cc01b1feff5a76c2d190c5ac108cab785698b0f68721316f8ce8c7d9ff7a1

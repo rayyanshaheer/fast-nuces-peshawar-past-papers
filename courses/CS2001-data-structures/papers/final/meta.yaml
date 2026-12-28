@@ -1,0 +1,17 @@
+course: CS2001
+title: Data Structures
+campus: Peshawar
+slug: final
+year: null
+semester: Unknown
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2001-data-structures/final"
+notes: ""
+sha256:
+  - b2f922970eb81cd538c850def61d616f3920ffde6f1e4d838181c78f33b50651
+  - 9766e0c52ca28afbf2cc35b6af5e48ba622669cf8e2f2882a6f270a565a1cb62

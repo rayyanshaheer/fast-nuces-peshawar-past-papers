@@ -1,0 +1,20 @@
+course: CS2001
+title: Data Structures
+campus: Peshawar
+slug: 2026-fall-final-samin-ahmed-waqas-ali
+source_scan_slug: 2026-fall-final
+year: 2026
+semester: Fall
+exam: Final
+instructors: ["Samin Ahmed / Waqas Ali"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS2001-data-structures/2026-fall-final"
+notes: ""
+sha256:
+  - 7ca56e63607586302fe1d2dd4ea61586865a4c186f6b2d6389d60ca21948b2a0
+  - 432bdf47aa7b5c58736f3d24e6a040dbda0643f6512e2c7d08dab6c0ac0332b5
+  - be77ccda4ba9e168f81aa0f6d0f1a4acc994ebc516afba552907632fd331b02a
+  - 48e9881c345ecb2eb65e23175cb94c84ea88e50594e0201bc6f7822071701292

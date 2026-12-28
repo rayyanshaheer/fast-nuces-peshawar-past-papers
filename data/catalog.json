@@ -1,7 +1,7 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 61,
-  "total_papers": 605,
+  "course_count": 63,
+  "total_papers": 607,
   "total_indexed_questions": 1562,
   "courses": [
     {
@@ -1810,6 +1810,68 @@
           "page_hashes_count": 1,
           "paper_md": "courses/CL2006-operating-systems-lab/papers/legacy-unsorted/paper.md",
           "paper_pdf": "courses/CL2006-operating-systems-lab/papers/legacy-unsorted/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "CL3001-computer-networks-lab",
+      "paper_count": 1,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "CL3001",
+          "title": "Computer Networks Lab",
+          "campus": "Peshawar",
+          "slug": "2019-fall-final-usman-wajid",
+          "source_scan_slug": "final",
+          "year": 2019,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Usman Wajid"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL3001-computer-networks-lab/final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CL3001-computer-networks-lab/papers/2019-fall-final-usman-wajid/paper.md",
+          "paper_pdf": "courses/CL3001-computer-networks-lab/papers/2019-fall-final-usman-wajid/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "CL3004-sda-lab",
+      "paper_count": 1,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "CL3004",
+          "title": "Sda Lab",
+          "campus": "Peshawar",
+          "slug": "2019-fall-final-waqas-ali",
+          "source_scan_slug": "final",
+          "year": 2019,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Waqas Ali"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL3004-sda-lab/final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CL3004-sda-lab/papers/2019-fall-final-waqas-ali/paper.md",
+          "paper_pdf": "courses/CL3004-sda-lab/papers/2019-fall-final-waqas-ali/paper.pdf",
           "paper_tex": null
         }
       ]

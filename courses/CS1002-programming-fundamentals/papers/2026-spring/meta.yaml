@@ -1,0 +1,18 @@
+course: CS1002
+title: Programming Fundamentals
+campus: Peshawar
+slug: 2026-spring
+year: 2026
+semester: Spring
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: 55
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2026-spring"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - ae32450ef10980f155703aa98faf8a31996ff779c835232799bfb3213897071d
+  - fef930612b21e02ede7ce92e96f815ae27e4268d7cba87d52a6f280ba28e4e3f
+  - 15f030e5516004642dc30e406c274c07f0ac8d88c0c7fc69cc584b3aaf6d0972

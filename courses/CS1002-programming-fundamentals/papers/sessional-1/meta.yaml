@@ -1,0 +1,20 @@
+course: CS1002
+title: Programming Fundamentals
+campus: Peshawar
+slug: sessional-1
+year: null
+semester: Unknown
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: null
+pages: 5
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/sessional-1"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 9f819431868efac47fa0a962cc6ec5964c9da5d68877f14d2034033be358305b
+  - 4e94840c4580db6c28cb74f94246fea06c57dc15fa870d10079ff2d82a3e734f
+  - 99ac9bb28fb2b361747b888ccd339b09b8c4a285f11cedf28f135165cf148efe
+  - 05806bb0ae3f229b3da565e19fab269939e9de5917e1f50eac461758314cc31d
+  - d23f63ebd2b58b0c619a9d04bfee48515ee3cebab1db52a1d81e9c03e48f615e

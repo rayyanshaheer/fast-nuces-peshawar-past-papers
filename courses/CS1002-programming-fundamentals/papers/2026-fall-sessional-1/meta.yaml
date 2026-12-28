@@ -1,0 +1,19 @@
+course: CS1002
+title: Programming Fundamentals
+campus: Peshawar
+slug: 2026-fall-sessional-1
+source_scan_slug: 2026-fall
+year: 2026
+semester: Fall
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: 30
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2026-fall"
+notes: ""
+sha256:
+  - f229e3dd59bc7392d4bda6a35a6c88111df880f9618e2ec7eaa4afd5221c21b3
+  - 0035ee804aa1b167debcbac49d064b8e01dbacfeb1396d51f732d2b73331000c
+  - 6ab0a2840ea3a4506d8adf064a50a84a62760fc5ba583eca3060368e7d2dffd7

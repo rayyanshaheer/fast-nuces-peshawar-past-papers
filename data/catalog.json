@@ -1,7 +1,7 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 52,
-  "total_papers": 536,
+  "course_count": 53,
+  "total_papers": 543,
   "total_indexed_questions": 1505,
   "courses": [
     {
@@ -12453,6 +12453,177 @@
           "page_hashes_count": 11,
           "paper_md": "courses/SS1012-functional-english/papers/sessional-1/paper.md",
           "paper_pdf": "courses/SS1012-functional-english/papers/sessional-1/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "SS1014-english-composition",
+      "paper_count": 7,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "SS1014",
+          "title": "English Composition",
+          "campus": "Peshawar",
+          "slug": "2015-spring-sessional-2-muhammad-ehtesham",
+          "source_scan_slug": "sessional-2",
+          "year": 2015,
+          "semester": "Spring",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Muhammad Ehtesham"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1014-english-composition/sessional-2",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/SS1014-english-composition/papers/2015-spring-sessional-2-muhammad-ehtesham/paper.md",
+          "paper_pdf": "courses/SS1014-english-composition/papers/2015-spring-sessional-2-muhammad-ehtesham/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS1014",
+          "title": "English Composition",
+          "campus": "Peshawar",
+          "slug": "2016-spring-sessional-1-maryam-ali-khan",
+          "source_scan_slug": "legacy-unsorted",
+          "year": 2016,
+          "semester": "Spring",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Ms. Maryam Ali Khan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1014-english-composition/legacy-unsorted",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/SS1014-english-composition/papers/2016-spring-sessional-1-maryam-ali-khan/paper.md",
+          "paper_pdf": "courses/SS1014-english-composition/papers/2016-spring-sessional-1-maryam-ali-khan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS1014",
+          "title": "English Composition",
+          "campus": "Peshawar",
+          "slug": "2018-spring-sessional-1-gul-rukh-races",
+          "source_scan_slug": "spring-sessional-1",
+          "year": 2018,
+          "semester": "Spring",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Name: Mrs. Gul Rukh Races"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1014-english-composition/spring-sessional-1",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/SS1014-english-composition/papers/2018-spring-sessional-1-gul-rukh-races/paper.md",
+          "paper_pdf": "courses/SS1014-english-composition/papers/2018-spring-sessional-1-gul-rukh-races/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS1014",
+          "title": "English Composition",
+          "campus": "Peshawar",
+          "slug": "2021-final",
+          "year": 2021,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Name: Noreen Shah"
+          ],
+          "total_marks": 70,
+          "pages": 3,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1014-english-composition/2021-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 3,
+          "paper_md": "courses/SS1014-english-composition/papers/2021-final/paper.md",
+          "paper_pdf": "courses/SS1014-english-composition/papers/2021-final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS1014",
+          "title": "English Composition",
+          "campus": "Peshawar",
+          "slug": "2026-spring-sessional-1",
+          "year": 2026,
+          "semester": "Spring",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": 30,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1014-english-composition/2026-spring-sessional-1",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/SS1014-english-composition/papers/2026-spring-sessional-1/paper.md",
+          "paper_pdf": "courses/SS1014-english-composition/papers/2026-spring-sessional-1/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS1014",
+          "title": "English Composition",
+          "campus": "Peshawar",
+          "slug": "final",
+          "year": null,
+          "semester": "Spring",
+          "exam": "Final",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1014-english-composition/final",
+          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/SS1014-english-composition/papers/final/paper.md",
+          "paper_pdf": "courses/SS1014-english-composition/papers/final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS1014",
+          "title": "English Composition",
+          "campus": "Peshawar",
+          "slug": "sessional-1",
+          "year": null,
+          "semester": "Spring",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": 40,
+          "pages": 4,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1014-english-composition/sessional-1",
+          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
+          "status": "vlm",
+          "page_hashes_count": 4,
+          "paper_md": "courses/SS1014-english-composition/papers/sessional-1/paper.md",
+          "paper_pdf": "courses/SS1014-english-composition/papers/sessional-1/paper.pdf",
           "paper_tex": null
         }
       ]

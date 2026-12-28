@@ -1,8 +1,8 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
   "course_count": 76,
-  "total_papers": 636,
-  "total_indexed_questions": 1585,
+  "total_papers": 631,
+  "total_indexed_questions": 1571,
   "courses": [
     {
       "course_slug": "AF1001-fundamentals-of-accounting",
@@ -1777,32 +1777,9 @@
     },
     {
       "course_slug": "CL2006-operating-systems-lab",
-      "paper_count": 5,
+      "paper_count": 4,
       "verified_count": 0,
       "papers": [
-        {
-          "course": "CL2006",
-          "title": "Operating Systems Lab",
-          "campus": "Peshawar",
-          "slug": "2019-final",
-          "year": 2019,
-          "semester": "Unknown",
-          "exam": "Final",
-          "instructors": [
-            "Unknown"
-          ],
-          "total_marks": null,
-          "pages": 1,
-          "printed_header_verified": false,
-          "transcribed_by": "qwen3-vl:32b-instruct",
-          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL2006-operating-systems-lab/2019-final",
-          "notes": "",
-          "status": "vlm",
-          "page_hashes_count": 1,
-          "paper_md": "courses/CL2006-operating-systems-lab/papers/2019-final/paper.md",
-          "paper_pdf": "courses/CL2006-operating-systems-lab/papers/2019-final/paper.pdf",
-          "paper_tex": null
-        },
         {
           "course": "CL2006",
           "title": "Operating Systems Lab",
@@ -2644,7 +2621,7 @@
     },
     {
       "course_slug": "CS1005-discrete-structures",
-      "paper_count": 15,
+      "paper_count": 14,
       "verified_count": 0,
       "papers": [
         {
@@ -2950,29 +2927,6 @@
           "page_hashes_count": 1,
           "paper_md": "courses/CS1005-discrete-structures/papers/quiz/paper.md",
           "paper_pdf": "courses/CS1005-discrete-structures/papers/quiz/paper.pdf",
-          "paper_tex": null
-        },
-        {
-          "course": "CS1005",
-          "title": "Discrete Structures",
-          "campus": "Peshawar",
-          "slug": "sessional-1",
-          "year": null,
-          "semester": "Fall",
-          "exam": "Sessional_1",
-          "instructors": [
-            "Unknown"
-          ],
-          "total_marks": null,
-          "pages": 8,
-          "printed_header_verified": false,
-          "transcribed_by": "qwen3-vl:32b-instruct",
-          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1005-discrete-structures/sessional-1",
-          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
-          "status": "vlm",
-          "page_hashes_count": 8,
-          "paper_md": "courses/CS1005-discrete-structures/papers/sessional-1/paper.md",
-          "paper_pdf": "courses/CS1005-discrete-structures/papers/sessional-1/paper.pdf",
           "paper_tex": null
         },
         {
@@ -5979,7 +5933,7 @@
     },
     {
       "course_slug": "CS3005-theory-of-automata",
-      "paper_count": 24,
+      "paper_count": 23,
       "verified_count": 0,
       "papers": [
         {
@@ -6451,30 +6405,6 @@
           "page_hashes_count": 5,
           "paper_md": "courses/CS3005-theory-of-automata/papers/2025-fall-final-najmul-hassan/paper.md",
           "paper_pdf": "courses/CS3005-theory-of-automata/papers/2025-fall-final-najmul-hassan/paper.pdf",
-          "paper_tex": null
-        },
-        {
-          "course": "CS3005",
-          "title": "Theory Of Automata",
-          "campus": "Peshawar",
-          "slug": "2025-fall-sessional-1-najmul-hassan",
-          "source_scan_slug": "2025-fall",
-          "year": 2025,
-          "semester": "Fall",
-          "exam": "Sessional_1",
-          "instructors": [
-            "Dr. Najmul Hassan"
-          ],
-          "total_marks": 50,
-          "pages": 3,
-          "printed_header_verified": false,
-          "transcribed_by": "qwen3-vl:32b-instruct",
-          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3005-theory-of-automata/2025-fall",
-          "notes": "",
-          "status": "vlm",
-          "page_hashes_count": 3,
-          "paper_md": "courses/CS3005-theory-of-automata/papers/2025-fall-sessional-1-najmul-hassan/paper.md",
-          "paper_pdf": "courses/CS3005-theory-of-automata/papers/2025-fall-sessional-1-najmul-hassan/paper.pdf",
           "paper_tex": null
         },
         {
@@ -14064,7 +13994,7 @@
     },
     {
       "course_slug": "SS1012-functional-english",
-      "paper_count": 10,
+      "paper_count": 9,
       "verified_count": 0,
       "papers": [
         {
@@ -14236,29 +14166,6 @@
           "course": "SS1012",
           "title": "Functional English",
           "campus": "Peshawar",
-          "slug": "final",
-          "year": null,
-          "semester": "Fall",
-          "exam": "Final",
-          "instructors": [
-            "Unknown"
-          ],
-          "total_marks": 60,
-          "pages": 5,
-          "printed_header_verified": false,
-          "transcribed_by": "qwen3-vl:32b-instruct",
-          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/final",
-          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
-          "status": "vlm",
-          "page_hashes_count": 5,
-          "paper_md": "courses/SS1012-functional-english/papers/final/paper.md",
-          "paper_pdf": "courses/SS1012-functional-english/papers/final/paper.pdf",
-          "paper_tex": null
-        },
-        {
-          "course": "SS1012",
-          "title": "Functional English",
-          "campus": "Peshawar",
           "slug": "rescued-fb",
           "year": null,
           "semester": "Unknown",
@@ -14305,7 +14212,7 @@
     },
     {
       "course_slug": "SS1013-ideology-and-constitution-of-pakistan",
-      "paper_count": 13,
+      "paper_count": 12,
       "verified_count": 0,
       "papers": [
         {
@@ -14354,30 +14261,6 @@
           "page_hashes_count": 1,
           "paper_md": "courses/SS1013-ideology-and-constitution-of-pakistan/papers/2016-spring-sessional-2-abdul-rauf/paper.md",
           "paper_pdf": "courses/SS1013-ideology-and-constitution-of-pakistan/papers/2016-spring-sessional-2-abdul-rauf/paper.pdf",
-          "paper_tex": null
-        },
-        {
-          "course": "SS1013",
-          "title": "Ideology And Constitution Of Pakistan",
-          "campus": "Peshawar",
-          "slug": "2018-fall-sessional-2-muhammad-iqbal",
-          "source_scan_slug": "sessional-2",
-          "year": 2018,
-          "semester": "Fall",
-          "exam": "Sessional_2",
-          "instructors": [
-            "Mr. Muhammad Iqbal"
-          ],
-          "total_marks": 30,
-          "pages": 3,
-          "printed_header_verified": false,
-          "transcribed_by": "qwen3-vl:32b-instruct",
-          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1013-ideology-and-constitution-of-pakistan/sessional-2",
-          "notes": "",
-          "status": "vlm",
-          "page_hashes_count": 3,
-          "paper_md": "courses/SS1013-ideology-and-constitution-of-pakistan/papers/2018-fall-sessional-2-muhammad-iqbal/paper.md",
-          "paper_pdf": "courses/SS1013-ideology-and-constitution-of-pakistan/papers/2018-fall-sessional-2-muhammad-iqbal/paper.pdf",
           "paper_tex": null
         },
         {

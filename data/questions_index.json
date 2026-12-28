@@ -20884,5 +20884,215 @@
     "label": "Q3",
     "path": "courses/SS2003-professional-practices/papers/legacy-unsorted/paper.md",
     "snippet": "Q3. Discuss London Ambulance System and state the reasons of its failure? Suggest a solution for it. Paper Name: SS201 Professional Issues in IT"
+  },
+  {
+    "course": "SS2007",
+    "paper_slug": "2020-final",
+    "year": 2020,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.5",
+    "path": "courses/SS2007-technical-and-business-writing/papers/2020-final/paper.md",
+    "snippet": "Q.5: Write a compare and contrast article on the topic “Life Before and After Covid-19”. The word limit for this article is 300-250 words. (Marks: 15)"
+  },
+  {
+    "course": "SS2007",
+    "paper_slug": "2020-final",
+    "year": 2020,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.6",
+    "path": "courses/SS2007-technical-and-business-writing/papers/2020-final/paper.md",
+    "snippet": "Q.6: C.V plays an important role in shaping the future of a student. Keeping this in mind, it is important to have a well structured C.V. Compose a C.V to be ready for competing in the job market. (Marks: 15) <!-- page 2 -->"
+  },
+  {
+    "course": "SS2007",
+    "paper_slug": "2020-final",
+    "year": 2020,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.1",
+    "path": "courses/SS2007-technical-and-business-writing/papers/2020-final/paper.md",
+    "snippet": "Q.1: Write a letter to your director to share your feedback about the success or failure of online classes in Spring 2020. (Marks: 20)"
+  },
+  {
+    "course": "SS2007",
+    "paper_slug": "2020-final",
+    "year": 2020,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.2",
+    "path": "courses/SS2007-technical-and-business-writing/papers/2020-final/paper.md",
+    "snippet": "Q.2: Represent the following data with the help of a Gantt Chart: (Marks: 20) | | Start Date | Duration in weeks | |---|------------|-------------------| | 1 | RFP review | 10-02-2020 | 2 | | 2 | Proposal draft | 1-03-2020 | 4 | | 3 | Finalize proposal | 01-04-2020 | 2 | | 4 | Draft action plan | 15-04-2020 | 3 | | 5 | Review action plan | 15-05-2020 | 2 | | 6 | Project phase | 23-05-2020 | 14 | | 7 | Client consultation | 05-06-2020 | 3 |"
+  },
+  {
+    "course": "SS2007",
+    "paper_slug": "2020-final",
+    "year": 2020,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.3",
+    "path": "courses/SS2007-technical-and-business-writing/papers/2020-final/paper.md",
+    "snippet": "Q.3: Represent the rise and fall of the price of the following item with the help of a Line Chart: (Marks: 20) | Year | Price | |------|-------| | 1990 | 384 | | 1991 | 362 | | 1992 | 344 | | 1993 | 360 | | 1994 | 384 | | 1995 | 384 | | 1996 | 388 | | 1997 | 331 | | 1998 | 294 | | 1999 | 279 |"
+  },
+  {
+    "course": "SS2007",
+    "paper_slug": "2020-final",
+    "year": 2020,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.4",
+    "path": "courses/SS2007-technical-and-business-writing/papers/2020-final/paper.md",
+    "snippet": "Q.4: One of your juniors asked you to teach him how to use Flex. Instruct him with the help of a Flow Chart. Your work must have at least two diamonds. (Marks: 15)"
+  },
+  {
+    "course": "SS2007",
+    "paper_slug": "2021-final",
+    "year": 2021,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Ms. Abida Farid"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/SS2007-technical-and-business-writing/papers/2021-final/paper.md",
+    "snippet": "## Q1: Suppose you are working for a hardware house and the company has decided to introduce new special kind of Headphones. You have given the headphones to different call center offices for use on a one week trial basis. You are asked to do a survey to collect data from employees in different offices regarding their response to using this product. Keeping this situation in mind, compose the following questions: (Marks: 1+2+3+4=10) (CLO4) - 1. Demographics - 2. Two Yes/No Questions - 3. Three, four scaled Questions - 4. Four Likert Scaled Questions (5scale) ---"
+  },
+  {
+    "course": "SS2007",
+    "paper_slug": "2021-final",
+    "year": 2021,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Ms. Abida Farid"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/SS2007-technical-and-business-writing/papers/2021-final/paper.md",
+    "snippet": "## Q2: As a student president of Art society write down short persuasive Report to your society’s convener to convince him/her for an on campus “Open Mic evening”. Follow the persuasive writing pattern and format for this unsolicited report. (CLO3-10marks) ---"
+  },
+  {
+    "course": "SS2007",
+    "paper_slug": "2021-final",
+    "year": 2021,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Ms. Abida Farid"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/SS2007-technical-and-business-writing/papers/2021-final/paper.md",
+    "snippet": "## Q3: Complete the below report by: (5+10+5+5+5=30marks) (CLO3-4) - a. Making title and cover page for it. - b. Preparing an executive summary - c. Writing down talking headings for the blank sections - d. Writing References section, (How many references are used in the given research report? Name and arrange them for reference section). - e. Converting data visual aids i: Convert figure 2 data (given in the below report) into a comparison bar graph. ii: Convert figure 3 (in the below report) into pie charts. --- ## Research Report: According to a survey of citizens in eight countries, women "
+  },
+  {
+    "course": "SS2007",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q.1",
+    "path": "courses/SS2007-technical-and-business-writing/papers/2026-fall/paper.md",
+    "snippet": "### Q.1. Read the following paragraph carefully and rewrite it using appropriate technical and professional language. (10 Marks) Artificial intelligence is becoming a common part of our daily lives. Many people use AI for different kinds of work. It can help people find information quickly and complete some tasks more easily. Students can use AI to understand difficult topics and get ideas for their assignments. Teachers can also use AI to prepare materials and give feedback to students. Many businesses use AI to understand what their customers want. Some companies use it to answer customer qu"
+  },
+  {
+    "course": "SS2007",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/SS2007-technical-and-business-writing/papers/2026-fall/paper.md",
+    "snippet": "### Q2. Rewrite each of the following sentences in clear and simple language for a non-technical audience. Maintain the original meaning, but avoid unnecessary technical terms, wordiness, and ambiguity. (05 Marks) 1. The implementation of artificial intelligence technologies has facilitated the automation of numerous routine tasks across various organizational environments. 2. The software application utilizes advanced algorithms to process large volumes of data and generate results within a relatively short period of time. 3. Users are required to authenticate their identity through a multi-f"
+  },
+  {
+    "course": "SS2007",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/SS2007-technical-and-business-writing/papers/2026-fall/paper.md",
+    "snippet": "### Q1. You are working as a Customer Relations Officer at a software company. A business client has requested an immediate replacement of its outdated software system with a new version. However, the company cannot provide the replacement immediately because the new version is still undergoing final testing. The replacement is expected to be available within two weeks. The client has also reported several problems with the current system, including slow performance, occasional login failures, and delayed report generation. The company has decided to provide technical support during the two-we"
+  },
+  {
+    "course": "SS2007",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/SS2007-technical-and-business-writing/papers/2026-fall/paper.md",
+    "snippet": "### Q2. During the Planning (Prewriting) stage, a writer organizes ideas before drafting. Arrange the following sentences in the correct order for the topic ‘How to Protect Personal Information Online.’ **(05 Marks)** --- **Instructions:** Arrange the sentences in a logical sequence. Do not change, rewrite, shorten, or modify the wording of any sentence. In each numbered space, write the label (A, B, C, D, or E) followed by the complete sentence that belongs in that position. A. After identifying these main areas, the writer should arrange them in a logical sequence and decide which informatio"
+  },
+  {
+    "course": "SS2007",
+    "paper_slug": "2026-fall-sessional-1",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/SS2007-technical-and-business-writing/papers/2026-fall-sessional-1/paper.md",
+    "snippet": "### Q1. Read the following paragraph carefully and rewrite it using appropriate technical and professional language. (10 Marks) Artificial intelligence is becoming a common part of our daily lives. Many people use AI for different kinds of work. It can help people find information quickly and complete some tasks more easily. Students can use AI to understand difficult topics and get ideas for their assignments. Teachers can also use AI to prepare materials and give feedback to students. Many businesses use AI to understand what their customers want. Some companies use it to answer customer que"
+  },
+  {
+    "course": "SS2007",
+    "paper_slug": "2026-fall-sessional-1",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/SS2007-technical-and-business-writing/papers/2026-fall-sessional-1/paper.md",
+    "snippet": "### Q2. Rewrite each of the following sentences in clear and simple language for a non-technical audience. Maintain the original meaning, but avoid unnecessary technical terms, wordiness, and ambiguity. (05 Marks) 1. The implementation of artificial intelligence technologies has facilitated the automation of numerous routine tasks across various organizational environments. 2. The software application utilizes advanced algorithms to process large volumes of data and generate results within a relatively short period of time. 3. Users are required to authenticate their identity through a multi-f"
   }
 ]

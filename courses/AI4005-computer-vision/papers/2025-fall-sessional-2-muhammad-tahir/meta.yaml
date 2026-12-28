@@ -1,0 +1,18 @@
+course: AI4005
+title: Computer Vision
+campus: Peshawar
+slug: 2025-fall-sessional-2-muhammad-tahir
+source_scan_slug: 2025-fall
+year: 2025
+semester: Fall
+exam: Sessional_2
+instructors: ["Dr. Muhammad Tahir"]
+total_marks: 25
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4005-computer-vision/2025-fall"
+notes: ""
+sha256:
+  - 3c6f9cceac8be431d1c2da171ef2e04c74323235ba903c4a722ecfd8fd355095
+  - 876c0e339bb22f95d8cd143f6d54607d565213ca441389d648ffb07fdb171236

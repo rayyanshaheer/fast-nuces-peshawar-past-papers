@@ -1,0 +1,19 @@
+course: SS1012
+title: Functional English
+campus: Peshawar
+slug: 2026-fall
+source_scan_slug: 2026-fall
+year: 2026
+semester: Fall
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: 30
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/2026-fall"
+notes: ""
+sha256:
+  - 9487cb0e5fe31bd3771817de78b4bef00d071c06cabf107b1e406e97e8112820
+  - 892564d2c856c0bdaa776d8264dada06920c93e78114a8db78d2d780983e4c3a
+  - 01c4417239fce0bda120b836b2501abc6985a16059e35b95629b3599fce340bb

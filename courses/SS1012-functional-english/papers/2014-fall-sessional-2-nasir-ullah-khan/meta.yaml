@@ -1,0 +1,19 @@
+course: SS1012
+title: Functional English
+campus: Peshawar
+slug: 2014-fall-sessional-2-nasir-ullah-khan
+source_scan_slug: sessional-2
+year: 2014
+semester: Fall
+exam: Sessional_2
+instructors: ["Mr. Nasir ullah Khan"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS1012-functional-english/sessional-2"
+notes: ""
+sha256:
+  - 4a8732e31367621ec16a6eb16a65faed3bdf60b7475765f6c5fa03e8f411a1ee
+  - f5f6c2451a218451e6a2d0ee510533941057bd440f8ae1edafb870ca89a93685
+  - d43690d193e217a790045f760a927ad39ca926a883c84e99819de1abba716535

@@ -1,8 +1,8 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 4,
-  "total_papers": 42,
-  "total_indexed_questions": 746,
+  "course_count": 5,
+  "total_papers": 47,
+  "total_indexed_questions": 753,
   "courses": [
     {
       "course_slug": "AI2002-artificial-intelligence",
@@ -655,6 +655,131 @@
           "page_hashes_count": 1,
           "paper_md": "courses/CL1004-object-oriented-programming-lab/papers/2026-spring-final-zakiia-bacha/paper.md",
           "paper_pdf": "courses/CL1004-object-oriented-programming-lab/papers/2026-spring-final-zakiia-bacha/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "CS1002-programming-fundamentals",
+      "paper_count": 5,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "CS1002",
+          "title": "Programming Fundamentals",
+          "campus": "Peshawar",
+          "slug": "2023-fall-final-fariba-laiq",
+          "source_scan_slug": "2023-fall-final",
+          "year": 2023,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Fariba Laiq"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2023-fall-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS1002-programming-fundamentals/papers/2023-fall-final-fariba-laiq/paper.md",
+          "paper_pdf": "courses/CS1002-programming-fundamentals/papers/2023-fall-final-fariba-laiq/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS1002",
+          "title": "Programming Fundamentals",
+          "campus": "Peshawar",
+          "slug": "2025-fall-final-usman-ali-shah",
+          "source_scan_slug": "2025-fall-final",
+          "year": 2025,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Dr. Usman Ali Shah"
+          ],
+          "total_marks": null,
+          "pages": 5,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2025-fall-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 5,
+          "paper_md": "courses/CS1002-programming-fundamentals/papers/2025-fall-final-usman-ali-shah/paper.md",
+          "paper_pdf": "courses/CS1002-programming-fundamentals/papers/2025-fall-final-usman-ali-shah/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS1002",
+          "title": "Programming Fundamentals",
+          "campus": "Peshawar",
+          "slug": "2026-fall-final-aais-rabbani",
+          "source_scan_slug": "2026-fall-final",
+          "year": 2026,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Mr. Aais Rabbani"
+          ],
+          "total_marks": 100,
+          "pages": 4,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2026-fall-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 4,
+          "paper_md": "courses/CS1002-programming-fundamentals/papers/2026-fall-final-aais-rabbani/paper.md",
+          "paper_pdf": "courses/CS1002-programming-fundamentals/papers/2026-fall-final-aais-rabbani/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS1002",
+          "title": "Programming Fundamentals",
+          "campus": "Peshawar",
+          "slug": "2026-final",
+          "year": 2026,
+          "semester": "Unknown",
+          "exam": "Final",
+          "instructors": [
+            "Syed Muhammad Behram Shah"
+          ],
+          "total_marks": 60,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2026-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/CS1002-programming-fundamentals/papers/2026-final/paper.md",
+          "paper_pdf": "courses/CS1002-programming-fundamentals/papers/2026-final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS1002",
+          "title": "Programming Fundamentals",
+          "campus": "Peshawar",
+          "slug": "2026-spring-final",
+          "year": 2026,
+          "semester": "Spring",
+          "exam": "Final",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1002-programming-fundamentals/2026-spring-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS1002-programming-fundamentals/papers/2026-spring-final/paper.md",
+          "paper_pdf": "courses/CS1002-programming-fundamentals/papers/2026-spring-final/paper.pdf",
           "paper_tex": null
         }
       ]

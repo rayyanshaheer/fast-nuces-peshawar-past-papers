@@ -420,6 +420,104 @@
     "snippet": "Q4. Write HLOOKUP function for April column of screenshot 1.1, sheet1, to fill data from screenshot 1.2, sheet2. (10 marks, expected time 10 min) ![Table in screenshot 1.1 showing Product, January, February, March, April with values for Widget, Gadget, Doohickey](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```markdown | Product | January | February | March | April | |-------------|---------|----------|-------|-------| | Widget | 29.99 | 34.99 | 39.99 | | | Gadget | 19.99 | 24.99 | 29.99 | | | Doohickey | 9.99 | 14.99 | 19.99 | | ``` Note: The table is present"
   },
   {
+    "course": "CS1002",
+    "paper_slug": "2025-fall-final-usman-ali-shah",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Usman Ali Shah"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS1002-programming-fundamentals/papers/2025-fall-final-usman-ali-shah/paper.md",
+    "snippet": "### Q1: Write the short answers to the following: **Note:** Giving answers more than five lines long will result in a deduction of marks. a. What are the benefits of passing arguments to functions by reference over passing them by value? b. What is the difference between actual parameters (arguments) and formal parameters? c. Calculate the starting memory address of the element 1 in the following integer 2D array. Assume that the base address of the array is 100. ``` 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 ``` d. What are the differences among the modes \"r\", \"w\" and \"a\" when a file is opened u"
+  },
+  {
+    "course": "CS1002",
+    "paper_slug": "2025-fall-final-usman-ali-shah",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Usman Ali Shah"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS1002-programming-fundamentals/papers/2025-fall-final-usman-ali-shah/paper.md",
+    "snippet": "### Q2: Consider the following piece of code: [5 Marks] ```c 1. #include <stdio.h> 2. double box(double L, double W, double H) 3. { 4. ... 5. ... 6. } 7. 8. int main() 9. { 10. int num1, num2, num3; 11. double length, width, height; 12. double volume; 13. num1 = 6; 14. num2 = 7; 15. num3 = 4; 16. 17. length = 6.2; 18. width = 2.3; 19. height = 3.4; 20. 21. // Statements (a) to (h) 22. 23. return 0; 24. } ``` --- Fall 2025 Department of Computer Science Page 1 of 4 <!-- page 2 --> # National University of Computer & Emerging Sciences Peshawar Campus --- **Programs:** BAI-1A, BAI-1B, BSE-1A **Se"
+  },
+  {
+    "course": "CS1002",
+    "paper_slug": "2025-fall-final-usman-ali-shah",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Usman Ali Shah"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS1002-programming-fundamentals/papers/2025-fall-final-usman-ali-shah/paper.md",
+    "snippet": "Q3: Write down the outputs of the following C programs: [7.5*2 = 15 Marks] | Program a: | Program b: | |------------|------------| | ```cpp #include <stdio.h> int main() { int arr[5] = {10, 60, 90, 120, 150}; int* p1 = arr; int* p3 = (int*)(((char*)p1) + 8); int* p2 = p1 + 3; *(p2 - 2) = 77; printf(\"*p1: %d\\n\", *p1); printf(\"*p2: %d\\n\", *p2); printf(\"*p3: %d\\n\", *p3); printf(\"*(p3+1): %d\\n\", *(p3 + 1)); printf(\"*(p2+1): %d\\n\", *(p2 + 1)); return 0; } ``` | ```cpp #include <stdio.h> #include <string.h> int countShift(char *p) { int sum = 0; char *q = p; while (*q != '\\0') { if (*q >= 'a' && *q "
+  },
+  {
+    "course": "CS1002",
+    "paper_slug": "2025-fall-final-usman-ali-shah",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Usman Ali Shah"
+    ],
+    "printed_header_verified": false,
+    "label": "Q7",
+    "path": "courses/CS1002-programming-fundamentals/papers/2025-fall-final-usman-ali-shah/paper.md",
+    "snippet": "Q7: Develop a C program to calculate students’ average test scores and their grades. The program begins by asking user for the total number of students (n) and the number of tests (t) taken by the students. Based on values n and t, the program creates three different arrays in parallel. a. A char-type 2D array having n rows to store students’ names as strings. b. An int-type 2D array having required number of rows and columns to store students’ test scores. c. A char-type 1D array to store students’ final grades. After creating the required arrays, the program asks the user to enter name of ea"
+  },
+  {
+    "course": "CS1002",
+    "paper_slug": "2026-fall-final-aais-rabbani",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Aais Rabbani"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/CS1002-programming-fundamentals/papers/2026-fall-final-aais-rabbani/paper.md",
+    "snippet": "Q5: Consider the following code to calculate the height of a tree: [15] ```cpp int height(Node* root) { if (root == nullptr) return -1; if (height(root->left) > height(root->right)) return 1 + height(root->left); else return 1 + height(root->right); } ``` This function returns the correct height, but it becomes very slow on larger trees. Consider the following tree: ![Binary tree with root 100, left child 50 (with children 32 and 75), right child 150](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD A[100] --> B[50] A --> C[150] B --> D[32] B -"
+  },
+  {
+    "course": "CS1002",
+    "paper_slug": "2026-fall-final-aais-rabbani",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Aais Rabbani"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS1002-programming-fundamentals/papers/2026-fall-final-aais-rabbani/paper.md",
+    "snippet": "## Q1: The Grid and the Key [35 marks, 60 min] Write a program that takes two matrices of integers from the user: a 6 × 6 matrix called the **grid** and a 2 × 2 matrix called the **key**. Store both in 2D arrays. The program must turn the grid into a smaller 3 × 3 **result matrix**. Go through the grid in small squares of four values (two rows, two columns). Start at the **top-left corner**, go left to right, then move down. For each square: 1. Find the largest value in the key, `key_max`. 2. Find the largest of the four grid values, `group_max`. 3. Put the larger of `key_max` and `group_max` "
+  },
+  {
+    "course": "CS1002",
+    "paper_slug": "2026-final",
+    "year": 2026,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Syed Muhammad Behram Shah"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS1002-programming-fundamentals/papers/2026-final/paper.md",
+    "snippet": "## Question 1: [Marks 20] Write a C program for an ATM / Bank system that has the following options. The program must display the menu again and again until the user chooses Exit. 1. Check Balance 2. Deposit Money 3. Withdraw Money 4. Mini Statement 5. Exit The starting balance of the account is 1000. ### Functions to implement: - `void checkBalance()` prints the current balance. - `void deposit()` asks for an amount and adds it to the balance. - `void withdraw()` asks for an amount and subtracts it from the balance. - `void miniStatement()` prints the number of deposits, the number of withdra"
+  },
+  {
     "course": "CS2009",
     "paper_slug": "2015-spring-sessional-2-batch14",
     "year": 2015,

@@ -238,6 +238,622 @@
     "snippet": "## Q3. (a) Write a program to calculate the sum and difference of 45671234h and 56745h. (4) (b) Write a program to demonstrate the use of Symbolic Constants using Equal Sign, EQU and TEXTEQU directives. (6) --- Page 1 of <!-- page 3 --> # National University of Computer & Emerging Sciences Peshawar Campus --- **Program:** BS (CS) **Semester:** SPRING – 2022 **Time Allowed:** 1:00 hour **Course:** Artificial Intelligence (AI 2002) **Examination:** Sessional - I **Total Marks:** 45 **Weightage:** 15 **Date:** 18/03/2022 **Instructor:** Dr. Hafeez Ur Rehman --- **NOTE:** Attempt all questions. --"
   },
   {
+    "course": "AI4002",
+    "paper_slug": "2019-final",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/AI4002-natural-language-processing/papers/2019-final/paper.md",
+    "snippet": "## Question 1: Answer the following briefly. [6 x 5 = 30 Marks] a) What are the distinguishing features of natural languages? b) What is meant by Bag-of-Words Approach? c) What is the advantage of using Logged-Frequency over raw frequency based representation. d) What are the major issues concerned with sentence level sentiment analysis? e) What is the role of hyper-parameters (Alpha & Beta) in Topic Models? f) Differentiate between precision and recall. ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2019-final",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/AI4002-natural-language-processing/papers/2019-final/paper.md",
+    "snippet": "## Question 2: Write algorithm for finding edit distance between two sentences. [10 Marks] ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2019-final",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/AI4002-natural-language-processing/papers/2019-final/paper.md",
+    "snippet": "## Question 3: Considering the following dataset, calculate normalized Bi-gram probabilities for P(am | I) and P(I | <s>) using smoothing factor of 0.05. [10 Marks] ``` <s> I am Sam </s> <s> Sam I am </s> <s> I do not like green eggs and beef </s> ``` ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2019-final",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/AI4002-natural-language-processing/papers/2019-final/paper.md",
+    "snippet": "## Question 4: Calculate mutual information I(book, pen), where I(X, Y) = H(X) - H(X | Y). Consider the dataset has total 10 occurrences of the word book where it co-occurs with the word pen on 8 occasions. [10 Marks] ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2019-final",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/AI4002-natural-language-processing/papers/2019-final/paper.md",
+    "snippet": "## Question 5: Considering two documents represented by their normalized vectors as d₁ = {0.2, 0.3, 0.8, 0.4} and d₂ = {0.1, 0.2, 0.3, 0.4}, calculate their similarity using dot product i.e., sim(x, y) = Σ xᵢ · yᵢ. [10 Marks] ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2019-final",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 6",
+    "path": "courses/AI4002-natural-language-processing/papers/2019-final/paper.md",
+    "snippet": "## Question 6: Perform hierarchical clustering using the following data having documents and their distances. Use single-linkage as the measure for cluster to cluster or cluster to object distances. [10 Marks] | | D1 | D2 | D3 | D4 | D5 | |-------|----|----|----|----|----| | D1 | 0 | 8 | 8 | 7 | 7 | | D2 | | 0 | 2 | 4 | 4 | | D3 | | | 0 | 3 | 3 | | D4 | | | | 0 | 1 | | D5 | | | | | 0 | ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2019-final",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 7",
+    "path": "courses/AI4002-natural-language-processing/papers/2019-final/paper.md",
+    "snippet": "## Question 7: Answer the following about topic models. [20 Marks] a) Explain the symbols and their types in the following diagram. b) Which nodes in the following diagram represent the state of the model? c) How a new topic is calculated for a word occurrence. ![Diagram showing nodes α, θ, z, w, φ, β with arrows and labels K, N, M](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph LR α --> θ θ --> z z --> w β --> φ φ --> w subgraph M subgraph N z w end end subgraph K φ end ``` - Nodes α, θ, z, w, φ, β are represented as circles; w is shaded black."
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2019-spring-sessional-2-taimoor-khan",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Name: Dr. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/AI4002-natural-language-processing/papers/2019-spring-sessional-2-taimoor-khan/paper.md",
+    "snippet": "## Question 1: Find paradigmatic association between words A and B through Jaccard’s index using the above dataset having 5 documents. Only consider the right context while keeping the window size 2. [7 Marks]"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2019-spring-sessional-2-taimoor-khan",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Name: Dr. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/AI4002-natural-language-processing/papers/2019-spring-sessional-2-taimoor-khan/paper.md",
+    "snippet": "## Question 2: Consider two words having paradigmatic association. Write in one sentence about nature of their syntagmatic associations. [3 Marks]"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2019-spring-sessional-2-taimoor-khan",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Name: Dr. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/AI4002-natural-language-processing/papers/2019-spring-sessional-2-taimoor-khan/paper.md",
+    "snippet": "## Question 3: Write BM25 representation of the document D3 in the above dataset using formula $ y = \\frac{(k+1) \\cdot x}{k + x} $. [7 Marks]"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2019-spring-sessional-2-taimoor-khan",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Name: Dr. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/AI4002-natural-language-processing/papers/2019-spring-sessional-2-taimoor-khan/paper.md",
+    "snippet": "## Question 4: Write in one sentence that in case we apply TF-IDF how the values would differ from those of BM25. [3 Marks]"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2019-spring-sessional-2-taimoor-khan",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Name: Dr. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/AI4002-natural-language-processing/papers/2019-spring-sessional-2-taimoor-khan/paper.md",
+    "snippet": "## Question 5: Write in no more than 2 sentences that why cosine similarity is preferred over other distance measures when comparing text documents. [5 Marks]"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2019-spring-sessional-2-taimoor-khan",
+    "year": 2019,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Name: Dr. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 6",
+    "path": "courses/AI4002-natural-language-processing/papers/2019-spring-sessional-2-taimoor-khan/paper.md",
+    "snippet": "## Question 6: In order to reduce feature set, we have to group words together and represent them as a single feature. Name at least three different approaches for having such multi-word features. [5 Marks] ---------- End ----------"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2020-final",
+    "year": 2020,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: Dr. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/AI4002-natural-language-processing/papers/2020-final/paper.md",
+    "snippet": "## Question 1: Answer the following briefly. [6 x 5 = 30 Marks] a) What specific challenges would you expect in case you have to apply the techniques studied in the course to your regional language? b) What is meant by Bag-of-Words Approach? Explain with example. c) What is the advantage of using BM25 over capped frequency representation. d) Calculate edit distance between your first and last name, using simple distance measure. e) What does the matrices *theta* and *phi* hold, to represent state of the model for any given iteration in topic models. f) Differentiate between instance and model "
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2020-final",
+    "year": 2020,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: Dr. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/AI4002-natural-language-processing/papers/2020-final/paper.md",
+    "snippet": "## Question 2: Pick a sentence from the following dataset based on the last digit of your registration number. Calculate the following for the chosen sentence. [5+5 = 10 Marks] a) Bigram and trigram scores for first 2 words in the sentence. b) Most frequent trigram at character level (considering each character as a unique token). ### Dataset 1: 0. Language is the development, acquisition, maintenance and use of complex systems of communication. 1. The prehistoric languages could only communicate the observations i.e., having physical existence in time and space Over a period of time. 2. The d"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2020-final",
+    "year": 2020,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: Dr. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/AI4002-natural-language-processing/papers/2020-final/paper.md",
+    "snippet": "## Question 3: Justify the use of paradigmatic and syntagmatic word association for dimensionality reduction with the help of an example scenario. It should be clearly highlighted where and how the above mentioned associations help. [10 Marks] <!-- page 2 --> **Question 4:** Generally a dictionary is maintained for a dataset to keep track of all unique words or tokens in the dataset, called global dictionary. [5+5 = 10 Marks] a) Explain how global dictionaries are going to respond to new words in the test data. b) Under what circumstances do we need to have local dictionaries and how it helps."
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2021-spring-final-taimoor-khan",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/AI4002-natural-language-processing/papers/2021-spring-final-taimoor-khan/paper.md",
+    "snippet": "## Question 1: Propose a solution for the following scenario by providing the process in steps that would lead from raw data to a forecasting model. [10 Marks] An automated system is to be developed using artificial intelligence that would process thousands of resumes and evaluate them based on their relevance to a job description. The resumes that are related must be ranked based on a criteria that includes qualification, experience and other skills. Using a threshold only the top candidates are invited for interview. ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2021-spring-final-taimoor-khan",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/AI4002-natural-language-processing/papers/2021-spring-final-taimoor-khan/paper.md",
+    "snippet": "## Question 2: What are the shortcomings of data driven and linguistics based approaches. Give examples for each from the scenario given in Question 1. [10 Marks] ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2021-spring-final-taimoor-khan",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/AI4002-natural-language-processing/papers/2021-spring-final-taimoor-khan/paper.md",
+    "snippet": "## Question 3: In this course we discussed different types of projects in NLP. Give an example of a project that use a combination of data driven and linguistics based approach. [10 Marks] ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2021-spring-final-taimoor-khan",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/AI4002-natural-language-processing/papers/2021-spring-final-taimoor-khan/paper.md",
+    "snippet": "## Question 4: Language models generally suffer from the following problems. Suggest a solution to each of these problems. [10 Marks] a) Null probability b) Underflow c) Disproportionate N-gram probabilities d) Out of vocabulary words ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2021-spring-final-taimoor-khan",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/AI4002-natural-language-processing/papers/2021-spring-final-taimoor-khan/paper.md",
+    "snippet": "## Question 5: The following dataset has four sentences without punctuations. Evaluate paradigmatic association between the words “cricket” and “basketball” using Jaccard’s index. [10 Marks] He plays cricket on Sunday He studies on week days He plays basketball and baseball too He plays cricket on Saturday evenings ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2021-spring-final-taimoor-khan",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 6",
+    "path": "courses/AI4002-natural-language-processing/papers/2021-spring-final-taimoor-khan/paper.md",
+    "snippet": "## Question 6: The following dataset has documents with two labels that are Sports and Studies. Predict label for the unseen document (last document) using Naïve bayes classifier. Use binary representation for vectorizing documents. [10 Marks] | Document | Label | |----------|-------| | He plays cricket on Sunday | Sports | | He studies on week days | Studies | | He plays basketball and baseball too | Sports | | He plays cricket on Saturday evenings | Sports | | He studies mathematics | | <!-- page 2 -->"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2021-spring-final-taimoor-khan",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 7",
+    "path": "courses/AI4002-natural-language-processing/papers/2021-spring-final-taimoor-khan/paper.md",
+    "snippet": "Question 7: The following dataset in D[] has word IDs and their respective random topic initialization in Z[]. Assume the hyper-parameters α (alpha) and β (beta) have 0.1 value. Calculate θ (theta) values for the words in the first document. [10 Marks] Dataset with 4 documents and 3 unique words D[0] = {w₀, w₀, w₀} D[1] = {w₁, w₁, w₀, w₁, w₁, w₁, w₁, w₁, w₁, w₁} D[2] = {w₂, w₂, w₂, w₂, w₂, w₂, w₂, w₂, w₂, w₂} D[3] = {w₀, w₀, w₀, w₀, w₀, w₀, w₀, w₀, w₀, w₀, w₁, w₁, w₁, w₁, w₁, w₁, w₁, w₁, w₁, w₁} Random topic initialization Z[0] = {t₀, t₀, t₁} Z[1] = {t₁, t₁, t₀, t₁, t₁, t₀, t₀, t₁, t₁, t₀} Z[2"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2021-spring-final-taimoor-khan",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 8",
+    "path": "courses/AI4002-natural-language-processing/papers/2021-spring-final-taimoor-khan/paper.md",
+    "snippet": "Question 8: Consider the following dataset having four review documents on phone. Using a dictionary based approach assume that all the positive words have sentiment score of +1, all the negative words have sentiment score of -1 and all background (subjective) words have sentiment score of 0. [10 Marks] a) Evaluate sentiment scores for product level sentiment analysis. b) Identify explicit and implicit aspects from the given data. D1: I like the camera of this phone but it is expensive. D2: The phone has smooth sides. D3: This phone comes in three different colors. I like it in grey color. D4:"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2021-spring-final-taimoor-khan",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 9",
+    "path": "courses/AI4002-natural-language-processing/papers/2021-spring-final-taimoor-khan/paper.md",
+    "snippet": "Question 9: The following table has 6 test documents along with their actual and predicted labels. Draw confusion matrix using the information provided. [10 Marks] | Document ID | Actual Label | Predicted Label | Document ID | Actual Label | Predicted Label | |-------------|--------------|-----------------|-------------|--------------|-----------------| | 1 | A | A | 4 | B | A | | 2 | A | A | 5 | C | B | | 3 | B | C | 6 | C | B |"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2021-spring-final-taimoor-khan",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 10",
+    "path": "courses/AI4002-natural-language-processing/papers/2021-spring-final-taimoor-khan/paper.md",
+    "snippet": "Question 10: Write your code to classify documents using deep neural networks. Assume the libraries Tensorflow, Keras, Numpy, NLTK are accessible and imported. Assume the data is already read from a file into the variables trainX, trainY, testX and testY. TrainX and testX has raw documents as text which are of variable length. trainY and testY have three labels that are CAT, DOG and DUCK. [10 Marks]"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/AI4002-natural-language-processing/papers/2022-final/paper.md",
+    "snippet": "## Question 1: The following dataset has three reviews and their labels as Positive or Negative. [10 Marks] a. Calculate prior probability P(Negative) b. Calculate maximum likelihood for P(movie | Positive) ### Dataset_1 | Document | Label | |-----------------------------------|----------| | I liked the movie | Positive | | I hated the movie because it was an action movie | Negative | | Really cool movie | Positive | ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/AI4002-natural-language-processing/papers/2022-final/paper.md",
+    "snippet": "## Question 2: Given the classification results in the following confusion matrix. [10 Marks] a. Compute the classification accuracy b. Compute precision using macro averaging | Classified as | Positive | Negative | Correct | |-------------------|----------|----------|----------| | | 150 | 10 | Positive | | | 15 | 200 | Negative | ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/AI4002-natural-language-processing/papers/2022-final/paper.md",
+    "snippet": "## Question 3: Answer the following about topic modeling. [15 Marks] a. How can we determine suitable number of topics. b. What is the stopping criteria for topic modeling c. Assume that a scalar value 0.1 is used for alpha. If this value is increased to 100, what will be the effect. ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/AI4002-natural-language-processing/papers/2022-final/paper.md",
+    "snippet": "## Question 4: Write steps to perform aspect-based sentiment analysis on the following movie reviews. [10 Marks] ### Dataset_2 - I liked the cast of this movie - I hated the movie because it was an action movie - Really cool locations in the movie ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 5",
+    "path": "courses/AI4002-natural-language-processing/papers/2022-final/paper.md",
+    "snippet": "## Question 5: Arrange the following dense word vectors in decreasing order of their relevance to the word vector [3, 2, 2]. [10 Marks] - [1, 2, 3] - [4, 1, 1] - [3, 2, 3] **Note:** You may use any distance measure <!-- page 2 --> * Question 6: Structure the following dataset using sequence-based integer encoding, so that it can be provided to recurrent neural network. [10 Marks] Dataset 3 | Documents | Labels | |-----------|------------| | O D A B C | Negative | | B D F O | Negative | | N A N B A | Positive | | A B N A | Positive | | O A B A C | | Note: Provide sequence-based integer encoding"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 7",
+    "path": "courses/AI4002-natural-language-processing/papers/2022-final/paper.md",
+    "snippet": "Question 7: The following dataset had three training documents D1 to D3 and a test document D4. For the test document, generate the next word in the sequence using simple interpolation (formula given below). Let $\\lambda_1 = 0.4$, $\\lambda_2 = 0.3$ and $\\lambda_3 = 0.3$. Use add-k smoothing to avoid null probabilities with $k = 2$. [10 Marks] $$ \\hat{P}(w_n | w_{n-2} w_{n-1}) = \\lambda_1 P(w_n | w_{n-2} w_{n-1}) + \\lambda_2 P(w_n | w_{n-1}) + \\lambda_3 P(w_n) $$ Dataset 4 D1: a b c d D2: a a b d D3: a a b c a D4: a b c _"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Name: M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 8",
+    "path": "courses/AI4002-natural-language-processing/papers/2022-final/paper.md",
+    "snippet": "Question 8: Briefly answer the following. [18 Marks] a. Give an example of paradigmatic word association b. What are the possible actions in edit distance algorithms c. What are the different types of stopwords (unwanted words) in dataset d. Give an example of recursiveness in languages e. What is diachronic study of language f. Differentiate between syntactic and semantic analysis of language --- END ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2022-sessional-2",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/AI4002-natural-language-processing/papers/2022-sessional-2/paper.md",
+    "snippet": "## Question 1: Answer the following about topic modeling. [20 Marks] a) How topic modeling is different from hard clustering? b) What is the role of hyper-parameters i.e., Alpha and Beta. c) Why random initialization does not effect results in the inference of topic models? d) How can we evaluate the quality of topics? ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2022-sessional-2",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/AI4002-natural-language-processing/papers/2022-sessional-2/paper.md",
+    "snippet": "## Question 2: Consider k-Nearest Neighbor classifier for two classes having labels A and B with value of k as 9. There are 1000 items in the training data where 800 belongs to A and 200 belongs to B. Answer the following about it. [15 Marks] a) Will it be biased towards one of the two labels? b) Will it make any difference to change the value of k? c) What may happen to an instance in the test case that doesn't belong to either A or B? ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "2022-sessional-2",
+    "year": 2022,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "Dr. M. Taimoor Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/AI4002-natural-language-processing/papers/2022-sessional-2/paper.md",
+    "snippet": "## Question 3: Answer the following about sentiment analysis. [10 Marks] a) Why aspect-level sentiment analysis is more informative as compared to product or object level sentiment analysis b) In what scenario a dictionary based approach can be preferred for performing sentiment analysis. --- --- END --- Natural Language Processing"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/AI4002-natural-language-processing/papers/sessional-1/paper.md",
+    "snippet": "## Question 1: Write examples to elaborate duality and recursiveness of a natural language. [3 Marks]"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/AI4002-natural-language-processing/papers/sessional-1/paper.md",
+    "snippet": "## Question 2: Assume a bi-gram model is trained on a dataset that has produced the following probability scores for the given sequence of tokens. Calculate perplexity for this bi-gram model. [3 Marks] **Text sequence:** The opportunity is still there **Bigram scores:** The opportunity: 0.25 opportunity is: 0.4 is still: 0.7 still there: 0.1"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/AI4002-natural-language-processing/papers/sessional-1/paper.md",
+    "snippet": "## Question 3: Represent the following dataset using frequency representation as a bag-of-words approach. Assume the characters in capital as unique tokens. [4 Marks] **Dataset** d1: A A E C C E d2: B B E D D d3: D B d4: B B C d5: A C E E"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/AI4002-natural-language-processing/papers/sessional-1/paper.md",
+    "snippet": "## Question 4: Use the above dataset in Question 3, to evaluate the paradigmatic association between the tokens A and B. Use the general window of size 3 with Jaccard’s index. [5 Marks] --- ... END ... <!-- page 2 --> # National University of Computer & Emerging Sciences Peshawar Campus --- **Program:** BS (CS) **Semester:** Spring-2020 **Time Allowed:** 01 hour **Course:** Natural Language Processing **Examination:** Sessional-I **Total Marks:** 26 **Weightage:** 10 **Date:** 26th Feb 2020 **Instructor Name:** Dr. Taimoor Khan --- **NOTE:** Attempt all questions. ---"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/AI4002-natural-language-processing/papers/sessional-1/paper.md",
+    "snippet": "## Question 1: What functions are performed by natural language. [5 Marks]"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/AI4002-natural-language-processing/papers/sessional-1/paper.md",
+    "snippet": "## Question 2: Evaluate the following: [6 Marks] a) In regular expression `r's/([0-9]+)/'` what does `\\1` would refer to b) Calculate Levenshtein Distance between the words 'book' and 'ball'. c) According to Porter Stemmer rule (m>0) EED -> EE Find output of the terms 'speed' and 'indeed'"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/AI4002-natural-language-processing/papers/sessional-1/paper.md",
+    "snippet": "## Question 3: Find trigram score for 'I am Sam' using the following dataset. Use laplace smoothing to avoid zero. [5 Marks] <s> I am Sam </s> <s> Sam I am </s> <s> I do not like green eggs and beef </s>"
+  },
+  {
+    "course": "AI4002",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/AI4002-natural-language-processing/papers/sessional-1/paper.md",
+    "snippet": "## Question 4: Write code to convert corpus into TF-IDF representation and train a k-Nearest Neighbors classifier on it, keeping the value of k = 3. [10 Marks] Assume that the dataset is read into the variable corpus as list of strings i.e., corpus = ['...', '...', '...'] **Help:** Class: TfidfVectorizer fit_transform(unstructured data) Class: KNeighborsClassifier fit(structured input, labels)"
+  },
+  {
     "course": "CL1001",
     "paper_slug": "2025-fall-final-muhammad-qasim",
     "year": 2025,

@@ -1,8 +1,8 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 24,
-  "total_papers": 314,
-  "total_indexed_questions": 1200,
+  "course_count": 25,
+  "total_papers": 324,
+  "total_indexed_questions": 1244,
   "courses": [
     {
       "course_slug": "AI2002-artificial-intelligence",
@@ -475,6 +475,246 @@
           "page_hashes_count": 3,
           "paper_md": "courses/AI2002-artificial-intelligence/papers/sessional-1/paper.md",
           "paper_pdf": "courses/AI2002-artificial-intelligence/papers/sessional-1/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "AI4002-natural-language-processing",
+      "paper_count": 10,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "AI4002",
+          "title": "Natural Language Processing",
+          "campus": "Peshawar",
+          "slug": "2019-final",
+          "year": 2019,
+          "semester": "Spring",
+          "exam": "Final",
+          "instructors": [
+            "Taimoor Khan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/2019-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/AI4002-natural-language-processing/papers/2019-final/paper.md",
+          "paper_pdf": "courses/AI4002-natural-language-processing/papers/2019-final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "AI4002",
+          "title": "Natural Language Processing",
+          "campus": "Peshawar",
+          "slug": "2019-spring-sessional-2-taimoor-khan",
+          "source_scan_slug": "sessional-2",
+          "year": 2019,
+          "semester": "Spring",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Name: Dr. Taimoor Khan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/sessional-2",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/AI4002-natural-language-processing/papers/2019-spring-sessional-2-taimoor-khan/paper.md",
+          "paper_pdf": "courses/AI4002-natural-language-processing/papers/2019-spring-sessional-2-taimoor-khan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "AI4002",
+          "title": "Natural Language Processing",
+          "campus": "Peshawar",
+          "slug": "2020-final",
+          "year": 2020,
+          "semester": "Spring",
+          "exam": "Final",
+          "instructors": [
+            "Name: Dr. Taimoor Khan"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/2020-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/AI4002-natural-language-processing/papers/2020-final/paper.md",
+          "paper_pdf": "courses/AI4002-natural-language-processing/papers/2020-final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "AI4002",
+          "title": "Natural Language Processing",
+          "campus": "Peshawar",
+          "slug": "2021-spring-final-taimoor-khan",
+          "source_scan_slug": "final",
+          "year": 2021,
+          "semester": "Spring",
+          "exam": "Final",
+          "instructors": [
+            "Name: Taimoor Khan"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/AI4002-natural-language-processing/papers/2021-spring-final-taimoor-khan/paper.md",
+          "paper_pdf": "courses/AI4002-natural-language-processing/papers/2021-spring-final-taimoor-khan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "AI4002",
+          "title": "Natural Language Processing",
+          "campus": "Peshawar",
+          "slug": "2022-final",
+          "year": 2022,
+          "semester": "Spring",
+          "exam": "Final",
+          "instructors": [
+            "Name: M. Taimoor Khan"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/2022-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/AI4002-natural-language-processing/papers/2022-final/paper.md",
+          "paper_pdf": "courses/AI4002-natural-language-processing/papers/2022-final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "AI4002",
+          "title": "Natural Language Processing",
+          "campus": "Peshawar",
+          "slug": "2022-sessional-2",
+          "year": 2022,
+          "semester": "Spring",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Dr. M. Taimoor Khan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/2022-sessional-2",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/AI4002-natural-language-processing/papers/2022-sessional-2/paper.md",
+          "paper_pdf": "courses/AI4002-natural-language-processing/papers/2022-sessional-2/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "AI4002",
+          "title": "Natural Language Processing",
+          "campus": "Peshawar",
+          "slug": "2023-sessional-2",
+          "year": 2023,
+          "semester": "Unknown",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Dr. Omar Khan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/2023-sessional-2",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/AI4002-natural-language-processing/papers/2023-sessional-2/paper.md",
+          "paper_pdf": "courses/AI4002-natural-language-processing/papers/2023-sessional-2/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "AI4002",
+          "title": "Natural Language Processing",
+          "campus": "Peshawar",
+          "slug": "2025-fall",
+          "year": 2025,
+          "semester": "Fall",
+          "exam": "Unknown",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/2025-fall",
+          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/AI4002-natural-language-processing/papers/2025-fall/paper.md",
+          "paper_pdf": "courses/AI4002-natural-language-processing/papers/2025-fall/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "AI4002",
+          "title": "Natural Language Processing",
+          "campus": "Peshawar",
+          "slug": "2025-fall-final-omar-khan",
+          "source_scan_slug": "2025-fall-final",
+          "year": 2025,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Dr. Omar Khan"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/2025-fall-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/AI4002-natural-language-processing/papers/2025-fall-final-omar-khan/paper.md",
+          "paper_pdf": "courses/AI4002-natural-language-processing/papers/2025-fall-final-omar-khan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "AI4002",
+          "title": "Natural Language Processing",
+          "campus": "Peshawar",
+          "slug": "sessional-1",
+          "year": null,
+          "semester": "Spring",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": 15,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/AI4002-natural-language-processing/sessional-1",
+          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/AI4002-natural-language-processing/papers/sessional-1/paper.md",
+          "paper_pdf": "courses/AI4002-natural-language-processing/papers/sessional-1/paper.pdf",
           "paper_tex": null
         }
       ]

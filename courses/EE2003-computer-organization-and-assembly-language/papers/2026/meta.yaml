@@ -1,0 +1,16 @@
+course: EE2003
+title: Computer Organization And Assembly Language
+campus: Peshawar
+slug: 2026
+year: 2026
+semester: Unknown
+exam: Sessional_2
+instructors: ["Dr. Maqsood M. Khan"]
+total_marks: 30
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE2003-computer-organization-and-assembly-language/2026"
+notes: ""
+sha256:
+  - a86874d67610b6951f6b89ea0f2053bfc9a99b1a01e257421b0ff7663594c6d8

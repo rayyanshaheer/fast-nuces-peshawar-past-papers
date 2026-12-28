@@ -1,0 +1,19 @@
+course: EE2003
+title: Computer Organization And Assembly Language
+campus: Peshawar
+slug: final
+year: null
+semester: Fall
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE2003-computer-organization-and-assembly-language/final"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 5981be9ce9afda269b085ea77d2dc239f7d50bb38aae1cd37000b158f7feefbd
+  - 4f89f544d21fa97079abba14d6e40fdd3dd3e7aea00657ac1c66ed52f1ef68ee
+  - 8baf42e1c4a104cf6b55caaf93fa2e7d28ea36bc5d7b1a6e8f307c4f1b5709dd
+  - 579ddbc9cef1800c06fa346dbef3d148cabe11eb7a620e73389862d5bee6584a

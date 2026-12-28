@@ -1,0 +1,18 @@
+course: EE2003
+title: Computer Organization And Assembly Language
+campus: Peshawar
+slug: 2024-fall-sessional-1-usman-abbasi
+source_scan_slug: 2024-fall
+year: 2024
+semester: Fall
+exam: Sessional_1
+instructors: ["Dr. M. Usman Abbasi"]
+total_marks: 41
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE2003-computer-organization-and-assembly-language/2024-fall"
+notes: ""
+sha256:
+  - 5634261517667bb22ee0d5162e5cbec2647f35bd2bfedf1b2fab8f36b080b931
+  - 8021b3f7583ee023f1759efcef7f057914875e49f5e3c82d33200c9f8f868767

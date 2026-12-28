@@ -1,0 +1,18 @@
+course: EE2003
+title: Computer Organization And Assembly Language
+campus: Peshawar
+slug: 2021-sessional-2
+year: 2021
+semester: Fall
+exam: Sessional_2
+instructors: ["Ms Safia Fatima"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE2003-computer-organization-and-assembly-language/2021-sessional-2"
+notes: ""
+sha256:
+  - 4d0546200200f08224b341866478d85222df424fcefc982f12f17c614de50de2
+  - 961d8a2dbd178629a99dc54d289e5c93386ca4b9fed5bb0b04c898a56393c2ae
+  - aa240860f3ae6a042a9111fcf292223d07ca09e933b5fe9784d6e5bac0ac21a0

@@ -1,0 +1,17 @@
+course: EE2003
+title: Computer Organization And Assembly Language
+campus: Peshawar
+slug: 2019-fall
+year: 2019
+semester: Fall
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/EE2003-computer-organization-and-assembly-language/2019-fall"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 7062c56b884b02e99f7f026e36316681f717b1fe9308950d90980660d97fa6e1
+  - cee93a3aef7f1ba14b44df843bd4953f19311215cc17193c26e62ae5700db6a7

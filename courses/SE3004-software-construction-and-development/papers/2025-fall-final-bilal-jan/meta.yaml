@@ -1,0 +1,20 @@
+course: SE3004
+title: Software Construction And Development
+campus: Peshawar
+slug: 2025-fall-final-bilal-jan
+source_scan_slug: 2025-fall-final
+year: 2025
+semester: Fall
+exam: Final
+instructors: ["Dr. Bilal Jan"]
+total_marks: 60
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SE3004-software-construction-and-development/2025-fall-final"
+notes: ""
+sha256:
+  - fca1e3f35893c33f6465c2ca64be7f93ae09694108809d1f70af1057fc28bc39
+  - 6f09eac89d841032613d258723dbf77b9af358115e3dd2b40ef9e72b2121e207
+  - e379c6d356fdfa239d99b08e46fbfe42abb5061591fcb15d5c15bd2a4990feea
+  - 24a9db66904c4243028832d1ca1fa667517d5127660d983d3a4c5aad4da82772

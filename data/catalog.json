@@ -1,7 +1,7 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 44,
-  "total_papers": 503,
+  "course_count": 45,
+  "total_papers": 510,
   "total_indexed_questions": 1468,
   "courses": [
     {
@@ -6394,6 +6394,177 @@
           "page_hashes_count": 2,
           "paper_md": "courses/CS4041-computer-modeling-and-simulation/papers/2024-fall-sessional-1-sara-rehmat/paper.md",
           "paper_pdf": "courses/CS4041-computer-modeling-and-simulation/papers/2024-fall-sessional-1-sara-rehmat/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "CS4048-computer-graphics",
+      "paper_count": 7,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "CS4048",
+          "title": "Computer Graphics",
+          "campus": "Peshawar",
+          "slug": "2020-fall-final-omar-usman-khan",
+          "source_scan_slug": "2020-fall-final",
+          "year": 2020,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Dr. Omar Usman Khan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4048-computer-graphics/2020-fall-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS4048-computer-graphics/papers/2020-fall-final-omar-usman-khan/paper.md",
+          "paper_pdf": "courses/CS4048-computer-graphics/papers/2020-fall-final-omar-usman-khan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4048",
+          "title": "Computer Graphics",
+          "campus": "Peshawar",
+          "slug": "2020-fall-sessional-1-omar-usman-khan",
+          "source_scan_slug": "2020-fall-sessional-1",
+          "year": 2020,
+          "semester": "Fall",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Dr. Omar Usman Khan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4048-computer-graphics/2020-fall-sessional-1",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS4048-computer-graphics/papers/2020-fall-sessional-1-omar-usman-khan/paper.md",
+          "paper_pdf": "courses/CS4048-computer-graphics/papers/2020-fall-sessional-1-omar-usman-khan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4048",
+          "title": "Computer Graphics",
+          "campus": "Peshawar",
+          "slug": "2020-fall-sessional-2-omar-usman-khan",
+          "source_scan_slug": "2020-fall-sessional-2",
+          "year": 2020,
+          "semester": "Fall",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Dr. Omar Usman Khan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4048-computer-graphics/2020-fall-sessional-2",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS4048-computer-graphics/papers/2020-fall-sessional-2-omar-usman-khan/paper.md",
+          "paper_pdf": "courses/CS4048-computer-graphics/papers/2020-fall-sessional-2-omar-usman-khan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4048",
+          "title": "Computer Graphics",
+          "campus": "Peshawar",
+          "slug": "2020-sessional-2",
+          "year": 2020,
+          "semester": "Fall",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Dr. Omar Usman Khan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4048-computer-graphics/2020-sessional-2",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS4048-computer-graphics/papers/2020-sessional-2/paper.md",
+          "paper_pdf": "courses/CS4048-computer-graphics/papers/2020-sessional-2/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4048",
+          "title": "Computer Graphics",
+          "campus": "Peshawar",
+          "slug": "2021-final",
+          "year": 2021,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Dr. Omar Usman Khan"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4048-computer-graphics/2021-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/CS4048-computer-graphics/papers/2021-final/paper.md",
+          "paper_pdf": "courses/CS4048-computer-graphics/papers/2021-final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4048",
+          "title": "Computer Graphics",
+          "campus": "Peshawar",
+          "slug": "2022-final",
+          "year": 2022,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Dr. Omar Usman Khan"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4048-computer-graphics/2022-final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/CS4048-computer-graphics/papers/2022-final/paper.md",
+          "paper_pdf": "courses/CS4048-computer-graphics/papers/2022-final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS4048",
+          "title": "Computer Graphics",
+          "campus": "Peshawar",
+          "slug": "2022-sessional-1",
+          "year": 2022,
+          "semester": "Fall",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Dr. Omar Usman Khan"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4048-computer-graphics/2022-sessional-1",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS4048-computer-graphics/papers/2022-sessional-1/paper.md",
+          "paper_pdf": "courses/CS4048-computer-graphics/papers/2022-sessional-1/paper.pdf",
           "paper_tex": null
         }
       ]

@@ -12974,5 +12974,807 @@
     "label": "Question 7",
     "path": "courses/CS3004-software-design-and-analysis/papers/sessional-1/paper.md",
     "snippet": "## Question 7: Name the possible classes. Draw sequence diagram and class diagram for it. [5 + 10 + 10 Marks] Promotion is being offered on items that are relatively steady in sale. The items on promotion have their prices cut down by a given percentage when purchased in bulk. The system should check whether the items purchased are on promotion and are more than the quantity required for promotion. The amount is deducted by the given percentage to lower the price. Other items are sold normally. --- *[Figure: END]* <!-- page 2 --> **National University** of Computer & Emerging Sciences Peshawar"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2021-spring-final-muhammad-amin",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2021-spring-final-muhammad-amin/paper.md",
+    "snippet": "## Question 1. Lamport Logical clock: Consider the following event diagram where messages are exchanged among a set of three processes. ![Event diagram with three horizontal timelines labeled a, c, e; events labeled b, c, d, e, f, g, h, i, k with timestamps and max calculations shown](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD a[1] --> b[2] b --> c[3] c --> d[4] d --> f[5] d --> g[3] g --> f f --> h[4] f --> k[5] e[1] --> i[2] i --> g i --> k h --> k ``` - Events are labeled with letters (a, b, c, ..., k) and assigned Lamport timestamps ("
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2021-spring-final-muhammad-amin",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2021-spring-final-muhammad-amin/paper.md",
+    "snippet": "## Question 2. Contention occurs when both the Instruction Prefetcher and the Execution Unit simultaneously require access to the cache. In that case, the Prefetcher is stalled while the Execution Unit’s data access takes place. Suggest a logical solution to avoid this problem. ---"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2021-spring-final-muhammad-amin",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2021-spring-final-muhammad-amin/paper.md",
+    "snippet": "## Question 3. Define and explain the following concepts with appropriate examples: a) Instruction Level Parallelism and Machine Parallelism b) Register Renaming Technique ---"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2021-spring-final-muhammad-amin",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2021-spring-final-muhammad-amin/paper.md",
+    "snippet": "## Question 4. Given the diagram of Instruction execution below. Elaborate what steps are taken in execute and interrupt steps. ![Flowchart showing START → Fetch Next Instruction → Execute Instruction → HALT, with branches to Interrupt Cycle: Check for Interrupt; Process Interrupt, and feedback loops with Interrupts Disabled/Enabled](assets/fig_p01_02.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD A[START] --> B[Fetch Next Instruction] B --> C[Execute Instruction] C --> D[HALT] C --> E[Check for Interrupt; Process Interrupt] E --> B C -->|Interrupts Enabled| E"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2022-final/paper.md",
+    "snippet": "## Question 1. Lamport Logical clock: Consider the following event diagram where messages are exchanged among a set of three processes. [CLO1] ![Event diagram with three horizontal timelines labeled with events a, b, c, d, e, f, g, h, k and associated Lamport clock values](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph LR a[1] --> b[2] b --> c[3] c --> d[4] d --> f[5] e[1] --> i[2] i --> g[3] g --> f g --> k[5] k --> h[6] h --> h f --> k style a fill:#fff,stroke:#333,stroke-width:2px style b fill:#fff,stroke:#333,stroke-width:2px style c fill:#f"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2022-final/paper.md",
+    "snippet": "## Question 2. Contention occurs when both the Instruction Prefetcher and the Execution Unit simultaneously require access to the cache. In that case, the Prefetcher is stalled while the Execution Unit’s data access takes place. Suggest a logical solution to avoid this problem. [CLO1] ---"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2022-final/paper.md",
+    "snippet": "## Question 3. Define and explain the following concepts with appropriate examples: Instruction Level Parallelism and Machine Parallelism and Register Renaming Technique [CLO2] ---"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2022-final",
+    "year": 2022,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2022-final/paper.md",
+    "snippet": "## Question 4. Given the diagram of Instruction execution below. Elaborate what steps are taken in execute and interrupt steps. [CLO3] ![Flowchart showing Fetch Cycle, Execute Cycle, and Interrupt Cycle with boxes: START → Fetch Next Instruction → Execute Instruction → HALT, and a branch to Check for Interrupt; Process Interrupt with Interrupts Disabled and Interrupts Enabled labels](assets/fig_p01_02.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD A[Fetch Next Instruction] --> B[Execute Instruction] B --> C[Check for Interrupt; Process Interrupt] C --> A B -->"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2024-final",
+    "year": 2024,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ali Sayyed"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2024-final/paper.md",
+    "snippet": "## Question 1 - CLO 1: [20 Marks] a) What is the essential difference between caching and replication? [12 minutes – 8 Marks] b) Lamport timestamps do not capture causality. Explain with the help of an example. [12 minutes – 8 Marks] c) Consider a client that attempts to synchronize its clock with that of a time server. The client sends a request, with the results shown below. How will the client adjust its clock after receiving the response? Time is given in [hr:min:sec:msec]. Processing time at the server is 4ms. [6 minutes – 4 Marks] | Sent at (local time) | Round-trip delay | Response | |-"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2024-final",
+    "year": 2024,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ali Sayyed"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2024-final/paper.md",
+    "snippet": "## Question 2 - CLO 1: [20 Marks] a) Explain how totally ordered multicasting can be implemented with Lamport’s logical clocks. [15 minutes – 10 Marks] b) Consider a group of three communicating processes using vector timestamps. If process P1 receives a message m with timestamp [3 2 4] from process P3, when will P1 deliver (accept) m if it is required to maintain causality? [15 minutes – 10 Marks] ---"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2024-final",
+    "year": 2024,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ali Sayyed"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2024-final/paper.md",
+    "snippet": "## Question 3 - CLO 2: [20 Marks] a) Rewrite the following program to be parallelized using OpenMP. [15 minutes – 10 Marks] ```cpp int fibonacci(int n) { if (n <= 1) return n; return fibonacci(n - 1) + fibonacci(n - 2); } int main() { int n, i; printf(\"Enter the number of terms in the Fibonacci series: \"); scanf(\"%d\", &n); } ``` --- Spring 2024 Department of Computer Science <!-- page 2 --> National University of Computer and Emerging Sciences Peshawar Campus ```cpp printf(\"Fibonacci Series:\\n\"); for (i = 0; i < n; ++i) { printf(\"%d \", fibonacci(i)); } return 0; ``` b) Suppose you're designing"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2025-final",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ali Sayyed"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2025-final/paper.md",
+    "snippet": "## Question 1 - CLO 1: [20 Marks] a) Describe the importance of clock synchronization in distributed systems. Provide five specific reasons why it is necessary. [10 Marks] b) Explain the concept of task decomposition in parallel and distributed computing. Briefly describe the four task decomposition techniques with an example for each. [10 Marks] ---"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2025-final",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ali Sayyed"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2025-final/paper.md",
+    "snippet": "## Question 2 - CLO 1 [20 Marks] a) In a distributed system, two events E1 and E2 have Lamport timestamps L(E1) = 10 and L(E2) = 12. Can we conclude that E1 happened before E2? Why or why not? [4 Marks] b) Explain how vector clocks solve the limitation of Lamport clocks in detecting causality. Then, construct an example where two events have different Lamport timestamps but vector clocks correctly identify them as concurrent. [6 Marks] c) Suppose a distributed system is sequentially consistent. Create a scenario involving at least two processes where an operation that happened later in real ti"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2025-final",
+    "year": 2025,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ali Sayyed"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2025-final/paper.md",
+    "snippet": "## Question 3 - CLO 2 [20 Marks] a) Consider the following loop ```text a[0] = 0; for ( i = 1; i < n; i ++ ) a[ i ] = a[ i -1 ] + i ; ``` There is clearly a loop-carried dependence, as the value of a[i] can’t be computed without the value of a[i -1]. Can you see a way to eliminate this dependence and parallelize the loop? [10 Marks] b) Synchronization is a crucial aspect of parallel programming to ensure correct execution and protected access to shared data. Explain the difference between high-level synchronization mechanisms and low-level synchronization mechanisms. Explain the difference bet"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2026-final",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ali Sayyed",
+      "M. Zulqarnain"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2026-final/paper.md",
+    "snippet": "Q3. Samina is a 30-year-old woman living in a rural district of Punjab. In her village, residents often complain that local development funds go to “visible projects” (inauguration events, short road patches) while basic needs like clean drinking water, a working dispensary, and safe transport for girls to college remain ignored. Samina discusses these issues at home and on WhatsApp, but she has never voted, has never attended a village or union council meeting, and has avoided joining a community group collecting residents’ complaints to present to local officials. When her friend encourages "
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "2026-final",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Dr. Ali Sayyed",
+      "M. Zulqarnain"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/2026-final/paper.md",
+    "snippet": "### Question 1 **12+8 = 20 Marks** **Estimated time 40 Min** --- **a.** A state irrigation department runs a distributed control system to manage water flow across its canal network. Three field stations, S1, S2 and S3, control pumps, sluice gates, and water level sensors along the canals, and each one needs accurate, consistent timestamps so that gate openings, pump schedules, and flow readings can be coordinated. Each station runs on its own local clock, and because of clock drift these clocks can gradually fall out of step. To keep them aligned, the department uses a central Network Time Pr"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "final",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/final/paper.md",
+    "snippet": "## Question 1. Lamport Logical clock: Consider the following event diagram where messages are exchanged among a set of three processes. ![Event diagram with three horizontal timelines labeled a, c, e; events labeled a, b, c, d, e, f, g, h, i, k with timestamps and max calculations shown](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD a1[\"a\\n1\"] --> b2[\"b\\n2\"] b2 --> c3[\"c\\nmax(0,2)+1=3\"] c3 --> d4[\"d\\n4\"] d4 --> f5[\"f\\nmax(3,4)+1=5\"] d4 --> g3[\"g\\n3\"] g3 --> f5 e1[\"e\\n1\"] --> i2[\"i\\n2\"] i2 --> g3 i2 --> k5[\"k\\nmax(2,4)+1=5\"] k5 --> h4[\"h\\nmax"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "final",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/final/paper.md",
+    "snippet": "## Question 2. Contention occurs when both the Instruction Prefetcher and the Execution Unit simultaneously require access to the cache. In that case, the Prefetcher is stalled while the Execution Unit’s data access takes place. Suggest a logical solution to avoid this problem. ---"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "final",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/final/paper.md",
+    "snippet": "## Question 3. Define and explain the following concepts with appropriate examples: a) Instruction Level Parallelism and Machine Parallelism b) Register Renaming Technique ---"
+  },
+  {
+    "course": "CS3006",
+    "paper_slug": "final",
+    "year": 2021,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Muhammad Amin"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 4",
+    "path": "courses/CS3006-parallel-and-distributed-computing/papers/final/paper.md",
+    "snippet": "## Question 4. Given the diagram of Instruction execution below. Elaborate what steps are taken in execute and interrupt steps. ![Flowchart showing START → Fetch Next Instruction → Execute Instruction → HALT, with branches to Interrupt Cycle (Check for Interrupt; Process Interrupt) and back to Fetch Cycle, with Interrupts Disabled during Execute and Enabled after Execute](assets/fig_p01_02.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD A[START] --> B[Fetch Next Instruction] B --> C[Execute Instruction] C --> D[HALT] C -->|Interrupts Enabled| E[Check for Interr"
+  },
+  {
+    "course": "CS4055",
+    "paper_slug": "2026-fall-final-usama-musharaf",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS4055-cloud-computing/papers/2026-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q3: Suppose you are designing a VPC for a multi-tiered web application in AWS. The application consists of a public-facing web tier, an application tier, and a database tier. [Marks 20] a. Can you describe the subnets you would create for each tier within the VPC, and explain your reasoning behind the subnet configurations? b. Your organization has several EC2 instances in a private subnet of a VPC that need to access the internet for software updates. How would you allow these instances to access the internet securely. c. Briefly explain the concept of route tables in AWS VPCs and provide an "
+  },
+  {
+    "course": "CS4055",
+    "paper_slug": "2026-fall-final-usama-musharaf",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CS4055-cloud-computing/papers/2026-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q4: A cloud engineer accidentally removes an EC2 instance manually from the AWS Management Console, even though it is still defined in the Terraform configuration. [Marks 20] a) What happens when the engineer runs terraform plan? b) How can Terraform identify the missing resource? c) Which command can be used to restore the infrastructure to match the configuration? d) Write Terraform code to create a security group that allows: SSH access on port 22, and HTTP access on port 80 from anywhere (0.0.0.0/0). Fall 2026 Department of Computer Science <!-- page 3 --> National University of Computer a"
+  },
+  {
+    "course": "CS4055",
+    "paper_slug": "rescued-fb",
+    "year": 2026,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Ali Sayyed",
+      "M. Zulqarnain"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS4055-cloud-computing/papers/rescued-fb/paper.md",
+    "snippet": "Q3: Suppose you are designing a VPC for a multi-tiered web application in AWS. The application consists of a public-facing web tier, an application tier, and a database tier. [Marks 20] a. Can you describe the subnets you would create for each tier within the VPC, and explain your reasoning behind the subnet configurations? b. Your organization has several EC2 instances in a private subnet of a VPC that need to access the internet for software updates. How would you allow these instances to access the internet securely. c. Briefly explain the concept of route tables in AWS VPCs and provide an "
+  },
+  {
+    "course": "CS4055",
+    "paper_slug": "rescued-fb",
+    "year": 2026,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Ali Sayyed",
+      "M. Zulqarnain"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CS4055-cloud-computing/papers/rescued-fb/paper.md",
+    "snippet": "Q4: A cloud engineer accidentally removes an EC2 instance manually from the AWS Management Console, even though it is still defined in the Terraform configuration. [Marks 20] a) What happens when the engineer runs terraform plan? b) How can Terraform identify the missing resource? c) Which command can be used to restore the infrastructure to match the configuration? d) Write Terraform code to create a security group that allows: SSH access on port 22, and HTTP access on port 80 from anywhere (0.0.0.0/0). Fall 2026 Department of Computer Science"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2025-fall-final-usama-musharaf",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS4056-devops/papers/2025-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q1: An important service in production frequently experiences downtime due to deployment errors. Design a DevOps strategy to minimize downtime and improve deployment reliability, explaining how each stage of the DevOps lifecycle contributes. [Marks 05] CLO 2: Apply modern software development practices by using version control systems, containerization tools, and microservices."
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2025-fall-final-usama-musharaf",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS4056-devops/papers/2025-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q2: Discuss the core components (workflow, events, jobs, steps, actions, and runners) of Git Hub Actions. Explain with the help of an example the role of each component [Marks 10]."
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2025-fall-final-usama-musharaf",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS4056-devops/papers/2025-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q3: You are required to deploy a microservices-based blogging application using Docker containers. The system consists of three services, each running in its own container: - User Service – A frontend web UI developed with HTML, CSS, and JavaScript. - Post Service – Backend logic developed in PHP that processes requests and communicates with the database. - Database Service – Stores application data in MySQL. Additional Requirements: - User Service communicates only with Post Service, not directly with Database. Fall 2025 Department of Computer Science <!-- page 2 --> National University of Co"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2025-fall-final-usama-musharaf",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CS4056-devops/papers/2025-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q4: Deploy a simple E-commerce Application on Kubernetes Cluster with two microservices product and order as shown in the given diagram: [Marks 15] ![Diagram showing a user accessing two services: http://www.ecommerce.com/product (POD-1) and http://www.ecommerce.com/order (POD-2)](assets/fig_p02_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph LR USER[USER] -->|http://www.ecommerce.com/product| POD1[POD-1] USER[USER] -->|http://www.ecommerce.com/order| POD2[POD-2] ``` - The diagram shows a user initiating two separate HTTP requests to different endpoints. - Each"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2025-fall-final-usama-musharaf",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/CS4056-devops/papers/2025-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q5: Briefly discuss how Horizontal Pod Autoscaling (HPA) works? Suppose you have a Deployment running 3 replicas of a web app. CPU usage suddenly spikes to 80% on all pods. The HPA is set for 50% target CPU. How many replicas will HPA scale to? [Marks 05] CLO 4: Design and implement CI/CD pipelines using Jenkins and Automates the servers configuration using Ansible."
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2025-fall-final-usama-musharaf",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/CS4056-devops/papers/2025-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q6: What Problem Does CodePipeline Solve? [Marks 05]"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2025-fall-final-usama-musharaf",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q7",
+    "path": "courses/CS4056-devops/papers/2025-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q7: How Ansible is different from Terraform. Provide a comparison. [Marks 05] Fall 2025 Department of Computer Science <!-- page 3 --> National University of Computer and Emerging Sciences Peshawar Campus --- CLO 5: Implement Cloud-Native DevOps practices. --- **Q8:** Write down steps for containerizing an application using Elastic Container Service (ECS). [Marks 08] **Q9:** Consider the given terraform code and answer the following questions. [Marks 12] - What does the ingress rule in the security group allow? - What will Terraform do when count = 3 is specified in the aws_instance resource? "
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": 2026,
+    "year": null,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS4056-devops/papers/2026/paper.md",
+    "snippet": "Q1: A library system worked correctly on a developer’s laptop but failed on the production server, causing the payment service to be unavailable for three hours. The developers blamed the operations team, while the operations team blamed the developers. The product owner now wants the team to release new features without causing another outage. [Marks: 05] What is going wrong between the Development and Operations teams? Relate your answer to the problems that DevOps is designed to address."
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": 2026,
+    "year": null,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS4056-devops/papers/2026/paper.md",
+    "snippet": "Q2: A retail store deploys a machine learning (ML) model to predict what products users are likely to purchase. Data scientists train the model on their laptops and share the model files with backend engineers through Slack. The backend team then manually places the model file into the production API. After a major sale event, customer shopping behavior changes significantly, and the model’s predictions become inaccurate. The team also cannot reproduce the exact model that was running in production the previous month. [Marks: 05] Argument: The API team argues, “CI/CD tools already handles DevO"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": 2026,
+    "year": null,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS4056-devops/papers/2026/paper.md",
+    "snippet": "Q3: A hospital website authenticates doctors when they log in and then stores the statement “this user is an admin” for the entire session. Other services trust this information without performing their own authorization checks. The application also uses a single database account that has permission to read and delete all data. Although the hospital has a firewall, input validation and security checks within the application are weak. Security testing is performed only once a year through a penetration test Fall 2026 Department of Computer Science"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/CS4056-devops/papers/2026-fall/paper.md",
+    "snippet": "Q5: Deploy a simple E-commerce Application on Kubernetes Cluster with two microservices product and order as shown in the given diagram: [Marks 15] ![Diagram showing a user accessing two services: http://www.ecomerece.com/product → POD-1 and http://www.ecomerece.com/order → POD-2](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph LR USER[USER] -->|http://www.ecomerece.com/product| POD1[POD-1] USER[USER] -->|http://www.ecomerece.com/order| POD2[POD-2] ``` - The diagram shows a user interacting with two distinct services via HTTP URLs. - Each URL map"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/CS4056-devops/papers/2026-fall/paper.md",
+    "snippet": "Q6: Briefly discuss how Horizontal Pod Autoscaling (HPA) works? Suppose you have a Deployment running 3 replicas of a web app. CPU usage suddenly spikes to 80% on all pods. The HPA is set for 50% target CPU. How many replicas will HPA scale to? [Marks 05] CLO 4: Design and implement CI/CD pipelines using Jenkins and Automates the servers configuration using Ansible."
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q7",
+    "path": "courses/CS4056-devops/papers/2026-fall/paper.md",
+    "snippet": "Q7: A software company wants to automate its application development process. Whenever a developer pushes code to a Git repository, Jenkins should automatically download the code, build the application, run tests, and deploy it to a server. Explain how Jenkins components (Controller, Agent, Job, Pipeline, Stages, Steps, and Plugins) work together to achieve this automation. [Marks 10] Fall 2026 Department of Computer Science <!-- page 2 --> National University of Computer and Emerging Sciences Peshawar Campus --- CLO 4: Understand and apply containers and Kubernetes to deploy and manage applic"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CS4056-devops/papers/2026-fall/paper.md",
+    "snippet": "Q4: Suppose you have a Git repository containing five features, and each feature was added in a separate commit: - Commit A → Added Feature A - Commit B → Added Feature B - Commit C → Added Feature C - Commit D → Added Feature D - Commit E → Added Feature E You are currently at Commit E. You execute: “git revert C”. During the conflict resolution, you select \"Accept Both Changes\" and complete the revert. [Marks: 12] Answer the following: a) What happens to Feature C after executing git revert C? b) Are Features A, B, D, and E affected? c) How many commits will exist after the revert is success"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/CS4056-devops/papers/2026-fall/paper.md",
+    "snippet": "Q5: Ali knows that commit 9f3a2b1 is broken because the application displays a blank screen. He believes that an older commit, 1a2b3c4, from two weeks ago was working correctly, but he is not completely sure. [Marks: 05] He executed the following commands: - git bisect start - git bisect bad 9f3a2b1 - git bisect good 1a2b3c4 Git checks out a middle commit. When Ali runs the application at this commit, it displays a blank screen, so the middle commit is also broken. a) What Git command should Ali run next to mark the current commit as broken? b) What can happen to the bisect process if Ali acci"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS4056-devops/papers/2026-fall/paper.md",
+    "snippet": "Q3: The developer writes the following Docker Compose file, but the application does not work correctly because of several configuration mistakes. [Marks 10] | services: | db: | |---------------------------------------------------------------------------|---------------------------------------------------------------------| | frontend-service: | image: mysql:8.0 | | build: ./frontend | restart: always | | volumes: | volumes: | | - ./frontend:/var/www/html | - ./database:/var/lib/mysql | | networks: | environment: | | - frontend-network | MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD} | | | MYSQL_"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CS4056-devops/papers/2026-fall/paper.md",
+    "snippet": "Q4: Briefly answer the following: [Marks 10] a) A Kubernetes cluster has five worker nodes. The administrator wants Node 1 to run only Pods belonging to the database application. Other application Pods should not be scheduled on Node 1. How can we achieve this requirement? Explain. Fall 2026 Department of Computer Science <!-- page 6 --> National University of Computer and Emerging Sciences Peshawar Campus --- **Q8:** Discuss the core components (workflow, events, jobs, steps, actions, and runners) of GitHub Actions. Explain with the help of an example the role of each component. [Marks 10] **"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS4056-devops/papers/2026-fall/paper.md",
+    "snippet": "Q1: A library system worked correctly on a developer’s laptop but failed on the production server, causing the payment service to be unavailable for three hours. The developers blamed the operations team, while the operations team blamed the developers. The product owner now wants the team to release new features without causing another outage. [Marks: 05] What is going wrong between the Development and Operations teams? Relate your answer to the problems that DevOps is designed to address."
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS4056-devops/papers/2026-fall/paper.md",
+    "snippet": "Q2: A retail store deploys a machine learning (ML) model to predict what products users are likely to purchase. Data scientists train the model on their laptops and share the model files with backend engineers through Slack. The backend team then manually places the model file into the production API. After a major sale event, customer shopping behavior changes significantly, and the model’s predictions become inaccurate. The team also cannot reproduce the exact model that was running in production the previous month. [Marks: 05] Argument: The API team argues, “CI/CD tools already handles DevO"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-fall",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS4056-devops/papers/2026-fall/paper.md",
+    "snippet": "Q3: A hospital website authenticates doctors when they log in and then stores the statement “this user is an admin” for the entire session. Other services trust this information without performing their own authorization checks. The application also uses a single database account that has permission to read and delete all data. Although the hospital has a firewall, input validation and security checks within the application are weak. Security testing is performed only once a year through a penetration test Fall 2026 Department of Computer Science <!-- page 8 --> # DevOps ([REDACTED]) Applied D"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-fall-final-usama-musharaf",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS4056-devops/papers/2026-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q1: Briefly answer the following: [Marks 10] a) How do DevOps, MLOps, and DevSecOps improve software quality and reliability? b) Why is continuous monitoring important in modern software systems? c) How does an MLOps Pipeline solve Model Drift? d) Name some commonly used tools in DevOps and MLOps. CLO 2: Apply modern software development practices by using version control systems, containerization tools, and microservices."
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-fall-final-usama-musharaf",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS4056-devops/papers/2026-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q2: A developer has made five commits: [Marks 10] Commit A → Created the login page. Commit B → Added user authentication. Commit C → Added password recovery. Commit D → Added user profile. Commit E → Fixed UI bugs. The developer is currently at Commit E and executes: git reset – hard C. Meanwhile, the developer creates another branch from Commit B. This branch contains two additional commits, X and Y. The developer wants to bring only Commit X into the main branch without merging the entire branch. Fall 2026 Department of Computer Science <!-- page 2 --> National University of Computer and Em"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-fall-final-usama-musharaf",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CS4056-devops/papers/2026-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q3: The developer writes the following Docker Compose file, but the application does not work correctly because of several configuration mistakes. [Marks 10] ```yaml services: frontend-service: build: ./frontend volumes: - ./frontend:/var/www/html networks: - frontend-network backend-service: build: ./backend volumes: - ./backend:/usr/share/nginx/html networks: - backend-network db: image: mysql:8.0 restart: always volumes: - ./database:/var/lib/mysql environment: MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD} MYSQL_DATABASE: blogdb networks: - database-network networks: frontend-network: backend"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-fall-final-usama-musharaf",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CS4056-devops/papers/2026-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q4: Briefly answer the following: [Marks 10] a) A Kubernetes cluster has five worker nodes. The administrator wants Node 1 to run only Pods belonging to the database application. Other application Pods should not be scheduled on Node 1. How can we achieve this requirement? Explain. Fall 2026 Department of Computer Science <!-- page 3 --> National University of Computer and Emerging Sciences Peshawar Campus --- **Q8:** Discuss the core components (workflow, events, jobs, steps, actions, and runners) of GitHub Actions. Explain with the help of an example the role of each component. [Marks 10] **"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-fall-final-usama-musharaf",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/CS4056-devops/papers/2026-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q5: Deploy a simple E-commerce Application on Kubernetes Cluster with two microservices product and order as shown in the given diagram: [Marks 15] ![Diagram showing a USER accessing two pods via URLs: http://www.ecomerece.com/product → POD-1 and http://www.ecomerece.com/order → POD-2](assets/fig_p04_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph LR USER[USER] -->|http://www.ecomerece.com/product| POD1[POD-1] USER[USER] -->|http://www.ecomerece.com/order| POD2[POD-2] ``` - The diagram shows a user interacting with two distinct pods via different URLs. - POD-1 "
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-fall-final-usama-musharaf",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/CS4056-devops/papers/2026-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q6: Briefly discuss how Horizontal Pod Autoscaling (HPA) works? Suppose you have a Deployment running 3 replicas of a web app. CPU usage suddenly spikes to 80% on all pods. The HPA is set for 50% target CPU. How many replicas will HPA scale to? [Marks 05] CLO 4: Design and implement CI/CD pipelines using Jenkins and Automates the servers configuration using Ansible."
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-fall-final-usama-musharaf",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q7",
+    "path": "courses/CS4056-devops/papers/2026-fall-final-usama-musharaf/paper.md",
+    "snippet": "Q7: A software company wants to automate its application development process. Whenever a developer pushes code to a Git repository, Jenkins should automatically download the code, build the application, run tests, and deploy it to a server. Explain how Jenkins components (Controller, Agent, Job, Pipeline, Stages, Steps, and Plugins) work together to achieve this automation. [Marks 10] Fall 2026 Department of Computer Science"
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-final",
+    "year": 2026,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS4056-devops/papers/2026-final/paper.md",
+    "snippet": "Q1: Briefly answer the following: [Marks 10] a) How do DevOps, MLOps, and DevSecOps improve software quality and reliability? b) Why is continuous monitoring important in modern software systems? c) How does an MLOps Pipeline solve Model Drift? d) Name some commonly used tools in DevOps and MLOps. CLO 2: Apply modern software development practices by using version control systems, containerization tools, and microservices."
+  },
+  {
+    "course": "CS4056",
+    "paper_slug": "2026-final",
+    "year": 2026,
+    "semester": "Unknown",
+    "exam": "Final",
+    "instructors": [
+      "Usama Musharaf"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS4056-devops/papers/2026-final/paper.md",
+    "snippet": "Q2: A developer has made five commits: [Marks 10] Commit A → Created the login page. Commit B → Added user authentication. Commit C → Added password recovery. Commit D → Added user profile. Commit E → Fixed UI bugs. The developer is currently at Commit E and executes: git reset – hard C. Meanwhile, the developer creates another branch from Commit B. This branch contains two additional commits, X and Y. The developer wants to bring only Commit X into the main branch without merging the entire branch. Fall 2026 Department of Computer Science"
+  },
+  {
+    "course": "EE1005",
+    "paper_slug": "2023-spring-sessional-1-suleman-mir",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Suleman Mir"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/EE1005-digital-logic-design/papers/2023-spring-sessional-1-suleman-mir/paper.md",
+    "snippet": "## Q1. Convert the following numbers. (Targeted CLO-1, PLO-1) i. $(1010101011)_2$ to octal and hexadecimal formats. ii. $(3754)_8$ to decimal, and hexadecimal formats. iii. $(88BAE)_{16}$ to octal, and decimal formats. iv. $(2020.65625)_{10}$ to octal format. ---"
+  },
+  {
+    "course": "EE1005",
+    "paper_slug": "2023-spring-sessional-1-suleman-mir",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Suleman Mir"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/EE1005-digital-logic-design/papers/2023-spring-sessional-1-suleman-mir/paper.md",
+    "snippet": "## Q2. Perform each of the operations indicated below. (Targeted CLO-1, PLO-1) i. $(4556)_8 + (1245)_8$ ii. $(BCD)_{16} + (A34)_{16}$ iii. $(1101011)_2 - (111010)_2$ ---"
+  },
+  {
+    "course": "EE1005",
+    "paper_slug": "2023-spring-sessional-1-suleman-mir",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Suleman Mir"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/EE1005-digital-logic-design/papers/2023-spring-sessional-1-suleman-mir/paper.md",
+    "snippet": "## Q3. (Targeted CLO-1, PLO-1) i. List two advantages of digital data as compared to analog data. ii. Determine which quantities are more affected by noise: analog or digital? iii. Determine the sequence of bits (1s and 0s) represented by sequence of level: (HIGH, HIGH, LOW, LOW, LOW, LOW, HIGH, HIGH) ---"
+  },
+  {
+    "course": "EE1005",
+    "paper_slug": "2023-spring-sessional-1-suleman-mir",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Dr. Suleman Mir"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/EE1005-digital-logic-design/papers/2023-spring-sessional-1-suleman-mir/paper.md",
+    "snippet": "## Q4. (Targeted CLO-1, PLO-1) i. Determine the frequency of the waveform in Figure 1? ii. Determine the pulse waveform in Figure 1 periodic or non-periodic? iii. Determine the duty cycle of the waveform in Figure 1? ![A digital waveform with voltage V on y-axis and time t (ms) on x-axis. The waveform is HIGH from 1 to 3 ms, then LOW from 3 to 5 ms, then HIGH from 5 to 7 ms, then LOW from 7 to 9 ms, and so on, repeating every 4 ms. The HIGH pulses are 2 ms wide and LOW pulses are 2 ms wide. The waveform is labeled \"Figure 1\".](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable"
   }
 ]

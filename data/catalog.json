@@ -1,8 +1,8 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 63,
-  "total_papers": 607,
-  "total_indexed_questions": 1562,
+  "course_count": 64,
+  "total_papers": 614,
+  "total_indexed_questions": 1567,
   "courses": [
     {
       "course_slug": "AF1001-fundamentals-of-accounting",
@@ -1872,6 +1872,179 @@
           "page_hashes_count": 1,
           "paper_md": "courses/CL3004-sda-lab/papers/2019-fall-final-waqas-ali/paper.md",
           "paper_pdf": "courses/CL3004-sda-lab/papers/2019-fall-final-waqas-ali/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "CS1001-introduction-to-computing",
+      "paper_count": 7,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "CS1001",
+          "title": "Introduction To Computing",
+          "campus": "Peshawar",
+          "slug": "2014-fall-final",
+          "source_scan_slug": "final",
+          "year": 2014,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": 170,
+          "pages": 3,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1001-introduction-to-computing/final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 3,
+          "paper_md": "courses/CS1001-introduction-to-computing/papers/2014-fall-final/paper.md",
+          "paper_pdf": "courses/CS1001-introduction-to-computing/papers/2014-fall-final/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS1001",
+          "title": "Introduction To Computing",
+          "campus": "Peshawar",
+          "slug": "2014-fall-sessional-2",
+          "source_scan_slug": "sessional-2",
+          "year": 2014,
+          "semester": "Fall",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": 170,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1001-introduction-to-computing/sessional-2",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/CS1001-introduction-to-computing/papers/2014-fall-sessional-2/paper.md",
+          "paper_pdf": "courses/CS1001-introduction-to-computing/papers/2014-fall-sessional-2/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS1001",
+          "title": "Introduction To Computing",
+          "campus": "Peshawar",
+          "slug": "2016-spring-final-shakir-ullah-shah",
+          "source_scan_slug": "2016-spring",
+          "year": 2016,
+          "semester": "Spring",
+          "exam": "Final",
+          "instructors": [
+            "Shakir Ullah Shah"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1001-introduction-to-computing/2016-spring",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS1001-introduction-to-computing/papers/2016-spring-final-shakir-ullah-shah/paper.md",
+          "paper_pdf": "courses/CS1001-introduction-to-computing/papers/2016-spring-final-shakir-ullah-shah/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS1001",
+          "title": "Introduction To Computing",
+          "campus": "Peshawar",
+          "slug": "2017-fall-quiz-nauman",
+          "source_scan_slug": "quiz",
+          "year": 2017,
+          "semester": "Fall",
+          "exam": "Quiz",
+          "instructors": [
+            "Dr. Nauman"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1001-introduction-to-computing/quiz",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/CS1001-introduction-to-computing/papers/2017-fall-quiz-nauman/paper.md",
+          "paper_pdf": "courses/CS1001-introduction-to-computing/papers/2017-fall-quiz-nauman/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS1001",
+          "title": "Introduction To Computing",
+          "campus": "Peshawar",
+          "slug": "2017-fall-sessional-1-kaleem-nawaz-khan",
+          "source_scan_slug": "2017-fall-sessional-1",
+          "year": 2017,
+          "semester": "Fall",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Kaleem Nawaz Khan"
+          ],
+          "total_marks": 45,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1001-introduction-to-computing/2017-fall-sessional-1",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/CS1001-introduction-to-computing/papers/2017-fall-sessional-1-kaleem-nawaz-khan/paper.md",
+          "paper_pdf": "courses/CS1001-introduction-to-computing/papers/2017-fall-sessional-1-kaleem-nawaz-khan/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS1001",
+          "title": "Introduction To Computing",
+          "campus": "Peshawar",
+          "slug": "legacy-unsorted",
+          "year": null,
+          "semester": "Unknown",
+          "exam": "Unknown",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 2,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1001-introduction-to-computing/legacy-unsorted",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 2,
+          "paper_md": "courses/CS1001-introduction-to-computing/papers/legacy-unsorted/paper.md",
+          "paper_pdf": "courses/CS1001-introduction-to-computing/papers/legacy-unsorted/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "CS1001",
+          "title": "Introduction To Computing",
+          "campus": "Peshawar",
+          "slug": "sessional-1",
+          "year": null,
+          "semester": "Unknown",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Unknown"
+          ],
+          "total_marks": null,
+          "pages": 5,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1001-introduction-to-computing/sessional-1",
+          "notes": "Mixed multi-exam bundle detected; kept original scan folder slug.",
+          "status": "vlm",
+          "page_hashes_count": 5,
+          "paper_md": "courses/CS1001-introduction-to-computing/papers/sessional-1/paper.md",
+          "paper_pdf": "courses/CS1001-introduction-to-computing/papers/sessional-1/paper.pdf",
           "paper_tex": null
         }
       ]

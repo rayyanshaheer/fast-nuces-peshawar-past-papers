@@ -1,0 +1,17 @@
+course: MG1001
+title: Fundamentals Of Management
+campus: Peshawar
+slug: 2015-fall-sessional-1-qaisar-bilal
+source_scan_slug: sessional-1
+year: 2015
+semester: Fall
+exam: Sessional_1
+instructors: ["Qaisar Bilal"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MG1001-fundamentals-of-management/sessional-1"
+notes: ""
+sha256:
+  - 3966936c7843de29b049190a2174779db4631d6e7f62ec146e5fde9c78edf066

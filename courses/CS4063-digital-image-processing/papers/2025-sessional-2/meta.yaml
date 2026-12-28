@@ -1,0 +1,17 @@
+course: CS4063
+title: Digital Image Processing
+campus: Peshawar
+slug: 2025-sessional-2
+year: 2025
+semester: Summer
+exam: Sessional_2
+instructors: ["Dr. Omar Khan"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4063-digital-image-processing/2025-sessional-2"
+notes: ""
+sha256:
+  - f8c7adc32f2b6becb630e0ee5a7b7c0a9b6f80250f9a762e5751ab21cb1d8a13
+  - 0bb28f90debd60eb31908394896537fd2dfa9982d0c2de90cbee4bb35d8386dc

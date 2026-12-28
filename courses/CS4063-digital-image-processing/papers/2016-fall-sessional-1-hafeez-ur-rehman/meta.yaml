@@ -1,0 +1,17 @@
+course: CS4063
+title: Digital Image Processing
+campus: Peshawar
+slug: 2016-fall-sessional-1-hafeez-ur-rehman
+source_scan_slug: 2016-fall
+year: 2016
+semester: Fall
+exam: Sessional_1
+instructors: ["Dr. Hafeez ur Rehman"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4063-digital-image-processing/2016-fall"
+notes: ""
+sha256:
+  - 348f5754817c02ee1e124f22427ab222a64b8f5da2c189222ccc44acd1a8a90d

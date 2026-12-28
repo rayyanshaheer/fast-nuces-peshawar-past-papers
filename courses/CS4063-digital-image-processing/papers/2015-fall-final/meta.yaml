@@ -1,0 +1,18 @@
+course: CS4063
+title: Digital Image Processing
+campus: Peshawar
+slug: 2015-fall-final
+source_scan_slug: 2015
+year: 2015
+semester: Fall
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4063-digital-image-processing/2015"
+notes: ""
+sha256:
+  - d19046337ce51d94b8eeda01146ad51b66c00958af9610a33298fa02da827d03
+  - 0110765ee950537309c56591b99173334862f6d9871c1d8ca5fbf9794079a047

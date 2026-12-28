@@ -1,0 +1,17 @@
+course: CS4063
+title: Digital Image Processing
+campus: Peshawar
+slug: 2023-final
+year: 2023
+semester: Fall
+exam: Final
+instructors: ["Name: Zeshan Khan"]
+total_marks: 150
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4063-digital-image-processing/2023-final"
+notes: ""
+sha256:
+  - c6c85ffd91e05ba151a14648598f8b6a6f4ded67b2708f2f9efaca5af466640f
+  - 997a589ca1db0f4787c8e78b91ea87033c40907538434b233ba9064eee548c4e

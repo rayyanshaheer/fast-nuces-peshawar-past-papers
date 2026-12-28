@@ -1,0 +1,17 @@
+course: CS4063
+title: Digital Image Processing
+campus: Peshawar
+slug: sessional-2
+source_scan_slug: sessional-2
+year: 2020
+semester: Fall
+exam: Sessional_2
+instructors: ["Dr. Hafeez ur Rehman"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS4063-digital-image-processing/sessional-2"
+notes: ""
+sha256:
+  - 396b2c8903e073484ba78fe654802eefa625c6553a2c84e1a9a7e548076759d3

@@ -1,0 +1,18 @@
+course: MT1004
+title: Linear Algebra
+campus: Peshawar
+slug: 2026-fall
+year: 2026
+semester: Fall
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: 40
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1004-linear-algebra/2026-fall"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 596a61db10d74288d7dc595146900367ff3366647b6e781e7734ca617df9b97a
+  - 0e4dcd8cde102bdc625b4bb2286a4a8c972b87e764d7a153afa567c4eaaee7bb
+  - 19f53f7870f62bbf61bc6cec25b9220e46a32964d0d77a5b4162e7959b7aa354

@@ -1,0 +1,17 @@
+course: MT1004
+title: Linear Algebra
+campus: Peshawar
+slug: 2015-fall-sessional-2-adnan-khan
+source_scan_slug: 2015
+year: 2015
+semester: Fall
+exam: Sessional_2
+instructors: ["Adnan Khan"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1004-linear-algebra/2015"
+notes: ""
+sha256:
+  - 526be5789b55c0b672ea2d76d01ccfa80bd94716f42842cc0cdf5511081f06e7

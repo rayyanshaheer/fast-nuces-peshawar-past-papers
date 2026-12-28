@@ -1,0 +1,17 @@
+course: MT1004
+title: Linear Algebra
+campus: Peshawar
+slug: 2021-fall-sessional-1-ikram-ullah-askar-ali
+source_scan_slug: 2021-fall
+year: 2021
+semester: Fall
+exam: Sessional_1
+instructors: ["Ikram Ullah/ Askar Ali"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1004-linear-algebra/2021-fall"
+notes: ""
+sha256:
+  - 5fec34408cf3ef13dbc73d383696a5cef3ffa96fe735b6f2e12399f6df8f681e

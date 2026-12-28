@@ -1,0 +1,17 @@
+course: MT1004
+title: Linear Algebra
+campus: Peshawar
+slug: 2016-spring-final-adnan-khan
+source_scan_slug: 2016-spring-final
+year: 2016
+semester: Spring
+exam: Final
+instructors: ["Adnan Khan"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1004-linear-algebra/2016-spring-final"
+notes: ""
+sha256:
+  - ed2991340509cbd27d62326dc22de42e0598e4e064c6b1e535ce3adf88e802ab

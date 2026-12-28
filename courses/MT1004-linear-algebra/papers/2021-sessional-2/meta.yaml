@@ -1,0 +1,16 @@
+course: MT1004
+title: Linear Algebra
+campus: Peshawar
+slug: 2021-sessional-2
+year: 2021
+semester: Fall
+exam: Sessional_2
+instructors: ["Dr. Ikram/A. Ali"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1004-linear-algebra/2021-sessional-2"
+notes: ""
+sha256:
+  - ac7a858de9a891aeff30a1dfffb0c3917f063afa6522ea6008b7452dcb1e554c

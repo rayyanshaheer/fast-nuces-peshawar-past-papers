@@ -16173,6 +16173,34 @@
     "snippet": "### Q4: Prove the following for the given image $I$ [Total marks=20] $$ (G_1 * I) - (G_2 * I) = (G_1 - G_2) * I \\quad \\text{Eq. 1} $$ For $G_1; \\sigma_1 = 1$ and for $G_2; \\sigma_2 = 2$ where both the Gaussians must have 5 values. $$ I = [0, 0, 0, 50, 50, 50, 0, 0, 0] $$ Plot the resultant images of both the left and right hand sides of equation 1. --- Fall 2025 Department of Computer Science"
   },
   {
+    "course": "CS4104",
+    "paper_slug": "2026-sessional-1",
+    "year": 2026,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. shoaib khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CS4104-applied-machine-learning/papers/2026-sessional-1/paper.md",
+    "snippet": "Q1: An e-commerce retailer wants to optimize product recommendations on its checkout page using Association Rule Mining. The store tracks 8 customer transactions involving five key items: Laptop (L), Mouse (M), Keyboard (K), Headphones (H), and Webcam (W). | Transaction ID | Items Purchased | |----------------|-----------------| | T1 | {L,M,K} | | T2 | {L,M,H} | | T3 | {L,M,K,W} | | T4 | {M,K,H} | | T5 | {L,M,K,H} | | T6 | {L,H,W} | | T7 | {M,K,W} | | T8 | {L,M,K,H} | a. Assuming a minimum support threshold of minsup = 50% (i.e., minimum count of 4 transactions), identify the set of frequent i"
+  },
+  {
+    "course": "CS4104",
+    "paper_slug": "2026-sessional-1",
+    "year": 2026,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Mr. shoaib khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CS4104-applied-machine-learning/papers/2026-sessional-1/paper.md",
+    "snippet": "Q2: A cloud infrastructure team tracks 10 server maintenance logs to train a Decision Tree model predicting whether a server will experience an outage (Target: Outage? ∈ {Yes,No}). Fall 2026 Department of Computer Science <!-- page 2 --> National University of Computer and Emerging Sciences Peshawar Campus # Applied Machine Learning (CS4104) **Sessional-I Exam** Date: September 20, 2026 Course Instructor: Mr. shoaib khan Total Time (Hrs): 1 Total Marks: 35 Total Questions: 3 --- Attempt all the questions. **CLO #2**: Implement and fine-tune appropriate supervised (classification, regression) a"
+  },
+  {
     "course": "CY3001",
     "paper_slug": "2016-spring-sessional-2-tchseen",
     "year": 2016,
@@ -16493,6 +16521,62 @@
     "label": "Question 3",
     "path": "courses/DS3001-data-mining/papers/final/paper.md",
     "snippet": "## Question 3 (5 Marks) Construct FP-Tree for the following transactions, consider support count = 2. | tid | items | |-----|---------------| | 1 | {A, B} | | 2 | {A, B, D} | | 3 | {B, D, E} | | 4 | {B, C, D, E} | | 5 | {A, B, C} | --- PTO <!-- page 3 --> # National University of Computer & Emerging Sciences FAST Peshawar Campus --- **Name:** M. Waman J. Khas **Program:** BS (CS) **Semester:** Fall 2018 **Time Allowed:** 3:00 hour **Course:** Data Mining **Examination:** Final **Total Marks:** 95 **Date:** Jan 1, 2019 **Instructor:** Shoaib M. Khan --- **NOTE:** Attempt all questions. --- ## B"
+  },
+  {
+    "course": "EE1002",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/EE1002-basic-electronics/papers/final/paper.md",
+    "snippet": "## Q1 **(a)** Graph the given trigonometric functions; also find their domain and range: (i) $ y = \\sec x $, (ii) $ y = \\cot x $. (6) **(b)** Graph the piecewise function $$ F(x) = \\begin{cases} 3 - x, & x \\leq 1 \\\\ 2x, & x > 1. \\end{cases} $$ (2) **(c)** For what value of $ b $ is $$ G(x) = \\begin{cases} x, & x < -2 \\\\ bx^2, & x \\geq -2 \\end{cases} $$ continuous at every $ x $? (2) ---"
+  },
+  {
+    "course": "EE1002",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/EE1002-basic-electronics/papers/final/paper.md",
+    "snippet": "## Q2 **(a)** Verify that given point is on the curve. Then use implicit differentiation to find the equation of the tangent line to the following curve at the given point: $$ x^2 + xy + y^2 = 3, \\quad (1, 1) \\quad \\text{(ellipse)} $$ (5) **(b)** State and prove Mean Value Theorem. (3) **(c)** Does the given function satisfy the hypothesis of Mean Value Theorem on the given interval? Give reasons for your answer. $$ f(x) = x^{2/3}, \\quad [-1, 8] $$ (2) ---"
+  },
+  {
+    "course": "EE1002",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/EE1002-basic-electronics/papers/final/paper.md",
+    "snippet": "## Q3 **(a)** Find the intervals on which $ g(x) = -x^3 + 12x + 5, \\quad -3 \\leq x \\leq 3 $ is increasing and decreasing. Where does the function assume extreme values and what are these values? (5) **(b)** Use L’Hospital’s rule to find the limit $$ \\lim_{x \\to 0} \\frac{x \\, 2^x}{2^x - 1} $$ (5) ---"
+  },
+  {
+    "course": "EE1002",
+    "paper_slug": "final",
+    "year": null,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/EE1002-basic-electronics/papers/final/paper.md",
+    "snippet": "## Q4 Evaluate **(a)** $ \\int (8y - \\frac{2}{y^{1/3}}) \\, dy $, **(b)** $ \\int_0^{\\pi/4} \\sqrt{1 + \\cos 4x} \\, dx $ (5+5) --- P.T.O --- Calculus – I <!-- page 7 --> # National University of Computer & Emerging Sciences Peshawar Campus --- **Program:** Computer Science **Semester:** FALL – 2014 **Time Allowed:** 3:00 hour **Course:** Basic Electronics **Examination:** FINAL **Total Marks:** 75, Weightage: 50 **Date:** 15th December, 2014 **Instructor:** Muhammad Abbas Khan --- **NOTE:** Attempt all questions. ---"
   },
   {
     "course": "EE1005",

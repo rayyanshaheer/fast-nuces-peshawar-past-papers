@@ -1,0 +1,18 @@
+course: CS1005
+title: Discrete Structures
+campus: Peshawar
+slug: 2023-fall-final-nouman-azam
+source_scan_slug: 2023
+year: 2023
+semester: Fall
+exam: Final
+instructors: ["Dr. Nouman Azam"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1005-discrete-structures/2023"
+notes: ""
+sha256:
+  - 6712ef5df39edad42a30925fce10c966ab91407ba2ec76a8ebb88c59285c39fd
+  - b1ac4e1980c319882f95aaf9bfd0200c8c4e5af5c208dda4835308759ca93d56

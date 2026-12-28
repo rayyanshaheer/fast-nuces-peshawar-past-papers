@@ -1,0 +1,19 @@
+course: CS1005
+title: Discrete Structures
+campus: Peshawar
+slug: 2019-final
+year: 2019
+semester: Fall
+exam: Final
+instructors: ["Dr. Nouman Azam"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1005-discrete-structures/2019-final"
+notes: ""
+sha256:
+  - 395763a21d8cd3fc04e5537ecb979ced95aff2052330c22c43b7998da92e0493
+  - 20bdb748d6822002b2223f07eac4e2450b1e39148f552869c6096f84cf9ea57e
+  - 5d50b18ea07ed31c52d7a78ad591ccda10966be243168e542cee6c3a7defef1a
+  - 7ba769816e962707522f925142abbb8a4ec239b1bdf417e7f98502fe021ca2c6

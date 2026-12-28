@@ -1,0 +1,16 @@
+course: CS1005
+title: Discrete Structures
+campus: Peshawar
+slug: quiz
+year: null
+semester: Unknown
+exam: Quiz
+instructors: ["Unknown"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1005-discrete-structures/quiz"
+notes: ""
+sha256:
+  - e9d236fc79b355cf0f677bfe205622a46c3c488c28eef7e229a4d14b4a8210dd

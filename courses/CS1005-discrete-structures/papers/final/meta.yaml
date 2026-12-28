@@ -1,0 +1,23 @@
+course: CS1005
+title: Discrete Structures
+campus: Peshawar
+slug: final
+year: null
+semester: Fall
+exam: Final
+instructors: ["Unknown"]
+total_marks: null
+pages: 8
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1005-discrete-structures/final"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - 3032c17507a1ebed1c6ce26872d6cc6c050ace25b8c3673bfc259b75f2b2ff68
+  - 620d695d8754748334c8f8126b62a42267e18c5b38811ecb1f06bdbf4276f414
+  - ebeff06fb80938a640a87f1efdaddc6050baff129c708eefa31b9a34bc7ca7eb
+  - 1c0406e18b745807ada74ec2ebcd84c8325c55113843059fcb210bd88c875705
+  - 2f89a282446be0050bf37d4bd321af0672b086d2fba3d2991d2ba51ce0b5cd90
+  - 7b603666c3e69a4fb03048eb009b59530169677315997e1bfef10f2c1799bdb9
+  - 14f0c61613df7790d044d3fa928f0a4bc9df842f03d8ea532c11981fe7fe5cd8
+  - f7408264bd0b3adc793efe7468a228aadb6ebe3c7dfefd0e6121055d985e18e8

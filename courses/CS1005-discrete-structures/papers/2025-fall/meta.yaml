@@ -1,0 +1,17 @@
+course: CS1005
+title: Discrete Structures
+campus: Peshawar
+slug: 2025-fall
+year: 2025
+semester: Fall
+exam: Unknown
+instructors: ["Unknown"]
+total_marks: 27
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1005-discrete-structures/2025-fall"
+notes: "Mixed multi-exam bundle detected; kept original scan folder slug."
+sha256:
+  - fc7068732794e9620a9c99d1e1a95566e520440911f62514659a220e7d3575a7
+  - 3c31b821e76e0d99c8e2c785283aa7af26419d9b731fc3efb7935f80a94ce874

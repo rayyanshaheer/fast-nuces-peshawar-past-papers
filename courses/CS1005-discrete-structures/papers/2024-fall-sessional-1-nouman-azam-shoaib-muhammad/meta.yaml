@@ -1,0 +1,18 @@
+course: CS1005
+title: Discrete Structures
+campus: Peshawar
+slug: 2024-fall-sessional-1-nouman-azam-shoaib-muhammad
+source_scan_slug: 2024-fall
+year: 2024
+semester: Fall
+exam: Sessional_1
+instructors: ["Dr. Nouman Azam / Mr. Shoaib Muhammad"]
+total_marks: 27
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1005-discrete-structures/2024-fall"
+notes: ""
+sha256:
+  - 5ce58e8e5134db6f406a3e7c4654f9363d82460363c859dc6e005ce17312f186
+  - dae1576f66fe900b29468f216d679322c165ed99ede5cf08e6f604b6087c879d

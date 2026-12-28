@@ -1,0 +1,18 @@
+course: CS1005
+title: Discrete Structures
+campus: Peshawar
+slug: sessional-1-solution
+year: 2020
+semester: Spring
+exam: Sessional_1
+instructors: ["Dr. Nouman Azam"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS1005-discrete-structures/sessional-1-solution"
+notes: ""
+sha256:
+  - 055f4e33097b366161763938fbf0fbd1dd95aea447701c3a7e27524cf7fb98e5
+  - d220c9c7afb2f00cf4c578218178f4a4fd14f99f25079a966b121f8eca18d927
+  - dc0836a7b50700bc523f71c444e83028d0bce88b78f51144d5d9b7ccf124832c

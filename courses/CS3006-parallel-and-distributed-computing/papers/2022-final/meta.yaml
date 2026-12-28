@@ -1,0 +1,17 @@
+course: CS3006
+title: Parallel And Distributed Computing
+campus: Peshawar
+slug: 2022-final
+year: 2022
+semester: Fall
+exam: Final
+instructors: ["Muhammad Amin"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3006-parallel-and-distributed-computing/2022-final"
+notes: ""
+sha256:
+  - 45d321c978b5b61d879429314a0d07041e763cbb849f240012efbc7d0f65fba8
+  - a759d0184fbe602804ee647028bf707042b71dfee7ea97b7c57436045bdedc09

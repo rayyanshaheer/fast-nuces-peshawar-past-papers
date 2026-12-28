@@ -1,0 +1,17 @@
+course: CS3006
+title: Parallel And Distributed Computing
+campus: Peshawar
+slug: 2026-final
+year: 2026
+semester: Fall
+exam: Final
+instructors: ["Dr. Ali Sayyed, M. Zulqarnain"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CS3006-parallel-and-distributed-computing/2026-final"
+notes: ""
+sha256:
+  - 6f3a8876a40bebb9e82900ace376e8ca233e1d4add259643044537df72c842b3
+  - aed062e04c971ac7e661e38bdde86d945b3ff59ba46d9cc75c24722f6aace7a1

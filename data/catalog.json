@@ -1,7 +1,7 @@
 {
   "repository": "fast-nuces-peshawar-past-papers",
-  "course_count": 59,
-  "total_papers": 591,
+  "course_count": 60,
+  "total_papers": 595,
   "total_indexed_questions": 1553,
   "courses": [
     {
@@ -14084,6 +14084,108 @@
           "page_hashes_count": 1,
           "paper_md": "courses/SS2003-professional-practices/papers/legacy-unsorted/paper.md",
           "paper_pdf": "courses/SS2003-professional-practices/papers/legacy-unsorted/paper.pdf",
+          "paper_tex": null
+        }
+      ]
+    },
+    {
+      "course_slug": "SS2006-sociology",
+      "paper_count": 4,
+      "verified_count": 0,
+      "papers": [
+        {
+          "course": "SS2006",
+          "title": "Sociology",
+          "campus": "Peshawar",
+          "slug": "2014-fall-final-maria-musa",
+          "source_scan_slug": "final",
+          "year": 2014,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Mrs. Maria Musa"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2006-sociology/final",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/SS2006-sociology/papers/2014-fall-final-maria-musa/paper.md",
+          "paper_pdf": "courses/SS2006-sociology/papers/2014-fall-final-maria-musa/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS2006",
+          "title": "Sociology",
+          "campus": "Peshawar",
+          "slug": "2014-fall-sessional-1-maria-musa",
+          "source_scan_slug": "sessional-1",
+          "year": 2014,
+          "semester": "Fall",
+          "exam": "Sessional_1",
+          "instructors": [
+            "Mrs. Maria Musa"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2006-sociology/sessional-1",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/SS2006-sociology/papers/2014-fall-sessional-1-maria-musa/paper.md",
+          "paper_pdf": "courses/SS2006-sociology/papers/2014-fall-sessional-1-maria-musa/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS2006",
+          "title": "Sociology",
+          "campus": "Peshawar",
+          "slug": "2014-fall-sessional-2-maria-musa",
+          "source_scan_slug": "sessional-2",
+          "year": 2014,
+          "semester": "Fall",
+          "exam": "Sessional_2",
+          "instructors": [
+            "Maria Musa"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2006-sociology/sessional-2",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/SS2006-sociology/papers/2014-fall-sessional-2-maria-musa/paper.md",
+          "paper_pdf": "courses/SS2006-sociology/papers/2014-fall-sessional-2-maria-musa/paper.pdf",
+          "paper_tex": null
+        },
+        {
+          "course": "SS2006",
+          "title": "Sociology",
+          "campus": "Peshawar",
+          "slug": "2016-fall-final-misbah-karamat",
+          "year": 2016,
+          "semester": "Fall",
+          "exam": "Final",
+          "instructors": [
+            "Misbah Karamat"
+          ],
+          "total_marks": null,
+          "pages": 1,
+          "printed_header_verified": false,
+          "transcribed_by": "qwen3-vl:32b-instruct",
+          "raw_scans_url": "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2006-sociology/2016-fall-final-misbah-karamat",
+          "notes": "",
+          "status": "vlm",
+          "page_hashes_count": 1,
+          "paper_md": "courses/SS2006-sociology/papers/2016-fall-final-misbah-karamat/paper.md",
+          "paper_pdf": "courses/SS2006-sociology/papers/2016-fall-final-misbah-karamat/paper.pdf",
           "paper_tex": null
         }
       ]

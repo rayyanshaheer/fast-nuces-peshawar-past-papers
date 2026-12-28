@@ -1,0 +1,17 @@
+course: MT2005
+title: Probability And Statistics
+campus: Peshawar
+slug: 2021-sessional-1
+year: 2021
+semester: Fall
+exam: Sessional_1
+instructors: ["Osama Sohrab"]
+total_marks: null
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/2021-sessional-1"
+notes: ""
+sha256:
+  - 3c859ca2390d486f75d05bcdca75e1ff875869fd4dcbcbf2fec6aa9127daae2e
+  - 75ea348865809088b3c9a3b4f69fb975545fb43cb845b8e6c1367997dfd55fe0

@@ -1,0 +1,17 @@
+course: MT1003
+title: Calculus And Analytical Geometry
+campus: Peshawar
+slug: 2022-fall-sessional-1-osama-sohrab
+source_scan_slug: 2022-fall-sessional-1
+year: 2022
+semester: Fall
+exam: Sessional_1
+instructors: ["Osama Sohrab"]
+total_marks: 50
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1003-calculus-and-analytical-geometry/2022-fall-sessional-1"
+notes: ""
+sha256:
+  - 84dcc1c702316f701484f84b0be17eaaa32424080249cbf6478345bec3f41f07

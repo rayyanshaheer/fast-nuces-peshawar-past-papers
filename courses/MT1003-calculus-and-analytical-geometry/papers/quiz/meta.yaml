@@ -1,0 +1,19 @@
+course: MT1003
+title: Calculus And Analytical Geometry
+campus: Peshawar
+slug: quiz
+year: null
+semester: Unknown
+exam: Quiz
+instructors: ["Unknown"]
+total_marks: null
+pages: 4
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT1003-calculus-and-analytical-geometry/quiz"
+notes: ""
+sha256:
+  - 1ceef2fca13b4d62ea4941e140fc6619a6f8265e244fe59755705d5698bf72a2
+  - 191f3f5cd8d8d65a0fff0be5c0067c9cc4bd4d20f7ef2b6db6f614566b53fc71
+  - 5e04abb94cb9000fc316ad24c489da9574f5bed44718bc0c5c6a52f68adf4167
+  - a427e6e53829c85e019b5b1e3c13baee60bcdb41d8d71b7ce296b0befa0f544c

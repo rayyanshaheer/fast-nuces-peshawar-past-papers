@@ -1,0 +1,16 @@
+course: SS2007
+title: Technical And Business Writing
+campus: Peshawar
+slug: 2021-final
+year: 2021
+semester: Fall
+exam: Final
+instructors: ["Ms. Abida Farid"]
+total_marks: null
+pages: 1
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2007-technical-and-business-writing/2021-final"
+notes: ""
+sha256:
+  - 2653a666e79456da5816aeb993855b3bd790e809d4d9cbb444bc108a4694c10b

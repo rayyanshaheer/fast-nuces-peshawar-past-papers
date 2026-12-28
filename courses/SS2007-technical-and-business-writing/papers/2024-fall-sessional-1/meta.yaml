@@ -1,0 +1,18 @@
+course: SS2007
+title: Technical And Business Writing
+campus: Peshawar
+slug: 2024-fall-sessional-1
+source_scan_slug: 2024-fall
+year: 2024
+semester: Fall
+exam: Sessional_1
+instructors: ["Unknown"]
+total_marks: 40
+pages: 2
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/SS2007-technical-and-business-writing/2024-fall"
+notes: ""
+sha256:
+  - 3e1d44793ea0caa1456fcb4bafd278d95ffae1a42000352089b3bd97aaad8647
+  - 715936c2cc6b31b7367239912442894f58fe11da935159ac252ab836b2902b0d

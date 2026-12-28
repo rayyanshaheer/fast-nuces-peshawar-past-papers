@@ -1,0 +1,18 @@
+course: MT2005
+title: Probability And Statistics
+campus: Peshawar
+slug: quiz
+year: null
+semester: Unknown
+exam: Quiz
+instructors: ["Unknown"]
+total_marks: null
+pages: 3
+printed_header_verified: false
+transcribed_by: qwen3-vl:32b-instruct
+raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/MT2005-probability-and-statistics/quiz"
+notes: ""
+sha256:
+  - 0168060a0aee2437bd71dd950d38656561254a191dd2d21210a2fd66de248e60
+  - 9e35160295fa873ecf05d34c2b199df5d6c04eef85a7ee5ace798d4359a59208
+  - 6a9b37ac0b36f294bdc2ff1c90792e39a4d5a1653544343eb96a4556dc1f049d

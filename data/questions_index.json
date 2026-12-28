@@ -14392,5 +14392,145 @@
     "label": "Q2",
     "path": "courses/EE2003-computer-organization-and-assembly-language/papers/sessional-1-total-questi/paper.md",
     "snippet": "### Q2: [10 Marks] A security device stores 8 data values in consecutive memory locations. Due to a transmission requirement, the device must rearrange the data so that the last value becomes the first, the second-last becomes the second, and so on. The values: 12, 45, 7, 23, 81, 9, 34, 60 should become: 60, 34, 9, 81, 23, 7, 45, 12 --- Fall 2026 Department of Computer Science"
+  },
+  {
+    "course": "MG1001",
+    "paper_slug": "2015-fall-final-qaisar-bilal",
+    "year": 2015,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Qaisar Bilal"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MG1001-fundamentals-of-management/papers/2015-fall-final-qaisar-bilal/paper.md",
+    "snippet": "## Q1 Pareto Analysis uses the Pareto Principle – also known as the \"80/20 Rule\" – which is the idea that 20% of causes generate 80% of results. With this tool, it is trying to find the 20% of work that will generate 80% of the results that doing all of the work would deliver. | # | Problem Description | Root Cause | Frequency | |---|---------------------|------------|-----------| | 1 | Phones aren't answered quickly enough. | Too few service center staff. | 15 | | 2 | Staff seem distracted and under pressure. | Too few service center staff. | 6 | | 3 | Engineers don't appear to be well organi"
+  },
+  {
+    "course": "MG1001",
+    "paper_slug": "2015-fall-final-qaisar-bilal",
+    "year": 2015,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Qaisar Bilal"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MG1001-fundamentals-of-management/papers/2015-fall-final-qaisar-bilal/paper.md",
+    "snippet": "## Q2 FAST-NUCES Peshawar top management learned of a threat of violence at campus on Sunday afternoon. After investigating, they found it to be a baseless. However, on Sunday evening, another threat of violence reached the administration. By this time, it was 10:30 pm. The top management decided to close the campus on Monday and say that it was due to broken water main. To get the word out quickly, they contacted the media. When the second rumor also turned out to be false, the public was informed the campus had been closed because of a rumored threat of violence, not because of water main. N"
+  },
+  {
+    "course": "MG1001",
+    "paper_slug": "2015-fall-final-qaisar-bilal",
+    "year": 2015,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Qaisar Bilal"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MG1001-fundamentals-of-management/papers/2015-fall-final-qaisar-bilal/paper.md",
+    "snippet": "## Q3 **A.** What is Controlling and why is it important? **B.** Describe the three steps in Control Process? [12] ---"
+  },
+  {
+    "course": "MG1001",
+    "paper_slug": "2015-fall-final-qaisar-bilal",
+    "year": 2015,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Qaisar Bilal"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MG1001-fundamentals-of-management/papers/2015-fall-final-qaisar-bilal/paper.md",
+    "snippet": "## Q4 **A.** Describe Total Quality Management. **B.** Difference between Behavioral approach and Quantitative Approach of Management. [13]"
+  },
+  {
+    "course": "MG1001",
+    "paper_slug": "2018-spring-sessional-1-obaid-ullah-khan",
+    "year": 2018,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Name: Obaid Ullah Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/MG1001-fundamentals-of-management/papers/2018-spring-sessional-1-obaid-ullah-khan/paper.md",
+    "snippet": "## Q1: Record the following transactions in to “General Journal”; for Aziz &Co for the month of July, 2017. - Ali started business with cash 30,000. - Purchased goods from Akmal 5,000. - Sold goods to Ahmed 6,000. - Paid wages 100. - Received commission 300. - Purchased office equipment on cash 2,500. - Goods returned to Akmal 250. - Goods returned by Ahmed 350. - Purchased furniture from Mahmood 5,000. (10) ---"
+  },
+  {
+    "course": "MG1001",
+    "paper_slug": "2018-spring-sessional-1-obaid-ullah-khan",
+    "year": 2018,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Name: Obaid Ullah Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MG1001-fundamentals-of-management/papers/2018-spring-sessional-1-obaid-ullah-khan/paper.md",
+    "snippet": "## Q2: Record the following transactions in “General Journal”; for Mitha &Sons for the month of January, 2018 - Jan 2: purchased merchandise from Aslam for Rs 10,000; terms 2/10 n/30 - Jan 3: purchased merchandise from Akram, list price is Rs 5,000 and T.D is 2% - Jan 5: sold merchandise to Jamil for Rs 8,000; terms 2/10 n/30 - Jan 8: paid cash to Aslam for the merchandise purchased on January 2<sup>nd</sup>. - Jan 10: sold merchandise to Shoukat, list price is Rs 8,000 and trade discount is 3%. - Jan 15: paid cash to Akram for the merchandise purchased on January 3<sup>rd</sup>; after deducti"
+  },
+  {
+    "course": "MG1001",
+    "paper_slug": "2018-spring-sessional-1-obaid-ullah-khan",
+    "year": 2018,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Name: Obaid Ullah Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/MG1001-fundamentals-of-management/papers/2018-spring-sessional-1-obaid-ullah-khan/paper.md",
+    "snippet": "## Q3: Classify the above transactions recording of Question No:2 (T/accounts OR Ledger). (05) ---"
+  },
+  {
+    "course": "MG1001",
+    "paper_slug": "2018-spring-sessional-1-obaid-ullah-khan",
+    "year": 2018,
+    "semester": "Spring",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Name: Obaid Ullah Khan"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MG1001-fundamentals-of-management/papers/2018-spring-sessional-1-obaid-ullah-khan/paper.md",
+    "snippet": "## Q4: After classification, summarize all the T/Accounts of Question No: 3. (Trial Balance). (05)"
+  },
+  {
+    "course": "MG1001",
+    "paper_slug": "2023-spring-final",
+    "year": 2023,
+    "semester": "Spring",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/MG1001-fundamentals-of-management/papers/2023-spring-final/paper.md",
+    "snippet": "Q4: Scenario: You are launching MediQuickAI, a startup that uses AI chatbots and online doctors to provide basic healthcare consultations in small cities across Pakistan. Early surveys show strong public interest because healthcare access is limited in many areas. However, concerns have emerged regarding data privacy, medical liability, inaccurate AI responses, and the startup’s ability to scale operations. The founders are preparing a feasibility study and business plan to seek investment funding. At the same time, a competitor accuses MediQuickAI of misusing patient data, leading to negative"
+  },
+  {
+    "course": "MG1001",
+    "paper_slug": "2026-fall-final",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/MG1001-fundamentals-of-management/papers/2026-fall-final/paper.md",
+    "snippet": "Q2: A library tracks its books and which of them are available. Write a class LibraryBook. All data members must be private. A main() function is given at the end, [20] do not modify it. **Data members:** - `bookId` (int): a constant, given when the book is created and never changeable afterwards. - `title` (string). - `available` (bool): true when the book is created. - `totalBooks` (static int): the number of LibraryBook objects that currently exist. - `availableBooks` (static int): the number of existing books that are not borrowed. - `LIBRARY_NAME` (static constant string): \"City Library\","
   }
 ]

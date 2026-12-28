@@ -238,6 +238,188 @@
     "snippet": "## Q3. (a) Write a program to calculate the sum and difference of 45671234h and 56745h. (4) (b) Write a program to demonstrate the use of Symbolic Constants using Equal Sign, EQU and TEXTEQU directives. (6) --- Page 1 of <!-- page 3 --> # National University of Computer & Emerging Sciences Peshawar Campus --- **Program:** BS (CS) **Semester:** SPRING – 2022 **Time Allowed:** 1:00 hour **Course:** Artificial Intelligence (AI 2002) **Examination:** Sessional - I **Total Marks:** 45 **Weightage:** 15 **Date:** 18/03/2022 **Instructor:** Dr. Hafeez Ur Rehman --- **NOTE:** Attempt all questions. --"
   },
   {
+    "course": "CL1001",
+    "paper_slug": "2025-fall-final-muhammad-qasim",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Muhammad Qasim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CL1001-iict-lab/papers/2025-fall-final-muhammad-qasim/paper.md",
+    "snippet": "Q4: Create the layout below using HTML and CSS. Follow the steps given for this task. [10 marks] 1. Create a table Using HTML. [2 marks] 2. Apply border using CSS on the text showing above the table. [2 marks] 3. Set padding and margin of the text as shown above the table. [2 marks] 4. Apply background color (any color) using CSS on the header row in the below table. [2 marks] 5. Bold the text and set font size to 20 of header row using CSS. [2 marks] Below is my University Date Sheet of 1st Semester (Lab) Exam. ![Date Sheet Table](assets/fig_p03_01.png) <details> <summary>Diagram data (AI-rea"
+  },
+  {
+    "course": "CL1001",
+    "paper_slug": "2025-fall-final-muhammad-qasim",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Muhammad Qasim"
+    ],
+    "printed_header_verified": false,
+    "label": "Q5",
+    "path": "courses/CL1001-iict-lab/papers/2025-fall-final-muhammad-qasim/paper.md",
+    "snippet": "Q5: Pretend there are three text boxes. The user will provide integer numbers and the addition of two textboxes will be shown in the third textbox. Use event handling technique in JavaScript language to perform the task as shown below. [10 marks] ![Three Textboxes Layout](assets/fig_p03_02.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD A[Enter First Number] --> B[2] C[Enter Second Number] --> D[2] E[Result] --> F[4] ``` - Three labeled textboxes arranged vertically: \"Enter First Number\", \"Enter Second Number\", and \"Result\". - Each label is followed by a rectan"
+  },
+  {
+    "course": "CL1001",
+    "paper_slug": "2025-fall-final-muhammad-qasim",
+    "year": 2025,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Muhammad Qasim"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CL1001-iict-lab/papers/2025-fall-final-muhammad-qasim/paper.md",
+    "snippet": "## Question 1: \"The Great Peshawar Food & Tech Festival\" **MS Word + Number Systems** **[12 Marks] Suggested Time: 30 minutes** --- ### SCENARIO: Congratulations! You've been selected as the Documentation Lead for FAST University Peshawar's mega event: \"Peshawar Food & Tech Festival 2025\" - a unique fusion where famous Peshawari cuisine meets cutting-edge technology! The festival will be held at the FAST Peshawar campus near Ring Road, and the administration needs an official report document urgently. There's also a special \"Binary Treasure Hunt\" game planned for CS students where they solve n"
+  },
+  {
+    "course": "CL1001",
+    "paper_slug": "2026-fall-final-hassan-sardar",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Hassan Sardar"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CL1001-iict-lab/papers/2026-fall-final-hassan-sardar/paper.md",
+    "snippet": "### Q1: MS Office & Language Processing [10 marks | 15 min] a) Why is a finalized MS Word document often converted into PDF format before sharing instead of sharing the original .docx file? [2] b) Differentiate between a Transition and an Animation in MS PowerPoint. [2] c) Differentiate between a Compiler and an Interpreter, giving one language example of each. [3] d) Differentiate between a Syntax Error and a Semantic (Logic) Error with one short example of each. [3] ---"
+  },
+  {
+    "course": "CL1001",
+    "paper_slug": "2026-fall-final-hassan-sardar",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Hassan Sardar"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CL1001-iict-lab/papers/2026-fall-final-hassan-sardar/paper.md",
+    "snippet": "### Q2: HTML & CSS Concepts [10 marks | 15 min] a) Differentiate between an ID selector (#) and a Class selector (.) in CSS. Which wins if both style the same element? [3] b) Distinguish between padding and margin in the CSS Box Model. [2] c) Order Inline, Internal, and External CSS from highest to lowest priority, and state which one best styles a multi-page website and why. [3] d) Why must Gender radio buttons share the same name attribute, and what does colspan=\"3\" do in an HTML table? [2] --- Fall 2026 Department of Computer Science <!-- page 2 --> National University of Computer and Emerg"
+  },
+  {
+    "course": "CL1001",
+    "paper_slug": "2026-fall-final-hassan-sardar",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Hassan Sardar"
+    ],
+    "printed_header_verified": false,
+    "label": "Q6",
+    "path": "courses/CL1001-iict-lab/papers/2026-fall-final-hassan-sardar/paper.md",
+    "snippet": "Q6: MS Access – Library Books & Issues Database [14 marks | 21 min] Create a new MS Access database named Q6.accdb inside your downloaded folder containing two tables: Books (enter the 5 records below yourself) and Issues (IssueID, BookID, StudentName, IssueDate). | BookID | Title | Author | Category | Price | Available | |--------|-------------------|------------------|---------------|-------|-----------| | 1 | Let Us C | Yashavant Kanetkar | Programming | 950 | Yes | | 2 | The Alchemist | Paulo Coelho | Fiction | 700 | Yes | | 3 | Clean Code | Robert Martin | Programming | 2500 | Yes | | 4 |"
+  },
+  {
+    "course": "CL1001",
+    "paper_slug": "2026-fall-final-hassan-sardar",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Hassan Sardar"
+    ],
+    "printed_header_verified": false,
+    "label": "Q7",
+    "path": "courses/CL1001-iict-lab/papers/2026-fall-final-hassan-sardar/paper.md",
+    "snippet": "### Q7: HTML & CSS – Build the Web Page [28 marks | 42 min] Examine `webpage_screenshot.png` inside the Q7 subfolder of the Aegis archive (alongside `logo.png`, `index.html`, and `styles.css`). Build that exact webpage inside `index.html` and `styles.css`, strictly following the color palette and specifications below. #### Color Palette (Deep Navy + Clean White + Warm Amber) & Specifications: - **Page & Container**: `body`: Deep Navy `#102C57` bg, Verdana, `#1E293B` text, `margin: 0px`, `padding: 20px`. `.page-box`: centered `760px`, Clean White `#FFFFFF` bg, `20px` padding, `3px solid #F59E0B"
+  },
+  {
+    "course": "CL1001",
+    "paper_slug": "2026-fall-final-hassan-sardar",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Hassan Sardar"
+    ],
+    "printed_header_verified": false,
+    "label": "Q7",
+    "path": "courses/CL1001-iict-lab/papers/2026-fall-final-hassan-sardar/paper.md",
+    "snippet": "### Q7 & Final Submission Note: Complete code in the provided `index.html` and `styles.css` inside the Q7 subfolder alongside `logo.png` and `webpage_screenshot.png` (do not alter provided files). Rename the downloaded parent folder to your Roll No., compress as `your_rollnumber.zip` (or `.rar`), and upload. Failing to rename with your Roll No. results in a straight zero (0) — your work will NOT be checked. --- **Best of Luck!** — END OF PAPER — --- Fall 2026 Department of Computer Science <!-- page 5 --> National University of Computer and Emerging Sciences Peshawar Campus # ICT Lab (CL1000) "
+  },
+  {
+    "course": "CL1001",
+    "paper_slug": "2026-fall-final-hassan-sardar",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Hassan Sardar"
+    ],
+    "printed_header_verified": false,
+    "label": "Q8",
+    "path": "courses/CL1001-iict-lab/papers/2026-fall-final-hassan-sardar/paper.md",
+    "snippet": "Q8: In the first phase of a compiler (Lexical Analysis), your code is broken into tokens. The rules for counting tokens are given below. [8 marks, 15 min] A token is one \"word\" of code. Keywords (int, if, while), names (x, total), numbers (10), operators (+, =) and punctuation ( (, ), {, }, ; ) are each counted as one token. A new line is also counted as one token, so the end of every line, including the last line, counts as one token. Spaces and comments are not counted. Two-character operators such as >=, <=, ==, !=, ++, += and << are counted as one token, and a string in quotes, such as \"He"
+  },
+  {
+    "course": "CL1001",
+    "paper_slug": "2026-fall-final-hassan-sardar",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Hassan Sardar"
+    ],
+    "printed_header_verified": false,
+    "label": "Q9",
+    "path": "courses/CL1001-iict-lab/papers/2026-fall-final-hassan-sardar/paper.md",
+    "snippet": "Q9: [20 marks, 30 min] Using HTML only (no CSS), make the web page shown below. Save it as Q9_Registration.html. Your page must look like the picture. Requirements: 1. Structure and text: use <!DOCTYPE html>, <html>, <head> and <body>; the browser tab title must be Society Registration. Add the main heading, the paragraph and the three sub-headings as shown. [2] 2. Lists: Our Societies is an ordered (numbered) list and Why Join? is an unordered (bulleted) list. [3] 3. Nested lists: under each society in the numbered list, add a bulleted list of its two events, inside that society's list item, "
+  },
+  {
+    "course": "CL1001",
+    "paper_slug": "2026-fall-final-hassan-sardar",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Hassan Sardar"
+    ],
+    "printed_header_verified": false,
+    "label": "Q10",
+    "path": "courses/CL1001-iict-lab/papers/2026-fall-final-hassan-sardar/paper.md",
+    "snippet": "Q10: [20 marks, 40 min] Using HTML and CSS, make the web page shown below and save it as Q10_Places.html. Write the CSS inside a `<style>` tag or in a separate CSS file. Use the three pictures swat.png, lahore.png and karachi.png given to you on Aegis. Use flexbox for all the alignment (do not use tables, float or text-align). The picture is printed in black and white; use the colours written in the steps. ![Diagram showing \"Visit Pakistan\" heading with three boxes: Swat (Valleys and mountains), Lahore (Forts and food), Karachi (City by the sea)](assets/fig_p07_01.png) <details> <summary>Diagr"
+  },
+  {
+    "course": "CL1001",
+    "paper_slug": "2026-fall-final-hassan-sardar",
+    "year": 2026,
+    "semester": "Fall",
+    "exam": "Final",
+    "instructors": [
+      "Mr. Hassan Sardar"
+    ],
+    "printed_header_verified": false,
+    "label": "Q11",
+    "path": "courses/CL1001-iict-lab/papers/2026-fall-final-hassan-sardar/paper.md",
+    "snippet": "Q11: [20 marks, 30 min] Open the file Q11_Cricket.xlsx given to you on Aegis. The table below is already entered in it; do not retype them. Use formulas only (no typed answers) and save your work in the same file. Table (cells A1:F9) – runs scored by each player in a 4-match series: | | A | B | C | D | E | F | |-------|---------|----------|---------|---------|---------|---------| | 1 | Player | Team | Match 1 | Match 2 | Match 3 | Match 4 | | 2 | Ali | Peshawar | 45 | 60 | 12 | 50 | | 3 | Hamza | Lahore | 30 | 25 | 80 | 10 | | 4 | Usman | Karachi | 70 | 40 | 55 | 35 | | 5 | Bilal | Quetta | 5 "
+  },
+  {
+    "course": "CL1001",
+    "paper_slug": "rescued-fb",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Unknown",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Q4",
+    "path": "courses/CL1001-iict-lab/papers/rescued-fb/paper.md",
+    "snippet": "Q4. Write HLOOKUP function for April column of screenshot 1.1, sheet1, to fill data from screenshot 1.2, sheet2. (10 marks, expected time 10 min) ![Table in screenshot 1.1 showing Product, January, February, March, April with values for Widget, Gadget, Doohickey](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```markdown | Product | January | February | March | April | |-------------|---------|----------|-------|-------| | Widget | 29.99 | 34.99 | 39.99 | | | Gadget | 19.99 | 24.99 | 29.99 | | | Doohickey | 9.99 | 14.99 | 19.99 | | ``` Note: The table is present"
+  },
+  {
     "course": "CS2009",
     "paper_slug": "2015-spring-sessional-2-batch14",
     "year": 2015,

@@ -15977,6 +15977,48 @@
     "snippet": "### Q4: Prove the following for the given image $I$ [Total marks=20] $$ (G_1 * I) - (G_2 * I) = (G_1 - G_2) * I \\quad \\text{Eq. 1} $$ For $G_1; \\sigma_1 = 1$ and for $G_2; \\sigma_2 = 2$ where both the Gaussians must have 5 values. $$ I = [0, 0, 0, 50, 50, 50, 0, 0, 0] $$ Plot the resultant images of both the left and right hand sides of equation 1. --- Fall 2025 Department of Computer Science"
   },
   {
+    "course": "CY3001",
+    "paper_slug": "2016-spring-sessional-2-tchseen",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Tchseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q1",
+    "path": "courses/CY3001-network-security/papers/2016-spring-sessional-2-tchseen/paper.md",
+    "snippet": "## Q1. a. For RSA algorithm consider $ p = 23 $, $ q = 13 $ and $ M = 65 $. Calculate cipher text ($ C $) by encrypting through public key and generate plain text ($ M $) by deciphering through private key. (6) b. Perform Mix-Column operation with the following data to calculate mentioned two items. $$ \\begin{bmatrix} 02 & 03 & 01 & 01 \\\\ 01 & 02 & 03 & 01 \\\\ 01 & 01 & 02 & 03 \\\\ 03 & 01 & 01 & 02 \\end{bmatrix} \\times \\begin{bmatrix} \\text{ae} \\\\ \\text{e1} \\\\ \\text{d6} \\\\ \\text{b8} \\end{bmatrix} = \\begin{bmatrix} ? \\\\ ? \\\\ ? \\\\ ? \\end{bmatrix} $$ (4) ---"
+  },
+  {
+    "course": "CY3001",
+    "paper_slug": "2016-spring-sessional-2-tchseen",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Tchseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q2",
+    "path": "courses/CY3001-network-security/papers/2016-spring-sessional-2-tchseen/paper.md",
+    "snippet": "## Q2. Do as directed. a. Explain with the help of diagrams the main differences between Cipher Block Chaining and Cipher Feed Back modes. (5) b. Comment which mode is better (CBC or CFB) under what circumstances. (2) c. What is the main disadvantage of using the Electronic Code Book mode. (2) d. Give one main disadvantage of using the public key cryptography for data confidentiality. (1) ---"
+  },
+  {
+    "course": "CY3001",
+    "paper_slug": "2016-spring-sessional-2-tchseen",
+    "year": 2016,
+    "semester": "Spring",
+    "exam": "Sessional_2",
+    "instructors": [
+      "M. Tchseen"
+    ],
+    "printed_header_verified": false,
+    "label": "Q3",
+    "path": "courses/CY3001-network-security/papers/2016-spring-sessional-2-tchseen/paper.md",
+    "snippet": "## Q3. a. Diffie Helman algorithm is vulnerable to man in the middle attack. What measures you will suggest to avoid this vulnerability. Justify your answer with the help of proper diagram. (6) b. Considering the following system identify the security requirements that this system lacks. ![Diagram showing message M, hash H, key K, encryption/decryption blocks, and comparison step](assets/fig_p01_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph LR M[M] --> H1((H)) M --> H2((H)) H1 --> H3((H)) H2 --> H3 H3 --> E[⊕] E --> H4((H)) H4 --> D[⊕] H4 --> C[Compare] D -->"
+  },
+  {
     "course": "DS2001",
     "paper_slug": "2023-spring-sessional-1-musadaq-mansoor",
     "year": 2023,

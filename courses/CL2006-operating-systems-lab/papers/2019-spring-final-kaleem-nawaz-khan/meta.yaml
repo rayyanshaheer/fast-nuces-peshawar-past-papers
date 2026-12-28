@@ -1,16 +1,17 @@
 course: CL2006
 title: Operating Systems Lab
 campus: Peshawar
-slug: 2019-final
+slug: 2019-spring-final-kaleem-nawaz-khan
+source_scan_slug: 2019-final
 year: 2019
-semester: Unknown
+semester: Spring
 exam: Final
-instructors: ["Unknown"]
-total_marks: null
+instructors: ["Kaleem Nawaz Khan"]
+total_marks: 40
 pages: 1
-printed_header_verified: false
-transcribed_by: qwen3-vl:32b-instruct
+printed_header_verified: true
+transcribed_by: manual-vision-review
 raw_scans_url: "https://github.com/rayyanshaheer/fast-nuces-peshawar-past-papers-scans/tree/main/courses/CL2006-operating-systems-lab/2019-final"
-notes: ""
+notes: "Manually transcribed after qwen3-vl:32b-instruct returned [UNCLEAR] on readable scan."
 sha256:
   - 39d16e6df1772e19109d2b5d16158502c05b3c30f1cc2a95633ed13098c87f3a

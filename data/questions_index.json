@@ -15247,6 +15247,90 @@
     "snippet": "## Question 4. Given the diagram of Instruction execution below. Elaborate what steps are taken in execute and interrupt steps. ![Flowchart showing START → Fetch Next Instruction → Execute Instruction → HALT, with branches to Interrupt Cycle (Check for Interrupt; Process Interrupt) and back to Fetch Cycle, with Interrupts Disabled during Execute and Enabled after Execute](assets/fig_p01_02.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD A[START] --> B[Fetch Next Instruction] B --> C[Execute Instruction] C --> D[HALT] C -->|Interrupts Enabled| E[Check for Interr"
   },
   {
+    "course": "CS4032",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS4032-web-programming/papers/sessional-1/paper.md",
+    "snippet": "## Question 1: Briefly explain the following [15 Marks] a) Define the working of three-tier web architecture. b) Differentiate between GET versus POST requests. c) Differentiate between ports and protocols in web communication. ---"
+  },
+  {
+    "course": "CS4032",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS4032-web-programming/papers/sessional-1/paper.md",
+    "snippet": "## Question 2: Write HTML code for the following [9 Marks] a) Add an image and change its size to 100 pixels wide and 150 pixels tall. b) Transform the text “FAST Peshawar” into a link that goes to “www.pwr.nu.edu.pk”. Set a title attribute for it as well. c) Order these words (“HTML, CSS, JS”) in list with a list style ‘square’. (Using inline styling) ---"
+  },
+  {
+    "course": "CS4032",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS4032-web-programming/papers/sessional-1/paper.md",
+    "snippet": "## Question 3: Write CSS code for the following [9 Marks] a) Define different font colors for anchor pseudo classes active, link, hover and visited. b) Define a style for all the direct child nodes of a `<p>` that are of type `<span>` and have class “into” applied to them. c) Define the border property for `<p>` to “15px”, “solid” and “red”. --- END <!-- page 2 --> # National University of Computer & Emerging Sciences Peshawar Campus --- **Program:** BS(CS) **Semester:** Fall-2019 **Time Allowed:** 1 hour **Course:** Web Programming **Examination:** Sessional-I **Total Marks:** 30 Weightage: 1"
+  },
+  {
+    "course": "CS4032",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 1",
+    "path": "courses/CS4032-web-programming/papers/sessional-1/paper.md",
+    "snippet": "## Question 1: Write HTML code to represent the following. Use table with border=2 for layout. Provide title and relevant meta information as well. Utilize white spaces and indentation for code readability. [10 Marks] ![Pizza Shop 2.0 form layout with Name, Pizza Topping (radio buttons: Supreme, Vegetarian, Hawaiian), Pizza Sauce (dropdown: Tomato), Optional Extras (checkboxes: Extra Cheese, Gluten Free Base), Delivery Instructions (textarea), and Send my Order button](assets/fig_p02_01.png) <details> <summary>Diagram data (AI-readable)</summary> ```mermaid graph TD A[Pizza Shop 2.0] --> B[Nam"
+  },
+  {
+    "course": "CS4032",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 2",
+    "path": "courses/CS4032-web-programming/papers/sessional-1/paper.md",
+    "snippet": "## Question 2: Write the Javascript code for the function convert() that is called when the button 'Equals' is clicked. It takes the value from the first textfield with id='cmVal' and convert it to millimeters and present it in the second textfield with id='mmVal'. [10 Marks] ---"
+  },
+  {
+    "course": "CS4032",
+    "paper_slug": "sessional-1",
+    "year": null,
+    "semester": "Unknown",
+    "exam": "Sessional_1",
+    "instructors": [
+      "Unknown"
+    ],
+    "printed_header_verified": false,
+    "label": "Question 3",
+    "path": "courses/CS4032-web-programming/papers/sessional-1/paper.md",
+    "snippet": "## Question 3: Write CSS code for the following. [10 Marks] a) Anchor's hover pseudo class to have #aa2244 color. b) The images nested in paragraphs to float to right. c) The `<ul>` elements that has type='square' to have gray background color d) Paragraph that has title attribute defined, to have 1px black color dashed border, 10px margin to left and right, and 3px padding. --- __________ END __________ HTML, CSS, Javascript cheat sheets attached. <!-- page 3 --> # HTML Reference Sheet ## Document Outline | Tag | Description | |-----|-------------| | `<DOCTYPE>` | Version of (X)HTML | | `<htm"
+  },
+  {
     "course": "CS4041",
     "paper_slug": "2021-spring-final-sam-rehmat",
     "year": 2021,
